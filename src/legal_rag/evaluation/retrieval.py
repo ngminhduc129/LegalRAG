@@ -16,12 +16,12 @@ readings cannot be confused.
 
 from __future__ import annotations
 
-import json
 import math
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Protocol, Sequence, Tuple
 
+from legal_rag.retrieval.chunks import load_chunks
 from legal_rag.qa.schema import (
     QARecord,
     RelevantRef,
@@ -215,19 +215,6 @@ def evaluate_retrieval(
         },
     }
     return {"metrics": metrics, "per_query": per_query}
-
-
-def load_chunks(path: Path | str, retrieval_eligible_only: bool = True) -> List[Dict[str, Any]]:
-    chunks: List[Dict[str, Any]] = []
-    with Path(path).open("r", encoding="utf-8") as handle:
-        for line in handle:
-            if not line.strip():
-                continue
-            chunk = json.loads(line)
-            if retrieval_eligible_only and chunk.get("retrieval_eligible") is False:
-                continue
-            chunks.append(chunk)
-    return chunks
 
 
 class BM25Retriever:

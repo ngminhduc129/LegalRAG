@@ -1,5 +1,18 @@
 # CER đánh giá VietOCR vs Tesseract (dev set, 3 trang có ground truth)
 
+## Đo lại sau khi sửa thứ tự đọc PaddleOCR
+
+PaddleOCR chạy lại trên ảnh dev gốc. Tesseract dùng kết quả cache trên cùng trang. CER gộp bằng tổng số phép sửa chia tổng số ký tự ground truth. [Metrics](runs/9ac7c409f486487b81e77515d7907110/metrics.json) · [Cấu hình](runs/9ac7c409f486487b81e77515d7907110/config.json)
+
+| Trang dev | PaddleOCR CER | Tesseract CER |
+|---|---:|---:|
+| nd_145_2020_p01 | 26.42% | 3.79% |
+| nd_145_2020_p30 | 30.36% | 4.34% |
+| nd_12_2022_p05 | 32.15% | 12.08% |
+| **Gộp theo ký tự** | **30.03%** | **7.03%** |
+
+Tesseract có CER thấp hơn trên cả ba trang dev. Các phần bên dưới ghi lại phép đo trước khi sửa thứ tự đọc.
+
 ## Cách tính
 - CER = Levenshtein distance (ký tự) / độ dài GT.
 - GT được ghi tay từ ảnh render 300 DPI.

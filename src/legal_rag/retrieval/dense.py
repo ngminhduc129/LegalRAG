@@ -4,7 +4,7 @@ Dense Retrieval for Vietnamese Legal Documents.
 Uses sentence-transformers for multilingual embeddings.
 """
 
-import json
+from legal_rag.retrieval.chunks import fingerprint, load_chunks, save_index, validate_index
 import pickle
 import numpy as np
 from pathlib import Path
@@ -109,6 +109,10 @@ class DenseIndex:
             f"Computing embeddings for {len(texts)} documents... "
             f"{oversized} chunk(s) exceed max_length={self.max_length}"
         )
+        if not texts:
+            self.embeddings = np.empty((0, 0), dtype=np.float32)
+            self.is_built = True
+            return
         self.embeddings = self.model.encode(
             texts,
             batch_size=self.batch_size,
@@ -123,6 +127,10 @@ class DenseIndex:
         """Search for top-k documents using cosine similarity."""
         if not self.is_built:
             raise RuntimeError("Index not built. Call add_documents() first.")
+
+        k = min(k, len(self.documents))
+        if k <= 0:
+            return []
 
         query_embedding = self.model.encode(
             [query],
@@ -153,6 +161,7 @@ class DenseIndex:
                 f"document count ({len(self.documents)}); refusing to save"
             )
         data = {
+            "chunks_sha256": fingerprint(self.documents),
             "model_name": self.model_name,
             "device": self.device,
             "batch_size": self.batch_size,
@@ -164,18 +173,20 @@ class DenseIndex:
             "vector_count": int(self.embeddings.shape[0]),
             "oversized_chunk_count": int(self.oversized_chunk_count),
         }
-        with path.open("wb") as f:
-            pickle.dump(data, f)
+        save_index(path, data)
         print(
             f"Dense index saved to {path}: "
             f"{self.embeddings.shape[0]} vectors for {len(self.documents)} documents"
         )
 
     @classmethod
-    def load(cls, path: Path, device: Optional[str] = None) -> "DenseIndex":
+    def load(cls, path: Path, device: Optional[str] = None, *, chunks_path=None, **settings) -> "DenseIndex":
         """Load index from disk."""
         with path.open("rb") as f:
             data = pickle.load(f)
+        if chunks_path is not None:
+            data.setdefault("max_length", 256)
+            validate_index(data, chunks_path, settings)
 
         if device is None:
             device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -207,11 +218,7 @@ def build_dense_index(
 ) -> DenseIndex:
     """Build dense index from chunks file."""
     print(f"Loading chunks from {chunks_path}...")
-    chunks = []
-    with chunks_path.open("r", encoding="utf-8") as f:
-        for line in f:
-            if line.strip():
-                chunks.append(json.loads(line))
+    chunks = load_chunks(chunks_path)
 
     print(f"Building dense index with {len(chunks)} chunks...")
     index = DenseIndex(

@@ -4,7 +4,7 @@ BM25 Retrieval for Vietnamese Legal Documents.
 Uses underthesea or pyvi for Vietnamese tokenization.
 """
 
-import json
+from legal_rag.retrieval.chunks import fingerprint, load_chunks, save_index, validate_index
 import pickle
 from pathlib import Path
 from typing import List, Dict, Any, Optional, Tuple
@@ -122,6 +122,7 @@ class BM25Index:
     def save(self, path: Path):
         """Save index to disk."""
         data = {
+            "chunks_sha256": fingerprint(self.documents),
             "k1": self.k1,
             "b": self.b,
             "documents": self.documents,
@@ -133,15 +134,17 @@ class BM25Index:
             "is_built": self.is_built,
             "tokenizer": TOKENIZER,
         }
-        with path.open("wb") as f:
-            pickle.dump(data, f)
+        save_index(path, data)
         print(f"BM25 index saved to {path}")
 
     @classmethod
-    def load(cls, path: Path) -> "BM25Index":
+    def load(cls, path: Path, *, chunks_path=None, **settings) -> "BM25Index":
         """Load index from disk."""
         with path.open("rb") as f:
             data = pickle.load(f)
+        if chunks_path is not None:
+            settings["tokenizer"] = TOKENIZER
+            validate_index(data, chunks_path, settings)
 
         idx = cls(k1=data["k1"], b=data["b"])
         idx.documents = data["documents"]
@@ -164,11 +167,7 @@ def build_bm25_index(
 ) -> BM25Index:
     """Build BM25 index from chunks file."""
     print(f"Loading chunks from {chunks_path}...")
-    chunks = []
-    with chunks_path.open("r", encoding="utf-8") as f:
-        for line in f:
-            if line.strip():
-                chunks.append(json.loads(line))
+    chunks = load_chunks(chunks_path)
 
     print(f"Building BM25 index with {len(chunks)} chunks...")
     index = BM25Index(k1=k1, b=b)

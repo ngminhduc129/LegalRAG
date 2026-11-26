@@ -1,6 +1,7 @@
 """Retrieve CLI - Search and retrieve documents."""
 
 import typer
+from datetime import date
 from pathlib import Path
 from typing import List, Optional
 from rich.console import Console
@@ -46,7 +47,7 @@ def bm25(
     ) as progress:
         task = progress.add_task("Loading index...", total=None)
         if index_path.exists():
-            index = BM25Index.load(index_path)
+            index = BM25Index.load(index_path, chunks_path=chunks_path, k1=k1, b=b)
         else:
             index = build_bm25_index(chunks_path, index_path, k1=k1, b=b)
         progress.update(task, description="Searching...")
@@ -97,7 +98,8 @@ def dense(
     ) as progress:
         task = progress.add_task("Loading index...", total=None)
         if index_path.exists():
-            index = DenseIndex.load(index_path)
+            index = DenseIndex.load(index_path, device=device, chunks_path=chunks_path, model_name=model,
+                                    batch_size=batch_size, max_length=max_length)
         else:
             index = build_dense_index(
                 chunks_path,
@@ -246,6 +248,17 @@ def rerank(
     _display_results(results, "Hybrid + Rerank")
 
 
+def _validity_label(doc, today):
+    status = doc.get("status") or "unknown"
+    end = doc.get("effective_to")
+    start = doc.get("effective_from")
+    if status == "repealed" or (end and end < today.isoformat()):
+        return "Cảnh báo: hết hiệu lực"
+    if start and start > today.isoformat():
+        return "Chưa có hiệu lực"
+    return {"current": "Còn hiệu lực", "amended": "Đã sửa đổi"}.get(status, "Chưa xác minh")
+
+
 def _display_results(
     results: List[tuple],
     method: str,
@@ -262,6 +275,8 @@ def _display_results(
     table.add_column("Article/Clause/Point", width=30)
     table.add_column("Content Preview", width=60)
 
+    table.add_column("Hiệu lực")
+    today = date.today()
     for i, (doc_id, score, doc) in enumerate(results, 1):
         location = ""
         if doc.get("article"):
@@ -279,6 +294,7 @@ def _display_results(
             doc_id[:40],
             location[:30],
             content,
+            _validity_label(doc, today),
         )
 
     console.print(table)

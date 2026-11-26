@@ -1,0 +1,24 @@
+{
+  "run_id": "9ac7c409f486487b81e77515d7907110",
+  "git_commit": "d25b60a64e849c5e011be49ed26463af2c22c858",
+  "source_sha256": {
+    "ocr.py": "fd49c07e8282b6ce7bbef2d4e6bce8cd4726ec93b0c800b10ce9f940d1f642ae",
+    "compare_paddle.py": "c1dc6fd2ff38380cefa7b2dd7e5598567e6db5bbb33213350446c9be41009678",
+    "compute_cer.py": "651c32caed96206d153460e052b89fbcd4c54a19d48090537c6f34826f8a40f7"
+  },
+  "versions": {
+    "paddleocr": "2.10.0",
+    "paddlepaddle": "2.6.2"
+  },
+  "device": "cpu",
+  "paddle": {
+    "engine": "paddleocr",
+    "lang": "vi",
+    "use_angle_cls": true,
+    "reading_order_version": 2,
+    "line_group_px": 20,
+    "min_confidence": 0.0
+  },
+  "tesseract_config": "7667ff02239e",
+  "metric": "Raw Levenshtein edits / reference characters, including whitespace"
+}

@@ -1,6 +1,10 @@
 """Evaluate CLI - Evaluate retrieval and generation."""
 
 import json
+import os
+from tempfile import NamedTemporaryFile
+from typing import Optional
+from uuid import uuid4
 from pathlib import Path
 
 import typer
@@ -60,15 +64,21 @@ def retrieval(
         "--dense-model",
         help="Sentence-transformers model for dense/hybrid",
     ),
-    output: Path = typer.Option(
-        Path("output/retrieval_eval.json"),
+    output: Optional[Path] = typer.Option(
+        None,
         "--output",
         "-o",
         help="Output JSON file for metrics",
     ),
 ):
     """Evaluate retrieval on the frozen test set with fixed hit definitions."""
+    from legal_rag.corpus.build import _git_commit
     from legal_rag.evaluation.retrieval import retrieval_eval_report
+
+    run_id = uuid4().hex
+    output = output or Path("output/retrieval") / run_id / "metrics.json"
+    if output.exists():
+        raise typer.BadParameter(f"Report already exists: {output}", param_hint="--output")
 
     try:
         result = retrieval_eval_report(
@@ -87,10 +97,18 @@ def retrieval(
         console.print(f"[red]Error:[/red] {exc}")
         raise typer.Exit(code=1)
 
+    result["run_id"] = run_id
+    result["config"].update(git_commit=_git_commit(), k_values=result["metrics"]["k_values"])
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(
-        json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    handle = NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, delete=False)
+    try:
+        with handle:
+            json.dump(result, handle, ensure_ascii=False, indent=2)
+        os.link(handle.name, output)
+    except FileExistsError:
+        raise typer.BadParameter(f"Report already exists: {output}", param_hint="--output")
+    finally:
+        Path(handle.name).unlink(missing_ok=True)
 
     metrics = result["metrics"]
     table = Table(title=f"Retrieval ({method}, {level}-level)")

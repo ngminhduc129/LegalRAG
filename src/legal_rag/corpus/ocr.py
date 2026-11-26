@@ -23,7 +23,6 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Protocol, Sequence
 
-import fitz  # PyMuPDF
 import numpy as np
 import yaml
 from PIL import Image
@@ -337,21 +336,16 @@ class PaddleEngine:
             enriched.append((y_center, x_min, text, score))
         enriched.sort(key=lambda t: t[0])
 
-        groups: list[list[tuple[float, str, float]]] = []
+        groups = []
         for y_center, x_min, text, score in enriched:
-            placed = False
-            for group in groups:
-                if abs(y_center - group[0][0]) <= line_group_px:
-                    group.append((x_min, text, score))
-                    placed = True
-                    break
-            if not placed:
-                groups.append([(x_min, text, score)])
+            if not groups or y_center - groups[-1][0] > line_group_px:
+                groups.append((y_center, []))
+            groups[-1][1].append((x_min, text))
 
-        lines: list[str] = []
-        for group in groups:
-            group.sort(key=lambda t: t[0])
-            lines.extend(text for _, text, _ in group)
+        lines = []
+        for _, group in groups:
+            group.sort(key=lambda item: item[0])
+            lines.extend(text for _, text in group)
         return lines
 
     def cache_params(self) -> Dict[str, object]:
@@ -359,6 +353,8 @@ class PaddleEngine:
             "engine": "paddleocr",
             "lang": self.lang,
             "use_angle_cls": self.use_angle_cls,
+            "reading_order_version": 2,
+            "line_group_px": self.line_group_px,
             "min_confidence": self.min_confidence,
         }
 
@@ -559,6 +555,8 @@ def get_engine(name: str = "auto", lang: Optional[str] = None) -> OcrEngine:
 
 def render_page(pdf_path: Path | str, page: int, dpi: int = DEFAULT_DPI) -> bytes:
     """Render a 1-based PDF page to PNG bytes."""
+    import fitz
+
     with fitz.open(pdf_path) as pdf:
         if page < 1 or page > pdf.page_count:
             raise OcrError(f"page {page} out of range 1..{pdf.page_count}")
@@ -728,6 +726,8 @@ def ocr_document(
     PaddleOCR share one in-process model, so prefer ``workers=1`` for them.
     """
     document_id = document_id or Path(pdf_path).stem
+    import fitz
+
     with fitz.open(pdf_path) as pdf:
         page_count = pdf.page_count
     selected: Sequence[int] = (

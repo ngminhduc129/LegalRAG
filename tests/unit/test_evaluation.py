@@ -232,3 +232,27 @@ class TestGoldMapping:
         record = parse_record(_record(), 1)
         chunks = [_chunk(article="Điều 113", retrieval_eligible=False)]
         assert not map_gold_to_chunks([record], chunks)[0].is_complete
+
+
+def test_cli_evaluation_preserves_each_run(tmp_path, monkeypatch):
+    from typer.testing import CliRunner
+    from legal_rag.cli.evaluate import app
+
+    monkeypatch.chdir(tmp_path)
+    qa, chunks = tmp_path / "qa.jsonl", tmp_path / "chunks.jsonl"
+    qa.write_text(json.dumps(_record()), encoding="utf-8")
+    chunks.write_text(json.dumps(_chunk()), encoding="utf-8")
+    args = ["retrieval", str(qa), "--chunks", str(chunks), "--k", "1"]
+    runner = CliRunner()
+    for _ in range(2):
+        result = runner.invoke(app, args)
+        assert result.exit_code == 0, result.exception
+    reports = list(tmp_path.glob("output/retrieval/*/metrics.json"))
+    assert len(reports) == 2
+    for report in reports:
+        data = json.loads(report.read_text(encoding="utf-8"))
+        assert data["run_id"] == report.parent.name
+        assert data["config"]["git_commit"]
+    original = reports[0].read_bytes()
+    assert runner.invoke(app, args + ["--output", str(reports[0])]).exit_code != 0
+    assert reports[0].read_bytes() == original

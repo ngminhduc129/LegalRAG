@@ -135,8 +135,8 @@ def hybrid(
     rebuild: bool = typer.Option(False, "--rebuild", help="Rebuild indexes if they exist"),
 ):
     """Build both BM25 and dense indexes for hybrid retrieval."""
-    from legal_rag.retrieval.bm25 import build_bm25_index
-    from legal_rag.retrieval.dense import build_dense_index
+    from legal_rag.retrieval.bm25 import BM25Index, build_bm25_index
+    from legal_rag.retrieval.dense import DenseIndex, build_dense_index
 
     console.print(f"[bold]Building hybrid indexes:[/bold]")
     console.print(f"  Chunks: {chunks_path}")
@@ -153,7 +153,8 @@ def hybrid(
         task1 = progress.add_task("Building BM25...", total=None)
         bm25_path.parent.mkdir(parents=True, exist_ok=True)
         if bm25_path.exists() and not rebuild:
-            progress.update(task1, description="BM25 exists, skipping")
+            BM25Index.load(bm25_path, chunks_path=chunks_path, k1=1.5, b=0.75)
+            progress.update(task1, description="BM25 verified")
         else:
             build_bm25_index(chunks_path, bm25_path)
             progress.update(task1, description="BM25 done")
@@ -162,7 +163,9 @@ def hybrid(
         task2 = progress.add_task("Building dense...", total=None)
         dense_path.parent.mkdir(parents=True, exist_ok=True)
         if dense_path.exists() and not rebuild:
-            progress.update(task2, description="Dense exists, skipping")
+            DenseIndex.load(dense_path, device=device, chunks_path=chunks_path,
+                            model_name=model, batch_size=batch_size, max_length=max_length)
+            progress.update(task2, description="Dense verified")
         else:
             build_dense_index(
                 chunks_path,

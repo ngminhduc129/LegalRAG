@@ -1,0 +1,54 @@
+{
+  "run_id": "9ac7c409f486487b81e77515d7907110",
+  "pages": [
+    {
+      "page": "nd_145_2020_p01",
+      "ref_chars": 1423,
+      "edits": {
+        "paddle": 376,
+        "tesseract": 54
+      },
+      "image_sha256": "eef3164b7904eb523fc8a256d42bf9c63d7dfa25a5381c0425cb3d95de01a17e",
+      "reference_sha256": "478448291cba28e24c3569fe33c7de3ca65b152edfc14043ff4f9fffa2ba0f12",
+      "cache_sha256": "ee5378f2a9430497491b43714d0aef8799674adc753b700741b893ec4f991cfc",
+      "cer": {
+        "paddle": 0.26423049894588896,
+        "tesseract": 0.03794799718903725
+      }
+    },
+    {
+      "page": "nd_145_2020_p30",
+      "ref_chars": 2187,
+      "edits": {
+        "paddle": 664,
+        "tesseract": 95
+      },
+      "image_sha256": "ed9a30cc2c62ce30d6a542f03c256de6e492c7a8dff7340df93724f8bf37a690",
+      "reference_sha256": "b46353ea7d31b28881f5ebb4b4b57a5685107989830a675a855fb50c4a9441fd",
+      "cache_sha256": "dc884779859dd0e83821485b481467025f36621f253ecdda37ee64a672b4c1a8",
+      "cer": {
+        "paddle": 0.3036122542295382,
+        "tesseract": 0.04343850022862369
+      }
+    },
+    {
+      "page": "nd_12_2022_p05",
+      "ref_chars": 2078,
+      "edits": {
+        "paddle": 668,
+        "tesseract": 251
+      },
+      "image_sha256": "661d1b17cc37022f384ed92dd3a88c372b4bfacc0a5f0b4d042b80a22b4ee3c4",
+      "reference_sha256": "37001a85d48d2105343bf55bf2ef6ea3c80d2fde454d98c25a608bbcd91b77de",
+      "cache_sha256": "32119e503717bdb3c1b1f62164a2fdd03f0597622be15aa3ce8545241bbba22f",
+      "cer": {
+        "paddle": 0.32146294513955725,
+        "tesseract": 0.12078922040423484
+      }
+    }
+  ],
+  "micro_cer": {
+    "paddle": 0.30028129395218,
+    "tesseract": 0.07032348804500703
+  }
+}

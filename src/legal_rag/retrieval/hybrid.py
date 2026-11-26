@@ -161,13 +161,13 @@ class HybridRetriever:
         """Create hybrid retriever from config."""
         # Load or build BM25
         if bm25_index_path.exists() and not rebuild:
-            bm25 = BM25Index.load(bm25_index_path)
+            bm25 = BM25Index.load(bm25_index_path, chunks_path=chunks_path)
         else:
             bm25 = build_bm25_index(chunks_path, bm25_index_path)
 
         # Load or build dense
         if dense_index_path.exists() and not rebuild:
-            dense = DenseIndex.load(dense_index_path)
+            dense = DenseIndex.load(dense_index_path, chunks_path=chunks_path)
         else:
             dense = build_dense_index(chunks_path, dense_index_path)
 

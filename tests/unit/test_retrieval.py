@@ -292,3 +292,59 @@ class TestDenseIndex:
 
 if __name__ == "__main__":
     pytest.main([__file__, "-v"])
+
+def test_indexes_and_evaluator_select_the_same_corpus(tmp_path, monkeypatch):
+    import json
+    import numpy as np
+    from legal_rag.evaluation.retrieval import load_chunks
+    from legal_rag.retrieval import bm25, dense
+
+    class Encoder:
+        def __init__(self, model_name, device):
+            pass
+
+        def encode(self, texts, **kwargs):
+            return np.ones((len(texts), 2))
+
+    monkeypatch.setattr(dense, "SentenceTransformer", Encoder, raising=False)
+    monkeypatch.setattr(dense, "SENTENCE_TRANSFORMERS_AVAILABLE", True)
+    path = tmp_path / "chunks.jsonl"
+    eligible = {"chunk_id": "a", "content": "annual leave"}
+    appendix = {"chunk_id": "b", "content": "annual leave", "retrieval_eligible": False}
+    path.write_text("\n".join(map(json.dumps, [eligible, appendix])), encoding="utf-8")
+    sparse_path, dense_path = tmp_path / "bm25.pkl", tmp_path / "dense.pkl"
+    sparse = bm25.build_bm25_index(path, sparse_path)
+    vectors = dense.build_dense_index(path, dense_path, device="cpu")
+    assert sparse.documents == vectors.documents == load_chunks(path) == [eligible]
+    assert [item[0] for item in vectors.search("leave", k=10)] == ["a"]
+    assert bm25.BM25Index.load(sparse_path, chunks_path=path, k1=1.5).documents == [eligible]
+    with pytest.raises(ValueError, match="k1"):
+        bm25.BM25Index.load(sparse_path, chunks_path=path, k1=2.0)
+    with pytest.raises(ValueError, match="model_name"):
+        dense.DenseIndex.load(dense_path, chunks_path=path, model_name="different")
+    eligible["status"] = "repealed"
+    path.write_text(json.dumps(eligible), encoding="utf-8")
+    for cls, index_path in [(bm25.BM25Index, sparse_path), (dense.DenseIndex, dense_path)]:
+        with pytest.raises(ValueError, match="corpus differs"):
+            cls.load(index_path, chunks_path=path)
+
+
+def test_result_validity_uses_metadata_and_as_of_date():
+    from datetime import date
+    from legal_rag.cli.retrieve import _validity_label
+
+    today = date(2020, 1, 2)
+    assert "hết hiệu lực" in _validity_label({"status": "repealed"}, today)
+    assert "hết hiệu lực" in _validity_label({"effective_to": "2020-01-01"}, today)
+    assert "Chưa có hiệu lực" == _validity_label({"effective_from": "2020-01-03"}, today)
+    assert "Chưa xác minh" == _validity_label({}, today)
+
+
+def test_paddle_reading_order_uses_vertical_coordinates():
+    from legal_rag.corpus.ocr import PaddleEngine
+
+    def box(x, y, word):
+        return ([[x, y], [x+5, y], [x+5, y+4], [x, y+4]], (word, 1.0))
+
+    boxes = [box(100, 10, "right"), box(15, 12, "left"), box(5, 100, "below")]
+    assert PaddleEngine._sort_reading_order(boxes, 20) == ["left", "right", "below"]

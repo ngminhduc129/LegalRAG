@@ -118,10 +118,10 @@
     "semantic_hash": "72be4494b3a1a7edba359644f32392ad"
   },
   "pyproject.toml": {
-    "mtime": 1794273724.2843492,
-    "seen": 1794330696.8177657,
-    "ast_hash": "bfb95c10698659b04371000156836d81",
-    "semantic_hash": "bfb95c10698659b04371000156836d81"
+    "mtime": 1795667777.169581,
+    "seen": 1795667949.7964156,
+    "ast_hash": "f6a81b224c759664a694560198f14b6a",
+    "semantic_hash": ""
   },
   "scripts/build_colab_embeddings.py": {
     "mtime": 1794332759.7570617,
@@ -184,10 +184,10 @@
     "semantic_hash": "283ff3969b8f9da42d2136222b9eb637"
   },
   "src/legal_rag/cli/corpus.py": {
-    "mtime": 1794276925.5473156,
-    "seen": 1794330696.8197806,
-    "ast_hash": "c121ae9fdf3fbb79826e0b9cb24f347f",
-    "semantic_hash": "c121ae9fdf3fbb79826e0b9cb24f347f"
+    "mtime": 1795667836.3949964,
+    "seen": 1795667949.7964156,
+    "ast_hash": "88cd7c125c8c78fe9f5a89a877e4f4d2",
+    "semantic_hash": ""
   },
   "src/legal_rag/cli/evaluate.py": {
     "mtime": 1795665889.2130015,
@@ -3838,9 +3838,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1794278276.473519,
-    "seen": 1795665989.902781,
-    "ast_hash": "9524bbae1a4fd0de6c771b0eef482dcd",
+    "mtime": 1795667923.490875,
+    "seen": 1795667949.7964156,
+    "ast_hash": "c616f50ff65e6a2495bc19ff1c5cd182",
     "semantic_hash": ""
   },
   "docs/qa_schema.md": {
@@ -3940,9 +3940,9 @@
     "semantic_hash": ""
   },
   "tests/cer/CER_REPORT.md": {
-    "mtime": 1794933981.2495902,
-    "seen": 1795665989.902781,
-    "ast_hash": "a02d02cd6aef1e84baf1e1210d1c6d65",
+    "mtime": 1795666002.307102,
+    "seen": 1795667949.7964156,
+    "ast_hash": "7b2b82e2167f1d3a651868125e949996",
     "semantic_hash": ""
   },
   "tests/cer/runs/9ac7c409f486487b81e77515d7907110/nd_12_2022_p05.txt": {
@@ -4189,6 +4189,24 @@
     "mtime": 1794928607.5378497,
     "seen": 1795665989.902781,
     "ast_hash": "05b27f2ae1776dfcc5835921a0bb5d62",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/read_word.ps1": {
+    "mtime": 1795667985.953599,
+    "seen": 1795668003.5621831,
+    "ast_hash": "533c25c75b1ce2554538dab62850c210",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/word.py": {
+    "mtime": 1795667836.615995,
+    "seen": 1795667949.7964156,
+    "ast_hash": "58814886fffacb583935e794bb60fbaa",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_word.py": {
+    "mtime": 1795667863.1310928,
+    "seen": 1795667949.7964156,
+    "ast_hash": "ff1f7cc8645951266c0d9902f91257e3",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

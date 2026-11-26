@@ -2,6 +2,18 @@
 
 A Retrieval-Augmented Generation (RAG) system for Vietnamese Labor Law (Bộ luật Lao động 2019).
 
+## Chunk a Word document
+
+On Windows with Microsoft Word desktop installed, run the following from the repository root:
+
+```powershell
+legal-rag corpus build-docx "data/raw/Bộ-luật-45-2019-QH14.docx" --document-id labor_code_45_2019 --document-number "45/2019/QH14" --document-name "Bộ luật Lao động" --profile bo_luat --expected-articles 220
+```
+
+Word reads the main document body, including table paragraphs and automatic list labels, from a private read-only copy. The pipeline uses the legal parser and legal-aware chunker directly. It requires selectable text. Images, headers, footers, footnotes and floating text boxes are outside the Word main story.
+
+Each run creates `data/chunks/<run_id>/all_legal_aware.jsonl` for the existing index and evaluation commands. Use `--chunks-dir` or `--run-id` to choose another location or run name. Each chunk records its source file and SHA-256, legal hierarchy, 1-based Word paragraph range and physical page range. `paragraphs.json` preserves the extracted text and page map, `run_manifest.json` records the Word version and parser settings, and `metrics.json` reports coverage. Page numbers refer to Word's layout for that run. Keep a separate document ID for each legal edition.
+
 ## Project Structure
 
 ```

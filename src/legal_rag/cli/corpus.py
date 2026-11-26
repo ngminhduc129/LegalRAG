@@ -12,6 +12,39 @@ app = typer.Typer(name="corpus", help="Audit and batch-build the legal corpus")
 console = Console()
 
 
+@app.command("build-docx")
+def build_docx(
+    source: Path = typer.Argument(..., exists=True, dir_okay=False),
+    document_id: str = typer.Option(..., "--document-id", help="Edition-specific source ID"),
+    document_number: str = typer.Option(..., "--document-number"),
+    document_name: str = typer.Option(..., "--document-name"),
+    profile: Optional[str] = typer.Option(None, "--profile"),
+    expected_articles: Optional[int] = typer.Option(None, "--expected-articles", min=1),
+    chunks_dir: Path = typer.Option(Path("data/chunks"), "--chunks-dir"),
+    run_id: Optional[str] = typer.Option(None, "--run-id"),
+):
+    """Read structured Word paragraphs and build legal-aware chunks without OCR."""
+    from dataclasses import replace
+    from uuid import uuid4
+
+    from legal_rag.corpus.registry import resolve_document
+    from legal_rag.corpus.word import build_word
+
+    try:
+        registered = resolve_document(document_id)
+        if registered.document_number and registered.document_number != document_number:
+            raise ValueError(f"{document_id} is registered to {registered.document_number}")
+        document = replace(
+            registered, pdf=None, document_name=document_name, document_number=document_number,
+            profile=profile or registered.profile,
+            expected_articles=expected_articles or registered.expected_articles,
+        )
+        target = build_word(source, document, chunks_dir, run_id or f"word_{uuid4().hex}")
+    except (ValueError, RuntimeError, OSError) as exc:
+        raise typer.BadParameter(str(exc)) from exc
+    console.print(f"Word chunks written to {target}")
+
+
 @app.command("audit")
 def audit(
     output: Path = typer.Option(

@@ -73,6 +73,9 @@ evaluate = "legal_rag.cli.evaluate:app"
 where = ["src"]
 include = ["legal_rag*"]
 
+[tool.setuptools.package-data]
+"legal_rag.corpus" = ["read_word.ps1"]
+
 [tool.ruff]
 line-length = 100
 target-version = "py310"

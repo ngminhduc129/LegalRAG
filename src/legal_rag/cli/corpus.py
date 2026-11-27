@@ -118,7 +118,7 @@ def build(
         help="Limit to specific registry ids (repeatable)",
     ),
     ocr_engine: str = typer.Option(
-        "auto", "--ocr-engine", help="auto | tesseract | paddleocr"
+        "auto", "--ocr-engine", help="auto | tesseract | tesseract-legal | easyocr | paddleocr | vietocr"
     ),
     ocr_cache: Path = typer.Option(
         Path("data/ocr"), "--ocr-cache", help="OCR page cache directory"

@@ -28,6 +28,7 @@ import yaml
 from PIL import Image
 
 from .vietocr_post import postprocess_lines
+from .ocr_labels import recover_label
 
 DEFAULT_DPI = 300
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -193,6 +194,19 @@ class TesseractEngine:
             image, lang=self.lang, config=self._config
         )
         return [line for line in text.splitlines() if line.strip()]
+
+
+@dataclass
+class LegalLabelTesseractEngine(TesseractEngine):
+    """Tesseract followed by conservative legal label recovery."""
+
+    name: str = "tesseract-legal"
+
+    def cache_params(self) -> Dict[str, object]:
+        return {**super().cache_params(), "label_recovery_version": 1}
+
+    def ocr_image(self, png_bytes: bytes) -> List[str]:
+        return [recover_label(line) for line in super().ocr_image(png_bytes)]
 
 
 @dataclass
@@ -536,6 +550,8 @@ def get_engine(name: str = "auto", lang: Optional[str] = None) -> OcrEngine:
         )
     if name == "tesseract":
         return TesseractEngine(lang=_normalize_lang(name, lang) or "vie")
+    if name == "tesseract-legal":
+        return LegalLabelTesseractEngine(lang=_normalize_lang("tesseract", lang) or "vie")
     if name == "easyocr":
         return EasyOcrEngine(lang=_normalize_lang(name, lang) or "vi")
     if name == "paddleocr":
@@ -544,7 +560,7 @@ def get_engine(name: str = "auto", lang: Optional[str] = None) -> OcrEngine:
         return VietOcrEngine(lang=_normalize_lang(name, lang) or "vi")
     raise ValueError(
         f"unknown OCR engine: {name!r} "
-        "(expected tesseract/easyocr/paddleocr/vietocr/auto)"
+        "(expected tesseract/tesseract-legal/easyocr/paddleocr/vietocr/auto)"
     )
 
 

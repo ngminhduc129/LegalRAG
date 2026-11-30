@@ -3,7 +3,7 @@
 # Corpus settings
 corpus:
   document_id: "labor_code_2019"
-  pdf_path: "data/raw/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf"
+  pdf_path: "data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf"
   document_name: "Bộ luật Lao động"
   document_number: "125/VBHN-VPQH"
   expected_articles: 220

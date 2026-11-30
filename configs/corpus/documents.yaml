@@ -7,7 +7,7 @@
 
 documents:
   - document_id: labor_code_2019
-    pdf: data/raw/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf
+    pdf: data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf
     document_name: "Bộ luật Lao động"
     document_number: "125/VBHN-VPQH"
     doc_type: "Bộ luật"
@@ -21,7 +21,7 @@ documents:
     notes: "VBHN 125 hợp nhất Bộ luật Lao động 2019; cần xác minh ngày hiệu lực."
 
   - document_id: nd_10_2024
-    pdf: data/raw/Nghị-định-10-2024-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-10-2024-NĐ-CP.pdf
     document_name: "Nghị định 10/2024/NĐ-CP"
     document_number: "10/2024/NĐ-CP"
     doc_type: "Nghị định"
@@ -31,7 +31,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_12_2022
-    pdf: data/raw/Nghị-định-12-2022-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-12-2022-NĐ-CP.pdf
     document_name: "Nghị định 12/2022/NĐ-CP"
     document_number: "12/2022/NĐ-CP"
     doc_type: "Nghị định"
@@ -41,7 +41,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_135_2020
-    pdf: data/raw/Nghị-định-135-2020-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-135-2020-NĐ-CP.pdf
     document_name: "Nghị định 135/2020/NĐ-CP"
     document_number: "135/2020/NĐ-CP"
     doc_type: "Nghị định"
@@ -51,7 +51,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_145_2020
-    pdf: data/raw/Nghị-định-145-2020-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-145-2020-NĐ-CP.pdf
     document_name: "Nghị định 145/2020/NĐ-CP"
     document_number: "145/2020/NĐ-CP"
     doc_type: "Nghị định"
@@ -61,7 +61,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_152_2020
-    pdf: data/raw/Nghị-định-152-2020-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-152-2020-NĐ-CP.pdf
     document_name: "Nghị định 152/2020/NĐ-CP"
     document_number: "152/2020/NĐ-CP"
     doc_type: "Nghị định"
@@ -71,7 +71,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_161_2026
-    pdf: data/raw/Nghị-định-161-2026-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-161-2026-NĐ-CP.pdf
     document_name: "Nghị định 161/2026/NĐ-CP"
     document_number: "161/2026/NĐ-CP"
     doc_type: "Nghị định"
@@ -81,7 +81,7 @@ documents:
     notes: "Chỉ trang 1 có text layer; các trang còn lại cần OCR."
 
   - document_id: nd_283_2026
-    pdf: data/raw/Nghị-định-283-2026-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-283-2026-NĐ-CP.pdf
     document_name: "Nghị định 283/2026/NĐ-CP"
     document_number: "283/2026/NĐ-CP"
     doc_type: "Nghị định"
@@ -90,7 +90,7 @@ documents:
     profile: nghi_dinh
 
   - document_id: nd_337_2025
-    pdf: data/raw/Nghị-định-337-2025-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-337-2025-NĐ-CP.pdf
     document_name: "Nghị định 337/2025/NĐ-CP"
     document_number: "337/2025/NĐ-CP"
     doc_type: "Nghị định"
@@ -100,7 +100,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_38_2022
-    pdf: data/raw/Nghị-định-38-2022-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-38-2022-NĐ-CP.pdf
     document_name: "Nghị định 38/2022/NĐ-CP"
     document_number: "38/2022/NĐ-CP"
     doc_type: "Nghị định"
@@ -110,7 +110,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: nd_70_2023
-    pdf: data/raw/Nghị-định-70-2023-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-70-2023-NĐ-CP.pdf
     document_name: "Nghị định 70/2023/NĐ-CP"
     document_number: "70/2023/NĐ-CP"
     doc_type: "Nghị định"
@@ -119,7 +119,7 @@ documents:
     profile: nghi_dinh
 
   - document_id: nd_74_2024
-    pdf: data/raw/Nghị-định-74-2024-NĐ-CP.pdf
+    pdf: data/raw/pdf/Nghị-định-74-2024-NĐ-CP.pdf
     document_name: "Nghị định 74/2024/NĐ-CP"
     document_number: "74/2024/NĐ-CP"
     doc_type: "Nghị định"
@@ -129,7 +129,7 @@ documents:
     notes: "Gần như toàn bộ PDF là scan, cần OCR."
 
   - document_id: qd_582_2026
-    pdf: data/raw/Quyết-định-582-QĐ-BNV.pdf
+    pdf: data/raw/pdf/Quyết-định-582-QĐ-BNV.pdf
     document_name: "Quyết định 582/QĐ-BNV"
     document_number: "582/QĐ-BNV"
     doc_type: "Quyết định"
@@ -138,7 +138,7 @@ documents:
     profile: quyet_dinh
 
   - document_id: tt_08_2026
-    pdf: data/raw/Thông-tư-08-2026-TT-BNV.pdf
+    pdf: data/raw/pdf/Thông-tư-08-2026-TT-BNV.pdf
     document_name: "Thông tư 08/2026/TT-BNV"
     document_number: "08/2026/TT-BNV"
     doc_type: "Thông tư"
@@ -148,7 +148,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: tt_09_2020
-    pdf: data/raw/Thông-tư-09-2020-TT-BLĐTBXH.pdf
+    pdf: data/raw/pdf/Thông-tư-09-2020-TT-BLĐTBXH.pdf
     document_name: "Thông tư 09/2020/TT-BLĐTBXH"
     document_number: "09/2020/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -157,7 +157,7 @@ documents:
     profile: thong_tu
 
   - document_id: tt_10_2020
-    pdf: data/raw/Thông-tư-10-2020-TT-BLĐTBXH.pdf
+    pdf: data/raw/pdf/Thông-tư-10-2020-TT-BLĐTBXH.pdf
     document_name: "Thông tư 10/2020/TT-BLĐTBXH"
     document_number: "10/2020/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -166,7 +166,7 @@ documents:
     profile: thong_tu
 
   - document_id: tt_11_2020
-    pdf: data/raw/Thông-tư-11-2020-TT-BLĐTBXH.pdf
+    pdf: data/raw/pdf/Thông-tư-11-2020-TT-BLĐTBXH.pdf
     document_name: "Thông tư 11/2020/TT-BLĐTBXH"
     document_number: "11/2020/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -176,7 +176,7 @@ documents:
     notes: "Phần lớn PDF là bảng danh mục nghề; cần xử lý bảng riêng."
 
   - document_id: tt_13_2026
-    pdf: data/raw/Thông-tư-13-2026-TT-BNV.pdf
+    pdf: data/raw/pdf/Thông-tư-13-2026-TT-BNV.pdf
     document_name: "Thông tư 13/2026/TT-BNV"
     document_number: "13/2026/TT-BNV"
     doc_type: "Thông tư"
@@ -185,7 +185,7 @@ documents:
     profile: thong_tu
 
   - document_id: tt_18_2021
-    pdf: data/raw/Thông-tư-18-2021-TT-BVHTTDL.pdf
+    pdf: data/raw/pdf/Thông-tư-18-2021-TT-BVHTTDL.pdf
     document_name: "Thông tư 18/2021/TT-BVHTTDL"
     document_number: "18/2021/TT-BVHTTDL"
     doc_type: "Thông tư"
@@ -195,7 +195,7 @@ documents:
     notes: "Trang 1-4 là scan; phần còn lại là phụ lục biểu mẫu."
 
   - document_id: tt_19_2021
-    pdf: data/raw/Thông-tư-19-2021-TT-BLĐTBXH.pdf
+    pdf: data/raw/pdf/Thông-tư-19-2021-TT-BLĐTBXH.pdf
     document_name: "Thông tư 19/2021/TT-BLĐTBXH"
     document_number: "19/2021/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -204,7 +204,7 @@ documents:
     profile: thong_tu
 
   - document_id: tt_24_2022
-    pdf: data/raw/Thông-tư-24-2022-TT-BLĐTBXH.pdf
+    pdf: data/raw/pdf/Thông-tư-24-2022-TT-BLĐTBXH.pdf
     document_name: "Thông tư 24/2022/TT-BLĐTBXH"
     document_number: "24/2022/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -214,7 +214,7 @@ documents:
     notes: "PDF scan, cần OCR."
 
   - document_id: tt_01_bld
-    pdf: data/raw/thong-tu-01-bld.pdf
+    pdf: data/raw/pdf/thong-tu-01-bld.pdf
     document_name: "Thông tư 01/BLĐTBXH"
     document_number: "01/BLĐTBXH"
     doc_type: "Thông tư"

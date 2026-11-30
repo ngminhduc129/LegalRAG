@@ -204,7 +204,7 @@ def build(
         corrupt = [item for item in blocked if item["status"] == "source_corrupt"]
         if corrupt:
             console.print(
-                "[red]Corrupt PDFs must be re-downloaded into data/raw/ "
+                "[red]Corrupt PDFs must be re-downloaded into data/raw/pdf/ "
                 "(the build never edits source files).[/red]"
             )
 

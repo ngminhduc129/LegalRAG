@@ -215,7 +215,7 @@ def main():  # pragma: no cover - manual entry point
     pdf_path = Path(
         sys.argv[1]
         if len(sys.argv) > 1
-        else "data/raw/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf"
+        else "data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf"
     )
     output_dir = Path(sys.argv[2] if len(sys.argv) > 2 else "data/processed")
     if not pdf_path.exists():

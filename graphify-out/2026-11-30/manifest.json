@@ -4210,15 +4210,15 @@
     "semantic_hash": ""
   },
   "src/legal_rag/corpus/ocr_labels.py": {
-    "mtime": 1796039070.506617,
-    "seen": 1796039119.755317,
-    "ast_hash": "e662b45b896aa54514ccf4fc04b82310",
+    "mtime": 1796039220.848017,
+    "seen": 1796039257.2106183,
+    "ast_hash": "d613121eddc778947237be3b39c67471",
     "semantic_hash": ""
   },
   "tests/unit/test_ocr_labels.py": {
-    "mtime": 1796039095.3334775,
-    "seen": 1796039119.755317,
-    "ast_hash": "51fe3d6093bb8c94018f3042c5ece69c",
+    "mtime": 1796039210.0892184,
+    "seen": 1796039257.2106183,
+    "ast_hash": "724a6462aa6ccd592d926f1767bd4f60",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

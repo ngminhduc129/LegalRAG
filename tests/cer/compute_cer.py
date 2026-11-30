@@ -12,9 +12,9 @@ IMG_DIR = Path("tests/data/cer_dev/images")
 
 # mapping: gt_name -> (pdf_path, page_number)
 PAGES = [
-    ("nd_145_2020_p01", "data/raw/Ngh\u1ecb-\u0111\u1ecbnh-145-2020-N\u0110-CP.pdf", 1),
-    ("nd_145_2020_p30", "data/raw/Ngh\u1ecb-\u0111\u1ecbnh-145-2020-N\u0110-CP.pdf", 30),
-    ("nd_12_2022_p05", "data/raw/Ngh\u1ecb-\u0111\u1ecbnh-12-2022-N\u0110-CP.pdf", 5),
+    ("nd_145_2020_p01", "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-145-2020-N\u0110-CP.pdf", 1),
+    ("nd_145_2020_p30", "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-145-2020-N\u0110-CP.pdf", 30),
+    ("nd_12_2022_p05", "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-12-2022-N\u0110-CP.pdf", 5),
 ]
 
 

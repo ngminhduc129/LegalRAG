@@ -7,7 +7,7 @@ A Retrieval-Augmented Generation (RAG) system for Vietnamese Labor Law (Bộ lu�
 On Windows with Microsoft Word desktop installed, run the following from the repository root:
 
 ```powershell
-legal-rag corpus build-docx "data/raw/Bộ-luật-45-2019-QH14.docx" --document-id labor_code_45_2019 --document-number "45/2019/QH14" --document-name "Bộ luật Lao động" --profile bo_luat --expected-articles 220
+legal-rag corpus build-docx "data/raw/docx/Bộ-luật-45-2019-QH14.docx" --document-id labor_code_45_2019 --document-number "45/2019/QH14" --document-name "Bộ luật Lao động" --profile bo_luat --expected-articles 220
 ```
 
 Word reads the main document body, including table paragraphs and automatic list labels, from a private read-only copy. The pipeline uses the legal parser and legal-aware chunker directly. It requires selectable text. Images, headers, footers, footnotes and floating text boxes are outside the Word main story.
@@ -90,10 +90,10 @@ cp configs/base.yaml configs/my_experiment.yaml
 ```bash
 # 0. Standard build (recommended): PDF -> page patches -> corpus -> legal-aware chunks -> validation
 #    Pick a new --run-id for every build; reusing an existing id is rejected (results are never overwritten).
-legal-rag pipeline data/raw/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf --run-id run07
+legal-rag pipeline data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf --run-id run07
 
 # 1. Parse PDF into a structured corpus (page patches in data/ocr/patches are applied automatically)
-legal-rag parse pdf data/raw/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf
+legal-rag parse pdf data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf
 
 # 2. Run all baseline chunking strategies into a new run-specific directory
 legal-rag chunk all-baselines data/processed/labor_code_2019_run07_corpus.jsonl --output-base data/chunks/run07
@@ -114,7 +114,7 @@ legal-rag chunk validate data/chunks/legal_aware_run07/labor_code_2019_legal_awa
 legal-rag chunk clean data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
 ```
 
-### Whole-corpus build (all PDFs in `data/raw/`)
+### Whole-corpus build (all PDFs in `data/raw/pdf/`)
 
 Document identity lives in `configs/corpus/documents.yaml`; parser and chunker
 never fall back to hard-coded Labour Code metadata.

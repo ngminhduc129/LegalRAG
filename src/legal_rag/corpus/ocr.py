@@ -28,7 +28,7 @@ import yaml
 from PIL import Image
 
 from .vietocr_post import postprocess_lines
-from .ocr_labels import recover_label
+from .ocr_labels import merge_layout_labels, needs_layout_pass, recover_label
 
 DEFAULT_DPI = 300
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -203,10 +203,17 @@ class LegalLabelTesseractEngine(TesseractEngine):
     name: str = "tesseract-legal"
 
     def cache_params(self) -> Dict[str, object]:
-        return {**super().cache_params(), "label_recovery_version": 1}
+        return {**super().cache_params(), "label_recovery_version": 2, "layout_psm": 3}
 
     def ocr_image(self, png_bytes: bytes) -> List[str]:
-        return [recover_label(line) for line in super().ocr_image(png_bytes)]
+        lines = [recover_label(line) for line in super().ocr_image(png_bytes)]
+        if not needs_layout_pass(lines):
+            return lines
+        import pytesseract
+
+        with Image.open(io.BytesIO(png_bytes)) as image:
+            layout = pytesseract.image_to_string(image, lang=self.lang, config="--psm 3")
+        return merge_layout_labels(lines, [s for s in layout.splitlines() if s.strip()])
 
 
 @dataclass

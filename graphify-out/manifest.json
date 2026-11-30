@@ -268,9 +268,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/corpus/ocr.py": {
-    "mtime": 1795794958.135674,
-    "seen": 1795795113.075486,
-    "ast_hash": "be14d77af3a9daf5b3ff8a4a0fd6aba7",
+    "mtime": 1796039070.793704,
+    "seen": 1796039119.755317,
+    "ast_hash": "3fd8d59573040ea04b579905c460e799",
     "semantic_hash": ""
   },
   "src/legal_rag/corpus/patches.py": {
@@ -4210,15 +4210,15 @@
     "semantic_hash": ""
   },
   "src/legal_rag/corpus/ocr_labels.py": {
-    "mtime": 1795794976.6519125,
-    "seen": 1795795113.075486,
-    "ast_hash": "f95cb8fc7eeb6a601b128851157194de",
+    "mtime": 1796039220.848017,
+    "seen": 1796039257.2106183,
+    "ast_hash": "d613121eddc778947237be3b39c67471",
     "semantic_hash": ""
   },
   "tests/unit/test_ocr_labels.py": {
-    "mtime": 1795794976.7864618,
-    "seen": 1795795113.075486,
-    "ast_hash": "ff252ca639c4964c934a01a83c0b16b5",
+    "mtime": 1796039210.0892184,
+    "seen": 1796039257.2106183,
+    "ast_hash": "724a6462aa6ccd592d926f1767bd4f60",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

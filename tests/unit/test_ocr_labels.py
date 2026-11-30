@@ -1,7 +1,7 @@
 import pytest
 
 from legal_rag.corpus.ocr import LegalLabelTesseractEngine, TesseractEngine, _config_params
-from legal_rag.corpus.ocr_labels import recover_label
+from legal_rag.corpus.ocr_labels import merge_layout_labels, needs_layout_pass, recover_label
 
 
 @pytest.mark.parametrize(("source", "expected"), [
@@ -29,3 +29,24 @@ def test_legal_engine_uses_recovery_and_separate_cache(monkeypatch):
     engine = LegalLabelTesseractEngine()
     assert engine.ocr_image(b"image") == ["1. Nội dung"]
     assert _config_params(engine, 300) != _config_params(TesseractEngine(), 300)
+
+
+def test_layout_heading_requires_a_matching_title_and_preserves_body():
+    primary = ["Câu trước.", "QUY ĐỊNH CHUNG", "Điều 5. Phạm vi"]
+    assert needs_layout_pass(primary)
+    for prefix in ("Mục 2 Chương IV của Luật", "Mức 2", "Mục ?"):
+        assert merge_layout_labels(primary, [prefix, *primary[1:]]) == primary
+    assert merge_layout_labels(primary, ["Mục 2", "HIỆU LỰC THI HÀNH"]) == primary
+    assert merge_layout_labels(primary, ["Mục 2", *primary[1:]]) == [
+        primary[0], "Mục 2", *primary[1:]
+    ]
+
+
+def test_layout_repairs_unreadable_ancestor_and_leaves_conflicting_numbers():
+    assert merge_layout_labels(["Chương JI", "QUY ĐỊNH CHUNG"],
+                               ["Chương II", "QUY ĐỊNH CHUNG"])[0] == "Chương II"
+    primary = ["Mục 2", "QUY ĐỊNH CHUNG"]
+    assert merge_layout_labels(primary, ["Mục 1", primary[1]]) == primary
+    assert merge_layout_labels(["_— „ Mụe3", primary[1]], ["Mục 5", primary[1]]) == [
+        "Mục 3", primary[1]
+    ]

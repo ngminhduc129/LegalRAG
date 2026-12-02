@@ -4263,6 +4263,36 @@
     "ast_hash": "ed769ea556e2a0d1c2d5974ffc1d7293",
     "semantic_hash": ""
   },
+  "scripts/run_colab_generation.py": {
+    "mtime": 1796219998.0603404,
+    "seen": 1796220040.2397358,
+    "ast_hash": "52b5843697a68eb3bc3b580dbb1628b3",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/generation/__init__.py": {
+    "mtime": 1796219982.806409,
+    "seen": 1796220040.2397358,
+    "ast_hash": "bc926a6e49d2981b73dcc80c7dc6dba4",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/generation/generator.py": {
+    "mtime": 1796219985.170738,
+    "seen": 1796220040.2397358,
+    "ast_hash": "a9d1a5b97ba453e948a5b8851141ded3",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/generation/prompt.py": {
+    "mtime": 1796219983.9268003,
+    "seen": 1796220040.2397358,
+    "ast_hash": "5cc4f580fcfb2a608fd207887eb3f6bb",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_generation.py": {
+    "mtime": 1796219999.1811752,
+    "seen": 1796220040.2397358,
+    "ast_hash": "e6716ac14c1a982366b8b0f4cf02bd1d",
+    "semantic_hash": ""
+  },
   ".kilo/package-lock.json": {
     "mtime": 1794330743.7188706,
     "seen": 1795665989.902781,

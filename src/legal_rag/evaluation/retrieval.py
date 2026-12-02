@@ -237,12 +237,31 @@ class DenseRetriever:
         chunks: List[Dict[str, Any]],
         model_name: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
         max_length: int = 256,
+        index_path: Optional[Path | str] = None,
+        device: Optional[str] = None,
     ):
         from legal_rag.retrieval.dense import DenseIndex
 
-        self.index = DenseIndex(model_name=model_name, max_length=max_length)
-        self.index.add_documents(chunks)
-        self.model_name = model_name
+        if index_path is not None:
+            self.index = DenseIndex.load(Path(index_path), device=device)
+            allowed_ids = {c.get("chunk_id") for c in chunks if c.get("chunk_id")}
+            keep_indices = [
+                i for i, doc_id in enumerate(self.index.doc_ids) if doc_id in allowed_ids
+            ]
+            if len(keep_indices) != len(allowed_ids):
+                missing = len(allowed_ids) - len(keep_indices)
+                raise ValueError(
+                    f"Dense index {index_path} is missing {missing} chunk(s) from corpus"
+                )
+            if len(keep_indices) < len(self.index.doc_ids):
+                self.index.documents = [self.index.documents[i] for i in keep_indices]
+                self.index.doc_ids = [self.index.doc_ids[i] for i in keep_indices]
+                self.index.embeddings = self.index.embeddings[keep_indices]
+            self.model_name = self.index.model_name
+        else:
+            self.index = DenseIndex(model_name=model_name, max_length=max_length, device=device)
+            self.index.add_documents(chunks)
+            self.model_name = model_name
 
     def search(self, query: str, k: int = 10):
         return self.index.search(query, k=k)
@@ -286,14 +305,15 @@ def build_retriever(
     weight_dense: float = 0.5,
     fetch_k: int = 50,
     dense_model: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    dense_index_path: Optional[Path | str] = None,
 ) -> Retriever:
     if method == "bm25":
         return BM25Retriever(chunks)
     if method == "dense":
-        return DenseRetriever(chunks, model_name=dense_model)
+        return DenseRetriever(chunks, model_name=dense_model, index_path=dense_index_path)
     if method == "hybrid":
         bm25 = BM25Retriever(chunks)
-        dense = DenseRetriever(chunks, model_name=dense_model)
+        dense = DenseRetriever(chunks, model_name=dense_model, index_path=dense_index_path)
         return HybridEvaluatorRetriever(
             bm25,
             dense,
@@ -319,6 +339,7 @@ def retrieval_eval_report(
     weight_dense: float = 0.5,
     fetch_k: int = 50,
     dense_model: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    dense_index_path: Optional[Path | str] = None,
 ) -> Dict[str, Any]:
     records = load_qa(qa_path, split=split)
     chunks = load_chunks(chunks_path)
@@ -331,7 +352,13 @@ def retrieval_eval_report(
         weight_dense=weight_dense,
         fetch_k=fetch_k,
         dense_model=dense_model,
+        dense_index_path=dense_index_path,
     )
+    resolved_dense_model = dense_model
+    if method == "dense" and hasattr(retriever, "model_name"):
+        resolved_dense_model = retriever.model_name
+    elif method == "hybrid" and hasattr(retriever, "retriever"):
+        resolved_dense_model = retriever.retriever.dense.model_name
     result = evaluate_retrieval(records, retriever, k_values=k_values, level=level)
     result["config"] = {
         "qa_path": str(qa_path),
@@ -344,7 +371,8 @@ def retrieval_eval_report(
         "weight_bm25": weight_bm25 if method == "hybrid" else None,
         "weight_dense": weight_dense if method == "hybrid" else None,
         "fetch_k": fetch_k if method == "hybrid" else None,
-        "dense_model": dense_model if method in {"dense", "hybrid"} else None,
+        "dense_model": resolved_dense_model if method in {"dense", "hybrid"} else None,
+        "dense_index": str(dense_index_path) if dense_index_path and method in {"dense", "hybrid"} else None,
         "bm25_tokenizer": getattr(
             __import__("legal_rag.retrieval.bm25", fromlist=["TOKENIZER"]),
             "TOKENIZER",

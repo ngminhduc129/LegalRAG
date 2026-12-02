@@ -190,9 +190,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/cli/evaluate.py": {
-    "mtime": 1795665889.2130015,
-    "seen": 1795665989.902781,
-    "ast_hash": "c769eba89795dcefa7eb0495b6e8579f",
+    "mtime": 1796198194.4585629,
+    "seen": 1796208706.4938207,
+    "ast_hash": "f90075baafb8010a9477dbe674c77e64",
     "semantic_hash": ""
   },
   "src/legal_rag/cli/generate.py": {
@@ -298,9 +298,9 @@
     "semantic_hash": "3756c21e77533f3ab96760583cd0bd0e"
   },
   "src/legal_rag/evaluation/retrieval.py": {
-    "mtime": 1795665889.2209868,
-    "seen": 1795665989.902781,
-    "ast_hash": "444977c023a54b130ee929ce7a7d6f23",
+    "mtime": 1796198191.9414227,
+    "seen": 1796208706.4938207,
+    "ast_hash": "575e564dd82bb8707c6e2e7c4f0e1564",
     "semantic_hash": ""
   },
   "src/legal_rag/parsing/__init__.py": {
@@ -4219,6 +4219,48 @@
     "mtime": 1790751075.471142,
     "seen": 1796040609.0543895,
     "ast_hash": "d244a0228041430b20c2dcf187fe376f",
+    "semantic_hash": ""
+  },
+  ".chart-data-VCPxnK/chart-data-snapshot.json": {
+    "mtime": 1796042815.150596,
+    "seen": 1796208706.4918253,
+    "ast_hash": "8f2e89a142febd2338fd13e35d4aa05a",
+    "semantic_hash": ""
+  },
+  ".chart-data-ZjsGzm/chart-data-snapshot.json": {
+    "mtime": 1796057432.1864653,
+    "seen": 1796208706.4918253,
+    "ast_hash": "5d5a37dae367de1ada15c8bd85403a79",
+    "semantic_hash": ""
+  },
+  ".chart-data-gVjAt1/chart-data-snapshot.json": {
+    "mtime": 1796050322.0298488,
+    "seen": 1796208706.4918253,
+    "ast_hash": "e4a3d342d6e21ee15cab9019c51efc87",
+    "semantic_hash": ""
+  },
+  ".chart-data-j9spsd/chart-data-snapshot.json": {
+    "mtime": 1796043020.2282135,
+    "seen": 1796208706.4918253,
+    "ast_hash": "fd68b7f56cfe96d36971330d4244dde1",
+    "semantic_hash": ""
+  },
+  ".chart-data-wKN3ps/chart-data-snapshot.json": {
+    "mtime": 1796050466.8225353,
+    "seen": 1796208706.4918253,
+    "ast_hash": "4933cea9ce55a5f6e566d7aa9c170d3f",
+    "semantic_hash": ""
+  },
+  "data/indexes/dense/embed_20261202_073916_ebf93cc0/config.json": {
+    "mtime": 1796197547.1669686,
+    "seen": 1796208706.4918253,
+    "ast_hash": "ead554a39f2e689e3a1d4c894131bd67",
+    "semantic_hash": ""
+  },
+  "data/indexes/dense/embed_20261202_073916_ebf93cc0/metrics.json": {
+    "mtime": 1796197547.1669686,
+    "seen": 1796208706.4918253,
+    "ast_hash": "ed769ea556e2a0d1c2d5974ffc1d7293",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

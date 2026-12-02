@@ -64,6 +64,14 @@ def retrieval(
         "--dense-model",
         help="Sentence-transformers model for dense/hybrid",
     ),
+    dense_index: Optional[Path] = typer.Option(
+        None,
+        "--dense-index",
+        help="Prebuilt dense index (.pkl) to load instead of encoding chunks",
+        exists=True,
+        file_okay=True,
+        dir_okay=False,
+    ),
     output: Optional[Path] = typer.Option(
         None,
         "--output",
@@ -92,6 +100,7 @@ def retrieval(
             rrf_k=rrf_k,
             fetch_k=fetch_k,
             dense_model=dense_model,
+            dense_index_path=dense_index,
         )
     except (ValueError, ImportError) as exc:
         console.print(f"[red]Error:[/red] {exc}")

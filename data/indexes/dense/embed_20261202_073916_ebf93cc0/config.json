@@ -1,0 +1,36 @@
+{
+  "run_id": "embed_20261202_073916_ebf93cc0",
+  "git_commit": "4cb888e754ba81bb8ada378333b2f767e3ece90c",
+  "corpus": "data/chunks/full_gold_20261114/all_legal_aware.jsonl",
+  "sha256": "9b9b0ed5b1bd5e4536948d686a140abc5e76afe53a2a15f3c31b6a69c468214d",
+  "seed": 42,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "models": [
+    [
+      "minilm",
+      "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      256,
+      32
+    ],
+    [
+      "bge_m3",
+      "BAAI/bge-m3",
+      512,
+      16
+    ]
+  ],
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "sentence-transformers": "5.7.0",
+    "numpy": "2.4.6"
+  },
+  "embedding_text": "legal hierarchy and content; no prefixes",
+  "oversize": "split at paragraph or word boundaries, then normalize the mean of all normalized passage vectors",
+  "minilm_source_run": "embed_20261202_063443_9a21b7b9",
+  "model_devices": {
+    "minilm": "cpu",
+    "bge_m3": "Tesla T4"
+  }
+}

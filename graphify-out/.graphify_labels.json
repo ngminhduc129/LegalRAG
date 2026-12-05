@@ -4,7 +4,6 @@
   "7": "LegalAwareChunker",
   "8": "_parser_chunk",
   "9": "BM25Index",
-  "15": "chunk.py",
   "20": ".chunk",
   "23": "audit_pdf",
   "31": "documents",

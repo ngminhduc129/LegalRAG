@@ -1,0 +1,100 @@
+{
+  "input_sha256": {
+    "corpus": "0404d7de4d71443eedbb6bd9ff0a5dcebb0347cd4952707c814ec714f2539552",
+    "index": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+    "source": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "dev": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+    "original_test": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90"
+  },
+  "eligible_fingerprint": "aa5125b1d4af90240ac8b2d40b73461df9620ecffd09eeafdb69817e4c816263",
+  "source_pages": [
+    45,
+    46
+  ],
+  "updates": [
+    {
+      "chunk_id": "nd_12_2022_điều_30_2_b_point",
+      "content_sha256": "4b4888dc7dcdc226d106841eb0f0d3bada562cb32a8a43f21d753a96e92fa9c6",
+      "expected": {
+        "page_start": 45,
+        "page_end": 46,
+        "clause": "2"
+      },
+      "set": {
+        "page_end": 45,
+        "content": "Đã bị xử phạt cảnh cáo đối với các hành vi vi phạm quy định tại khoản 1 Điều này nhưng lại tiếp tục vi phạm."
+      }
+    },
+    {
+      "chunk_id": "nd_12_2022_điều_30_2_a_point__occ2",
+      "content_sha256": "5bfa622527f0cbbec0f0661e13553364c8791d220df8cc9057fc95ae2605d331",
+      "expected": {
+        "clause": "2",
+        "point": "a",
+        "page_start": 46,
+        "parent_instance_id": "si450"
+      },
+      "set": {
+        "chunk_id": "nd_12_2022_điều_30_3_a_point",
+        "clause": "3",
+        "content": "Giữ giấy tờ tùy thân của lao động là người giúp việc gia đình;",
+        "structure_occurrence": 1,
+        "parent_id": "nd_12_2022_điều_30_3_none_clause_intro",
+        "parent_instance_id": "si452_clause_3"
+      }
+    },
+    {
+      "chunk_id": "nd_12_2022_điều_30_2_b_point__occ2",
+      "content_sha256": "796039d576c120e232c1c724d3fb0472cf1c063675f9ed126f7578da00dc0dbb",
+      "expected": {
+        "clause": "2",
+        "point": "b",
+        "page_start": 46,
+        "parent_instance_id": "si450"
+      },
+      "set": {
+        "chunk_id": "nd_12_2022_điều_30_3_b_point",
+        "clause": "3",
+        "content": "Không trả cho lao động là người giúp việc gia đình khoản tiền bảo hiểm xã hội, bảo hiểm y tế theo quy định của pháp luật để người lao động chủ động tham gia bảo hiểm xã hội, bảo hiểm y tế.",
+        "structure_occurrence": 1,
+        "parent_id": "nd_12_2022_điều_30_3_none_clause_intro",
+        "parent_instance_id": "si452_clause_3"
+      }
+    }
+  ],
+  "addition": {
+    "template_chunk_id": "nd_12_2022_điều_30_2_none_clause_intro",
+    "set": {
+      "chunk_id": "nd_12_2022_điều_30_3_none_clause_intro",
+      "clause": "3",
+      "page_start": 46,
+      "page_end": 46,
+      "structure_instance_id": "si452_clause_3",
+      "content": "Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây:"
+    }
+  },
+  "status_overrides": {
+    "nd_12_2022": {
+      "status": "repealed",
+      "effective_to": "2026-09-09"
+    },
+    "nd_283_2026": {
+      "effective_from": "2026-09-10"
+    }
+  },
+  "status_source": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-283-2026-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-linh-vuc-lao-dong-bhxh-119260717170445787.htm",
+  "holdout": {
+    "pdf_sha256": "aa2a35fa9e7dd0f421df8c67da6062c5e7168531d00b1d8f5e0ae3521cffd37b",
+    "official_url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-274-2025-nd-cp-46418.htm",
+    "registry": {
+      "document_id": "nd_274_2025",
+      "document_name": "Nghị định 274/2025/NĐ-CP",
+      "document_number": "274/2025/NĐ-CP",
+      "doc_type": "Nghị định",
+      "issuer": "Chính phủ",
+      "profile": "nghi_dinh",
+      "status": "unknown",
+      "effective_from": "2025-11-30"
+    }
+  }
+}

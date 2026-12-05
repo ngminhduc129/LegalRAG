@@ -4293,6 +4293,18 @@
     "ast_hash": "e6716ac14c1a982366b8b0f4cf02bd1d",
     "semantic_hash": ""
   },
+  "configs/corpus/nd12_article30_study_repair.json": {
+    "mtime": 1796469647.4166682,
+    "seen": 1796469883.4147735,
+    "ast_hash": "aa551dd7fb14e369c6406dc152f469cd",
+    "semantic_hash": ""
+  },
+  "scripts/study_clause_intro.py": {
+    "mtime": 1796469701.1218617,
+    "seen": 1796469883.4167728,
+    "ast_hash": "fafcd7ec16844b7db708a04900c63e2e",
+    "semantic_hash": ""
+  },
   ".kilo/package-lock.json": {
     "mtime": 1794330743.7188706,
     "seen": 1795665989.902781,

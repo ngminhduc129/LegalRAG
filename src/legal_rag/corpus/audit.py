@@ -7,6 +7,7 @@ input for deciding which pages need OCR.
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional
@@ -26,6 +27,75 @@ IMAGE_TEXT_MIN_CHARS = 300
 # replacements; a few coincidental byte matches in binary data are normal.
 CORRUPTION_SEQUENCE = b"\xef\xbf\xbd"
 CORRUPTION_MIN_HITS = 1000
+
+
+# Page quality thresholds (derived from statistical analysis of clean pages)
+# Strange chars: {}<>~£|^ ratio; Mixed words: letters+digits like "tr9ng";
+# Vi diacritic: ratio of Vietnamese-accented letters among all letters.
+PAGE_QUALITY_THRESHOLDS: Dict[str, float] = {
+    "strange_max": 0.005,      # flag if > 0.5% strange characters
+    "mixed_max": 0.015,        # flag if > 1.5% mixed alphanumeric words
+    "vi_diacritic_min": 0.05,  # flag if < 5.0% Vietnamese diacritic letters
+}
+
+STRANGE_CHARS = set("{}<>~£|^")
+MIXED_ALPHANUM_RE = re.compile(r"\b\w*\d\w*\b", re.UNICODE)
+VI_DIACRITIC_CHARS = set("àáâãèéêìíòóôõùúýăđâêôơưÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐÂÊÔƠƯ")
+
+
+def check_page_quality(text: str, page_num: int,
+                       thresholds: Optional[Dict[str, float]] = None) -> Optional[Dict[str, Any]]:
+    """Check text quality of a single PDF page.
+
+    Returns a warning dict if the page is flagged, None if clean.
+    """
+    th = thresholds or PAGE_QUALITY_THRESHOLDS
+    if not text or not text.strip():
+        return None
+
+    total_chars = len(text)
+    if total_chars == 0:
+        return None
+
+    # (a) Strange character ratio
+    strange_count = sum(1 for ch in text if ch in STRANGE_CHARS)
+    strange_ratio = strange_count / total_chars
+
+    # (b) Mixed alphanumeric word ratio (letters + digits in same word)
+    words = text.split()
+    mixed_words = [
+        w for w in words
+        if MIXED_ALPHANUM_RE.search(w)
+        and any(c.isalpha() for c in w)
+        and any(c.isdigit() for c in w)
+    ]
+    mixed_ratio = len(mixed_words) / len(words) if words else 0.0
+
+    # (c) Vietnamese diacritic letter ratio
+    letters = [ch for ch in text if ch.isalpha()]
+    total_letters = len(letters)
+    vi_diacritic_count = sum(1 for ch in letters if ch in VI_DIACRITIC_CHARS)
+    vi_diacritic_ratio = vi_diacritic_count / total_letters if total_letters > 0 else 0.0
+
+    reasons: List[str] = []
+    if strange_ratio > th["strange_max"]:
+        reasons.append(f"strange_chars={strange_ratio*100:.2f}%")
+    if mixed_ratio > th["mixed_max"]:
+        reasons.append(f"mixed_alphanum={mixed_ratio*100:.2f}%")
+    if vi_diacritic_ratio < th["vi_diacritic_min"] and total_letters > 0:
+        reasons.append(f"vi_diacritic={vi_diacritic_ratio*100:.2f}%")
+
+    if not reasons:
+        return None
+
+    return {
+        "page": page_num,
+        "reasons": reasons,
+        "strange_ratio": round(strange_ratio, 4),
+        "mixed_ratio": round(mixed_ratio, 4),
+        "vi_diacritic_ratio": round(vi_diacritic_ratio, 4),
+        "total_chars": total_chars,
+    }
 
 
 def count_binary_corruption(pdf_path: Path | str, chunk_size: int = 1 << 20) -> int:
@@ -129,9 +199,14 @@ def audit_pdf(
                     rect = fitz.Rect(info["bbox"])
                     image_area += abs(rect.width * rect.height)
                 coverage = min(image_area / page_area, 1.0)
-                needs_ocr = (not has_text) or (
-                    coverage >= IMAGE_COVERAGE_MIN and chars < IMAGE_TEXT_MIN_CHARS
-                )
+                needs_ocr = not has_text
+                if coverage >= IMAGE_COVERAGE_MIN:
+                    quality = check_page_quality(text, page_index + 1)
+                    reasons = {reason.split("=", 1)[0] for reason in quality["reasons"]} if quality else set()
+                    # A long hidden text layer can also be corrupt. Both
+                    # signals are required to avoid treating plain ASCII as corruption.
+                    broken_text = {"strange_chars", "vi_diacritic"} <= reasons
+                    needs_ocr = needs_ocr or chars < IMAGE_TEXT_MIN_CHARS or broken_text
                 audit.page_details.append(
                     PageAudit(
                         page=page_index + 1,

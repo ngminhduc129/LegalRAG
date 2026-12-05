@@ -92,6 +92,21 @@ def test_audit_keeps_full_text_layer_page(tmp_path):
     assert audit.status == "ok"
 
 
+def test_audit_ocrs_scanned_page_with_long_corrupt_text_layer(tmp_path):
+    path = tmp_path / "scan_corrupt_text.pdf"
+    with fitz.open() as doc:
+        page = doc.new_page()
+        pix = fitz.Pixmap(fitz.csRGB, fitz.IRect(0, 0, 100, 100))
+        pix.set_rect(pix.irect, (200, 200, 200))
+        page.insert_image(page.rect, pixmap=pix)
+        page.insert_textbox(page.rect, "Di~u 220. B(> lujt nay co hieu l{>c. " * 22)
+        doc.save(path)
+
+    result = audit_pdf(path)
+    assert result.page_details[0].chars > IMAGE_TEXT_MIN_CHARS
+    assert result.pages_needing_ocr == [1]
+
+
 def test_audit_missing_pdf(tmp_path):
     audit = audit_pdf(tmp_path / "nope.pdf")
     assert audit.status == "missing_pdf"

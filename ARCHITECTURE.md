@@ -5,14 +5,14 @@
 ```mermaid
 flowchart TD
     %% Data Layer
-    RawPDF["📄 Raw PDF\n(Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf)"]
-    Processed["📦 Processed Corpus\n(data/processed/*_corpus.jsonl)"]
-    Chunks["✂️ Chunks\n(data/chunks/legal_aware_{run_id}/*.jsonl)"]
+    RawWord["DOCX sources in registry order"]
+    Processed["Paragraphs with part and page coordinates"]
+    Chunks["✂️ Chunks\n(data/chunks/{run_id}/all_legal_aware.jsonl)"]
     Indexes["🔍 Indexes\n(data/indexes/{bm25,dense}/*.pkl)"]
     QA["❓ Ground Truth QA\n(data/qa/{train,dev,test}.jsonl) (planned)"]
 
     %% Processing Pipeline
-    Parse["📖 Parse\nlegal_rag.parse.pdf"]
+    Parse["Word paragraphs, list labels and physical pages"]
     Chunk["✂️ Chunk\nlegal_rag.chunk.*"]
     Index["📇 Index\nlegal_rag.index.*"]
 
@@ -38,10 +38,11 @@ flowchart TD
     Exp["🧪 Experiments\n(experiments/runs/{run_id}/)"]
 
     %% Connections
-    RawPDF --> Parse
+    RawWord --> Parse
     Parse --> Processed
     Processed --> Chunk
-    Chunk --> Index
+    Chunk --> Chunks
+    Chunks --> Index
     Index --> Indexes
     
     Config -.-> Parse
@@ -64,7 +65,7 @@ flowchart TD
     EvalGen --> Exp
     EvalE2E --> Exp
 
-    style RawPDF fill:#f9f,stroke:#333
+    style RawWord fill:#f9f,stroke:#333
     style Processed fill:#bbf,stroke:#333
     style Chunks fill:#bfb,stroke:#333
     style Indexes fill:#ffb,stroke:#333
@@ -263,7 +264,7 @@ LegalRAG/
 │   ├── evaluation.yaml               # Evaluation config
 │   └── experiment.yaml               # Experiment tracking
 ├── data/                             # Data (run outputs are git-ignored)
-│   ├── raw/                          # Source PDFs (read-only)
+│   ├── raw/                          # DOCX sources and reference PDFs (read-only)
 │   ├── ocr/                          # OCR evidence + page patches
 │   │   ├── patches/                  # JSON page patches (page-86 fix)
 │   │   └── renders/                  # Verification renders (local, ignored)

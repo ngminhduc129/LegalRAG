@@ -29,7 +29,7 @@ app.add_typer(evaluate_app, name="evaluate")
 app.add_typer(qa_app, name="qa")
 app.command(
     "pipeline",
-    help="Standard pipeline: PDF -> page patches -> corpus -> legal-aware chunks -> validation",
+    help="Build the registered DOCX corpus and legal-aware chunks",
 )(pipeline_command)
 
 console = Console()

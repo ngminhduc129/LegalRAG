@@ -32,6 +32,7 @@ try {
             $lastPage = if ($lastIndex -ge 0) { $lastIndex + 1 } else { -bnot $lastIndex }
             $paragraphs.Add([ordered]@{
                 paragraph = $ordinal
+                story_start = $start
                 text = $text
                 list_label = $label
                 page_start = $firstPage
@@ -42,6 +43,7 @@ try {
             word_version = $word.Version
             word_build = $word.Build
             page_count = $pageCount
+            page_starts = $pageStarts
             paragraphs = $paragraphs
         }
         [IO.File]::WriteAllText($OutputPath, ($payload | ConvertTo-Json -Depth 4), [Text.UTF8Encoding]::new($false))

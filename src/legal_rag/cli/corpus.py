@@ -135,8 +135,19 @@ def build(
     patches: Optional[List[Path]] = typer.Option(
         None, "--patches", "-p", help="Page patch files or directories"
     ),
+    source: str = typer.Option("docx", "--source", help="docx or pdf"),
+    layout_cache: Optional[Path] = typer.Option(None, "--word-layout-cache", help="Word paragraph JSON files keyed by source SHA-256"),
 ):
     """Build chunks for every registry document into a fresh run directory."""
+    if source == "docx":
+        from legal_rag.corpus.word_registry import build_word_registry
+        if strategy != "legal_aware" or patches or force_ocr or ocr_engine != "auto":
+            raise typer.BadParameter("PDF strategies, OCR and patches require --source pdf")
+        target = build_word_registry(chunks_dir, run_id, document_id, layout_cache)
+        console.print(f"Word corpus: {target / 'all_legal_aware.jsonl'}")
+        return
+    if source != "pdf":
+        raise typer.BadParameter("Choose docx or pdf")
     from legal_rag.corpus.build import run_corpus_build
 
     try:

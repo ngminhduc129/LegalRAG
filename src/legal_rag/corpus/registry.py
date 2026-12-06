@@ -48,6 +48,9 @@ class DocumentMeta:
     include: bool = True
     notes: str = ""
 
+    docx: tuple[Path, ...] = ()
+    docx_layout: Optional[Path] = None
+
     def __post_init__(self) -> None:
         if not self.document_id:
             raise RegistryError("document_id must not be empty")
@@ -113,6 +116,8 @@ class DocumentMeta:
             document_name=str(data.get("document_name") or data["document_id"]),
             document_number=str(data.get("document_number") or ""),
             pdf=pdf,
+            docx=tuple(REPO_ROOT / p for p in data.get("docx", [])),
+            docx_layout=REPO_ROOT / data["docx_layout"] if data.get("docx_layout") else None,
             doc_type=str(data.get("doc_type") or "unknown"),
             issuer=data.get("issuer"),
             effective_from=data.get("effective_from"),

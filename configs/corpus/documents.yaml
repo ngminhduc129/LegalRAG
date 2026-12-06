@@ -8,6 +8,8 @@
 documents:
   - document_id: labor_code_2019
     pdf: data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf
+    docx:
+      - data/raw/docx/Văn-bản-hợp-nhất-125-VBHN-VPQH.docx
     document_name: "Bộ luật Lao động"
     document_number: "125/VBHN-VPQH"
     doc_type: "Bộ luật"
@@ -22,6 +24,8 @@ documents:
 
   - document_id: nd_10_2024
     pdf: data/raw/pdf/Nghị-định-10-2024-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-10-2024-NĐ-CP.docx
     document_name: "Nghị định 10/2024/NĐ-CP"
     document_number: "10/2024/NĐ-CP"
     doc_type: "Nghị định"
@@ -32,6 +36,8 @@ documents:
 
   - document_id: nd_12_2022
     pdf: data/raw/pdf/Nghị-định-12-2022-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-12-2022-NĐ-CP.docx
     document_name: "Nghị định 12/2022/NĐ-CP"
     document_number: "12/2022/NĐ-CP"
     doc_type: "Nghị định"
@@ -42,6 +48,8 @@ documents:
 
   - document_id: nd_135_2020
     pdf: data/raw/pdf/Nghị-định-135-2020-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-135-2020-NĐ-CP.docx
     document_name: "Nghị định 135/2020/NĐ-CP"
     document_number: "135/2020/NĐ-CP"
     doc_type: "Nghị định"
@@ -52,6 +60,9 @@ documents:
 
   - document_id: nd_145_2020
     pdf: data/raw/pdf/Nghị-định-145-2020-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-145-2020-NĐ-CP-phan-1.docx
+      - data/raw/docx/Nghị-định-145-2020-NĐ-CP-phan-2.docx
     document_name: "Nghị định 145/2020/NĐ-CP"
     document_number: "145/2020/NĐ-CP"
     doc_type: "Nghị định"
@@ -62,6 +73,8 @@ documents:
 
   - document_id: nd_152_2020
     pdf: data/raw/pdf/Nghị-định-152-2020-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-152-2020-NĐ-CP.docx
     document_name: "Nghị định 152/2020/NĐ-CP"
     document_number: "152/2020/NĐ-CP"
     doc_type: "Nghị định"
@@ -72,6 +85,8 @@ documents:
 
   - document_id: nd_161_2026
     pdf: data/raw/pdf/Nghị-định-161-2026-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-161-2026-NĐ-CP.docx
     document_name: "Nghị định 161/2026/NĐ-CP"
     document_number: "161/2026/NĐ-CP"
     doc_type: "Nghị định"
@@ -82,6 +97,8 @@ documents:
 
   - document_id: nd_283_2026
     pdf: data/raw/pdf/Nghị-định-283-2026-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-283-2026-NĐ-CP.docx
     document_name: "Nghị định 283/2026/NĐ-CP"
     document_number: "283/2026/NĐ-CP"
     doc_type: "Nghị định"
@@ -91,6 +108,8 @@ documents:
 
   - document_id: nd_337_2025
     pdf: data/raw/pdf/Nghị-định-337-2025-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-337-2025-NĐ-CP.docx
     document_name: "Nghị định 337/2025/NĐ-CP"
     document_number: "337/2025/NĐ-CP"
     doc_type: "Nghị định"
@@ -101,6 +120,8 @@ documents:
 
   - document_id: nd_38_2022
     pdf: data/raw/pdf/Nghị-định-38-2022-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-38-2022-NĐ-CP.docx
     document_name: "Nghị định 38/2022/NĐ-CP"
     document_number: "38/2022/NĐ-CP"
     doc_type: "Nghị định"
@@ -111,6 +132,8 @@ documents:
 
   - document_id: nd_70_2023
     pdf: data/raw/pdf/Nghị-định-70-2023-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-70-2023-NĐ-CP.docx
     document_name: "Nghị định 70/2023/NĐ-CP"
     document_number: "70/2023/NĐ-CP"
     doc_type: "Nghị định"
@@ -120,6 +143,8 @@ documents:
 
   - document_id: nd_74_2024
     pdf: data/raw/pdf/Nghị-định-74-2024-NĐ-CP.pdf
+    docx:
+      - data/raw/docx/Nghị-định-74-2024-NĐ-CP.docx
     document_name: "Nghị định 74/2024/NĐ-CP"
     document_number: "74/2024/NĐ-CP"
     doc_type: "Nghị định"
@@ -130,6 +155,8 @@ documents:
 
   - document_id: qd_582_2026
     pdf: data/raw/pdf/Quyết-định-582-QĐ-BNV.pdf
+    docx:
+      - data/raw/docx/Quyết-định-582-QĐ-BNV.docx
     document_name: "Quyết định 582/QĐ-BNV"
     document_number: "582/QĐ-BNV"
     doc_type: "Quyết định"
@@ -139,6 +166,8 @@ documents:
 
   - document_id: tt_08_2026
     pdf: data/raw/pdf/Thông-tư-08-2026-TT-BNV.pdf
+    docx:
+      - data/raw/docx/Thông-tư-08-2026-TT-BNV.docx
     document_name: "Thông tư 08/2026/TT-BNV"
     document_number: "08/2026/TT-BNV"
     doc_type: "Thông tư"
@@ -149,6 +178,8 @@ documents:
 
   - document_id: tt_09_2020
     pdf: data/raw/pdf/Thông-tư-09-2020-TT-BLĐTBXH.pdf
+    docx:
+      - data/raw/docx/Thông-tư-09-2020-TT-BLĐTBXH.docx
     document_name: "Thông tư 09/2020/TT-BLĐTBXH"
     document_number: "09/2020/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -158,6 +189,9 @@ documents:
 
   - document_id: tt_10_2020
     pdf: data/raw/pdf/Thông-tư-10-2020-TT-BLĐTBXH.pdf
+    docx:
+      - data/raw/docx/Thông-tư-10-2020-TT-BLĐTBXH.docx
+    docx_layout: configs/corpus/tt10_word_layout.json
     document_name: "Thông tư 10/2020/TT-BLĐTBXH"
     document_number: "10/2020/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -167,6 +201,9 @@ documents:
 
   - document_id: tt_11_2020
     pdf: data/raw/pdf/Thông-tư-11-2020-TT-BLĐTBXH.pdf
+    docx:
+      - data/raw/docx/Thông-tư-11-2020-TT-BLĐTBXH-phan-1.docx
+      - data/raw/docx/Thông-tư-11-2020-TT-BLĐTBXH-phan-2.docx
     document_name: "Thông tư 11/2020/TT-BLĐTBXH"
     document_number: "11/2020/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -177,6 +214,8 @@ documents:
 
   - document_id: tt_13_2026
     pdf: data/raw/pdf/Thông-tư-13-2026-TT-BNV.pdf
+    docx:
+      - data/raw/docx/Thông-tư-13-2026-TT-BNV.docx
     document_name: "Thông tư 13/2026/TT-BNV"
     document_number: "13/2026/TT-BNV"
     doc_type: "Thông tư"
@@ -186,6 +225,8 @@ documents:
 
   - document_id: tt_18_2021
     pdf: data/raw/pdf/Thông-tư-18-2021-TT-BVHTTDL.pdf
+    docx:
+      - data/raw/docx/Thông-tư-18-2021-TT-BVHTTDL.docx
     document_name: "Thông tư 18/2021/TT-BVHTTDL"
     document_number: "18/2021/TT-BVHTTDL"
     doc_type: "Thông tư"
@@ -196,6 +237,8 @@ documents:
 
   - document_id: tt_19_2021
     pdf: data/raw/pdf/Thông-tư-19-2021-TT-BLĐTBXH.pdf
+    docx:
+      - data/raw/docx/Thông-tư-19-2021-TT-BLĐTBXH.docx
     document_name: "Thông tư 19/2021/TT-BLĐTBXH"
     document_number: "19/2021/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -205,6 +248,8 @@ documents:
 
   - document_id: tt_24_2022
     pdf: data/raw/pdf/Thông-tư-24-2022-TT-BLĐTBXH.pdf
+    docx:
+      - data/raw/docx/Thông-tư-24-2022-TT-BLĐTBXH.docx
     document_name: "Thông tư 24/2022/TT-BLĐTBXH"
     document_number: "24/2022/TT-BLĐTBXH"
     doc_type: "Thông tư"
@@ -215,6 +260,8 @@ documents:
 
   - document_id: tt_01_bld
     pdf: data/raw/pdf/thong-tu-01-bld.pdf
+    docx:
+      - data/raw/docx/thong-tu-01-bld.docx
     document_name: "Thông tư 01/BLĐTBXH"
     document_number: "01/BLĐTBXH"
     doc_type: "Thông tư"

@@ -2,6 +2,14 @@
 
 A Retrieval-Augmented Generation (RAG) system for Vietnamese Labor Law (Bộ luật Lao động 2019).
 
+## Nguồn dữ liệu của pipeline
+
+Pipeline chính đọc bản Word của từng văn bản theo thứ tự trong `configs/corpus/documents.yaml`. Word cung cấp nội dung, nhãn danh sách tự động, số đoạn và trang. Bộ phân tích nhận diện Chương, Mục, Điều, Khoản và Điểm trước khi tạo chunk. Với văn bản chia thành nhiều tệp, pipeline ghép các phần theo thứ tự đăng ký trước khi phân tích. `word_start` và `word_end` ghi tên tệp, phần, đoạn và trang vật lý trong Word. Trang Word và trang PDF có thể khác nhau.
+
+Corpus DOCX đã dựng nằm ở `data/chunks/docx_legal_v1/all_legal_aware.jsonl`. Trên Windows có Microsoft Word, dùng `legal-rag pipeline --run-id <run_id_mới>` để dựng lại toàn bộ. Mỗi lần chạy lưu checksum nguồn, phiên bản Word, cảnh báo parser và số chunk. Riêng bản Word của Thông tư 10/2020/TT-BLĐTBXH dồn nội dung vào một đoạn. Tệp `configs/corpus/tt10_word_layout.json` lưu vị trí ngắt dòng gắn với checksum của đúng bản này.
+
+BM25 và hai bộ embedding MiniLM, BGE-M3 lấy các chunk có `retrieval_eligible=true` từ cùng một JSONL. Notebook `notebooks/colab_embedding_all.ipynb` dùng corpus DOCX này. Khi đổi nguồn, cần tạo index mới để trích dẫn của Qwen dùng đúng nội dung và phân cấp. Các kết quả đã báo cáo trên nguồn PDF/OCR thuộc lần chạy cũ.
+
 ## Chunk a Word document
 
 On Windows with Microsoft Word desktop installed, run the following from the repository root:
@@ -26,7 +34,7 @@ LegalRAG/
 │   ├── evaluation.yaml     # Evaluation config
 │   └── experiment.yaml     # Experiment tracking config
 ├── data/                    # Data directories (run outputs are git-ignored)
-│   ├── raw/                # Source PDFs (read-only)
+│   ├── raw/                # Registered DOCX sources and reference PDFs (read-only)
 │   ├── ocr/                # OCR evidence + page patches
 │   │   ├── patches/        # JSON page patches (e.g. page-86 transcription fix)
 │   │   └── renders/        # Verification renders (local only, ignored)
@@ -85,10 +93,10 @@ Copy and modify the base config:
 cp configs/base.yaml configs/my_experiment.yaml
 ```
 
-### Pipeline Commands
+### Historical PDF pipeline commands
 
 ```bash
-# 0. Standard build (recommended): PDF -> page patches -> corpus -> legal-aware chunks -> validation
+# 0. Explicit PDF build: PDF -> page patches -> corpus -> legal-aware chunks -> validation
 #    Pick a new --run-id for every build; reusing an existing id is rejected (results are never overwritten).
 legal-rag pipeline data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf --run-id run07
 
@@ -114,7 +122,7 @@ legal-rag chunk validate data/chunks/legal_aware_run07/labor_code_2019_legal_awa
 legal-rag chunk clean data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
 ```
 
-### Whole-corpus build (all PDFs in `data/raw/pdf/`)
+### Comparison workflow (all PDFs in `data/raw/pdf/`)
 
 Document identity lives in `configs/corpus/documents.yaml`; parser and chunker
 never fall back to hard-coded Labour Code metadata.
@@ -124,7 +132,7 @@ never fall back to hard-coded Labour Code metadata.
 legal-rag corpus audit --output data/processed/corpus_audit.json
 
 # 1. Build every registry document into a fresh run directory
-legal-rag corpus build --run-id run16_ocr --ocr-engine tesseract --dpi 300 --ocr-workers 6
+legal-rag corpus build --source pdf --run-id run16_ocr --ocr-engine tesseract --dpi 300 --ocr-workers 6
 
 # 2. Inspect statuses (ok / partial_text / ocr_required / appendix_only / source_corrupt / ...)
 cat data/chunks/run16_ocr/corpus_status.json

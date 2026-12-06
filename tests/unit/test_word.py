@@ -56,3 +56,32 @@ def test_failed_extraction_does_not_publish_partial_run(tmp_path, monkeypatch):
     with pytest.raises(RuntimeError, match="Word unavailable"):
         word.build_word(source, DocumentMeta("d", "Test", "TEST"), tmp_path / "runs", "r")
     assert list((tmp_path / "runs").iterdir()) == []
+
+
+def test_registry_continues_clause_across_word_files(tmp_path, monkeypatch):
+    from legal_rag.corpus import word_registry
+    from legal_rag.corpus.registry import DocumentRegistry
+
+    sources = [tmp_path / "first.docx", tmp_path / "second.docx"]
+    for source in sources:
+        source.write_text(source.stem, encoding="utf-8")
+    doc = DocumentMeta("joined", "Test", "TEST", docx=tuple(sources))
+    monkeypatch.setattr(word_registry, "load_registry", lambda: DocumentRegistry([doc]))
+
+    def extract(copy, destination):
+        lines = {
+            "first": ["Điều 21. Quản lý hạ tầng", "4. Các yêu cầu sau đây:"],
+            "second": ["a) Phù hợp với quy hoạch xây dựng."],
+        }[copy.read_text(encoding="utf-8")]
+        return dict(word_version="fixture", word_build="fixture", page_count=1,
+                    paragraphs=[dict(paragraph=n, text=t, page_start=1, page_end=1)
+                                for n, t in enumerate(lines, 1)])
+
+    monkeypatch.setattr(word_registry, "_extract", extract)
+    run = word_registry.build_word_registry(tmp_path / "runs", "joined")
+    rows = [json.loads(s) for s in (run / "all_legal_aware.jsonl").read_text(encoding="utf-8").splitlines()]
+    point = next(r for r in rows if r["point"] == "a")
+    assert (point["article"], point["clause"], point["source_file"]) == ("Điều 21", "4", "second.docx")
+    assert point["word_start"] == dict(part=2, file="second.docx", page=1, paragraph=1)
+    assert point["page_start"] == 2
+    assert point["parent_id"] in {r["chunk_id"] for r in rows}

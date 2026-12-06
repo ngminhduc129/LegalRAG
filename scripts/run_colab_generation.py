@@ -11,7 +11,7 @@ from legal_rag.corpus.build import _git_commit
 from legal_rag.evaluation.retrieval import build_retriever
 from legal_rag.generation.generator import QwenGenerator
 from legal_rag.qa.schema import load_qa
-from legal_rag.retrieval.chunks import load_chunks
+from legal_rag.retrieval.chunks import fingerprint, load_chunks
 
 
 def main() -> None:
@@ -25,7 +25,7 @@ def main() -> None:
     parser.add_argument(
         "--chunks",
         type=Path,
-        default=Path("data/chunks/full_gold_20261114/all_legal_aware.jsonl"),
+        default=Path("data/chunks/docx_legal_v1/all_legal_aware.jsonl"),
         help="Path to chunks JSONL",
     )
     parser.add_argument(
@@ -37,7 +37,7 @@ def main() -> None:
     parser.add_argument(
         "--dense-index",
         type=Path,
-        default=Path("data/indexes/dense/embed_20261202_073916_ebf93cc0/bge_m3.pkl"),
+        default=None,
         help="Prebuilt dense index (.pkl)",
     )
     parser.add_argument("--split", default="dev", help="Split to evaluate (dev | test | '')")
@@ -71,9 +71,14 @@ def main() -> None:
 
     retriever = build_retriever(
         method=args.method,
+        dense_model="BAAI/bge-m3",
         chunks=chunks,
         dense_index_path=args.dense_index if args.method in {"dense", "hybrid"} else None,
     )
+    if args.dense_index and args.method in {"dense", "hybrid"}:
+        dense_index = retriever.index if args.method == "dense" else retriever.retriever.dense
+        if fingerprint(dense_index.documents) != fingerprint(chunks):
+            raise ValueError("Dense index content or metadata differs from the selected corpus")
     generator = QwenGenerator(
         model_name=args.model,
         load_in_4bit=not args.no_4bit,
@@ -124,7 +129,7 @@ def main() -> None:
         "chunks_path": str(args.chunks),
         "split": args.split or None,
         "method": args.method,
-        "dense_index": str(args.dense_index) if args.method in {"dense", "hybrid"} else None,
+        "dense_index": str(args.dense_index) if args.dense_index and args.method in {"dense", "hybrid"} else None,
         "top_k": args.top_k,
         "model": args.model,
         "load_in_4bit": not args.no_4bit,

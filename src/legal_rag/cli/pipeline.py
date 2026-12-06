@@ -1,7 +1,7 @@
-"""Pipeline CLI - standard end-to-end build (PDF to validated legal-aware chunks)."""
+"""Pipeline CLI - standard end-to-end build (registered Word sources to legal-aware chunks)."""
 
 from pathlib import Path
-from typing import List
+from typing import List, Optional
 
 import typer
 from rich.console import Console
@@ -12,12 +12,12 @@ console = Console()
 
 
 def pipeline(
-    pdf_path: Path = typer.Argument(
-        ...,
+    pdf_path: Optional[Path] = typer.Argument(
+        None,
         exists=True,
         file_okay=True,
         dir_okay=False,
-        help="Source PDF file",
+        help="Optional PDF for a legacy build. Omit to build the registered DOCX corpus.",
     ),
     run_id: str = typer.Option(
         ...,
@@ -25,8 +25,8 @@ def pipeline(
         "-r",
         help="Unique run id (e.g. run04); existing runs are never overwritten",
     ),
-    document_id: str = typer.Option(
-        "labor_code_2019",
+    document_id: Optional[str] = typer.Option(
+        None,
         "--document-id",
         "-d",
         help="Document identifier",
@@ -48,12 +48,12 @@ def pipeline(
         help="Base output directory for chunks",
     ),
 ):
-    """Standard pipeline: PDF -> page patches -> corpus -> legal-aware chunks -> validation.
-
-    All outputs are run-scoped (`<document_id>_<run_id>...`); reusing a run id
-    fails instead of overwriting older results.  Validation errors make the
-    command exit with code 1.
-    """
+    """Build the DOCX corpus, or supply an explicit PDF for the OCR workflow."""
+    if pdf_path is None:
+        from legal_rag.corpus.word_registry import build_word_registry
+        target = build_word_registry(chunks_dir, run_id, [document_id] if document_id else None)
+        console.print(f"Word corpus: {target / 'all_legal_aware.jsonl'}")
+        return
     from legal_rag.corpus.patches import PatchError
     from legal_rag.pipeline import run_pipeline
 
@@ -69,7 +69,7 @@ def pipeline(
             result = run_pipeline(
                 pdf_path=pdf_path,
                 run_id=run_id,
-                document_id=document_id,
+                document_id=document_id or "labor_code_2019",
                 patch_paths=patches,
                 corpus_dir=corpus_dir,
                 chunks_dir=chunks_dir,

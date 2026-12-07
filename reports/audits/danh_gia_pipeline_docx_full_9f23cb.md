@@ -25,6 +25,8 @@ Cả hai bộ index đã qua kiểm tra thứ tự ID, số chiều, phần tử
 
 ## Retrieval trên dev
 
+![Hit@k của bốn retriever trên 95 câu dev viết lại](figures/docx_full_9f23cb/retrieval-dev.png)
+
 | Retriever | Hit@1 | Hit@3 | Hit@5 | Hit@10 | MRR@10 | Sai VB @5 | Đúng VB, sai Điều @5 |
 |---|---|---|---|---|---|---|---|
 | minilm | 29/95 (30.5%, KTC 95% 22.2–40.4%) | 50/95 (52.6%, KTC 95% 42.7–62.4%) | 57/95 (60.0%, KTC 95% 49.9–69.3%) | 69/95 (72.6%, KTC 95% 62.9–80.6%) | 0.4295 | 6 | 32 |
@@ -35,6 +37,8 @@ Cả hai bộ index đã qua kiểm tra thứ tự ID, số chiều, phần tử
 McNemar chính xác, Hit@5 trên cùng 95 câu: chỉ MiniLM đúng 7, chỉ BGE-M3 đúng 31, p = 0.0001162. Hit yêu cầu đúng cặp văn bản và Điều. Các khoảng tin cậy cho tỷ lệ theo câu dùng Wilson 95%. [bge_m3_dev_top10.json](../../output/embeddings/docx_t4_20261206_173353_43588f5c/bge_m3_dev_top10.json) · [minilm_dev_top10.json](../../output/embeddings/docx_t4_20261206_173353_43588f5c/minilm_dev_top10.json)
 
 ## Phạm vi, từ chối và chất lượng trích dẫn
+
+![Từ chối đúng và từ chối nhầm theo ngưỡng điểm top-1](figures/docx_full_9f23cb/threshold-scope.png)
 
 | Tập 50 câu | Top-1 nhỏ nhất | P25 | Trung vị | P75 | Lớn nhất |
 |---|---|---|---|---|---|
@@ -141,6 +145,8 @@ Phân bố trạng thái hiệu lực của chunk đủ điều kiện: unknown 
 
 ## Khi retrieval đúng, bao nhiêu câu còn căn cứ đúng Điều?
 
+![Số câu dev có nguồn đúng và số câu còn căn cứ sau kiểm tra](figures/docx_full_9f23cb/grounding-dev.png)
+
 Bảng này đối chiếu thêm nguồn NLI đã giữ với các Điều trong gold. Với câu nhiều nguồn đúng, chỉ cần một Điều trùng để tính hit. Cột cuối dùng mẫu số là số câu đã hit@5.
 
 Ví dụ dev: `gold_labor_code_2019_0001` có đúng văn bản và Điều trong top 5 nhưng không còn nhận định qua kiểm tra. [dev_citation_audit.jsonl](../../output/diagnostics/docx_full_9f23cb/dev/dev_citation_audit.jsonl)
@@ -183,6 +189,8 @@ Với câu hỏi có nhiều căn cứ, Hit@5 chỉ yêu cầu một căn cứ x
 Căn cứ gold chưa có chunk đủ điều kiện trong index: gold_nd_145_2020_0340 → nd_145_2020, Điều 162. Câu hỏi vẫn nằm trong mẫu số cố định của test.
 
 ## Test chính thức · Kết quả khôi phục từ log T4
+
+![Ba bước kiểm tra trích dẫn trên 343 nhận định của test](figures/docx_full_9f23cb/citations-test.png)
 
 Qwen đã xử lý đủ 300/300 câu và NLI đã kiểm tra 343 phần tử nhận định. Log ghi 2 câu tràn ngữ cảnh. Các tỷ lệ bên dưới dùng mẫu số 343, kể cả phần tử sai cấu trúc. [colab_history.jsonl](../../output/diagnostics/docx_full_9f23cb/colab_history.jsonl)
 

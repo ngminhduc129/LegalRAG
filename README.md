@@ -22,52 +22,28 @@ Word reads the main document body, including table paragraphs and automatic list
 
 Each run creates `data/chunks/<run_id>/all_legal_aware.jsonl` for the existing index and evaluation commands. Use `--chunks-dir` or `--run-id` to choose another location or run name. Each chunk records its source file and SHA-256, legal hierarchy, 1-based Word paragraph range and physical page range. `paragraphs.json` preserves the extracted text and page map, `run_manifest.json` records the Word version and parser settings, and `metrics.json` reports coverage. Page numbers refer to Word's layout for that run. Keep a separate document ID for each legal edition.
 
-## Project Structure
+## Cấu trúc thư mục
 
-```
-LegalRAG/
-├── configs/                 # Configuration files (YAML)
-│   ├── base.yaml           # Main configuration
-│   ├── chunking/           # Chunking strategy configs
-│   ├── retrieval/          # Retrieval configs
-│   ├── generation.yaml     # Generation config
-│   ├── evaluation.yaml     # Evaluation config
-│   └── experiment.yaml     # Experiment tracking config
-├── data/                    # Data directories (run outputs are git-ignored)
-│   ├── raw/                # Registered DOCX sources and reference PDFs (read-only)
-│   ├── ocr/                # OCR evidence + page patches
-│   │   ├── patches/        # JSON page patches (e.g. page-86 transcription fix)
-│   │   └── renders/        # Verification renders (local only, ignored)
-│   ├── processed/          # Corpus per run: labor_code_2019_<run_id>_corpus.jsonl
-│   ├── chunks/             # legal_aware_<run_id>/ from pipeline;
-│   │                       # fixed_300/500/800, paragraph, article, clause on demand
-│   ├── indexes/            # Retrieval indexes (created by `legal-rag index ...`)
-│   └── qa/                 # Ground truth QA pairs (planned, frozen)
-├── src/                     # Source code (installable package)
-│   └── legal_rag/
-│       ├── __init__.py
-│       ├── config.py       # Pydantic config management
-│       ├── parsing/        # PDF parsing & legal structure
-│       ├── chunking/       # Legal-aware + baseline chunkers
-│       ├── corpus/         # Registry, audit, OCR adapters, batch build, page patches
-│       ├── qa/             # QA dataset schema (tolerant loader)
-│       ├── evaluation/     # Retrieval metrics + gold coverage
-│       ├── retrieval/      # BM25, Dense, Hybrid, Reranker
-│       ├── pipeline.py     # Standard end-to-end build (parse -> patch -> chunk -> validate)
-│       └── cli/            # CLI entry points (Typer)
-├── tests/                   # Unit & integration tests
-│   ├── unit/
-│   └── integration/
-├── notebooks/               # EDA & analysis notebooks
-├── reports/                 # Decision logs / generated reports
-├── experiments/             # Experiment outputs (auto-generated, planned)
-├── pyproject.toml           # Package configuration
-├── requirements.txt         # Production dependencies
-├── requirements-dev.txt     # Development dependencies
-├── README.md
-├── ARCHITECTURE.md
-└── AGENTS.md               # Project rules
-```
+Các đường dẫn dưới đây tính từ gốc repository.
+
+| Thư mục | Nội dung |
+|---|---|
+| `src/legal_rag/`, `scripts/`, `notebooks/` | Mã pipeline, script chạy tác vụ và notebook Colab. |
+| `configs/`, `tests/` | Cấu hình, danh mục văn bản và kiểm thử phần mềm. |
+| `data/raw/` | DOCX làm nguồn chính và PDF để đối chiếu. |
+| `data/ocr/`, `data/processed/`, `data/chunks/` | Bằng chứng OCR, dữ liệu đã phân tích và corpus chia theo từng lần dựng. |
+| `data/qa/`, `data/indexes/` | Tập câu hỏi dev/test và index phục vụ truy xuất. |
+| `data/archives/embeddings/` | ZIP embedding đã tải về từ Colab. |
+| `output/embeddings/`, `output/retrieval/`, `output/generation/`, `output/diagnostics/` | Kết quả cục bộ theo bước và theo lần chạy. Thư mục embedding đã giải nén chứa index, cấu hình và kết quả đánh giá đi kèm. |
+| `output/logs/` | Log chạy riêng lẻ. Log của từng thí nghiệm nằm cùng thư mục kết quả của lần chạy đó. |
+| `docs/architecture/`, `docs/research/` | Mô tả và sơ đồ kiến trúc, kế hoạch nghiên cứu dạng Markdown và Excel. |
+| `reports/` | Báo cáo, kiểm tra dữ liệu và các bản biểu đồ. |
+| `out/`, `gold_preprocess/` | Các lần dựng corpus lịch sử và công cụ chuẩn bị dữ liệu gold. |
+| `graphify-out/` | Đồ thị mã nguồn do Graphify quản lý. |
+
+**Tài liệu chính** · [Kiến trúc](docs/architecture/ARCHITECTURE.md) · [Sơ đồ Excalidraw](docs/architecture/legal-rag-architecture.excalidraw) · [Kế hoạch nghiên cứu](docs/research/LegalRAG_Paper_Research_Plan.md) · [Kế hoạch Excel](docs/research/LegalRAG_Paper_Research_Plan.xlsx) · [Báo cáo ingest và embedding](reports/audits/AUDIT_INGEST_EMBED.md)
+
+**Corpus DOCX dùng cho retrieval** · [Manifest](data/chunks/docx_legal_v1/run_manifest.json) · [Thống kê chunk](data/chunks/docx_legal_v1/metrics.json)
 
 ## Quick Start
 

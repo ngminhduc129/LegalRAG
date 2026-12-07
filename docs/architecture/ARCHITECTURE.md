@@ -254,48 +254,7 @@ flowchart TD
 
 ## Directory Structure
 
-```
-LegalRAG/
-├── configs/                          # Configuration (YAML)
-│   ├── base.yaml                     # Main config
-│   ├── chunking/                     # Chunking strategies
-│   ├── retrieval/                    # Retrieval configs
-│   ├── generation.yaml               # Generation config
-│   ├── evaluation.yaml               # Evaluation config
-│   └── experiment.yaml               # Experiment tracking
-├── data/                             # Data (run outputs are git-ignored)
-│   ├── raw/                          # DOCX sources and reference PDFs (read-only)
-│   ├── ocr/                          # OCR evidence + page patches
-│   │   ├── patches/                  # JSON page patches (page-86 fix)
-│   │   └── renders/                  # Verification renders (local, ignored)
-│   ├── processed/                    # Parsed corpus per run (JSONL)
-│   ├── chunks/                       # legal_aware_<run_id>/ (pipeline); baselines on demand
-│   ├── indexes/                      # Retrieval indexes (generated)
-│   └── qa/                           # Ground truth (planned, frozen)
-├── src/
-│   └── legal_rag/                    # Installable package
-│       ├── config.py                 # Pydantic config management
-│       ├── parsing/                  # PDF parsing & legal structure
-│       ├── chunking/                 # 5 chunking strategies
-│       ├── corpus/                   # Corpus extraction + page patches
-│       ├── retrieval/                # BM25, Dense, Hybrid, Reranker
-│       ├── pipeline.py               # Standard end-to-end build
-│       ├── generation/               # LLM answer generation (planned)
-│       ├── evaluation/               # Metrics & evaluation (planned)
-│       └── cli/                      # Typer CLI commands
-├── tests/                            # Unit & integration tests
-│   ├── unit/                         # Unit tests
-│   └── integration/
-├── notebooks/                        # EDA & analysis
-├── reports/                          # Decision logs / generated reports
-├── experiments/                      # Experiment outputs (auto-generated, planned)
-├── pyproject.toml                    # Package config
-├── requirements.txt                  # Production deps
-├── requirements-dev.txt              # Dev deps
-├── README.md
-├── ARCHITECTURE.md
-└── AGENTS.md                         # Project rules
-```
+See the [repository directory guide](../../README.md#cấu-trúc-thư-mục) and the [editable architecture diagram](legal-rag-architecture.excalidraw).
 
 ## Key Design Principles
 

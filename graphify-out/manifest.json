@@ -111,12 +111,6 @@
     "semantic_hash": "7b86edf1cea0227962487fe5b2c8112b",
     "ast_empty": true
   },
-  "debug_trace.py": {
-    "mtime": 1794300440.849041,
-    "seen": 1794330696.8177657,
-    "ast_hash": "72be4494b3a1a7edba359644f32392ad",
-    "semantic_hash": "72be4494b3a1a7edba359644f32392ad"
-  },
   "pyproject.toml": {
     "mtime": 1795667777.169581,
     "seen": 1795667949.7964156,
@@ -3819,28 +3813,10 @@
     "ast_hash": "8b9a94e0071dafb5382cdd2e45341fbf",
     "semantic_hash": ""
   },
-  "ARCHITECTURE.md": {
-    "mtime": 1796576782.5930388,
-    "seen": 1796576842.805019,
-    "ast_hash": "fd245a89ce7d52b6723c23d12e2e93ca",
-    "semantic_hash": ""
-  },
-  "AUDIT_INGEST_EMBED.md": {
-    "mtime": 1794378140.630419,
-    "seen": 1795665989.902781,
-    "ast_hash": "25046edac0035f212995aade06d1e5c4",
-    "semantic_hash": ""
-  },
-  "LegalRAG_Paper_Research_Plan.md": {
-    "mtime": 1791351539.5065012,
-    "seen": 1795665989.902781,
-    "ast_hash": "14cd62ad2b5b422e5b0315833d0d5a57",
-    "semantic_hash": ""
-  },
   "README.md": {
-    "mtime": 1796576782.5920396,
-    "seen": 1796576842.805019,
-    "ast_hash": "6d35404f87033f492b79d72a713fed28",
+    "mtime": 1796623581.381595,
+    "seen": 1796623607.0739763,
+    "ast_hash": "83a4d7d580cffcb1e4e4dcdb0fec6811",
     "semantic_hash": ""
   },
   "docs/qa_schema.md": {
@@ -4221,36 +4197,6 @@
     "ast_hash": "d244a0228041430b20c2dcf187fe376f",
     "semantic_hash": ""
   },
-  ".chart-data-VCPxnK/chart-data-snapshot.json": {
-    "mtime": 1796042815.150596,
-    "seen": 1796208706.4918253,
-    "ast_hash": "8f2e89a142febd2338fd13e35d4aa05a",
-    "semantic_hash": ""
-  },
-  ".chart-data-ZjsGzm/chart-data-snapshot.json": {
-    "mtime": 1796057432.1864653,
-    "seen": 1796208706.4918253,
-    "ast_hash": "5d5a37dae367de1ada15c8bd85403a79",
-    "semantic_hash": ""
-  },
-  ".chart-data-gVjAt1/chart-data-snapshot.json": {
-    "mtime": 1796050322.0298488,
-    "seen": 1796208706.4918253,
-    "ast_hash": "e4a3d342d6e21ee15cab9019c51efc87",
-    "semantic_hash": ""
-  },
-  ".chart-data-j9spsd/chart-data-snapshot.json": {
-    "mtime": 1796043020.2282135,
-    "seen": 1796208706.4918253,
-    "ast_hash": "fd68b7f56cfe96d36971330d4244dde1",
-    "semantic_hash": ""
-  },
-  ".chart-data-wKN3ps/chart-data-snapshot.json": {
-    "mtime": 1796050466.8225353,
-    "seen": 1796208706.4918253,
-    "ast_hash": "4933cea9ce55a5f6e566d7aa9c170d3f",
-    "semantic_hash": ""
-  },
   "data/indexes/dense/embed_20261202_073916_ebf93cc0/config.json": {
     "mtime": 1796197547.1669686,
     "seen": 1796208706.4918253,
@@ -4339,6 +4285,72 @@
     "mtime": 1796576782.590039,
     "seen": 1796576842.805019,
     "ast_hash": "73faf57471b79a4e7c4578104c326ff8",
+    "semantic_hash": ""
+  },
+  "data/chunks/docx_legal_v1/metrics.json": {
+    "mtime": 1796576883.24305,
+    "seen": 1796623607.0725782,
+    "ast_hash": "f102fab6f9a9a89f9c70e75a70e6263f",
+    "semantic_hash": ""
+  },
+  "data/chunks/docx_legal_v1/run_manifest.json": {
+    "mtime": 1796576883.24305,
+    "seen": 1796623607.0725782,
+    "ast_hash": "c33cded6afe650212868c2dddbf591fa",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/VCPxnK/chart-data-snapshot.json": {
+    "mtime": 1796042815.150596,
+    "seen": 1796623607.0739763,
+    "ast_hash": "8f2e89a142febd2338fd13e35d4aa05a",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/ZjsGzm/chart-data-snapshot.json": {
+    "mtime": 1796057432.1864653,
+    "seen": 1796623607.0739763,
+    "ast_hash": "5d5a37dae367de1ada15c8bd85403a79",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/gVjAt1/chart-data-snapshot.json": {
+    "mtime": 1796050322.0298488,
+    "seen": 1796623607.0739763,
+    "ast_hash": "e4a3d342d6e21ee15cab9019c51efc87",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/j9spsd/chart-data-snapshot.json": {
+    "mtime": 1796043020.2282135,
+    "seen": 1796623607.0739763,
+    "ast_hash": "fd68b7f56cfe96d36971330d4244dde1",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/wKN3ps/chart-data-snapshot.json": {
+    "mtime": 1796050466.8225353,
+    "seen": 1796623607.0739763,
+    "ast_hash": "4933cea9ce55a5f6e566d7aa9c170d3f",
+    "semantic_hash": ""
+  },
+  "scripts/debug_trace.py": {
+    "mtime": 1794300440.849041,
+    "seen": 1796623607.0739763,
+    "ast_hash": "72be4494b3a1a7edba359644f32392ad",
+    "semantic_hash": ""
+  },
+  "docs/architecture/ARCHITECTURE.md": {
+    "mtime": 1796623581.381595,
+    "seen": 1796623607.0739763,
+    "ast_hash": "decaa0e68eab68295f68b29ac6a867c3",
+    "semantic_hash": ""
+  },
+  "docs/research/LegalRAG_Paper_Research_Plan.md": {
+    "mtime": 1791351539.5065012,
+    "seen": 1796623607.0739763,
+    "ast_hash": "14cd62ad2b5b422e5b0315833d0d5a57",
+    "semantic_hash": ""
+  },
+  "reports/audits/AUDIT_INGEST_EMBED.md": {
+    "mtime": 1794378140.630419,
+    "seen": 1796623607.0739763,
+    "ast_hash": "25046edac0035f212995aade06d1e5c4",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

@@ -2,13 +2,20 @@
 
 Lượt đánh giá `docx_full_9f23cb`. Pipeline chính dùng BGE-M3 dense top 5, Qwen2.5-7B-Instruct NF4 và kiểm tra từng nhận định bằng đối chiếu nguồn, đoạn trích nguyên văn và NLI.
 
+## Phạm vi kết luận
+
+- **Truy xuất.** Trên dev viết lại, BGE-M3 đạt 81/95 Hit@5. Một hit chỉ yêu cầu đúng văn bản và Điều. Độ đủ của Khoản, Điểm, điều kiện và ngoại lệ trong top 5 chưa được chấm độc lập. BGE-M3 là cấu hình đã khóa để chạy generation. So sánh ghép cặp chưa chứng minh BGE-M3 vượt BM25 hoặc RRF.
+- **Chất lượng câu trả lời.** Trên 95 câu dev, 39 câu còn ít nhất một nhận định qua bộ lọc; 29 câu còn nhận định qua lọc từ đúng Điều gold. Hai tỷ lệ này đo hai mức kiểm tra nguồn. Độ đúng và đủ của toàn bộ câu trả lời vẫn chưa được chấm.
+- **Hiệu lực pháp lý.** Cả 5.439 chunk trong index có trạng thái `unknown`. Dữ liệu hiện có chưa cho phép hệ thống xác định điều khoản còn hiệu lực khi áp dụng cho một vụ việc. Số cảnh báo bằng 0 không cung cấp bằng chứng về độ an toàn.
+- **Test và khả năng kiểm toán.** Cả 300 câu test nhắc số Điều và tập này đã được dùng trong lịch sử. Có bảng xếp hạng retrieval và log tổng hợp generation; ZIP chứa dự đoán và audit theo câu của test chưa được lưu về máy. Chỉ số đầu cuối theo câu của test còn TBD.
+
 ## Kết quả theo tập
 
 | Tập | Vai trò | Retrieval | Generation và trích dẫn |
 |---|---|---|---|
 | Dev viết lại, 95 câu | Chẩn đoán; không nhắc số Điều | Bảng theo retriever bên dưới | Đã đo |
 | 50 lao động + 50 ngoài lĩnh vực | Đánh giá phạm vi; chạy Qwen cho mọi câu | Hit@5 lao động 46/50 | 27/100 câu có nhận định qua kiểm tra |
-| Test gốc, 300 câu | Đánh giá chính thức; có câu nhắc số Điều | Đã đo | Đã kiểm tra đủ 300 câu; log có số liệu theo nhận định |
+| Test gốc, 300 câu | Đánh giá mô tả trên tập đã dùng; 300/300 câu nhắc số Điều | Đã đo | Đã kiểm tra đủ 300 câu; log có số liệu theo nhận định |
 
 ## DOCX, phân cấp và embedding
 
@@ -55,20 +62,22 @@ Hit@1/3/5/10 trên 50 câu lao động lần lượt là 38/50, 44/50, 46/50, 49
 | 0.625 | 49/50 (98.0%, KTC 95% 89.5–99.6%) | 6/50 (12.0%, KTC 95% 5.6–23.8%) |
 | 0.65 | 50/50 (100.0%, KTC 95% 92.9–100.0%) | 12/50 (24.0%, KTC 95% 14.3–37.4%) |
 
-Bảng ngưỡng dùng cùng 100 câu để khảo sát. Pipeline chính thức và phép thử Qwen không bật ngưỡng điểm. [thresholds.json](../../output/diagnostics/scope_abc_4229c317/thresholds.json)
+Ngưỡng 0,575 được xem xét và đo trên cùng 100 câu, với 50 câu lao động có gold thuộc một văn bản. Kết quả 90%/2% chỉ mô tả mẫu khảo sát. Chưa có tập độc lập để ước lượng mức khái quát hay độ lạc quan do chọn ngưỡng. Các lượt chạy Qwen dùng top 5 trực tiếp. [thresholds.json](../../output/diagnostics/scope_abc_4229c317/thresholds.json)
 
 | Nhóm | Tràn ngữ cảnh | JSON lỗi | Qwen từ chối | Qwen có trả lời | Còn nhận định có căn cứ |
 |---|---|---|---|---|---|
 | Lao động | 0/50 (0.0%, KTC 95% 0.0–7.1%) | 4/50 (8.0%, KTC 95% 3.2–18.8%) | 5/50 (10.0%, KTC 95% 4.3–21.4%) | 41/50 (82.0%, KTC 95% 69.2–90.2%) | 27/50 (54.0%, KTC 95% 40.4–67.0%) |
 | Ngoài lĩnh vực | 15/50 (30.0%, KTC 95% 19.1–43.8%) | 0/50 (0.0%, KTC 95% 0.0–7.1%) | 33/50 (66.0%, KTC 95% 52.2–77.6%) | 2/50 (4.0%, KTC 95% 1.1–13.5%) | 0/50 (0.0%, KTC 95% 0.0–7.1%) |
 
-Trong 35 câu ngoài lĩnh vực đi đến Qwen, mô hình chủ động từ chối 33/35 (94.3%, KTC 95% 81.4–98.4%). [scope_predictions.jsonl](../../output/diagnostics/scope_abc_4229c317/results/scope_predictions.jsonl)
+Tỷ lệ từ chối chủ động trên toàn bộ đầu vào ngoài lĩnh vực là **33/50 (66%)**. Có 15 lỗi tràn ngữ cảnh và 2 câu Qwen trả lời (O36, O45). Cả bốn nhận định ở hai câu này bị gắn `needs_review`; chưa có nhãn thủ công kết luận chúng sai sự thật. Tỷ lệ 33/35 (94,3%) chỉ áp dụng cho những câu đến được Qwen. [scope_predictions.jsonl](../../output/diagnostics/scope_abc_4229c317/results/scope_predictions.jsonl)
 
 | Tập | Đúng văn bản của nguồn đã chọn | Khớp nguyên văn ≥6 từ | NLI hỗ trợ | NLI mâu thuẫn | NLI chưa kết luận |
 |---|---|---|---|---|---|
 | 50+50 | 62/65 | 49/65 | 31/65 | 3/65 | 15/65 |
 
 Kiểm tra đúng văn bản đối chiếu với mã văn bản của chunk được dẫn. NLI đối chiếu quote với claim ở ngưỡng 0,80. Mức hỗ trợ tự động chưa xác nhận việc trả lời đủ ý hay đúng trọng tâm. [scope_citation_audit.jsonl](../../output/diagnostics/scope_abc_4229c317/results/scope_citation_audit.jsonl)
+
+Các mẫu số theo nhận định là 65 (bộ 50+50), 116 (dev) và 343 (test). Mẫu số theo câu tương ứng là 100, 95 và 300. Một câu có thể sinh nhiều nhận định. Quote phải xuất hiện nguyên văn trong nguồn và dài ít nhất sáu từ, nhưng phép đo này chỉ kiểm tra trùng văn bản. NLI xét quote–claim với giới hạn 512 token; chưa đo tần suất cắt đầu vào hay hiệu chỉnh ngưỡng 0,80 bằng nhãn người chấm. Suy luận từ quote không kiểm tra độ đầy đủ của câu trả lời so với đáp án.
 
 ## Truy vết lỗi
 
@@ -77,6 +86,8 @@ Kiểm tra đúng văn bản đối chiếu với mã văn bản của chunk đ�
 - **L02** · `nd_337_2025_điều_8_3_none_clause` · `quote_unverified`. Qwen sinh “Hợp đồng lao động điện tử có giá trị tương đương hợp đồng lao động bằng văn bản giấy khi đáp ứng các điều kiện theo quy định của pháp luật về giao dịch điện tử.”.
 
 - **L08** · `nd_12_2022_điều_10_2_a_point` · `automated_contradiction`. Qwen sinh “Công ty không được yêu cầu thử thêm lần nữa cho chính công việc đó.”.
+
+Trong L02, nhận định rớt kiểm tra quote dẫn chunk cấp Khoản và một nhận định khác vẫn qua NLI. L04 sai mã văn bản. Ở L08, bộ lọc loại nhận định được NLI đánh dấu mâu thuẫn và giữ nhận định khác. Những nhãn này định vị bước xảy ra lỗi; để quy nguyên nhân cho việc thiếu câu dẫn của Khoản, cần kiểm tra nguồn Word và so cùng câu với và không có câu dẫn đúng.
 
 Các chunk xuất hiện thường xuyên nhất trong top 5 của 15 câu tràn ngữ cảnh (số lần cùng xuất hiện, chưa chứng minh nguyên nhân riêng lẻ): `tt_11_2020_điều_3_4_none_clause` (15), `nd_135_2020_điều_9_none_none_article_intro` (4), `labor_code_2019_điều_107_3_d_point` (3), `nd_10_2024_điều_36_2_c_point` (3), `nd_152_2020_điều_17_2_none_clause` (3).
 
@@ -101,16 +112,16 @@ Có 0 ID cha trỏ tới chunk không tồn tại và 113 liên kết sang văn 
 
 BM25 dùng underthesea 9.5.0, NFC, k1=1,5 và b=0,75. RRF dùng hằng số 60 và tối đa 50 ứng viên từ mỗi nhánh. BGE-M3 mã hóa câu hỏi trên Tesla T4. [retrieval.json](../../output/diagnostics/docx_full_9f23cb/retrieval.json)
 
-| A | B | Chỉ A hit@5 | Chỉ B hit@5 | McNemar chính xác, p |
-|---|---|---|---|---|
-| minilm | bge_m3 | 7 | 31 | 0.00011617 |
-| minilm | bm25 | 7 | 21 | 0.012541 |
-| minilm | rrf | 3 | 28 | 4.6492e-06 |
-| bge_m3 | bm25 | 16 | 6 | 0.052479 |
-| bge_m3 | rrf | 5 | 6 | 1 |
-| bm25 | rrf | 1 | 12 | 0.003418 |
+| A | B | Chỉ A hit@5 | Chỉ B hit@5 | McNemar chính xác, p | p sau Bonferroni |
+|---|---|---|---|---|---|
+| minilm | bge_m3 | 7 | 31 | 0.00011617 | 0.000697002 |
+| minilm | bm25 | 7 | 21 | 0.012541 | 0.0752457 |
+| minilm | rrf | 3 | 28 | 4.6492e-06 | 2.7895e-05 |
+| bge_m3 | bm25 | 16 | 6 | 0.052479 | 0.314873 |
+| bge_m3 | rrf | 5 | 6 | 1 | 1 |
+| bm25 | rrf | 1 | 12 | 0.003418 | 0.0205078 |
 
-Các p-value là so sánh mô tả từng cặp, chưa hiệu chỉnh đa kiểm định.
+Với sáu cặp và mức sai số gia đình 5%, ngưỡng Bonferroni cho p thô là 0,00833. Ba chênh lệch Hit@5 còn ý nghĩa trên dev: BGE-M3 cao hơn MiniLM, RRF cao hơn MiniLM và RRF cao hơn BM25. MiniLM–BM25 không còn đạt ngưỡng. Với BGE-M3–RRF, chỉ dense trúng 5 câu, chỉ RRF trúng 6 câu; p = 1 chưa chứng minh hai phương pháp tương đương.
 
 ## Test gốc và generation trên cấu hình khóa
 
@@ -118,7 +129,7 @@ Các p-value là so sánh mô tả từng cặp, chưa hiệu chỉnh đa kiểm
 |---|---|---|---|---|---|---|---|
 | BGE-M3, test | 267/300 (89.0%, KTC 95% 85.0–92.1%) | 279/300 (93.0%, KTC 95% 89.5–95.4%) | 283/300 (94.3%, KTC 95% 91.1–96.4%) | 292/300 (97.3%, KTC 95% 94.8–98.6%) | 0.9150 | 2 | 15 |
 
-Trong test, 300/300 câu nhắc số Điều ngay trong câu hỏi (cùng biểu thức nhận dạng của loader QA). Dev viết lại và test không trùng ID hay nguyên văn câu hỏi sau chuẩn hóa chữ thường và khoảng trắng. Gold được dùng để chấm sau retrieval.
+Trong test, 300/300 câu nhắc số Điều ngay trong câu hỏi (cùng biểu thức nhận dạng của loader QA). Dev viết lại và test không trùng ID hay nguyên văn câu hỏi sau chuẩn hóa chữ thường và khoảng trắng. Gold được dùng để chấm sau retrieval. Hit@5 = 94,3% là kết quả quan sát trên tập có gợi ý số Điều. Dev và test gồm các câu khác nhau; chưa có phép thử ghép cặp cùng câu có/bỏ số Điều để tách riêng tác động của gợi ý này. BM25 chưa được đo trên test DOCX, nên chưa biết retriever nào hưởng lợi nhiều hơn.
 
 ### dev · Qwen và kiểm tra trích dẫn
 
@@ -131,6 +142,7 @@ Trong test, 300/300 câu nhắc số Điều ngay trong câu hỏi (cùng biểu
 | Còn ít nhất một nhận định có căn cứ | 39/95 (41.1%, KTC 95% 31.7–51.1%) |
 | Có nhận định giữ lại dẫn nguồn hết hiệu lực | 0/95 (0.0%, KTC 95% 0.0–3.9%) |
 | Đầu ra có cảnh báo hết hiệu lực | 0/95 (0.0%, KTC 95% 0.0–3.9%) |
+
 | Tập | Đúng mã văn bản | Khớp quote | NLI hỗ trợ | NLI mâu thuẫn | NLI chưa kết luận |
 |---|---|---|---|---|---|
 | dev | 93/116 | 67/116 | 49/116 | 1/116 | 17/116 |
@@ -139,7 +151,7 @@ T4: 1064.0 giây cho cả split, gồm nạp model, sinh và NLI; bình quân ph
 
 ## Hai rủi ro khi dùng câu trả lời
 
-Trong 15/15 câu tràn, chunk dài nhất trong top 5 là `tt_11_2020_điều_3_4_none_clause`, có 255736 ký tự. Các câu: O01, O02, O04, O06, O07, O08, O09, O12, O13, O14, O17, O19, O21, O22, O25. Embedding đã tách passage, nhưng lúc dựng prompt pipeline lấy lại toàn văn chunk. [scope_predictions.jsonl](../../output/diagnostics/scope_abc_4229c317/results/scope_predictions.jsonl)
+Trong bộ 50+50, chunk dưới đây xuất hiện trong top 5 của 15/50 câu ngoài lĩnh vực và 0/50 câu lao động. Cả 15 lần đều tràn ngữ cảnh. Tần suất này gợi ý nên kiểm tra hiện tượng một chunk thường xuyên được trả về cho câu không liên quan; tác động nhân quả của phép lấy trung bình vector passage chưa được kiểm chứng. Trong 15/15 câu tràn, chunk dài nhất trong top 5 là `tt_11_2020_điều_3_4_none_clause`, có 255736 ký tự. Các câu: O01, O02, O04, O06, O07, O08, O09, O12, O13, O14, O17, O19, O21, O22, O25. Embedding đã tách passage, nhưng lúc dựng prompt pipeline lấy lại toàn văn chunk. [scope_predictions.jsonl](../../output/diagnostics/scope_abc_4229c317/results/scope_predictions.jsonl)
 
 Phân bố trạng thái hiệu lực của chunk đủ điều kiện: unknown 5439/5439. Khi nguồn mang nhãn unknown, hệ thống không thể suy ra văn bản còn hiệu lực. Số cảnh báo bằng 0 trên tập này chưa đo được khả năng phát hiện văn bản thật sự hết hiệu lực.
 
@@ -155,7 +167,7 @@ Ví dụ dev: `gold_labor_code_2019_0001` có đúng văn bản và Điều tron
 |---|---|---|---|---|
 | dev | 81/95 (85.3%, KTC 95% 76.8–91.0%) | 39/95 (41.1%, KTC 95% 31.7–51.1%) | 29/95 (30.5%, KTC 95% 22.2–40.4%) | 29/81 (35.8%, KTC 95% 26.2–46.7%) |
 
-Test gốc từng được dùng ở lượt chạy lịch sử với index khác. “Test chính thức” trong báo cáo chỉ lượt chạy duy nhất của cấu hình DOCX đã khóa; lịch sử dự án đã có tiếp xúc với tập này. [config.json](../../output/generation/gen_qwen_prompt_20261204_065106_6573b0/test/config.json)
+Test gốc từng được dùng ở lượt chạy lịch sử với index khác. Lượt DOCX dùng cấu hình đã khóa; lịch sử tiếp xúc khiến tập này không đáp ứng điều kiện của một tập giữ kín hoàn toàn. [config.json](../../output/generation/gen_qwen_prompt_20261204_065106_6573b0/test/config.json)
 
 Trong bộ 50+50, 50 câu lao động có gold thuộc 1 văn bản. Điểm tách phạm vi của bộ này phụ thuộc vào cách đặt câu hỏi. [questions.json](../../output/retrieval/bge_docx_scope_ae1d0446/questions.json)
 
@@ -188,11 +200,11 @@ Với câu hỏi có nhiều căn cứ, Hit@5 chỉ yêu cầu một căn cứ x
 
 Căn cứ gold chưa có chunk đủ điều kiện trong index: gold_nd_145_2020_0340 → nd_145_2020, Điều 162. Câu hỏi vẫn nằm trong mẫu số cố định của test.
 
-## Test chính thức · Kết quả khôi phục từ log T4
+## Test gốc · Số liệu generation khôi phục từ log T4
 
 ![Ba bước kiểm tra trích dẫn trên 343 nhận định của test](figures/docx_full_9f23cb/citations-test.png)
 
-Qwen đã xử lý đủ 300/300 câu và NLI đã kiểm tra 343 phần tử nhận định. Log ghi 2 câu tràn ngữ cảnh. Các tỷ lệ bên dưới dùng mẫu số 343, kể cả phần tử sai cấu trúc. [colab_history.jsonl](../../output/diagnostics/docx_full_9f23cb/colab_history.jsonl)
+Pipeline đã xử lý đủ 300/300 đầu vào và ghi 343 phần tử nhận định. Có 54/343 (15,7%) bị loại trước NLI. Trong 289 phần tử đến NLI, 223 được đánh dấu hỗ trợ, 66 chưa kết luận, 0 bị đánh dấu mâu thuẫn. Tỷ lệ ảo giác thực tế chưa được chấm độc lập. Log ghi 2 câu tràn ngữ cảnh. Các tỷ lệ bên dưới dùng mẫu số 343, kể cả phần tử sai cấu trúc. [colab_history.jsonl](../../output/diagnostics/docx_full_9f23cb/colab_history.jsonl)
 
 | Kiểm tra trên test | Số nhận định | Tỷ lệ |
 |---|---|---|
@@ -205,6 +217,12 @@ Qwen đã xử lý đủ 300/300 câu và NLI đã kiểm tra 343 phần tử nh
 Lỗi trước NLI: sai cấu trúc nhận định 7, mã nguồn ngoài top 5 1, sai mã văn bản 4, quote không khớp 42.
 
 Colab ghi đã tạo `docx_full_9f23cb_test.zip` (98882 byte; SHA-256 phía T4 `5ff856c1d8ea651e0866c3712474fd1c6756706f85eab6a6cab22fe0e7626bd9`). Phiên T4 đã kết thúc trước khi tải ZIP test về máy. Chỉ các số liệu xuất hiện trong lịch sử CLI được báo cáo. Tỷ lệ từ chối, JSON lỗi, số câu còn căn cứ, mức hỗ trợ đúng Điều theo câu, thời gian và VRAM của test: TBD. Hai bộ đếm theo nhận định và theo câu dùng mẫu số khác nhau.
+
+## Phép đo cần bổ sung để xác định nguyên nhân
+
+Trên dev, hai người chấm độc lập đọc câu hỏi và top 5 trước khi xem đầu ra Qwen. Với mỗi câu, đánh dấu nguồn đủ, đủ một phần hoặc thiếu; ghi chính xác chunk chứa chủ thể, điều kiện, ngoại lệ và mức tiền nếu liên quan. Sau đó đối chiếu toàn bộ câu trả lời với đáp án tham chiếu đã thẩm định, chấp nhận nguồn hợp lệ ngoài Điều gold, chấm đúng/đủ và kiểm tra cả nhận định NLI giữ lẫn loại. Báo độ đồng thuận và tỷ lệ Qwen trả lời đúng trong từng nhóm đủ/thiếu nguồn. Các phép đo này hiện là TBD.
+
+Để kiểm tra khả năng khái quát, cần tập câu hỏi độc lập trên nhiều văn bản, ngưỡng được khóa trước và đầu ra theo câu được lưu bền vững. Để kiểm tra riêng tác động của số Điều, dùng cặp câu giữ nguyên ý nghĩa, chỉ đổi phần gợi ý, rồi so BM25 và dense trên cùng các cặp.
 
 ## Trạng thái và giới hạn
 

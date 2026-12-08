@@ -159,6 +159,8 @@ Phân bố trạng thái hiệu lực của chunk đủ điều kiện: unknown 
 
 ![Số câu dev có nguồn đúng và số câu còn căn cứ sau kiểm tra](figures/docx_full_9f23cb/grounding-dev.png)
 
+![Kết quả kiểm tra tự động trên 81 câu có đúng Điều trong top 5](figures/docx_full_9f23cb/dev-hit-outcomes.png)
+
 Bảng này đối chiếu thêm nguồn NLI đã giữ với các Điều trong gold. Với câu nhiều nguồn đúng, chỉ cần một Điều trùng để tính hit. Cột cuối dùng mẫu số là số câu đã hit@5.
 
 Ví dụ dev: `gold_labor_code_2019_0001` có đúng văn bản và Điều trong top 5 nhưng không còn nhận định qua kiểm tra. [dev_citation_audit.jsonl](../../output/diagnostics/docx_full_9f23cb/dev/dev_citation_audit.jsonl)
@@ -219,6 +221,8 @@ Lỗi trước NLI: sai cấu trúc nhận định 7, mã nguồn ngoài top 5 1
 Colab ghi đã tạo `docx_full_9f23cb_test.zip` (98882 byte; SHA-256 phía T4 `5ff856c1d8ea651e0866c3712474fd1c6756706f85eab6a6cab22fe0e7626bd9`). Phiên T4 đã kết thúc trước khi tải ZIP test về máy. Chỉ các số liệu xuất hiện trong lịch sử CLI được báo cáo. Tỷ lệ từ chối, JSON lỗi, số câu còn căn cứ, mức hỗ trợ đúng Điều theo câu, thời gian và VRAM của test: TBD. Hai bộ đếm theo nhận định và theo câu dùng mẫu số khác nhau.
 
 ## Phép đo cần bổ sung để xác định nguyên nhân
+
+![Quy trình chấm độc lập qua hai vòng](figures/docx_full_9f23cb/dev-rating-protocol.png)
 
 Trên dev, hai người chấm độc lập đọc câu hỏi và top 5 trước khi xem đầu ra Qwen. Với mỗi câu, đánh dấu nguồn đủ, đủ một phần hoặc thiếu; ghi chính xác chunk chứa chủ thể, điều kiện, ngoại lệ và mức tiền nếu liên quan. Sau đó đối chiếu toàn bộ câu trả lời với đáp án tham chiếu đã thẩm định, chấp nhận nguồn hợp lệ ngoài Điều gold, chấm đúng/đủ và kiểm tra cả nhận định NLI giữ lẫn loại. Báo độ đồng thuận và tỷ lệ Qwen trả lời đúng trong từng nhóm đủ/thiếu nguồn. Các phép đo này hiện là TBD.
 

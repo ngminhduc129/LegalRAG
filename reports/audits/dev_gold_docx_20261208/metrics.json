@@ -1,0 +1,20 @@
+{
+  "run_id": "dev_gold_docx_20261208",
+  "dev_sha256": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+  "registry_sha256": "0c7e78c0987648c06c911437eb9d9050d1dacc0a84f07766fae3fa6d7a72791d",
+  "rows": 95,
+  "primary_status": {
+    "Nhãn phù hợp": 80,
+    "Lệch phạm vi/chủ thể": 6,
+    "Sai Khoản": 2,
+    "Nhãn chỉ bao phủ một trường hợp": 3,
+    "Nhầm Phụ lục với Điều": 4
+  },
+  "additional_role_per_question": {
+    "Bổ trợ hoặc chỉ áp dụng có điều kiện": 26,
+    "Chưa ghi nhận thêm": 54,
+    "Căn cứ song song/trực tiếp": 13,
+    "Thay thế cho chủ thể/thuật ngữ đã sửa": 2
+  },
+  "evidence_sha256": "dbb08a1e6390705b62e01923d9644bf053133d3ab87cbbbe49dcb03d572360a7"
+}

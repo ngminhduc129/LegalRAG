@@ -36,6 +36,22 @@ def test_parse_record_normalizes_article():
     assert record.relevant[0].document_id == "labor_code_2019"
 
 
+def test_appendix_requires_verified_document_and_row():
+    target = {"document_id": "doc", "article": "3", "evidence_chunk_ids": ["district"]}
+    record = parse_record(_record(relevant_articles=[target]), 1)
+    assert record.relevant[0].to_dict() == target
+    incorrect = [
+        {"document_id": "doc", "article": "3", "chunk_id": "other"},
+        {"document_id": "other", "article": "5", "chunk_id": "district"},
+    ]
+    correct = {"document_id": "doc", "article": "5", "chunk_id": "district"}
+    for level in ("article", "clause"):
+        assert not any(is_relevant(row, record.relevant, level) for row in incorrect)
+        assert is_relevant(correct, record.relevant, level)
+        assert not check_coverage([record], incorrect, level).covered_refs
+        assert check_coverage([record], [correct], level).covered_refs == 1
+
+
 def test_parse_record_accepts_string_refs():
     record = parse_record(
         _record(relevant_articles=["labor_code_2019:113", "35"]), 1

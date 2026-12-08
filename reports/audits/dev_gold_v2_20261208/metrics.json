@@ -1,0 +1,286 @@
+{
+  "n": 95,
+  "ks": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "models": {
+    "bm25": "BM25",
+    "mini": "MiniLM",
+    "bge": "BGE-M3",
+    "rrf": "BM25 + BGE-M3 (RRF)"
+  },
+  "run_id": "dev_gold_v2_20261208",
+  "base_commit": "e37665624ca2736d0948f6a29c7084a2753ac604",
+  "inputs": {
+    "old": {
+      "path": "data/qa/dev_no_article_numbers_20261203.jsonl",
+      "sha256": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da"
+    },
+    "new": {
+      "path": "data/qa/dev_docx_v2_20261208.jsonl",
+      "sha256": "a22bb227c128bd67228dd360c372d7261ef1960b251e1dfb6125c2f8a0d02b11"
+    },
+    "chunks": {
+      "path": "data/chunks/docx_legal_v1/all_legal_aware.jsonl",
+      "sha256": "48c38adc9184fc453820553b69e12fb010c23733632f31e14356c46f275af4e6"
+    },
+    "rankings": {
+      "path": "output/diagnostics/docx_full_9f23cb/retrieval.json",
+      "sha256": "748a0d4501ed82b3c930fc96ccb0bf343505ca8553cc6f156d02c67aeea242b4"
+    },
+    "evidence": {
+      "path": "reports/audits/dev_gold_docx_20261208/evidence.json",
+      "sha256": "dbb08a1e6390705b62e01923d9644bf053133d3ab87cbbbe49dcb03d572360a7"
+    },
+    "vectors": {
+      "path": "E:\\LegalRAG\\output\\diagnostics\\dev_docx_gold_v2_20261208\\vectors.npz",
+      "sha256": "0a415c9bcbbac16cea23c071d474c11b65827f752f32978c5de5c30395ee60a2"
+    }
+  },
+  "config": {
+    "corpus_chunks": 5439,
+    "models_config": "output/embeddings/docx_t4_20261206_173353_43588f5c/config.json",
+    "k_rrf": 60,
+    "candidates_per_branch": 50,
+    "bm25_tokenizer": [
+      "underthesea",
+      "9.5.0"
+    ],
+    "seed": 42,
+    "gpu": "Tesla T4",
+    "mini_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "bge_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "limits": [
+      256,
+      512
+    ]
+  },
+  "counts": {
+    "article": {
+      "bm25": {
+        "old": [
+          46,
+          62,
+          71,
+          83
+        ],
+        "labels_only": [
+          50,
+          65,
+          73,
+          83
+        ],
+        "final": [
+          52,
+          67,
+          74,
+          83
+        ]
+      },
+      "mini": {
+        "old": [
+          29,
+          50,
+          57,
+          69
+        ],
+        "labels_only": [
+          33,
+          54,
+          59,
+          70
+        ],
+        "final": [
+          36,
+          55,
+          61,
+          72
+        ]
+      },
+      "bge": {
+        "old": [
+          57,
+          72,
+          81,
+          89
+        ],
+        "labels_only": [
+          62,
+          78,
+          87,
+          92
+        ],
+        "final": [
+          64,
+          82,
+          90,
+          94
+        ]
+      },
+      "rrf": {
+        "old": [
+          54,
+          71,
+          82,
+          89
+        ],
+        "labels_only": [
+          60,
+          75,
+          84,
+          90
+        ],
+        "final": [
+          62,
+          80,
+          86,
+          90
+        ]
+      }
+    },
+    "clause": {
+      "bm25": {
+        "old": [
+          41,
+          56,
+          63,
+          72
+        ],
+        "labels_only": [
+          45,
+          60,
+          67,
+          77
+        ],
+        "final": [
+          47,
+          62,
+          69,
+          78
+        ]
+      },
+      "mini": {
+        "old": [
+          23,
+          41,
+          48,
+          60
+        ],
+        "labels_only": [
+          27,
+          45,
+          54,
+          63
+        ],
+        "final": [
+          31,
+          46,
+          56,
+          65
+        ]
+      },
+      "bge": {
+        "old": [
+          51,
+          69,
+          76,
+          85
+        ],
+        "labels_only": [
+          57,
+          75,
+          83,
+          90
+        ],
+        "final": [
+          58,
+          77,
+          85,
+          90
+        ]
+      },
+      "rrf": {
+        "old": [
+          50,
+          63,
+          76,
+          83
+        ],
+        "labels_only": [
+          57,
+          69,
+          80,
+          87
+        ],
+        "final": [
+          59,
+          73,
+          81,
+          87
+        ]
+      }
+    }
+  },
+  "paired_at_5": {
+    "bm25": {
+      "gain": [
+        "D003",
+        "D017",
+        "D025",
+        "D052",
+        "D065",
+        "D087"
+      ],
+      "loss": [
+        "D079",
+        "D091",
+        "D093"
+      ]
+    },
+    "mini": {
+      "gain": [
+        "D021",
+        "D051",
+        "D052",
+        "D066",
+        "D067",
+        "D086",
+        "D087"
+      ],
+      "loss": [
+        "D065",
+        "D091",
+        "D093"
+      ]
+    },
+    "bge": {
+      "gain": [
+        "D010",
+        "D017",
+        "D023",
+        "D025",
+        "D051",
+        "D052",
+        "D065",
+        "D066",
+        "D087"
+      ],
+      "loss": []
+    },
+    "rrf": {
+      "gain": [
+        "D017",
+        "D025",
+        "D052",
+        "D065",
+        "D087"
+      ],
+      "loss": [
+        "D093"
+      ]
+    }
+  }
+}

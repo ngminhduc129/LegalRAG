@@ -54,6 +54,7 @@ class RelevantRef:
     article: str
     clause: Optional[str] = None
     point: Optional[str] = None
+    evidence_chunk_ids: tuple[str, ...] = ()
 
     def to_dict(self) -> Dict[str, Any]:
         data: Dict[str, Any] = {
@@ -64,6 +65,8 @@ class RelevantRef:
             data["clause"] = self.clause
         if self.point is not None:
             data["point"] = self.point
+        if self.evidence_chunk_ids:
+            data["evidence_chunk_ids"] = list(self.evidence_chunk_ids)
         return data
 
     @classmethod
@@ -81,7 +84,15 @@ class RelevantRef:
             )
             if article is None:
                 raise QASchemaError(f"reference has no article: {value!r}")
+            ids = value.get("evidence_chunk_ids", [])
+            if "evidence_chunk_ids" in value and (
+                not isinstance(ids, list) or not ids
+                or not all(isinstance(item, str) and item.strip() for item in ids)
+                or len(set(ids)) != len(ids)
+            ):
+                raise QASchemaError("evidence_chunk_ids must contain unique nonempty strings")
             return cls(
+                evidence_chunk_ids=tuple(ids),
                 document_id=document_id,
                 article=article,
                 clause=normalize_clause(

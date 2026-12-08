@@ -41,6 +41,8 @@ class Retriever(Protocol):
 def _ref_matches_chunk(ref: RelevantRef, chunk: Dict[str, Any], level: str) -> bool:
     if (chunk.get("document_id") or "unknown") != ref.document_id:
         return False
+    if ref.evidence_chunk_ids:
+        return chunk.get("chunk_id") in ref.evidence_chunk_ids
     if normalize_article(chunk.get("article")) != ref.article:
         return False
     if level == "clause" and ref.clause is not None:
@@ -120,7 +122,7 @@ def _aggregate(
                     _ref_matches_chunk(ref, chunk, level)
                     for chunk, _ in ranked_chunks[:k]
                 ):
-                    found.add((ref.document_id, ref.article, ref.clause))
+                    found.add((ref.document_id, ref.article, ref.clause, ref.evidence_chunk_ids))
             ref_found[k] += len(found)
             ideal = sorted(relevances, reverse=True)[:k]
             dcg = _dcg(top)

@@ -67,8 +67,11 @@ def _ref_in_index(
     ref: RelevantRef,
     article_keys: set,
     clause_keys: set,
+    evidence_keys: set,
     level: str,
 ) -> bool:
+    if ref.evidence_chunk_ids:
+        return any((ref.document_id, item) in evidence_keys for item in ref.evidence_chunk_ids)
     if level == "clause" and ref.clause is not None:
         return (ref.document_id, ref.article, ref.clause) in clause_keys
     return (ref.document_id, ref.article) in article_keys
@@ -82,9 +85,11 @@ def check_coverage(
 ) -> CoverageResult:
     article_keys = set()
     clause_keys = set()
+    evidence_keys = set()
     for chunk in chunks:
         if retrieval_eligible_only and chunk.get("retrieval_eligible") is False:
             continue
+        evidence_keys.add((chunk.get("document_id"), chunk.get("chunk_id")))
         key = chunk_key(chunk)
         if key is not None:
             article_keys.add(key)
@@ -98,7 +103,7 @@ def check_coverage(
         all_covered = True
         for ref in record.relevant:
             result.total_refs += 1
-            if _ref_in_index(ref, article_keys, clause_keys, level):
+            if _ref_in_index(ref, article_keys, clause_keys, evidence_keys, level):
                 result.covered_refs += 1
             else:
                 all_covered = False

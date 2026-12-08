@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!deploy/
+!deploy/requirements.txt
+!src/
+!src/legal_rag/
+!src/legal_rag/serving/
+!src/legal_rag/serving/*.py
+!src/legal_rag/serving/*.json

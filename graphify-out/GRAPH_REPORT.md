@@ -1,22 +1,22 @@
 # Graph Report - LegalRAG  (2026-12-08)
 
 ## Corpus Check
-- 665 files · ~561,629 words
+- 677 files · ~595,744 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 183 file(s) not represented in the graph (top: .jsonl 162, .pkl 5, .pptx 5)
+- Unclassified: 186 file(s) not represented in the graph (top: .jsonl 162, .pkl 5, .pptx 5)
 
 ## Summary
-- 1601 nodes · 3454 edges · 132 communities (71 shown, 61 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 209 edges (avg confidence: 0.89)
+- 1709 nodes · 3664 edges · 136 communities (73 shown, 63 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 234 edges (avg confidence: 0.89)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e3766562`
+- Built from commit: `6956a25a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- DocumentMeta
+- resolve_document
 - DenseIndex
 - LineClassifier
 - classifier.py
@@ -26,14 +26,14 @@
 - LegalAwareChunker
 - _parser_chunk
 - BM25Index
-- audit_pdf
+- api
 - prompt.py
 - ocr_labels.py
 - base.yml
 - study_clause_intro.py
-- hashlib
+- json
 - cleaner.py
-- pathlib
+- audit.py
 - dense
 - ocr_page
 - .chunk
@@ -46,9 +46,9 @@
 - extractor.py
 - LegalStructureParser
 - PaddleEngine
-- render_page
+- test_evaluation.py
 - documents
-- build_document
+- api.py
 - Any
 - BaseRetriever
 - test_build.py
@@ -74,7 +74,7 @@
 - evaluation
 - hybrid
 - evaluation.yaml
-- get_engine
+- run_corpus_build
 - evaluation.py
 - build_gold_retrieval.py
 - legal_aware
@@ -82,16 +82,16 @@
 - legal_aware
 - experiment
 - inference.py
-- audit.py
-- test_evaluation.py
-- test_word.py
+- retrieval.py
+- pathlib
+- test_serving.py
 - measure_chunk_tokens.py
-- registry.py
+- DocumentMeta
 - cnn
 - legal-rag
 - VLLM
 - hybrid
-- run_pipeline
+- patches.py
 - ClauseChunker
 - test_ocr.py
 - .parse_output
@@ -101,15 +101,18 @@
 - vllm_serving.sh
 - LLM_benchmark
 - VietOcrEngine
-- get_engine
+- Any
 - hashlib
-- map_gold
-- corpus/__init__.py
-- main
+- map_gold_to_chunks
+- legal_rag/pipeline.py
+- retrieve.py
 - retrieval/__init__.py
+- test_pipeline.py
 - TestLaborCode2019Benchmarks
 - chunk.py
-- TestChunkIdMetadataInvariant
+- pytest
+- DenseIndex
+- CoverageResult
 - OperationDetector
 - TestPageQuality
 
@@ -126,65 +129,65 @@
 10. `FixedSizeChunker` - 22 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `prepare()` --calls--> `is_relevant()`  [INFERRED]
-  scripts/compare_dev_hybrid.py → src/legal_rag/evaluation/retrieval.py
-- `prepare()` --calls--> `evaluate_retrieval()`  [INFERRED]
-  scripts/compare_dev_hybrid.py → src/legal_rag/evaluation/retrieval.py
-- `main()` --calls--> `build_retriever()`  [INFERRED]
-  scripts/run_colab_generation.py → src/legal_rag/evaluation/retrieval.py
-- `prepare()` --calls--> `load_qa()`  [INFERRED]
-  scripts/compare_dev_hybrid.py → src/legal_rag/qa/schema.py
-- `main()` --calls--> `load_qa()`  [INFERRED]
-  scripts/run_colab_generation.py → src/legal_rag/qa/schema.py
+- `test_appendix_requires_verified_document_and_row()` --calls--> `check_coverage()`  [INFERRED]
+  tests/unit/test_evaluation.py → src/legal_rag/evaluation/coverage.py
+- `test_appendix_requires_verified_document_and_row()` --calls--> `is_relevant()`  [INFERRED]
+  tests/unit/test_evaluation.py → src/legal_rag/evaluation/retrieval.py
+- `test_load_qa_rejects_duplicate_ids()` --calls--> `load_qa()`  [INFERRED]
+  tests/unit/test_evaluation.py → src/legal_rag/qa/schema.py
+- `test_coverage_finds_missing_article()` --calls--> `check_coverage()`  [INFERRED]
+  tests/unit/test_evaluation.py → src/legal_rag/evaluation/coverage.py
+- `test_coverage_ignores_appendix_chunks()` --calls--> `check_coverage()`  [INFERRED]
+  tests/unit/test_evaluation.py → src/legal_rag/evaluation/coverage.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (132 total, 61 thin omitted)
+## Communities (136 total, 63 thin omitted)
 
-### Community 0 - "DocumentMeta"
+### Community 0 - "resolve_document"
 Cohesion: 0.18
-Nodes (4): DocumentMeta, resolve_document(), test_metadata_fields_are_copied(), test_resolve_accepts_document_meta()
+Nodes (3): lines(), pdf(), resolve_document()
 
 ### Community 1 - "DenseIndex"
-Cohesion: 0.13
-Nodes (5): HybridRetriever, rrf_fusion(), run_hybrid_retrieval(), weighted_fusion(), TestHybridFusion
+Cohesion: 0.12
+Nodes (6): HybridEvaluatorRetriever, HybridRetriever, rrf_fusion(), run_hybrid_retrieval(), weighted_fusion(), TestHybridFusion
 
 ### Community 3 - "classifier.py"
 Cohesion: 0.10
 Nodes (16): extract_article_number(), has_signature_title_anywhere(), is_appendix_heading(), is_appendix_start(), is_legal_reference_continuation(), is_likely_legal_reference_in_content(), is_likely_money_amount(), is_noise_line() (+8 more)
 
 ### Community 4 - "config.py"
-Cohesion: 0.11
-Nodes (19): BaselineChunkingConfig, BM25Config, ChunkingConfig, CorpusConfig, _deep_merge(), DenseConfig, EvaluationConfig, ExperimentConfig (+11 more)
+Cohesion: 0.10
+Nodes (20): BaselineChunkingConfig, BM25Config, ChunkingConfig, CorpusConfig, _deep_merge(), DenseConfig, EvaluationConfig, ExperimentConfig (+12 more)
 
 ### Community 5 - "parse_legal_structure"
-Cohesion: 0.09
-Nodes (9): clean_line(), strip_heading_noise(), is_ref_like_title(), parse_legal_structure(), ParseResult, _parse(), TestEdgeCases, TestParser (+1 more)
+Cohesion: 0.10
+Nodes (8): clean_line(), strip_heading_noise(), parse_legal_structure(), ParseResult, _parse(), TestEdgeCases, TestParser, TestSignatureAndAppendix
 
 ### Community 6 - "validator.py"
 Cohesion: 0.14
 Nodes (11): _chunk_articles(), ends_mid_sentence(), find_legal_references(), is_short_title(), is_suspicious_ending(), is_truncated_title(), PostParseValidator, validate_chunks() (+3 more)
 
 ### Community 7 - "LegalAwareChunker"
-Cohesion: 0.12
+Cohesion: 0.10
 Nodes (3): LegalAwareChunker, _make_chunker(), TestStructureIdentity
 
 ### Community 9 - "BM25Index"
-Cohesion: 0.15
-Nodes (5): bm25(), BM25Index, build_bm25_index(), tokenize_vietnamese(), TestBM25
+Cohesion: 0.14
+Nodes (5): BM25Retriever, BM25Index, build_bm25_index(), tokenize_vietnamese(), TestBM25
 
-### Community 10 - "audit_pdf"
-Cohesion: 0.16
-Nodes (12): audit_pdf(), count_binary_corruption(), PageAudit, _blank_pdf(), _pdf_with_page_image_and_header(), test_audit_flags_corrupt_pdf(), test_audit_keeps_full_text_layer_page(), test_audit_missing_pdf() (+4 more)
+### Community 10 - "api"
+Cohesion: 0.05
+Nodes (44): build, environment, healthcheck, image, ports, volumes, create_host_path, HF_HUB_OFFLINE (+36 more)
 
 ### Community 11 - "prompt.py"
 Cohesion: 0.12
 Nodes (12): GenerationResult, QwenGenerator, build_messages(), check_citation_grounding(), extract_citations(), format_context(), _is_expired(), _chunk() (+4 more)
 
 ### Community 12 - "ocr_labels.py"
-Cohesion: 0.16
-Nodes (10): _display_label(), _fold(), _is_title(), merge_layout_labels(), needs_layout_pass(), recover_label(), _title_key(), test_layout_heading_requires_a_matching_title_and_preserves_body() (+2 more)
+Cohesion: 0.12
+Nodes (11): _display_label(), _fold(), _is_title(), merge_layout_labels(), needs_layout_pass(), recover_label(), _title_key(), TestChunkIdMetadataInvariant (+3 more)
 
 ### Community 13 - "base.yml"
 Cohesion: 0.05
@@ -194,25 +197,25 @@ Nodes (41): aug, image_aug, masked_language_model, dataloader, num_workers, pin_
 Cohesion: 0.15
 Nodes (16): bundle_rows(), compare(), prepare(), RankedDev, read_generation(), apply_repair(), collect_new_chunks(), compact() (+8 more)
 
-### Community 15 - "hashlib"
-Cohesion: 0.30
-Nodes (8): _git_commit(), build_word(), chunk_paragraphs(), _extract(), build_word_registry(), _digest(), _save(), _segments()
+### Community 15 - "json"
+Cohesion: 0.15
+Nodes (11): build(), digest(), load(), rows(), compare(), read(), rows(), write() (+3 more)
 
 ### Community 16 - "cleaner.py"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (9): clean_chunk(), clean_content(), clean_metadata_field(), is_page_number(), is_superscript_footnote(), is_suspicious_ending(), remove_known_footnote_number(), remove_superscript_footnote() (+1 more)
 
-### Community 17 - "pathlib"
-Cohesion: 0.09
-Nodes (8): build(), build_docx(), coverage(), end_to_end(), generation(), _parse_k_values(), retrieval(), pipeline()
+### Community 17 - "audit.py"
+Cohesion: 0.05
+Nodes (35): audit(), build(), build_docx(), coverage(), end_to_end(), generation(), _parse_k_values(), retrieval() (+27 more)
 
 ### Community 18 - "dense"
-Cohesion: 0.29
-Nodes (4): dense(), _display_results(), hybrid(), rerank()
+Cohesion: 0.26
+Nodes (5): bm25(), dense(), _display_results(), hybrid(), rerank()
 
 ### Community 19 - "ocr_page"
-Cohesion: 0.14
-Nodes (15): _resolve_ocr_pages(), _atomic_write_json(), _cache_dir(), _cache_matches(), _cache_path(), _config_hash(), _config_params(), load_cached_pages() (+7 more)
+Cohesion: 0.13
+Nodes (16): _atomic_write_json(), _cache_dir(), _cache_matches(), _cache_path(), _config_hash(), _config_params(), load_cached_pages(), ocr_document() (+8 more)
 
 ### Community 20 - ".chunk"
 Cohesion: 0.15
@@ -223,44 +226,40 @@ Cohesion: 0.11
 Nodes (5): BaseChunker, join_text(), make_chunk(), _safe_id_part(), TestSafeIdPart
 
 ### Community 23 - "argparse"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (4): agreement(), combine(), read(), main()
 
 ### Community 24 - "compute_cer.py"
-Cohesion: 0.13
-Nodes (8): apply_pkg_resources_shim(), cer(), main(), normalize(), read_gt(), read_tesseract(), run_vietocr_on_images(), segment_lines()
+Cohesion: 0.14
+Nodes (9): apply_pkg_resources_shim(), cer(), levenshtein(), main(), normalize(), read_gt(), read_tesseract(), run_vietocr_on_images() (+1 more)
 
 ### Community 25 - "bm25.py"
-Cohesion: 0.12
-Nodes (6): fingerprint(), load_chunks(), save_index(), validate_index(), build_dense_index(), DenseIndex
+Cohesion: 0.20
+Nodes (5): fingerprint(), load_chunks(), save_index(), validate_index(), build_dense_index()
 
 ### Community 27 - "extractor.py"
-Cohesion: 0.14
-Nodes (10): check_page_quality(), check_pdf_page_quality(), extract_pdf_lines(), main(), _page_lines(), parse_corpus(), save_corpus(), _git_commit() (+2 more)
+Cohesion: 0.25
+Nodes (6): check_pdf_page_quality(), extract_pdf_lines(), main(), _page_lines(), parse_corpus(), save_corpus()
 
 ### Community 28 - "LegalStructureParser"
-Cohesion: 0.16
+Cohesion: 0.17
 Nodes (5): is_article_intro_start(), LineInfo, join_text(), LegalStructureParser, make_chunk()
 
-### Community 30 - "render_page"
-Cohesion: 0.33
-Nodes (3): OcrError, render_page(), test_render_page()
+### Community 30 - "test_evaluation.py"
+Cohesion: 0.19
+Nodes (18): parse_record(), _chunk(), DummyRetriever, _record(), test_appendix_requires_verified_document_and_row(), test_cli_evaluation_preserves_each_run(), test_coverage_finds_missing_article(), test_coverage_ignores_appendix_chunks() (+10 more)
 
 ### Community 31 - "documents"
 Cohesion: 0.12
 Nodes (16): documents, doc_type, document_id, document_name, document_number, docx, docx_layout, effective_from (+8 more)
 
-### Community 32 - "build_document"
-Cohesion: 0.20
-Nodes (7): build_document(), DocumentBuildResult, run_corpus_build(), _sha256(), validate_chunk_id_invariant(), test_build_document_missing_pdf(), test_validate_chunk_id_invariant_skips_appendix()
-
-### Community 33 - "Any"
-Cohesion: 0.18
-Nodes (4): _aggregate_source_metadata(), ParagraphChunker, _source_reference(), TestParagraphChunker
+### Community 32 - "api.py"
+Cohesion: 0.13
+Nodes (11): create_app(), answer(), retrieve(), search(), Qwen, audit_claim(), messages(), normalized() (+3 more)
 
 ### Community 35 - "test_build.py"
-Cohesion: 0.16
-Nodes (15): _audit(), _document(), _lines(), _pdf_with_empty_page(), _pdf_with_garbage_page(), _pdf_with_text(), test_build_document_ocr_required(), test_build_document_ok() (+7 more)
+Cohesion: 0.12
+Nodes (19): build_document(), DocumentBuildResult, _audit(), _document(), _lines(), _pdf_with_empty_page(), _pdf_with_garbage_page(), _pdf_with_text() (+11 more)
 
 ### Community 37 - "base.yaml"
 Cohesion: 0.20
@@ -279,8 +278,8 @@ Cohesion: 0.20
 Nodes (10): b, enabled, k1, tokenizer, enabled, model, top_k, retrieval (+2 more)
 
 ### Community 41 - "json"
-Cohesion: 0.23
-Nodes (11): extract_refs(), leaves(), main(), map_doc(), pick(), read_jsonl(), task_of(), build() (+3 more)
+Cohesion: 0.33
+Nodes (7): extract_refs(), leaves(), main(), map_doc(), pick(), read_jsonl(), task_of()
 
 ### Community 42 - "llm"
 Cohesion: 0.22
@@ -338,13 +337,13 @@ Nodes (6): enabled, fusion_method, rrf_k, weight_bm25, weight_dense, hybrid
 Cohesion: 0.33
 Nodes (5): dev_set_path, generation_metrics, metrics, retrieval_k, test_set_path
 
-### Community 58 - "get_engine"
-Cohesion: 0.15
-Nodes (6): EasyOcrEngine, get_engine(), _normalize_lang(), OcrUnavailable, test_get_engine_missing_dependency(), test_get_engine_unknown()
+### Community 58 - "run_corpus_build"
+Cohesion: 0.08
+Nodes (12): _resolve_ocr_pages(), run_corpus_build(), _sha256(), EasyOcrEngine, get_engine(), LegalLabelTesseractEngine, _normalize_lang(), OcrUnavailable (+4 more)
 
 ### Community 61 - "build_gold_retrieval.py"
-Cohesion: 0.22
-Nodes (7): load_chunks(), main(), emit(), emit_cross(), make_question(), normalize_article(), snippet_of()
+Cohesion: 0.12
+Nodes (8): load_chunks(), main(), emit(), emit_cross(), make_question(), normalize_article(), snippet_of(), __getattr__()
 
 ### Community 62 - "legal_aware"
 Cohesion: 0.40
@@ -362,25 +361,25 @@ Nodes (5): chunking, legal_aware, chunk_types, enabled, preserve_hierarchy
 Cohesion: 0.40
 Nodes (5): experiment, log_level, output_dir, run_id, seed
 
-### Community 67 - "audit.py"
-Cohesion: 0.29
-Nodes (5): audit(), audit_registry(), main(), PdfAudit, write_audit_report()
+### Community 67 - "retrieval.py"
+Cohesion: 0.17
+Nodes (12): _aggregate(), build_retriever(), _dcg(), DenseRetriever, evaluate_retrieval(), is_relevant(), QueryResult, _ref_matches_chunk() (+4 more)
 
-### Community 68 - "test_evaluation.py"
-Cohesion: 0.05
-Nodes (55): check_coverage(), chunk_clause_key(), chunk_key(), coverage_report(), CoverageResult, load_chunks(), _ref_in_index(), _aggregate() (+47 more)
+### Community 68 - "pathlib"
+Cohesion: 0.14
+Nodes (15): check_coverage(), chunk_clause_key(), chunk_key(), coverage_report(), load_chunks(), _ref_in_index(), _chunk_key(), _first() (+7 more)
 
-### Community 69 - "test_word.py"
-Cohesion: 0.25
-Nodes (4): test_failed_extraction_does_not_publish_partial_run(), test_registry_continues_clause_across_word_files(), test_word_build_preserves_locators_lists_and_input(), extract()
+### Community 69 - "test_serving.py"
+Cohesion: 0.14
+Nodes (12): load_artifacts(), load_runtime(), model_snapshot(), Runtime, verified_file(), chunk(), test_artifact_integrity(), test_locked_profile() (+4 more)
 
 ### Community 70 - "measure_chunk_tokens.py"
 Cohesion: 0.33
 Nodes (4): build_text(), load_config_model(), main(), percentile()
 
-### Community 71 - "registry.py"
-Cohesion: 0.13
-Nodes (9): _cached_registry(), DocumentRegistry, load_registry(), RegistryError, test_invalid_date_rejected(), test_invalid_status_rejected(), test_registry_loads_all_documents(), test_resolve_unknown_id_is_neutral() (+1 more)
+### Community 71 - "DocumentMeta"
+Cohesion: 0.07
+Nodes (16): _cached_registry(), DocumentMeta, DocumentRegistry, load_registry(), RegistryError, test_invalid_date_rejected(), test_invalid_status_rejected(), test_metadata_fields_are_copied() (+8 more)
 
 ### Community 72 - "cnn"
 Cohesion: 0.22
@@ -390,17 +389,17 @@ Nodes (8): backbone, cnn, hidden, ks, pretrained, ss, pretrain, weights
 Cohesion: 0.32
 Nodes (3): bm25(), dense(), hybrid()
 
-### Community 79 - "run_pipeline"
-Cohesion: 0.07
-Nodes (18): lines(), pdf(), _apply_one(), apply_page_patches(), _check_ocr_evidence(), lcs_coverage(), _lcs_len(), load_patches() (+10 more)
+### Community 79 - "patches.py"
+Cohesion: 0.18
+Nodes (7): _apply_one(), _check_ocr_evidence(), lcs_coverage(), _lcs_len(), PatchError, _stripped_blob(), normalize_vi()
 
 ### Community 80 - "ClauseChunker"
 Cohesion: 0.15
 Nodes (5): ClauseChunker, finish_clause(), _parser_chunk(), TestBaselineChunkerCorpusMetadata, TestClauseChunker
 
 ### Community 81 - "test_ocr.py"
-Cohesion: 0.17
-Nodes (7): FakeEngine, FakePsmEngine, pdf_path(), test_ocr_document_selected_pages(), test_ocr_page_cache_key_includes_dpi(), test_ocr_page_cache_key_includes_pdf_fingerprint(), test_ocr_page_uses_cache()
+Cohesion: 0.16
+Nodes (8): FakeEngine, FakePsmEngine, pdf_path(), test_ocr_document_selected_pages(), test_ocr_page_cache_key_includes_dpi(), test_ocr_page_cache_key_includes_pdf_fingerprint(), test_ocr_page_uses_cache(), test_render_page()
 
 ### Community 83 - "audit_dev_pipeline.py"
 Cohesion: 0.29
@@ -414,36 +413,48 @@ Nodes (3): _validity_label(), test_indexes_and_evaluator_select_the_same_corpus(
 Cohesion: 0.12
 Nodes (4): _apply_pkg_resources_shim(), VietOcrEngine, postprocess(), postprocess_lines()
 
-### Community 111 - "get_engine"
-Cohesion: 0.24
-Nodes (3): LegalLabelTesseractEngine, TesseractEngine, test_legal_engine_uses_recovery_and_separate_cache()
+### Community 111 - "Any"
+Cohesion: 0.26
+Nodes (4): _aggregate_source_metadata(), ArticleChunker, _source_reference(), TestArticleChunker
 
 ### Community 112 - "hashlib"
-Cohesion: 0.16
-Nodes (5): load_chunks(), main(), sha256_file(), main(), levenshtein()
+Cohesion: 0.33
+Nodes (3): load_chunks(), main(), sha256_file()
+
+### Community 113 - "map_gold_to_chunks"
+Cohesion: 0.18
+Nodes (8): map_gold(), load_chunks(), map_gold_to_chunks(), map_report(), MappedQuestion, mapping_summary(), _ref_key(), write_mapping()
+
+### Community 114 - "legal_rag/pipeline.py"
+Cohesion: 0.21
+Nodes (5): load_patches(), _git_commit(), run_pipeline(), _sha256(), test_load_patches_directory_filters_document()
 
 ### Community 125 - "chunk.py"
-Cohesion: 0.11
-Nodes (14): load_chunks(), save_chunks(), ArticleChunker, save_csv(), save_jsonl(), all_baselines(), article(), clause() (+6 more)
+Cohesion: 0.15
+Nodes (12): load_chunks(), save_chunks(), save_csv(), save_jsonl(), all_baselines(), article(), clause(), clean() (+4 more)
+
+### Community 128 - "pytest"
+Cohesion: 0.42
+Nodes (6): apply_page_patches(), _line(), test_bad_anchor_raises(), test_missing_page_raises(), test_page86_patch_matches_ocr_evidence(), test_replace_page_between_anchors()
 
 ## Knowledge Gaps
-- **2 isolated node(s):** `LLM_benchmark`, `legal-rag`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 653 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **61 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2 isolated node(s):** `legal-rag`, `LLM_benchmark`
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 699 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **63 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `DocumentMeta` connect `DocumentMeta` to `classifier.py`, `parse_legal_structure`, `LegalAwareChunker`, `_parser_chunk`, `audit_pdf`, `study_clause_intro.py`, `hashlib`, `ocr_page`, `BaseChunker`, `extractor.py`, `LegalStructureParser`, `build_document`, `Any`, `test_build.py`, `FixedSizeChunker`, `audit.py`, `test_word.py`, `registry.py`, `ClauseChunker`, `chunk.py`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `LegalAwareChunker` connect `LegalAwareChunker` to `test_build.py`, `DocumentMeta`, `_parser_chunk`, `ocr_labels.py`, `study_clause_intro.py`, `audit.py`, `legal_rag/pipeline.py`, `.chunk`, `BaseChunker`, `chunk.py`?**
+  _High betweenness centrality (0.051) - this node is a cross-community bridge._
 - **Are the 30 inferred relationships involving `DocumentMeta` (e.g. with `collect_new_chunks()` and `_aggregate_source_metadata()`) actually correct?**
   _`DocumentMeta` has 30 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `LLM_benchmark`, `legal-rag` to the rest of the system?**
+- **What connects `legal-rag`, `LLM_benchmark` to the rest of the system?**
   _2 weakly-connected nodes found - possible missing edges._
 - **Should `DenseIndex` be split into smaller, more focused modules?**
-  _Cohesion score 0.13405797101449277 - nodes in this community are weakly interconnected._
-- **Why does `LegalStructureParser` connect `LegalStructureParser` to `DocumentMeta`, `LineClassifier`, `classifier.py`, `parse_legal_structure`, `._has_distribution_list`, `ParserState`?**
-  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+  _Cohesion score 0.11666666666666667 - nodes in this community are weakly interconnected._
+- **Why does `DocumentMeta` connect `DocumentMeta` to `resolve_document`, `Any`, `LineClassifier`, `test_build.py`, `FixedSizeChunker`, `classifier.py`, `parse_legal_structure`, `LegalAwareChunker`, `_parser_chunk`, `study_clause_intro.py`, `Any`, `ClauseChunker`, `audit.py`, `BaseChunker`, `run_corpus_build`, `extractor.py`, `LegalStructureParser`, `build_gold_retrieval.py`?**
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **Are the 9 inferred relationships involving `LegalAwareChunker` (e.g. with `collect_new_chunks()` and `IdentityResolver`) actually correct?**
   _`LegalAwareChunker` has 9 INFERRED edges - model-reasoned connections that need verification._
 - **Should `classifier.py` be split into smaller, more focused modules?**

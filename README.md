@@ -2,6 +2,10 @@
 
 A Retrieval-Augmented Generation (RAG) system for Vietnamese Labor Law (Bộ luật Lao động 2019).
 
+## Chạy pipeline DOCX qua HTTP
+
+Docker Compose phục vụ run `docx_full_9f23cb` với BGE-M3 dense top 5, Qwen qua API và kiểm tra dẫn chứng bằng mDeBERTa trên CPU. Xem [hướng dẫn chạy, đối chiếu dev và quay lại run cũ](docs/serving.md).
+
 ## Nguồn dữ liệu của pipeline
 
 Pipeline chính đọc bản Word của từng văn bản theo thứ tự trong `configs/corpus/documents.yaml`. Word cung cấp nội dung, nhãn danh sách tự động, số đoạn và trang. Bộ phân tích nhận diện Chương, Mục, Điều, Khoản và Điểm trước khi tạo chunk. Với văn bản chia thành nhiều tệp, pipeline ghép các phần theo thứ tự đăng ký trước khi phân tích. `word_start` và `word_end` ghi tên tệp, phần, đoạn và trang vật lý trong Word. Trang Word và trang PDF có thể khác nhau.

@@ -1,0 +1,39 @@
+x-service: &service
+  build: .
+  image: legalrag-serving:docx_full_9f23cb
+
+x-corpus: &corpus
+  type: bind
+  source: ${CORPUS_PATH:-./data/chunks/docx_legal_v1/all_legal_aware.jsonl}
+  target: /artifacts/corpus.jsonl
+  read_only: true
+  bind: {create_host_path: false}
+
+x-index: &index
+  type: bind
+  source: ${INDEX_PATH:-./output/embeddings/docx_t4_20261206_173353_43588f5c/bge_m3.pkl}
+  target: /artifacts/bge.pkl
+  read_only: true
+  bind: {create_host_path: false}
+
+services:
+  prepare:
+    <<: *service
+    profiles: [prepare]
+    command: ["python", "-m", "legal_rag.serving.runtime"]
+    volumes: [*corpus, *index, "model-cache:/cache"]
+  api:
+    <<: *service
+    environment:
+      HF_HUB_OFFLINE: "1"
+      QWEN_BASE_URL: ${QWEN_BASE_URL:-}
+      QWEN_API_KEY: ${QWEN_API_KEY:-}
+    volumes: [*corpus, *index, "model-cache:/cache:ro"]
+    ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/ready', timeout=8)"]
+      timeout: 10s
+      interval: 30s
+      start_period: 90s
+volumes:
+  model-cache:

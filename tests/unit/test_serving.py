@@ -1,0 +1,131 @@
+import ast
+import hashlib
+import json
+import pickle
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import Mock
+
+import httpx
+import numpy as np
+import pytest
+from fastapi.testclient import TestClient
+
+from legal_rag.serving.api import Qwen, create_app
+from legal_rag.serving.grounding import messages, screen
+from legal_rag.serving.profile import from_lock, read_profile
+from legal_rag.serving.runtime import Runtime, load_artifacts
+
+
+PROFILE = read_profile()
+ROOT = Path(__file__).resolve().parents[2]
+QUOTE = "Đây là nội dung của nguồn thử nghiệm."
+
+
+def chunk(number):
+    return dict(chunk_id=f"c{number}", document_id=f"d{number}", document_name="Văn bản",
+                document_number="VB", article="Điều 1", article_title="Tiêu đề", clause="2", point="a",
+                content=QUOTE, status="repealed" if number == 1 else "unknown",
+                effective_to=None, page_start=3, page_end=4,
+                word_start={"file": "a.docx", "page": 3}, word_end={"file": "b.docx", "page": 1})
+
+
+def test_locked_profile():
+    path = ROOT / "output/diagnostics" / PROFILE["run_id"] / "lock.json"
+    if not path.exists():
+        pytest.skip("Research lock is external to the distribution")
+    assert from_lock(json.loads(path.read_text(encoding="utf-8"))) == PROFILE
+
+
+def test_messages_match_frozen_runner():
+    path = ROOT / "output/diagnostics" / PROFILE["run_id"] / "generate.py"
+    if not path.exists():
+        pytest.skip("Frozen Colab runner is an external reference")
+    raw = path.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == PROFILE["runner_sha256"]
+    functions = [node for node in ast.parse(raw).body
+                 if isinstance(node, ast.FunctionDef) and node.name in {"rendered_body", "messages"}]
+    chunks = [chunk(i) for i in range(1, 6)]
+    inputs = {c["chunk_id"]:c for c in chunks}
+    scope = {"inputs": {"chunks": inputs}, "use_parent": False, "system": PROFILE["prompt"]}
+    exec(compile(ast.Module(body=functions, type_ignores=[]), str(path), "exec"), scope)
+    expected = scope["messages"]({"chunk_ids":list(inputs), "question":"Câu hỏi"})
+    assert messages("Câu hỏi", chunks, PROFILE["prompt"]) == expected
+
+
+def test_artifact_integrity(tmp_path, monkeypatch):
+    corpus = tmp_path / "rows.jsonl"
+    index = tmp_path / "index.pkl"
+    chunks = [chunk(i) for i in range(5)]
+    corpus.write_text("\n".join(json.dumps(c) for c in chunks), encoding="utf-8")
+    index.write_bytes(pickle.dumps({"doc_ids": ["wrong"], "embeddings": np.ones((5, 1))}))
+    config = dict(PROFILE, corpus_sha256=hashlib.sha256(corpus.read_bytes()).hexdigest(),
+                  index_sha256=hashlib.sha256(index.read_bytes()).hexdigest())
+    with pytest.raises(ValueError, match="ordered corpus"):
+        load_artifacts(config, corpus, index, {})
+    deserialize = Mock(side_effect=AssertionError)
+    monkeypatch.setattr(pickle, "load", deserialize)
+    for key in ("index_sha256", "corpus_sha256"):
+        with pytest.raises(ValueError, match="SHA-256"):
+            load_artifacts({**config, key: "wrong"}, corpus, index, {})
+    deserialize.assert_not_called()
+
+
+def test_stable_top_five():
+    runtime = Runtime(PROFILE, list(range(6)), np.ones((6, 1)), Mock(), None,
+                      SimpleNamespace(config=SimpleNamespace(id2label={0:"entailment",1:"neutral",2:"contradiction"})))
+    runtime.encoder.encode.return_value = np.ones((1, 1))
+    assert [doc for doc, _ in runtime.search("q")] == list(range(5))
+
+
+def test_http_and_evidence(monkeypatch):
+    chunks = [chunk(i) for i in range(1, 6)]
+    runtime = Mock()
+    runtime.search.return_value = [(c, 0.5) for c in chunks]
+    runtime.classify.return_value = [{"entailment": 0.8, "neutral": 0.2, "contradiction": 0}]
+    llm = Mock()
+    llm.info.return_value = {"status": "available"}
+    claim = dict(text="Nhận định", source="S1", document_id="d1", quote=QUOTE)
+    llm.generate.return_value = json.dumps({"claims": [claim, dict(claim, document_id="d2")]})
+    with TestClient(create_app(lambda *_: runtime, lambda _: llm)) as client:
+        request = {"question": "Câu hỏi"}
+        hits = client.post("/v1/retrieve", json=request).json()["hits"]
+        answer = client.post("/v1/answer", json=request).json()
+        assert [h["chunk_id"] for h in hits] == answer["retrieved_chunk_ids"]
+        assert answer["claims"][0]["location"]["word_end"]["file"] == "b.docx"
+        assert len(answer["claims"]) == 1 and "hết hiệu lực" in answer["answer"]
+        assert hits[1]["validity"] == "Chưa xác minh"
+        llm.generate.assert_called_once_with(messages("Câu hỏi", chunks, PROFILE["prompt"]))
+        llm.generate.return_value = "malformed"
+        assert client.post("/v1/answer", json=request).json()["status"] == "invalid_json"
+        llm.generate.return_value = '{"claims":[]}'
+        assert client.post("/v1/answer", json=request).json()["status"] == "insufficient_evidence"
+        assert client.post("/v1/retrieve", json={"question":" "}).status_code == 422
+    monkeypatch.setenv("QWEN_BASE_URL", "http://example.invalid/v1")
+    remote = Qwen(PROFILE)
+    monkeypatch.setattr(remote, "info", lambda: {"status":"available"})
+    monkeypatch.setattr(remote.client, "post", Mock(side_effect=httpx.ReadTimeout("unit")))
+    with TestClient(create_app(lambda *_: runtime, lambda _: remote)) as client:
+        assert client.post("/v1/answer", json=request).status_code == 504
+        assert client.post("/v1/retrieve", json=request).status_code == 200
+
+
+def test_unready():
+    def fail(profile, status):
+        raise ValueError("checksum")
+
+    with TestClient(create_app(fail)) as client:
+        assert client.get("/health/live").status_code == 200
+        assert client.get("/health/ready").status_code == 503
+        assert client.post("/v1/retrieve", json={"question": "q"}).status_code == 503
+
+
+@pytest.mark.parametrize("source,doc,quote,expected", [
+    ("S6", "d1", QUOTE, "source_outside_context"), ("S1", "d2", QUOTE, "wrong_document"),
+    ("S1", "d1", "nội dung", "quote_unverified"), ("S1", "d1", QUOTE, "automated_contradiction"),
+])
+def test_rejected_claims(source, doc, quote, expected):
+    raw = json.dumps({"claims":[dict(text="test", source=source, document_id=doc, quote=quote)]})
+    result, audit = screen(raw, [chunk(1)], lambda _: [{"contradiction": 1.0}], 0.8)
+    assert audit[0]["status"] == expected
+    assert result["status"] == "insufficient_evidence"

@@ -25,7 +25,15 @@ Invoke-RestMethod http://127.0.0.1:8000/v1/retrieve @params
 Invoke-RestMethod http://127.0.0.1:8000/v1/answer @params
 ```
 
-`hits` trả thứ tự và điểm của năm đoạn. `word_start` và `word_end` xác định tệp, phần, đoạn và trang vật lý của Word. `claims` trong câu trả lời chỉ gồm nhận định vượt kiểm tra nguồn, câu trích và NLI. Mỗi nhận định có `location.validity` để hiển thị hiệu lực ngay cạnh câu trả lời. `status` phân biệt `answered`, `insufficient_evidence` và `invalid_json`. Khi dịch vụ Qwen lỗi, HTTP trả 502, 503 hoặc 504. Hệ thống hỗ trợ tra cứu và cần người có chuyên môn thẩm định trước khi áp dụng vào vụ việc.
+`hits` trả thứ tự và điểm của năm đoạn. `word_start` và `word_end` xác định tệp, phần, đoạn và trang vật lý của Word. `claims` trong câu trả lời chỉ gồm nhận định vượt kiểm tra nguồn, câu trích và NLI. Mỗi nhận định có `location.validity` để hiển thị hiệu lực ngay cạnh câu trả lời. `/v1/answer` cũng trả `sources` gồm chính năm đoạn đã truy xuất, điểm và nội dung, để giao diện hiển thị nguồn mà không gọi lại retrieval. `status` phân biệt `answered`, `insufficient_evidence` và `invalid_json`. Khi dịch vụ Qwen lỗi, HTTP trả 502, 503 hoặc 504. Hệ thống hỗ trợ tra cứu và cần người có chuyên môn thẩm định trước khi áp dụng vào vụ việc.
+
+## Giao diện chat
+
+Mở `http://127.0.0.1:8000/ui/` sau khi API sẵn sàng. Giao diện là HTML/CSS/JS tĩnh nằm trong `src/legal_rag/serving/static/`, được FastAPI phục vụ tại `/ui`; `GET /` chuyển hướng sang `/ui/`. Không cần bước build hay dịch vụ frontend riêng, và không dùng CDN nên chạy được trong mạng offline của container.
+
+Giao diện gọi `/health/ready` khi tải trang để hiện trạng thái pipeline và cảnh báo khi `qwen.substitute` là `true`. Mỗi câu hỏi gửi độc lập tới `/v1/answer`; lịch sử chỉ nằm ở trình duyệt. Câu trả lời hiển thị badge `status`, nội dung đã lọc, thẻ trích dẫn kèm Điều/Khoản/Điểm, trang và badge hiệu lực, cùng panel `sources` gập mở. Nút “Cuộc trò chuyện mới” xoá nội dung trên trang, không gửi dữ liệu đi đâu.
+
+Các trạng thái hiệu lực chưa xác minh hiển thị màu xám “Chưa xác minh”, không tự nhận là còn hiệu lực. Khi model thay thế đang bật, banner cảnh báo rằng kết quả không tương đương run nghiên cứu.
 
 ## Smoke test với model thay thế (không tương đương run gốc)
 

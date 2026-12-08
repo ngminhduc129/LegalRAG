@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Trợ lý pháp luật lao động</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">§</span>
+        <div>
+          <h1>Trợ lý pháp luật lao động</h1>
+          <p>Tra cứu Bộ luật Lao động và văn bản hướng dẫn</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="status" id="status" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="status-text">Đang kiểm tra…</span>
+        </span>
+        <button type="button" class="ghost" id="reset">Cuộc trò chuyện mới</button>
+      </div>
+    </header>
+
+    <div class="banner hidden" id="banner" role="alert"></div>
+
+    <main class="chat" id="chat" aria-live="polite" aria-label="Nội dung hội thoại">
+      <section class="welcome" id="welcome">
+        <h2>Hỏi về quyền, nghĩa vụ và thủ tục lao động</h2>
+        <p>Câu trả lời chỉ dùng các điều khoản được truy xuất. Mỗi nhận định đi kèm nguồn, trang và trạng thái hiệu lực để bạn đối chiếu.</p>
+        <div class="examples" id="examples">
+          <button type="button" class="example">Người nước ngoài muốn làm việc tại Việt Nam cần giấy tờ gì?</button>
+          <button type="button" class="example">Người sử dụng lao động được đơn phương chấm dứt hợp đồng trong trường hợp nào?</button>
+          <button type="button" class="example">Thời giờ làm việc bình thường của người lao động là bao nhiêu?</button>
+        </div>
+      </section>
+    </main>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="sr-only" for="question">Câu hỏi</label>
+      <textarea id="question" name="question" rows="1" maxlength="1000"
+                placeholder="Nhập câu hỏi về pháp luật lao động…"></textarea>
+      <button type="submit" id="send">Gửi</button>
+    </form>
+
+    <footer class="footer">
+      <p>Hệ thống hỗ trợ tra cứu, <strong>không thay thế tư vấn pháp lý</strong>. Luôn đối chiếu thời điểm áp dụng và bản văn bản gốc trước khi dùng cho một vụ việc cụ thể.</p>
+    </footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

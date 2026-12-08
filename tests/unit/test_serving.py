@@ -120,6 +120,10 @@ def test_http_and_evidence(monkeypatch):
         hits = client.post("/v1/retrieve", json=request).json()["hits"]
         answer = client.post("/v1/answer", json=request).json()
         assert [h["chunk_id"] for h in hits] == answer["retrieved_chunk_ids"]
+        assert [s["chunk_id"] for s in answer["sources"]] == answer["retrieved_chunk_ids"]
+        assert answer["sources"][0]["source"] == "S1"
+        assert answer["sources"][0]["score"] == 0.5
+        assert answer["sources"][0]["content"] == QUOTE
         assert answer["claims"][0]["location"]["word_end"]["file"] == "b.docx"
         assert len(answer["claims"]) == 1 and "hết hiệu lực" in answer["answer"]
         assert hits[1]["validity"] == "Chưa xác minh"
@@ -136,6 +140,20 @@ def test_http_and_evidence(monkeypatch):
     with TestClient(create_app(lambda *_: runtime, lambda _: remote)) as client:
         assert client.post("/v1/answer", json=request).status_code == 504
         assert client.post("/v1/retrieve", json=request).status_code == 200
+
+
+def test_ui_is_served():
+    runtime = Mock()
+    llm = Mock()
+    llm.info.return_value = {"status": "available"}
+    with TestClient(create_app(lambda *_: runtime, lambda _: llm)) as client:
+        redirect = client.get("/", follow_redirects=False)
+        assert redirect.status_code == 307 and redirect.headers["location"] == "/ui/"
+        page = client.get("/ui/")
+        assert page.status_code == 200
+        assert "Trợ lý pháp luật lao động" in page.text
+        assert client.get("/ui/app.js").status_code == 200
+        assert client.get("/ui/styles.css").status_code == 200
 
 
 def test_unready():

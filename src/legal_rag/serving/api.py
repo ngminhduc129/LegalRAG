@@ -4,11 +4,13 @@ import logging
 import os
 from contextlib import asynccontextmanager
 from importlib.metadata import version
+from pathlib import Path
 from threading import Lock
 
 import httpx
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, RedirectResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .grounding import messages, public_source, screen
@@ -144,11 +146,23 @@ def create_app(loader=load_runtime, provider=Qwen):
 
     @app.post("/v1/answer")
     def answer(request: Question):
-        chunks = [chunk for chunk, _ in search(request.question)]
+        hits = search(request.question)
+        chunks = [chunk for chunk, _ in hits]
         raw = app.state.qwen.generate(messages(request.question, chunks, profile["prompt"]))
         with inference:
             result, _ = screen(raw, chunks, app.state.runtime.classify, profile["semantic_threshold"])
-        return dict(result, run_id=profile["run_id"], retrieved_chunk_ids=[c["chunk_id"] for c in chunks])
+        sources = [dict(public_source(chunk), source=f"S{i}", score=score, content=chunk["content"])
+                   for i, (chunk, score) in enumerate(hits, 1)]
+        return dict(result, run_id=profile["run_id"], sources=sources,
+                    retrieved_chunk_ids=[c["chunk_id"] for c in chunks])
+
+    static = Path(__file__).with_name("static")
+    if static.is_dir():
+        app.mount("/ui", StaticFiles(directory=static, html=True), name="ui")
+
+        @app.get("/", include_in_schema=False)
+        def index():
+            return RedirectResponse("/ui/", status_code=307)
 
     return app
 

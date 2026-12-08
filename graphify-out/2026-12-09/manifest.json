@@ -1,0 +1,4644 @@
+{
+  "configs/base.yaml": {
+    "mtime": 1796040581.545143,
+    "seen": 1796040609.0523894,
+    "ast_hash": "cf161a6fb63e553dc17e5be782a40abc",
+    "semantic_hash": ""
+  },
+  "configs/chunking/article.yaml": {
+    "mtime": 1791358321.169618,
+    "seen": 1794330696.8156927,
+    "ast_hash": "f90b9ee9086d71277a4b85249ad31652",
+    "semantic_hash": "f90b9ee9086d71277a4b85249ad31652",
+    "ast_empty": true
+  },
+  "configs/chunking/clause.yaml": {
+    "mtime": 1791358327.781278,
+    "seen": 1794330696.8156927,
+    "ast_hash": "c1ca24adc5df0d0ab4043547a35a7a12",
+    "semantic_hash": "c1ca24adc5df0d0ab4043547a35a7a12",
+    "ast_empty": true
+  },
+  "configs/chunking/fixed_size.yaml": {
+    "mtime": 1791358308.9588816,
+    "seen": 1794330696.8156927,
+    "ast_hash": "58481ffee4dce43a2181517e4a173515",
+    "semantic_hash": "58481ffee4dce43a2181517e4a173515"
+  },
+  "configs/chunking/legal_aware.yaml": {
+    "mtime": 1791358293.2833962,
+    "seen": 1794330696.8167598,
+    "ast_hash": "34be6886a48a944e36af5bfa379be94d",
+    "semantic_hash": "34be6886a48a944e36af5bfa379be94d"
+  },
+  "configs/chunking/paragraph.yaml": {
+    "mtime": 1791358316.4627812,
+    "seen": 1794330696.8167598,
+    "ast_hash": "2391754554e49177300382ef93273707",
+    "semantic_hash": "2391754554e49177300382ef93273707",
+    "ast_empty": true
+  },
+  "configs/corpus/documents.yaml": {
+    "mtime": 1796576562.3730264,
+    "seen": 1796576842.8030217,
+    "ast_hash": "f1c8820011bc5bd139ac7c3b374d2862",
+    "semantic_hash": ""
+  },
+  "configs/default.yaml": {
+    "mtime": 1796040581.5513308,
+    "seen": 1796040609.0523894,
+    "ast_hash": "f545a8c94e32dcf8d91821b69992c9d7",
+    "semantic_hash": ""
+  },
+  "configs/evaluation.yaml": {
+    "mtime": 1791358370.8970733,
+    "seen": 1794330696.8167598,
+    "ast_hash": "b3ee49dc1b2b13811957a05ff62fa920",
+    "semantic_hash": "b3ee49dc1b2b13811957a05ff62fa920"
+  },
+  "configs/experiment.yaml": {
+    "mtime": 1791358391.5787342,
+    "seen": 1794330696.8167598,
+    "ast_hash": "5672fca0ed97eec69f7ffda5ed8a80c8",
+    "semantic_hash": "5672fca0ed97eec69f7ffda5ed8a80c8",
+    "ast_empty": true
+  },
+  "configs/generation.yaml": {
+    "mtime": 1791358362.334118,
+    "seen": 1794330696.8167598,
+    "ast_hash": "d4b6260eee9404e30557658d4a062f23",
+    "semantic_hash": "d4b6260eee9404e30557658d4a062f23"
+  },
+  "configs/retrieval/bm25.yaml": {
+    "mtime": 1791358334.6401513,
+    "seen": 1794330696.8167598,
+    "ast_hash": "da617503d3600faa368e68308d87a279",
+    "semantic_hash": "da617503d3600faa368e68308d87a279",
+    "ast_empty": true
+  },
+  "configs/retrieval/dense.yaml": {
+    "mtime": 1794210931.7155094,
+    "seen": 1794330696.8167598,
+    "ast_hash": "f56dafe59fc963abe2a8b5165230f6a1",
+    "semantic_hash": "f56dafe59fc963abe2a8b5165230f6a1",
+    "ast_empty": true
+  },
+  "configs/retrieval/dense_bge_m3.yaml": {
+    "mtime": 1794210931.7207737,
+    "seen": 1794330696.8167598,
+    "ast_hash": "f95af58f1042e67d73ac1edc98b38e27",
+    "semantic_hash": "f95af58f1042e67d73ac1edc98b38e27",
+    "ast_empty": true
+  },
+  "configs/retrieval/hybrid.yaml": {
+    "mtime": 1791358345.929782,
+    "seen": 1794330696.8167598,
+    "ast_hash": "2563e5ba9dfddd210d2e17af50f9c58b",
+    "semantic_hash": "2563e5ba9dfddd210d2e17af50f9c58b",
+    "ast_empty": true
+  },
+  "configs/retrieval/reranker.yaml": {
+    "mtime": 1791358353.50625,
+    "seen": 1794330696.8167598,
+    "ast_hash": "433efd4ea1d2222ede0c19f20485e221",
+    "semantic_hash": "433efd4ea1d2222ede0c19f20485e221",
+    "ast_empty": true
+  },
+  "data/processed/corpus_audit.json": {
+    "mtime": 1794378167.2447019,
+    "seen": 1795665989.902781,
+    "ast_hash": "7b86edf1cea0227962487fe5b2c8112b",
+    "semantic_hash": "7b86edf1cea0227962487fe5b2c8112b",
+    "ast_empty": true
+  },
+  "pyproject.toml": {
+    "mtime": 1796716636.9754884,
+    "seen": 1796716755.6394806,
+    "ast_hash": "69da9614f3f0ab1fd012bde31bcc492d",
+    "semantic_hash": ""
+  },
+  "scripts/build_colab_embeddings.py": {
+    "mtime": 1794332759.7570617,
+    "seen": 1795665989.902781,
+    "ast_hash": "8564600cea29ed04a4e838dfee1f7bec",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/__init__.py": {
+    "mtime": 1791354443.6990972,
+    "seen": 1794330696.8177657,
+    "ast_hash": "d3992e4366eed7c51106f9d166c4512d",
+    "semantic_hash": "d3992e4366eed7c51106f9d166c4512d"
+  },
+  "src/legal_rag/chunking/__init__.py": {
+    "mtime": 1794323249.5598454,
+    "seen": 1794330696.8177657,
+    "ast_hash": "0a9d72258fb8303bb9c77758607070e9",
+    "semantic_hash": "0a9d72258fb8303bb9c77758607070e9"
+  },
+  "src/legal_rag/chunking/base.py": {
+    "mtime": 1791354970.8310704,
+    "seen": 1794330696.8177657,
+    "ast_hash": "8b11cb6dbe3f241efb7027532a8508b3",
+    "semantic_hash": "8b11cb6dbe3f241efb7027532a8508b3"
+  },
+  "src/legal_rag/chunking/cleaner.py": {
+    "mtime": 1791359448.5308025,
+    "seen": 1794330696.8177657,
+    "ast_hash": "bdd73ee2bf77143174e8c2d56d6ed8b0",
+    "semantic_hash": "bdd73ee2bf77143174e8c2d56d6ed8b0"
+  },
+  "src/legal_rag/chunking/identity.py": {
+    "mtime": 1794305593.9978797,
+    "seen": 1794330696.8177657,
+    "ast_hash": "8f3671deee2860ebe9bf68d7046a5e02",
+    "semantic_hash": "8f3671deee2860ebe9bf68d7046a5e02"
+  },
+  "src/legal_rag/chunking/legal_aware.py": {
+    "mtime": 1794382045.524978,
+    "seen": 1795665989.902781,
+    "ast_hash": "05a574e3fdb39d55e6da12afc2a74a64",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/chunking/validator.py": {
+    "mtime": 1794278153.5822513,
+    "seen": 1794330696.8177657,
+    "ast_hash": "efec6cab53eb56c92560179acf49a2dc",
+    "semantic_hash": "efec6cab53eb56c92560179acf49a2dc"
+  },
+  "src/legal_rag/cli/__init__.py": {
+    "mtime": 1791358242.4574404,
+    "seen": 1794330696.8177657,
+    "ast_hash": "c545846e49109d2eccd85bc0c83da042",
+    "semantic_hash": "c545846e49109d2eccd85bc0c83da042"
+  },
+  "src/legal_rag/cli/chunk.py": {
+    "mtime": 1794208848.3916402,
+    "seen": 1794330696.8177657,
+    "ast_hash": "283ff3969b8f9da42d2136222b9eb637",
+    "semantic_hash": "283ff3969b8f9da42d2136222b9eb637"
+  },
+  "src/legal_rag/cli/corpus.py": {
+    "mtime": 1796576634.8494973,
+    "seen": 1796576842.805019,
+    "ast_hash": "ce1aaeb916732a0a824f948a24cf7a9a",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/cli/evaluate.py": {
+    "mtime": 1796198194.4585629,
+    "seen": 1796208706.4938207,
+    "ast_hash": "f90075baafb8010a9477dbe674c77e64",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/cli/generate.py": {
+    "mtime": 1792458081.397879,
+    "seen": 1794330696.8197806,
+    "ast_hash": "8c61198a53fedd1db79f1d16e59d9062",
+    "semantic_hash": "8c61198a53fedd1db79f1d16e59d9062"
+  },
+  "src/legal_rag/cli/index.py": {
+    "mtime": 1795665800.1723554,
+    "seen": 1795665989.902781,
+    "ast_hash": "30b29d042f689e509f6554707910fd15",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/cli/main.py": {
+    "mtime": 1796576634.8504984,
+    "seen": 1796576842.805019,
+    "ast_hash": "dc470c926f9ec76c4330d1862c6dc58f",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/cli/parse.py": {
+    "mtime": 1794272976.7309046,
+    "seen": 1794330696.8197806,
+    "ast_hash": "f1783c0b23ff70915e1cb20a10c38f4f",
+    "semantic_hash": "f1783c0b23ff70915e1cb20a10c38f4f"
+  },
+  "src/legal_rag/cli/pipeline.py": {
+    "mtime": 1796576782.590039,
+    "seen": 1796576842.805019,
+    "ast_hash": "e644ec5772e57102493973bcc6915395",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/cli/qa.py": {
+    "mtime": 1794275776.6134522,
+    "seen": 1794330696.8197806,
+    "ast_hash": "7dc0dd3654c06020e3cd5d3cae0313f3",
+    "semantic_hash": "7dc0dd3654c06020e3cd5d3cae0313f3"
+  },
+  "src/legal_rag/cli/retrieve.py": {
+    "mtime": 1795665800.1723554,
+    "seen": 1795665989.902781,
+    "ast_hash": "d0e608e98b82740c03db6861cd790c30",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/config.py": {
+    "mtime": 1794210931.7104247,
+    "seen": 1794330696.8197806,
+    "ast_hash": "ddffc68ab5d7329f8dc4584821a7ada1",
+    "semantic_hash": "ddffc68ab5d7329f8dc4584821a7ada1"
+  },
+  "src/legal_rag/corpus/__init__.py": {
+    "mtime": 1794273268.6692758,
+    "seen": 1794330696.8197806,
+    "ast_hash": "b745eeb2288a051d1f695579e647cea6",
+    "semantic_hash": "b745eeb2288a051d1f695579e647cea6"
+  },
+  "src/legal_rag/corpus/audit.py": {
+    "mtime": 1796493994.923922,
+    "seen": 1796494023.4765537,
+    "ast_hash": "a81dd1eb2e1c21dfa65ccb08e4b93096",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/build.py": {
+    "mtime": 1795665936.2142096,
+    "seen": 1795665989.902781,
+    "ast_hash": "4c811d8b0af1ea55298eb2850c39391e",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/extractor.py": {
+    "mtime": 1796493994.923922,
+    "seen": 1796494023.4765537,
+    "ast_hash": "97993609da375651b00cdf6c0c4edbe5",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/ocr.py": {
+    "mtime": 1796039070.793704,
+    "seen": 1796039119.755317,
+    "ast_hash": "3fd8d59573040ea04b579905c460e799",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/patches.py": {
+    "mtime": 1792225747.1697164,
+    "seen": 1794330696.8197806,
+    "ast_hash": "babc9500f6f8c96e3b5c786a5809f10d",
+    "semantic_hash": "babc9500f6f8c96e3b5c786a5809f10d"
+  },
+  "src/legal_rag/corpus/registry.py": {
+    "mtime": 1796576600.03538,
+    "seen": 1796576842.805019,
+    "ast_hash": "67432acc0bb9cbe0132ace3ca2533be2",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/evaluation/__init__.py": {
+    "mtime": 1794273168.9272597,
+    "seen": 1794330696.8197806,
+    "ast_hash": "81bd76cdb3a85a445d7d642d03dc3ba1",
+    "semantic_hash": "81bd76cdb3a85a445d7d642d03dc3ba1"
+  },
+  "src/legal_rag/evaluation/coverage.py": {
+    "mtime": 1796710883.7548413,
+    "seen": 1796710982.2730317,
+    "ast_hash": "76e0deb57f8efd47370cc7f2f37fce6f",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/evaluation/retrieval.py": {
+    "mtime": 1796710883.5019503,
+    "seen": 1796710982.2730317,
+    "ast_hash": "78e30adc479f4bee0336097c52160d05",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/parsing/__init__.py": {
+    "mtime": 1791358878.2482717,
+    "seen": 1794330696.8217924,
+    "ast_hash": "9f669ce4c2ba24c595e150793ad45081",
+    "semantic_hash": "9f669ce4c2ba24c595e150793ad45081"
+  },
+  "src/legal_rag/parsing/classifier.py": {
+    "mtime": 1794304006.6749012,
+    "seen": 1794330696.8217924,
+    "ast_hash": "e3d09ce49bc52e306b77ce92ab6ffb58",
+    "semantic_hash": "e3d09ce49bc52e306b77ce92ab6ffb58"
+  },
+  "src/legal_rag/parsing/constants.py": {
+    "mtime": 1792166746.6609612,
+    "seen": 1794330696.8217924,
+    "ast_hash": "6ea18a8da497979fcd7ed202b4c83614",
+    "semantic_hash": "6ea18a8da497979fcd7ed202b4c83614"
+  },
+  "src/legal_rag/parsing/parser.py": {
+    "mtime": 1794377939.5577674,
+    "seen": 1795665989.902781,
+    "ast_hash": "04c71f7a09380824f11c84a357cc08cb",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/pipeline.py": {
+    "mtime": 1794333801.1160939,
+    "seen": 1795665989.902781,
+    "ast_hash": "f4307c40b97bf784afd865e466fcbbd2",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/qa/__init__.py": {
+    "mtime": 1794273157.9374576,
+    "seen": 1794330696.8217924,
+    "ast_hash": "3e066108bea83c77321a0495ef2a25a6",
+    "semantic_hash": "3e066108bea83c77321a0495ef2a25a6"
+  },
+  "src/legal_rag/qa/map.py": {
+    "mtime": 1794275767.1039202,
+    "seen": 1794330696.8217924,
+    "ast_hash": "62dfd84f2133ae992147b75d8bda0a07",
+    "semantic_hash": "62dfd84f2133ae992147b75d8bda0a07"
+  },
+  "src/legal_rag/qa/schema.py": {
+    "mtime": 1796710883.2856348,
+    "seen": 1796710982.2730317,
+    "ast_hash": "f7801dae2c7cb868942eda68b1773829",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/retrieval/__init__.py": {
+    "mtime": 1791357817.0707028,
+    "seen": 1794330696.8217924,
+    "ast_hash": "3e7bd010f1473dde70f9a9879d9181f9",
+    "semantic_hash": "3e7bd010f1473dde70f9a9879d9181f9"
+  },
+  "src/legal_rag/retrieval/base.py": {
+    "mtime": 1791357600.9316952,
+    "seen": 1794330696.8217924,
+    "ast_hash": "422134f0d1562b6b74baef7245428df7",
+    "semantic_hash": "422134f0d1562b6b74baef7245428df7"
+  },
+  "src/legal_rag/retrieval/bm25.py": {
+    "mtime": 1795665800.156554,
+    "seen": 1795665989.902781,
+    "ast_hash": "096e85ba119d9f75a00ece94ad680357",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/retrieval/dense.py": {
+    "mtime": 1795665800.156554,
+    "seen": 1795665989.902781,
+    "ast_hash": "b2488cbb6a32784eec1b9d90d737c6a4",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/retrieval/hybrid.py": {
+    "mtime": 1795665800.1723554,
+    "seen": 1795665989.902781,
+    "ast_hash": "7943e676ce5f0daf4fcb57623f5ed946",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/retrieval/reranker.py": {
+    "mtime": 1791357800.3638563,
+    "seen": 1794330696.8217924,
+    "ast_hash": "6c74b17543bb95ced8ad41c660782230",
+    "semantic_hash": "6c74b17543bb95ced8ad41c660782230"
+  },
+  "tests/integration/test_pipeline.py": {
+    "mtime": 1791358560.8670347,
+    "seen": 1794330696.8217924,
+    "ast_hash": "e0eaa726ef50ef67c08ee3aea4799be0",
+    "semantic_hash": "e0eaa726ef50ef67c08ee3aea4799be0"
+  },
+  "tests/unit/test_audit.py": {
+    "mtime": 1796493905.740241,
+    "seen": 1796493954.8329606,
+    "ast_hash": "0292b0ff60f6b0fe4b9e369abd4d605c",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_build.py": {
+    "mtime": 1794382534.1548648,
+    "seen": 1795665989.902781,
+    "ast_hash": "5d5ac1944b72db6257dbd00388bfa1dc",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_chunking.py": {
+    "mtime": 1794381960.602928,
+    "seen": 1795665989.902781,
+    "ast_hash": "94e198351aa1547f98dcce35a8a00c37",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_evaluation.py": {
+    "mtime": 1796711136.9548607,
+    "seen": 1796716755.64004,
+    "ast_hash": "36a564caf114a97c4eaa09704c1a0760",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_ocr.py": {
+    "mtime": 1794933458.6624744,
+    "seen": 1795665989.902781,
+    "ast_hash": "43d33c646f1726430f709dc1cec84fda",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_parsing.py": {
+    "mtime": 1794378016.4358046,
+    "seen": 1795665989.902781,
+    "ast_hash": "3ba649d0125ed3b73d24671b2b379254",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_patches.py": {
+    "mtime": 1792225763.765651,
+    "seen": 1794330696.8217924,
+    "ast_hash": "5911f41e7250be13b2ddc1d299dfb290",
+    "semantic_hash": "5911f41e7250be13b2ddc1d299dfb290"
+  },
+  "tests/unit/test_registry.py": {
+    "mtime": 1794274142.3340497,
+    "seen": 1794330696.8217924,
+    "ast_hash": "61cb17927525181a1f720a1918ec01aa",
+    "semantic_hash": "61cb17927525181a1f720a1918ec01aa"
+  },
+  "tests/unit/test_retrieval.py": {
+    "mtime": 1795665936.2142096,
+    "seen": 1795665989.902781,
+    "ast_hash": "8530b9e6c1c170642abf58188b3ad10d",
+    "semantic_hash": ""
+  },
+  ".kilo/kilo.json": {
+    "mtime": 1794330728.404375,
+    "seen": 1795665989.902781,
+    "ast_hash": "fd16f5c968c86ff4a0926ee657b3cff1",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/chunk_stats.json": {
+    "mtime": 1794664043.7400196,
+    "seen": 1795665989.902781,
+    "ast_hash": "b03413d76b669f850c73ec2566792df9",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/corpus_status.json": {
+    "mtime": 1794664043.7380197,
+    "seen": 1795665989.902781,
+    "ast_hash": "7a57303291c55695d0f621d1b5b12718",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/labor_code_2019.json": {
+    "mtime": 1794653160.6585333,
+    "seen": 1795665989.902781,
+    "ast_hash": "c1bfa8d4b76258453d9df48cab3ae265",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_10_2024.json": {
+    "mtime": 1794653456.8574946,
+    "seen": 1795665989.902781,
+    "ast_hash": "9fa80c9e063fb92d2a07c379413c18a4",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_12_2022.json": {
+    "mtime": 1794653824.2332392,
+    "seen": 1795665989.902781,
+    "ast_hash": "03a37b55d37671a0f764313fcfeeab6b",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_135_2020.json": {
+    "mtime": 1794653862.836826,
+    "seen": 1795665989.902781,
+    "ast_hash": "57d8f5b75af9e47a72402d50c61c8ae3",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_145_2020.json": {
+    "mtime": 1794654435.148255,
+    "seen": 1795665989.902781,
+    "ast_hash": "0e434b6c1d07b39782d7457a9451ccbf",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_152_2020.json": {
+    "mtime": 1794654640.5804882,
+    "seen": 1795665989.902781,
+    "ast_hash": "878f8f7f5c577dbb9e60217512a06dd7",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_161_2026.json": {
+    "mtime": 1794654670.0374706,
+    "seen": 1795665989.902781,
+    "ast_hash": "c88578813f2da35608101178484df5ea",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_283_2026.json": {
+    "mtime": 1794654681.7310832,
+    "seen": 1795665989.902781,
+    "ast_hash": "99a6a8fbfce1f983a7613ee1400b1700",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_337_2025.json": {
+    "mtime": 1794654750.7764266,
+    "seen": 1795665989.902781,
+    "ast_hash": "0aa06f7d87f33ef4b2499a56166e5a79",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_38_2022.json": {
+    "mtime": 1794654780.3290403,
+    "seen": 1795665989.902781,
+    "ast_hash": "d0bce684e7ee687a2ab2fbbbc22aae02",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_70_2023.json": {
+    "mtime": 1794654782.0987706,
+    "seen": 1795665989.902781,
+    "ast_hash": "8f2e62e50e768d5244cebb7d84885a00",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/nd_74_2024.json": {
+    "mtime": 1794654823.738312,
+    "seen": 1795665989.902781,
+    "ast_hash": "4ecb4a41dfcc2ec8b28d20152c9b53c1",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/qd_582_2026.json": {
+    "mtime": 1794654825.2995305,
+    "seen": 1795665989.902781,
+    "ast_hash": "da4a2d5aa72977d8f3be321b1cd0aebc",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_01_bld.json": {
+    "mtime": 1794664043.5635102,
+    "seen": 1795665989.902781,
+    "ast_hash": "b5858ca8be7bd2e7f70c9acb611cb708",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_08_2026.json": {
+    "mtime": 1794663960.3258214,
+    "seen": 1795665989.902781,
+    "ast_hash": "ab70c4b1552e6c35cd45c7f9d317a7ac",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_09_2020.json": {
+    "mtime": 1794663965.048499,
+    "seen": 1795665989.902781,
+    "ast_hash": "f605617acd9f8b918dfa59a8c1faa150",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_10_2020.json": {
+    "mtime": 1794663968.918148,
+    "seen": 1795665989.902781,
+    "ast_hash": "799214d6f618e3f2dcbb20e9b0d92b3c",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_11_2020.json": {
+    "mtime": 1794663986.1087203,
+    "seen": 1795665989.902781,
+    "ast_hash": "c20d7ad4a2545afb4247eb0c552d0a85",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_13_2026.json": {
+    "mtime": 1794663986.6923308,
+    "seen": 1795665989.902781,
+    "ast_hash": "b3132b8e2a75f668ea214ab7227f9d50",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_18_2021.json": {
+    "mtime": 1794663999.6592574,
+    "seen": 1795665989.902781,
+    "ast_hash": "83cef23f1d0c601f89dac322157f555c",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_19_2021.json": {
+    "mtime": 1794664000.3191862,
+    "seen": 1795665989.902781,
+    "ast_hash": "f57200125feb226b3d2441d9ae0e40a5",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/parse_reports/tt_24_2022.json": {
+    "mtime": 1794664033.1569264,
+    "seen": 1795665989.902781,
+    "ast_hash": "dc0e807cf5520aa4a0e945f1668dcab4",
+    "semantic_hash": ""
+  },
+  "data/chunks/full_gold_20261114/run_manifest.json": {
+    "mtime": 1794664044.1424222,
+    "seen": 1795665989.902781,
+    "ast_hash": "dfed670bf48740e5ff3a47bc70658f1e",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/chunk_stats.json": {
+    "mtime": 1794712041.8545628,
+    "seen": 1795665989.902781,
+    "ast_hash": "59533b579897dca3dae1e985293a25d4",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/corpus_status.json": {
+    "mtime": 1794712041.8525527,
+    "seen": 1795665989.902781,
+    "ast_hash": "c827d82ae06c1d9ddc4566d4149953af",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/labor_code_2019.json": {
+    "mtime": 1794710509.9873624,
+    "seen": 1795665989.902781,
+    "ast_hash": "3929b0e06359a4f549298c2b43937850",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_10_2024.json": {
+    "mtime": 1794710782.1169477,
+    "seen": 1795665989.902781,
+    "ast_hash": "9fa80c9e063fb92d2a07c379413c18a4",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_12_2022.json": {
+    "mtime": 1794711021.2029054,
+    "seen": 1795665989.902781,
+    "ast_hash": "03a37b55d37671a0f764313fcfeeab6b",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_135_2020.json": {
+    "mtime": 1794711050.8184285,
+    "seen": 1795665989.902781,
+    "ast_hash": "57d8f5b75af9e47a72402d50c61c8ae3",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_145_2020.json": {
+    "mtime": 1794711480.2969055,
+    "seen": 1795665989.902781,
+    "ast_hash": "0e434b6c1d07b39782d7457a9451ccbf",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_152_2020.json": {
+    "mtime": 1794711632.0898142,
+    "seen": 1795665989.902781,
+    "ast_hash": "878f8f7f5c577dbb9e60217512a06dd7",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_161_2026.json": {
+    "mtime": 1794711663.1499724,
+    "seen": 1795665989.902781,
+    "ast_hash": "c88578813f2da35608101178484df5ea",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_283_2026.json": {
+    "mtime": 1794711672.999629,
+    "seen": 1795665989.902781,
+    "ast_hash": "99a6a8fbfce1f983a7613ee1400b1700",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_337_2025.json": {
+    "mtime": 1794711801.9372654,
+    "seen": 1795665989.902781,
+    "ast_hash": "0aa06f7d87f33ef4b2499a56166e5a79",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_38_2022.json": {
+    "mtime": 1794711854.2840347,
+    "seen": 1795665989.902781,
+    "ast_hash": "d0bce684e7ee687a2ab2fbbbc22aae02",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_70_2023.json": {
+    "mtime": 1794711856.3368149,
+    "seen": 1795665989.902781,
+    "ast_hash": "8f2e62e50e768d5244cebb7d84885a00",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/nd_74_2024.json": {
+    "mtime": 1794711892.5565274,
+    "seen": 1795665989.902781,
+    "ast_hash": "4ecb4a41dfcc2ec8b28d20152c9b53c1",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/qd_582_2026.json": {
+    "mtime": 1794711893.773324,
+    "seen": 1795665989.902781,
+    "ast_hash": "760d19d14ded8ff9f5076d081c8b689d",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_01_bld.json": {
+    "mtime": 1794712041.7268713,
+    "seen": 1795665989.902781,
+    "ast_hash": "b5858ca8be7bd2e7f70c9acb611cb708",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_08_2026.json": {
+    "mtime": 1794711971.7078493,
+    "seen": 1795665989.902781,
+    "ast_hash": "ab70c4b1552e6c35cd45c7f9d317a7ac",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_09_2020.json": {
+    "mtime": 1794711973.1181262,
+    "seen": 1795665989.902781,
+    "ast_hash": "f605617acd9f8b918dfa59a8c1faa150",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_10_2020.json": {
+    "mtime": 1794711974.4206853,
+    "seen": 1795665989.902781,
+    "ast_hash": "799214d6f618e3f2dcbb20e9b0d92b3c",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_11_2020.json": {
+    "mtime": 1794711983.6785808,
+    "seen": 1795665989.902781,
+    "ast_hash": "c20d7ad4a2545afb4247eb0c552d0a85",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_13_2026.json": {
+    "mtime": 1794711984.1053202,
+    "seen": 1795665989.902781,
+    "ast_hash": "b3132b8e2a75f668ea214ab7227f9d50",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_18_2021.json": {
+    "mtime": 1794712001.3006637,
+    "seen": 1795665989.902781,
+    "ast_hash": "83cef23f1d0c601f89dac322157f555c",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_19_2021.json": {
+    "mtime": 1794712002.0650198,
+    "seen": 1795665989.902781,
+    "ast_hash": "f57200125feb226b3d2441d9ae0e40a5",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/parse_reports/tt_24_2022.json": {
+    "mtime": 1794712031.3000734,
+    "seen": 1795665989.902781,
+    "ast_hash": "dc0e807cf5520aa4a0e945f1668dcab4",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_rerun_20261115/run_manifest.json": {
+    "mtime": 1794712042.2582197,
+    "seen": 1795665989.902781,
+    "ast_hash": "a712a9a9fa5859b0ad4f2a140334a2b1",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/chunk_stats.json": {
+    "mtime": 1794851897.2278478,
+    "seen": 1795665989.902781,
+    "ast_hash": "5e8ace5bddbe63d28f849780ba12c424",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/corpus_status.json": {
+    "mtime": 1794851897.2278478,
+    "seen": 1795665989.902781,
+    "ast_hash": "a442d7f5b63648464ad60c18bf1eb6c7",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/labor_code_2019.json": {
+    "mtime": 1794815153.6815455,
+    "seen": 1795665989.902781,
+    "ast_hash": "3929b0e06359a4f549298c2b43937850",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_10_2024.json": {
+    "mtime": 1794822329.956627,
+    "seen": 1795665989.902781,
+    "ast_hash": "c7c61f124dd8c6d240d0a9455cb329d3",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_12_2022.json": {
+    "mtime": 1794835507.6085608,
+    "seen": 1795665989.902781,
+    "ast_hash": "43690b53733545e2b90d07e4df39aa1f",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_135_2020.json": {
+    "mtime": 1794835897.7686946,
+    "seen": 1795665989.902781,
+    "ast_hash": "0abeef31642963f243aa8bd772982618",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_145_2020.json": {
+    "mtime": 1794845879.517722,
+    "seen": 1795665989.902781,
+    "ast_hash": "994d73b4d4285c1fb2b45ba4d2cfb475",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_152_2020.json": {
+    "mtime": 1794847618.3325195,
+    "seen": 1795665989.902781,
+    "ast_hash": "ea90f0471173cdf1685a80ed25cae327",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_161_2026.json": {
+    "mtime": 1794848085.6053302,
+    "seen": 1795665989.902781,
+    "ast_hash": "b6dee4ac3d45da962d73a99d3cdd3c6d",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_283_2026.json": {
+    "mtime": 1794848106.1198137,
+    "seen": 1795665989.902781,
+    "ast_hash": "99a6a8fbfce1f983a7613ee1400b1700",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_337_2025.json": {
+    "mtime": 1794849826.6248949,
+    "seen": 1795665989.902781,
+    "ast_hash": "87dd4a71369f796e9adb4c735e674538",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_38_2022.json": {
+    "mtime": 1794850326.6266508,
+    "seen": 1795665989.902781,
+    "ast_hash": "d3555afbcefa1aac2557af0d27c5c48b",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_70_2023.json": {
+    "mtime": 1794850329.1620746,
+    "seen": 1795665989.902781,
+    "ast_hash": "8f2e62e50e768d5244cebb7d84885a00",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/nd_74_2024.json": {
+    "mtime": 1794850778.4501555,
+    "seen": 1795665989.902781,
+    "ast_hash": "352fc3f7b835d7b736c2429ae63963cd",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/qd_582_2026.json": {
+    "mtime": 1794850780.5811005,
+    "seen": 1795665989.902781,
+    "ast_hash": "760d19d14ded8ff9f5076d081c8b689d",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_01_bld.json": {
+    "mtime": 1794851897.021207,
+    "seen": 1795665989.902781,
+    "ast_hash": "b62e8f2de443d301f0407e45624944bf",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_08_2026.json": {
+    "mtime": 1794851162.637036,
+    "seen": 1795665989.902781,
+    "ast_hash": "b291872734c307e221599590ed6a4bd5",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_09_2020.json": {
+    "mtime": 1794851166.5217798,
+    "seen": 1795665989.902781,
+    "ast_hash": "f605617acd9f8b918dfa59a8c1faa150",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_10_2020.json": {
+    "mtime": 1794851169.599216,
+    "seen": 1795665989.902781,
+    "ast_hash": "799214d6f618e3f2dcbb20e9b0d92b3c",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_11_2020.json": {
+    "mtime": 1794851181.9716582,
+    "seen": 1795665989.902781,
+    "ast_hash": "c20d7ad4a2545afb4247eb0c552d0a85",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_13_2026.json": {
+    "mtime": 1794851182.489441,
+    "seen": 1795665989.902781,
+    "ast_hash": "b3132b8e2a75f668ea214ab7227f9d50",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_18_2021.json": {
+    "mtime": 1794851477.2917695,
+    "seen": 1795665989.902781,
+    "ast_hash": "6f293ba26fef94493c912a026ee47206",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_19_2021.json": {
+    "mtime": 1794851478.3606303,
+    "seen": 1795665989.902781,
+    "ast_hash": "f57200125feb226b3d2441d9ae0e40a5",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/parse_reports/tt_24_2022.json": {
+    "mtime": 1794851687.433552,
+    "seen": 1795665989.902781,
+    "ast_hash": "0861ab99e94f79eef922443cfe2a00e2",
+    "semantic_hash": ""
+  },
+  "data/chunks/ocr_vietocr_20261116/run_manifest.json": {
+    "mtime": 1794851898.454398,
+    "seen": 1795665989.902781,
+    "ast_hash": "a5ca8da6088cb662cbbbe201194785e2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-001.json": {
+    "mtime": 1794710530.4601047,
+    "seen": 1795665989.902781,
+    "ast_hash": "5eaca5016e37289932822f09eb76328b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-002.json": {
+    "mtime": 1794710540.9179492,
+    "seen": 1795665989.902781,
+    "ast_hash": "0b3236e43fea6cf42eac6051cf32c317",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-003.json": {
+    "mtime": 1794710537.308002,
+    "seen": 1795665989.902781,
+    "ast_hash": "2d56e7faaf3f6b0c39649939e36931fe",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-004.json": {
+    "mtime": 1794710539.4094317,
+    "seen": 1795665989.902781,
+    "ast_hash": "aa2dbab3aa06e75f11066714c6186e3d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-005.json": {
+    "mtime": 1794710542.6306863,
+    "seen": 1795665989.902781,
+    "ast_hash": "250b52962e0274a4c0b71bae1a8fd25e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-006.json": {
+    "mtime": 1794710557.1798031,
+    "seen": 1795665989.902781,
+    "ast_hash": "13d340eb2eadc9c89543b1234d77e2db",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-007.json": {
+    "mtime": 1794710560.2508662,
+    "seen": 1795665989.902781,
+    "ast_hash": "d565111a1fdc499335e1d4dcbf98f198",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-008.json": {
+    "mtime": 1794710559.0300355,
+    "seen": 1795665989.902781,
+    "ast_hash": "af899f9c8f6bc7bf8da486da5e4d59fc",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-009.json": {
+    "mtime": 1794710561.320422,
+    "seen": 1795665989.902781,
+    "ast_hash": "ce5c55654dedd31f3f5fb58d94cc0ad0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-010.json": {
+    "mtime": 1794710578.7138033,
+    "seen": 1795665989.902781,
+    "ast_hash": "8b173ddef8d20817d9be5a20cdc56646",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-011.json": {
+    "mtime": 1794710576.6844923,
+    "seen": 1795665989.902781,
+    "ast_hash": "180051d00867dc5408dea9595ea147dd",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-012.json": {
+    "mtime": 1794710578.7274702,
+    "seen": 1795665989.902781,
+    "ast_hash": "16099d862c62c5309c7252f630ca5fbf",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-013.json": {
+    "mtime": 1794710579.9013503,
+    "seen": 1795665989.902781,
+    "ast_hash": "e01e3b3bcd91972ce2851318d831f8a9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-014.json": {
+    "mtime": 1794710602.6643703,
+    "seen": 1795665989.902781,
+    "ast_hash": "d39dd006274dc8524e9c752a6344662d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-015.json": {
+    "mtime": 1794710602.650103,
+    "seen": 1795665989.902781,
+    "ast_hash": "d51e4e917ec36f0c97f3e2da45e6429d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-016.json": {
+    "mtime": 1794710600.5001276,
+    "seen": 1795665989.902781,
+    "ast_hash": "05cf31c8931eea69091741562c86490d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-017.json": {
+    "mtime": 1794710602.658625,
+    "seen": 1795665989.902781,
+    "ast_hash": "7d8dee86308b684cf471c73190656c21",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-018.json": {
+    "mtime": 1794710627.206664,
+    "seen": 1795665989.902781,
+    "ast_hash": "d401df24964bd0fec0ea56ff0e70ed9a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-019.json": {
+    "mtime": 1794710628.4408524,
+    "seen": 1795665989.902781,
+    "ast_hash": "7fd270dbbccb798e7a03f17f89bcae58",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-020.json": {
+    "mtime": 1794710624.6478422,
+    "seen": 1795665989.902781,
+    "ast_hash": "8529a5c7d3f39cf3c08759d542bb46f1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-021.json": {
+    "mtime": 1794710627.1613982,
+    "seen": 1795665989.902781,
+    "ast_hash": "efe4723eee8f0093ac8ee81b671fde13",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-022.json": {
+    "mtime": 1794710649.953588,
+    "seen": 1795665989.902781,
+    "ast_hash": "6fbdeba672590a896f5b7bad8da08dfe",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-023.json": {
+    "mtime": 1794710647.8906713,
+    "seen": 1795665989.902781,
+    "ast_hash": "46456b640b60b91340bb2523db64d6f0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-024.json": {
+    "mtime": 1794710649.953588,
+    "seen": 1795665989.902781,
+    "ast_hash": "0f6aae294783a6ea331130794f4c52c1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-025.json": {
+    "mtime": 1794710649.953588,
+    "seen": 1795665989.902781,
+    "ast_hash": "970198d533349325f1fa80904976216b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-026.json": {
+    "mtime": 1794710676.5173662,
+    "seen": 1795665989.902781,
+    "ast_hash": "f38d817eddf336cb5a29c2950e0e9a28",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-027.json": {
+    "mtime": 1794710675.7104735,
+    "seen": 1795665989.902781,
+    "ast_hash": "caff4377985799575c4989867458e9e2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-028.json": {
+    "mtime": 1794710672.2145257,
+    "seen": 1795665989.902781,
+    "ast_hash": "678cbea5499dd705078bbe9de1304922",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-029.json": {
+    "mtime": 1794710674.4988725,
+    "seen": 1795665989.902781,
+    "ast_hash": "93eb33622d2d9c159f2834a3b005176f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-030.json": {
+    "mtime": 1794710691.345046,
+    "seen": 1795665989.902781,
+    "ast_hash": "15800fa5e6a59fbf603b68c05b4e9a32",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-031.json": {
+    "mtime": 1794710688.7935343,
+    "seen": 1795665989.902781,
+    "ast_hash": "47d70a978b46c3446bdd5715a740d37d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-032.json": {
+    "mtime": 1794710691.3405173,
+    "seen": 1795665989.902781,
+    "ast_hash": "88406293b8c73650f77cc928edf091e2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-033.json": {
+    "mtime": 1794710690.4538581,
+    "seen": 1795665989.902781,
+    "ast_hash": "06a4aa31cec46e1d2ecfb4aa2cc87ac1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-034.json": {
+    "mtime": 1794710705.4847338,
+    "seen": 1795665989.902781,
+    "ast_hash": "b1cbdf686d7242a69083ff9785ca9795",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-035.json": {
+    "mtime": 1794710707.0388381,
+    "seen": 1795665989.902781,
+    "ast_hash": "4918c739b414b4cfcec1d8dd08a9ae61",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-036.json": {
+    "mtime": 1794710707.0388381,
+    "seen": 1795665989.902781,
+    "ast_hash": "8d5fc7e8f2b958f284490be9abf32bfd",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-037.json": {
+    "mtime": 1794710707.017934,
+    "seen": 1795665989.902781,
+    "ast_hash": "569224f8a0258f8d63ea5d449db2a0de",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-038.json": {
+    "mtime": 1794710727.2754574,
+    "seen": 1795665989.902781,
+    "ast_hash": "613881fed61699b73a7aae0113f788e8",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-039.json": {
+    "mtime": 1794710723.7999263,
+    "seen": 1795665989.902781,
+    "ast_hash": "8c3ac5cfe48f40818f4dd8a272550ea4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-040.json": {
+    "mtime": 1794710728.1391194,
+    "seen": 1795665989.902781,
+    "ast_hash": "362451d96003e2bc3bcd54952607ed80",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-041.json": {
+    "mtime": 1794710726.1951916,
+    "seen": 1795665989.902781,
+    "ast_hash": "e48afcf6d06191114d69b99998a04899",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-042.json": {
+    "mtime": 1794710745.390572,
+    "seen": 1795665989.902781,
+    "ast_hash": "755266ede83d31eedebe8dbe0a384277",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-043.json": {
+    "mtime": 1794710745.0242758,
+    "seen": 1795665989.902781,
+    "ast_hash": "3af77e7ba3e9bf1e5d3204980e48c5de",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-044.json": {
+    "mtime": 1794710746.6333938,
+    "seen": 1795665989.902781,
+    "ast_hash": "e09d88af616ea37f4d91ee73212c6aad",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-045.json": {
+    "mtime": 1794710742.9423368,
+    "seen": 1795665989.902781,
+    "ast_hash": "5db26e61add848217eb59d68f08dd995",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-046.json": {
+    "mtime": 1794710768.4696867,
+    "seen": 1795665989.902781,
+    "ast_hash": "144bff3b0d69d908dfff821decd893d4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-047.json": {
+    "mtime": 1794710768.4681666,
+    "seen": 1795665989.902781,
+    "ast_hash": "b699beb04ca31ab7c2905913cb634761",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-048.json": {
+    "mtime": 1794710765.7356164,
+    "seen": 1795665989.902781,
+    "ast_hash": "8dd731c9199044408eaaed6240af4e20",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-049.json": {
+    "mtime": 1794710767.419953,
+    "seen": 1795665989.902781,
+    "ast_hash": "8bb7d616d05180281701e102bbf8016b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-050.json": {
+    "mtime": 1794710781.982851,
+    "seen": 1795665989.902781,
+    "ast_hash": "40764288d504bc54f3056412d94e6f36",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-051.json": {
+    "mtime": 1794710781.7345,
+    "seen": 1795665989.902781,
+    "ast_hash": "f1325b55551f018962c2a1617d9271dc",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-052.json": {
+    "mtime": 1794710781.6806862,
+    "seen": 1795665989.902781,
+    "ast_hash": "82d28d101b237176c28f51361992e55f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_10_2024/7667ff02239e/page-053.json": {
+    "mtime": 1794710777.7774897,
+    "seen": 1795665989.902781,
+    "ast_hash": "2adec2ea07658fd36bf7ba0b923fd999",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-001.json": {
+    "mtime": 1794710791.2292624,
+    "seen": 1795665989.902781,
+    "ast_hash": "c1a76d5d0670c822fab1817c25f391f0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-002.json": {
+    "mtime": 1794710791.8768084,
+    "seen": 1795665989.902781,
+    "ast_hash": "16c20927fdc405b1022dc85253524270",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-003.json": {
+    "mtime": 1794710792.5935912,
+    "seen": 1795665989.902781,
+    "ast_hash": "5cce724876aa3174302c977089b8065c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-004.json": {
+    "mtime": 1794710793.1735878,
+    "seen": 1795665989.902781,
+    "ast_hash": "5d62e5481ddc3590a22c425cbf2027e9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-005.json": {
+    "mtime": 1794710803.270906,
+    "seen": 1795665989.902781,
+    "ast_hash": "2c3213ca9415c88068c3f82110a8bb35",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-006.json": {
+    "mtime": 1794710802.61472,
+    "seen": 1795665989.902781,
+    "ast_hash": "f04c446b8b33d82e178a8c1d6393cb2c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-007.json": {
+    "mtime": 1794710803.270906,
+    "seen": 1795665989.902781,
+    "ast_hash": "1532f78e4ef4d572f5929b822be165fc",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-008.json": {
+    "mtime": 1794710804.13353,
+    "seen": 1795665989.902781,
+    "ast_hash": "8e8ff4cc98e6d52048602e4cc265a5b8",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-009.json": {
+    "mtime": 1794710811.9869678,
+    "seen": 1795665989.902781,
+    "ast_hash": "45d0bda0c81c7b4af756cd9acfe42ac2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-010.json": {
+    "mtime": 1794710813.8705559,
+    "seen": 1795665989.902781,
+    "ast_hash": "ae87d7578b4d595bcc72fb7ac152eb40",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-011.json": {
+    "mtime": 1794710812.739836,
+    "seen": 1795665989.902781,
+    "ast_hash": "bf096e8ea51b3bd7dfac24740124ec43",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-012.json": {
+    "mtime": 1794710813.3937073,
+    "seen": 1795665989.902781,
+    "ast_hash": "f5d21e18ed31abc32e6a8b1a86421aab",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-013.json": {
+    "mtime": 1794710824.940694,
+    "seen": 1795665989.902781,
+    "ast_hash": "aee3e7fe9e26aa684b9e2003e9f63a6a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-014.json": {
+    "mtime": 1794710825.6382177,
+    "seen": 1795665989.902781,
+    "ast_hash": "bdd1c35664df50326040c6600ecdf2d4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-015.json": {
+    "mtime": 1794710826.4586606,
+    "seen": 1795665989.902781,
+    "ast_hash": "c4cb2bd1cd5f869ef185a394256500ee",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-016.json": {
+    "mtime": 1794710826.0999246,
+    "seen": 1795665989.902781,
+    "ast_hash": "4e4c60529d98fabf6b47dc8bb03af730",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-017.json": {
+    "mtime": 1794710836.7354376,
+    "seen": 1795665989.902781,
+    "ast_hash": "44c68662c17cddeec6254443c16ef180",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-018.json": {
+    "mtime": 1794710836.6252751,
+    "seen": 1795665989.902781,
+    "ast_hash": "dfd5afeb7e2ca14f3207760dffcc814d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-019.json": {
+    "mtime": 1794710835.088174,
+    "seen": 1795665989.902781,
+    "ast_hash": "110111aa7099d4b4a9e115cf1ee3985e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-020.json": {
+    "mtime": 1794710835.914861,
+    "seen": 1795665989.902781,
+    "ast_hash": "8cf14c0362aa21b7cc617744a0de7e8b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-021.json": {
+    "mtime": 1794710846.365217,
+    "seen": 1795665989.902781,
+    "ast_hash": "949bf3e3c2f1ea332652db193ce8b247",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-022.json": {
+    "mtime": 1794710847.0866477,
+    "seen": 1795665989.902781,
+    "ast_hash": "866c2cc37a6fa5368f5c78c4452fcc50",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-023.json": {
+    "mtime": 1794710847.6078885,
+    "seen": 1795665989.902781,
+    "ast_hash": "1bc66bb11df2e5c53bcf980d689b3128",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-024.json": {
+    "mtime": 1794710847.604915,
+    "seen": 1795665989.902781,
+    "ast_hash": "fdca3c649b67e92e22429420ca680352",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-025.json": {
+    "mtime": 1794710857.6211455,
+    "seen": 1795665989.902781,
+    "ast_hash": "3fbb1c1efe09311549721d9a49cfc534",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-026.json": {
+    "mtime": 1794710856.8007565,
+    "seen": 1795665989.902781,
+    "ast_hash": "66ea126b549a0f8ba076841bd181a67d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-027.json": {
+    "mtime": 1794710858.3406951,
+    "seen": 1795665989.902781,
+    "ast_hash": "2926faf955592fe539ebda61130ad244",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-028.json": {
+    "mtime": 1794710858.8781927,
+    "seen": 1795665989.902781,
+    "ast_hash": "1149555cbde2a6f8a4c741ede813478b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-029.json": {
+    "mtime": 1794710869.4814699,
+    "seen": 1795665989.902781,
+    "ast_hash": "da25cf27e13c57ee6a85472115a34796",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-030.json": {
+    "mtime": 1794710870.257387,
+    "seen": 1795665989.902781,
+    "ast_hash": "5c2ed126652d7acac75d823fe5cf0218",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-031.json": {
+    "mtime": 1794710871.2170513,
+    "seen": 1795665989.902781,
+    "ast_hash": "6c818d381653580a4d9309ffb3cdd31c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-032.json": {
+    "mtime": 1794710870.2712362,
+    "seen": 1795665989.902781,
+    "ast_hash": "b39ea21575c23011512e409a19ca3ae2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-033.json": {
+    "mtime": 1794710881.1441977,
+    "seen": 1795665989.902781,
+    "ast_hash": "d45081a2faec69c276c39ca16eb6c5d9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-034.json": {
+    "mtime": 1794710883.9023428,
+    "seen": 1795665989.902781,
+    "ast_hash": "645c578277bf6e956d87ca93168d2be9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-035.json": {
+    "mtime": 1794710880.1762578,
+    "seen": 1795665989.902781,
+    "ast_hash": "4f30317f7be708f3eabb06c1a3cde241",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-036.json": {
+    "mtime": 1794710883.2059443,
+    "seen": 1795665989.902781,
+    "ast_hash": "18bc1ae25f392aa9c0665eee648cf53a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-037.json": {
+    "mtime": 1794710893.7199943,
+    "seen": 1795665989.902781,
+    "ast_hash": "b4e0f3d4a7d282cb423351383cf47a32",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-038.json": {
+    "mtime": 1794710892.6468234,
+    "seen": 1795665989.902781,
+    "ast_hash": "fae3d8029cab708ef5f7b853027df6e2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-039.json": {
+    "mtime": 1794710895.040753,
+    "seen": 1795665989.902781,
+    "ast_hash": "ea436beb5bd9239fb96fda5275dc0c82",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-040.json": {
+    "mtime": 1794710894.4733708,
+    "seen": 1795665989.902781,
+    "ast_hash": "ae42ec227d38f2fa445fb0b364980a8e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-041.json": {
+    "mtime": 1794710907.4823165,
+    "seen": 1795665989.902781,
+    "ast_hash": "000bcad7a98d2dd1790077ff8bd2b479",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-042.json": {
+    "mtime": 1794710904.6265895,
+    "seen": 1795665989.902781,
+    "ast_hash": "73971ff19faebfc254d018a49fe9f30f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-043.json": {
+    "mtime": 1794710906.7995346,
+    "seen": 1795665989.902781,
+    "ast_hash": "17b5e1789ccbadc6f792f593815baa7c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-044.json": {
+    "mtime": 1794710905.9388387,
+    "seen": 1795665989.902781,
+    "ast_hash": "13f42bc8de05c3193a4b50508e196c02",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-045.json": {
+    "mtime": 1794710915.1496859,
+    "seen": 1795665989.902781,
+    "ast_hash": "acb37c7a0dc2427821cc90ec109b3bb4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-046.json": {
+    "mtime": 1794710920.2359576,
+    "seen": 1795665989.902781,
+    "ast_hash": "e4966a469220ff30f7e4a54bd9c2e5b4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-047.json": {
+    "mtime": 1794710921.0775013,
+    "seen": 1795665989.902781,
+    "ast_hash": "70c1f53164f56cf6fbdd3d066738e79b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-048.json": {
+    "mtime": 1794710921.0824952,
+    "seen": 1795665989.902781,
+    "ast_hash": "623bfbc7fe3cae5ab95d14c93d1edf85",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-049.json": {
+    "mtime": 1794710926.5493708,
+    "seen": 1795665989.902781,
+    "ast_hash": "f077d43dd26155fa99d6cde6ed4f44e3",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-050.json": {
+    "mtime": 1794710934.2205799,
+    "seen": 1795665989.902781,
+    "ast_hash": "8eb29f92bf20b01102a3ae9444beecf6",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-051.json": {
+    "mtime": 1794710934.2205799,
+    "seen": 1795665989.902781,
+    "ast_hash": "a0000f305b874bcf2b6ac14b73bb33d2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-052.json": {
+    "mtime": 1794710933.5573697,
+    "seen": 1795665989.902781,
+    "ast_hash": "624a16261aefcfccacd357596be2eab0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-053.json": {
+    "mtime": 1794710936.1705709,
+    "seen": 1795665989.902781,
+    "ast_hash": "1062a757bf0beb48322dc4bb11eca44b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-054.json": {
+    "mtime": 1794710945.5415409,
+    "seen": 1795665989.902781,
+    "ast_hash": "b88eb9c3cc75b10791fff09eebd2cf4d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-055.json": {
+    "mtime": 1794710947.1287394,
+    "seen": 1795665989.902781,
+    "ast_hash": "6a9e5e3c68a7701584ade7550d65d662",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-056.json": {
+    "mtime": 1794710946.3775723,
+    "seen": 1795665989.902781,
+    "ast_hash": "15c7ca7275363ebed3ca673478c37bc2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-057.json": {
+    "mtime": 1794710947.6800933,
+    "seen": 1795665989.902781,
+    "ast_hash": "71dc1472d054e31d37a748efea7a51da",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-058.json": {
+    "mtime": 1794710958.953092,
+    "seen": 1795665989.902781,
+    "ast_hash": "fec06bb5ecb949a5a7ffab14d2bbc695",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-059.json": {
+    "mtime": 1794710959.8343563,
+    "seen": 1795665989.902781,
+    "ast_hash": "3b04199096d1c7644f7fab25d1debc0b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-060.json": {
+    "mtime": 1794710958.9546049,
+    "seen": 1795665989.902781,
+    "ast_hash": "4ad6d3185cac86113677cc237bd38563",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-061.json": {
+    "mtime": 1794710958.290218,
+    "seen": 1795665989.902781,
+    "ast_hash": "eeb20065a54013e552c35717fc8132d6",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-062.json": {
+    "mtime": 1794710969.4346755,
+    "seen": 1795665989.902781,
+    "ast_hash": "3e682a4c92d2051188d6f6b679956405",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-063.json": {
+    "mtime": 1794710970.9981272,
+    "seen": 1795665989.902781,
+    "ast_hash": "7954349b23b1f0e05501a65109386348",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-064.json": {
+    "mtime": 1794710970.311,
+    "seen": 1795665989.902781,
+    "ast_hash": "2004581584a928acd1fd0eb36f75fd63",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-065.json": {
+    "mtime": 1794710970.9971244,
+    "seen": 1795665989.902781,
+    "ast_hash": "9471108f5edd5dcaeece1857153f487c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-066.json": {
+    "mtime": 1794710982.7440271,
+    "seen": 1795665989.902781,
+    "ast_hash": "cd5cf40cfee56a8e76cb6edeb5c0df9f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-067.json": {
+    "mtime": 1794710981.294,
+    "seen": 1795665989.902781,
+    "ast_hash": "7043b0a72e79d1b8f956851f0878cfd0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-068.json": {
+    "mtime": 1794710981.9875076,
+    "seen": 1795665989.902781,
+    "ast_hash": "5f2785e6b96eebe1e5f1d571c8242b05",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-069.json": {
+    "mtime": 1794710982.4039097,
+    "seen": 1795665989.902781,
+    "ast_hash": "00d625bb635300ea3223f085c2d99267",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-070.json": {
+    "mtime": 1794710993.1763124,
+    "seen": 1795665989.902781,
+    "ast_hash": "0f72385e29eff726577f1e5bff53a5e8",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-071.json": {
+    "mtime": 1794710993.9724975,
+    "seen": 1795665989.902781,
+    "ast_hash": "f1e20b03f2375a33f79ad774b48fe394",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-072.json": {
+    "mtime": 1794710992.5073,
+    "seen": 1795665989.902781,
+    "ast_hash": "abdb802323a333db3a2090508576797b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-073.json": {
+    "mtime": 1794710993.1707194,
+    "seen": 1795665989.902781,
+    "ast_hash": "31de2011d714d3865a931481ca8aabfa",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-074.json": {
+    "mtime": 1794711004.354672,
+    "seen": 1795665989.902781,
+    "ast_hash": "87ad92ac3303597d2617f44b89e9b700",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-075.json": {
+    "mtime": 1794711003.6815977,
+    "seen": 1795665989.902781,
+    "ast_hash": "9cf61c677964a60722e6b364f128dae1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-076.json": {
+    "mtime": 1794711004.848805,
+    "seen": 1795665989.902781,
+    "ast_hash": "39fe44f8a7ec87c4c612a1220d0b3f96",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-077.json": {
+    "mtime": 1794711004.8498192,
+    "seen": 1795665989.902781,
+    "ast_hash": "bba037a8f0c4a0af5427062e9c27e8ec",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-078.json": {
+    "mtime": 1794711012.621151,
+    "seen": 1795665989.902781,
+    "ast_hash": "533f3e7a1bca5d5a5612a77dcd2bb084",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-079.json": {
+    "mtime": 1794711014.805907,
+    "seen": 1795665989.902781,
+    "ast_hash": "a3840fd1d9d8624c4842e1f0a7243e5a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-080.json": {
+    "mtime": 1794711016.9609566,
+    "seen": 1795665989.902781,
+    "ast_hash": "5f39bfb6ae2d7b4a1e63d485ef5528a1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-081.json": {
+    "mtime": 1794711016.5990536,
+    "seen": 1795665989.902781,
+    "ast_hash": "d9b7d787d7430a6d26bec4fb10c7240c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-082.json": {
+    "mtime": 1794711020.9978123,
+    "seen": 1795665989.902781,
+    "ast_hash": "0bf9f3a201205829ccf0fe16db72fb0a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_12_2022/7667ff02239e/page-083.json": {
+    "mtime": 1794711019.9043915,
+    "seen": 1795665989.902781,
+    "ast_hash": "9fe88ca4196dd885cfd3b898ae3ec736",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-001.json": {
+    "mtime": 1794711029.8828912,
+    "seen": 1795665989.902781,
+    "ast_hash": "2afac02e5842cfb8e58d3cc74bda3b60",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-002.json": {
+    "mtime": 1794711030.5035734,
+    "seen": 1795665989.902781,
+    "ast_hash": "fd0ed0b15c497464c8fe6ade6a970ad7",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-003.json": {
+    "mtime": 1794711030.9561238,
+    "seen": 1795665989.902781,
+    "ast_hash": "129a1c69dfc7894df5926148b547f1cc",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-004.json": {
+    "mtime": 1794711031.974622,
+    "seen": 1795665989.902781,
+    "ast_hash": "776cbe73f0fb3ebfd20bb3dfb3e013d4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-005.json": {
+    "mtime": 1794711043.6973274,
+    "seen": 1795665989.902781,
+    "ast_hash": "2d6351f9ece286f0848a0b0a2aa0c34d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-006.json": {
+    "mtime": 1794711038.4024365,
+    "seen": 1795665989.902781,
+    "ast_hash": "46d8cefa092965c64c88e04967e3d825",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-007.json": {
+    "mtime": 1794711036.559479,
+    "seen": 1795665989.902781,
+    "ast_hash": "352508ff80ea0a44ec87355b24ca4eb3",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-008.json": {
+    "mtime": 1794711037.941363,
+    "seen": 1795665989.902781,
+    "ast_hash": "1513a9db89fce573f1b6c0883ca0468f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-009.json": {
+    "mtime": 1794711040.5365503,
+    "seen": 1795665989.902781,
+    "ast_hash": "b001c37979bf4bb4e69b12bd4b6b240c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-010.json": {
+    "mtime": 1794711042.226046,
+    "seen": 1795665989.902781,
+    "ast_hash": "0276e1283b43fa433f9a3d6e1e7837e2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-011.json": {
+    "mtime": 1794711044.3021946,
+    "seen": 1795665989.902781,
+    "ast_hash": "cf1b157b495d13cf29d1dfc7ea41b836",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-012.json": {
+    "mtime": 1794711050.7956479,
+    "seen": 1795665989.902781,
+    "ast_hash": "547f9c2378cf67dd02984140b4359a23",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-013.json": {
+    "mtime": 1794711046.8603983,
+    "seen": 1795665989.902781,
+    "ast_hash": "20575d6cb4a26e7ea2aecb05a8890b4a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-014.json": {
+    "mtime": 1794711047.717453,
+    "seen": 1795665989.902781,
+    "ast_hash": "9c8cdefbc9853e553733a2c09535aa6d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_135_2020/7667ff02239e/page-015.json": {
+    "mtime": 1794711050.6121266,
+    "seen": 1795665989.902781,
+    "ast_hash": "0e038fbf5c97d4825484faa461f8aa8c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-001.json": {
+    "mtime": 1794711061.5090265,
+    "seen": 1795665989.902781,
+    "ast_hash": "dbbdb11075e3c8bf578e42639fe1e1f5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-002.json": {
+    "mtime": 1794711062.9692771,
+    "seen": 1795665989.902781,
+    "ast_hash": "6c68ba1aa3f759755c870885d504176a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-003.json": {
+    "mtime": 1794711066.0893347,
+    "seen": 1795665989.902781,
+    "ast_hash": "8f237112538991674f4cafb30f583343",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-004.json": {
+    "mtime": 1794711064.8986163,
+    "seen": 1795665989.902781,
+    "ast_hash": "1afbf4532aa6abe00240323a54d673b4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-005.json": {
+    "mtime": 1794711074.332167,
+    "seen": 1795665989.902781,
+    "ast_hash": "8bff7f81be2b58f72cb46c45ce391323",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-006.json": {
+    "mtime": 1794711076.5307045,
+    "seen": 1795665989.902781,
+    "ast_hash": "672f60a11262b61b389707402d44f027",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-007.json": {
+    "mtime": 1794711083.5546393,
+    "seen": 1795665989.902781,
+    "ast_hash": "d3e8a5922a2e40ba425e46cebfc75e34",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-008.json": {
+    "mtime": 1794711080.7852314,
+    "seen": 1795665989.902781,
+    "ast_hash": "fa0550ee2677918896222fbd79502ae2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-009.json": {
+    "mtime": 1794711103.6495574,
+    "seen": 1795665989.902781,
+    "ast_hash": "583c35f10c13ece350690c4b6ae220cf",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-010.json": {
+    "mtime": 1794711100.488737,
+    "seen": 1795665989.902781,
+    "ast_hash": "f5832139da15d1c208e8912a129f6bfb",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-011.json": {
+    "mtime": 1794711105.4289858,
+    "seen": 1795665989.902781,
+    "ast_hash": "b1c54300b03e236fc266404c7a125843",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-012.json": {
+    "mtime": 1794711106.6338694,
+    "seen": 1795665989.902781,
+    "ast_hash": "156ffdd82225d3311445ded5cf72147f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-013.json": {
+    "mtime": 1794711112.671844,
+    "seen": 1795665989.902781,
+    "ast_hash": "67138b36b924db380b50533c9f7ef9f5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-014.json": {
+    "mtime": 1794711119.0004852,
+    "seen": 1795665989.902781,
+    "ast_hash": "b958be56206f4481111cc053cc0602ba",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-015.json": {
+    "mtime": 1794711117.651494,
+    "seen": 1795665989.902781,
+    "ast_hash": "9ddeac2622e446e86429e8ac3f2f9d02",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-016.json": {
+    "mtime": 1794711120.7385914,
+    "seen": 1795665989.902781,
+    "ast_hash": "93b34ffefc8d9e5f7f839ea028cfd7ea",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-017.json": {
+    "mtime": 1794711127.5123167,
+    "seen": 1795665989.902781,
+    "ast_hash": "6b084055e756470710af869fc8eb1331",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-018.json": {
+    "mtime": 1794711133.0616078,
+    "seen": 1795665989.902781,
+    "ast_hash": "5514c8f4ef18f84594072690728847aa",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-019.json": {
+    "mtime": 1794711134.3168025,
+    "seen": 1795665989.902781,
+    "ast_hash": "c53c90bdabd5cfa5bca6d573cd2223f7",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-020.json": {
+    "mtime": 1794711131.5594256,
+    "seen": 1795665989.902781,
+    "ast_hash": "94b5ec2862422dcc763fff0c1e8d8ac2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-021.json": {
+    "mtime": 1794711137.6123104,
+    "seen": 1795665989.902781,
+    "ast_hash": "01eb2e6e9f9ea1d4f054576b5317a85a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-022.json": {
+    "mtime": 1794711147.4433522,
+    "seen": 1795665989.902781,
+    "ast_hash": "25b0ae28772013c2d11acf107cc3ee90",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-023.json": {
+    "mtime": 1794711149.1610227,
+    "seen": 1795665989.902781,
+    "ast_hash": "62eaecba1693509613655f377c1a13f8",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-024.json": {
+    "mtime": 1794711144.7036564,
+    "seen": 1795665989.902781,
+    "ast_hash": "b0817a6de5e5ff286faa1cadb1c9b25e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-025.json": {
+    "mtime": 1794711151.2719274,
+    "seen": 1795665989.902781,
+    "ast_hash": "3c638b736b66d547a4f2192944403797",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-026.json": {
+    "mtime": 1794711163.1689994,
+    "seen": 1795665989.902781,
+    "ast_hash": "ebabd5db6c53e71df541d44d766072c4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-027.json": {
+    "mtime": 1794711161.8651445,
+    "seen": 1795665989.902781,
+    "ast_hash": "477ebe528a6f713d02040034d6286b95",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-028.json": {
+    "mtime": 1794711160.422765,
+    "seen": 1795665989.902781,
+    "ast_hash": "bf3d9481cdafcceac98a94c2e209f831",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-029.json": {
+    "mtime": 1794711164.2783773,
+    "seen": 1795665989.902781,
+    "ast_hash": "337e9c1a7df639cc4ccd82a55551096a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-030.json": {
+    "mtime": 1794711177.1338372,
+    "seen": 1795665989.902781,
+    "ast_hash": "63ffa116f39dba4d4796733e054930c0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-031.json": {
+    "mtime": 1794711178.3623705,
+    "seen": 1795665989.902781,
+    "ast_hash": "ccfd4d1ef878774bad033c727a7adb85",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-032.json": {
+    "mtime": 1794711178.3623705,
+    "seen": 1795665989.902781,
+    "ast_hash": "7a5004d640d26b764c161960e1e3de8b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-033.json": {
+    "mtime": 1794711175.7209835,
+    "seen": 1795665989.902781,
+    "ast_hash": "71ef168bcb8f3e939dab664ec5d6bcb2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-034.json": {
+    "mtime": 1794711193.316405,
+    "seen": 1795665989.902781,
+    "ast_hash": "6e2f40ce1416b3a55f9f058846203294",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-035.json": {
+    "mtime": 1794711189.637521,
+    "seen": 1795665989.902781,
+    "ast_hash": "08cdc869233d91c552ac1c5f948f89d3",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-036.json": {
+    "mtime": 1794711191.5572717,
+    "seen": 1795665989.902781,
+    "ast_hash": "fde0cb60c4326e65cd76d9c50d0c8ad5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-037.json": {
+    "mtime": 1794711191.565806,
+    "seen": 1795665989.902781,
+    "ast_hash": "a8a58d348a7cd9d9879b7622d9d49a56",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-038.json": {
+    "mtime": 1794711208.3569212,
+    "seen": 1795665989.902781,
+    "ast_hash": "0d7c8357b414a41a72d7e1bcf64b7460",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-039.json": {
+    "mtime": 1794711207.1975565,
+    "seen": 1795665989.902781,
+    "ast_hash": "27fef57031c87e460a913d83e4d669e7",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-040.json": {
+    "mtime": 1794711205.6844392,
+    "seen": 1795665989.902781,
+    "ast_hash": "5fb3158c3a7df89b806af996d32f2ca6",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-041.json": {
+    "mtime": 1794711209.0590224,
+    "seen": 1795665989.902781,
+    "ast_hash": "670932db0afd0cfa4024d8657626cd9d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-042.json": {
+    "mtime": 1794711221.0075397,
+    "seen": 1795665989.902781,
+    "ast_hash": "2d58682df5bc8f2d01e34da7935d4531",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-043.json": {
+    "mtime": 1794711223.023947,
+    "seen": 1795665989.902781,
+    "ast_hash": "516676d4a1204d8d1561367bca7fe3c2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-044.json": {
+    "mtime": 1794711221.0019548,
+    "seen": 1795665989.902781,
+    "ast_hash": "78dd60399f3c67ede5f44efffe78a7a9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-045.json": {
+    "mtime": 1794711219.2942576,
+    "seen": 1795665989.902781,
+    "ast_hash": "116f36819e7b13b7f10a0b763363d0f7",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-046.json": {
+    "mtime": 1794711236.9690397,
+    "seen": 1795665989.902781,
+    "ast_hash": "47750a4ec19afbcf39586bd44e634b43",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-047.json": {
+    "mtime": 1794711234.245134,
+    "seen": 1795665989.902781,
+    "ast_hash": "8db4dfd5be8ec63fddf252c1d77b3819",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-048.json": {
+    "mtime": 1794711235.754042,
+    "seen": 1795665989.902781,
+    "ast_hash": "9e2835861dc5124c147d712c23917b27",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-049.json": {
+    "mtime": 1794711236.8575435,
+    "seen": 1795665989.902781,
+    "ast_hash": "063db4a8971ff715855b3327f73e5850",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-050.json": {
+    "mtime": 1794711251.504464,
+    "seen": 1795665989.902781,
+    "ast_hash": "0a50d1883c85c8835ce5eadc8e2a1b26",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-051.json": {
+    "mtime": 1794711251.4781282,
+    "seen": 1795665989.902781,
+    "ast_hash": "ec1486ee26b1db8e2e85d8d8e5e2c415",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-052.json": {
+    "mtime": 1794711253.4543374,
+    "seen": 1795665989.902781,
+    "ast_hash": "fee61ee95bef09aefb0ba3a877ef9730",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-053.json": {
+    "mtime": 1794711249.9633548,
+    "seen": 1795665989.902781,
+    "ast_hash": "53cd4fc64b02f91e66e3b629d2bebca6",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-054.json": {
+    "mtime": 1794711265.3175564,
+    "seen": 1795665989.902781,
+    "ast_hash": "689bd21fcba987af05994ee1ccded68d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-055.json": {
+    "mtime": 1794711268.6054366,
+    "seen": 1795665989.902781,
+    "ast_hash": "aa140be5c33109db2be73549b4e896a5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-056.json": {
+    "mtime": 1794711270.4955833,
+    "seen": 1795665989.902781,
+    "ast_hash": "e13f095611cadeaf0b3276b7e453184a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-057.json": {
+    "mtime": 1794711271.297773,
+    "seen": 1795665989.902781,
+    "ast_hash": "3903dd925535f433d6e0172757337942",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-058.json": {
+    "mtime": 1794711283.9915264,
+    "seen": 1795665989.902781,
+    "ast_hash": "636c1338f8a6f47b052dc0a5be510853",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-059.json": {
+    "mtime": 1794711283.9751823,
+    "seen": 1795665989.902781,
+    "ast_hash": "5ccb0b656dba750f53c6a439fc11b019",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-060.json": {
+    "mtime": 1794711281.7708895,
+    "seen": 1795665989.902781,
+    "ast_hash": "50a5f8fdc05034a476060da3b40b4b41",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-061.json": {
+    "mtime": 1794711285.4053068,
+    "seen": 1795665989.902781,
+    "ast_hash": "2d1e6b9216e7a696720cf1fd9cc31db4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-062.json": {
+    "mtime": 1794711300.620298,
+    "seen": 1795665989.902781,
+    "ast_hash": "3651386f21fab283ecfeab8961161386",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-063.json": {
+    "mtime": 1794711304.7577014,
+    "seen": 1795665989.902781,
+    "ast_hash": "0a377960a8b056162d73b85639790e5d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-064.json": {
+    "mtime": 1794711302.1506994,
+    "seen": 1795665989.902781,
+    "ast_hash": "308c2e576e069c7ed53452e16c6217a5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-065.json": {
+    "mtime": 1794711302.1446857,
+    "seen": 1795665989.902781,
+    "ast_hash": "263306d868234e607cf5e1c1aa10270b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-066.json": {
+    "mtime": 1794711317.730725,
+    "seen": 1795665989.902781,
+    "ast_hash": "8c15cfdf3dc103ac54185807f448fbae",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-067.json": {
+    "mtime": 1794711319.7008224,
+    "seen": 1795665989.902781,
+    "ast_hash": "9143a85f96b6d72636efca318bc88555",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-068.json": {
+    "mtime": 1794711316.1879249,
+    "seen": 1795665989.902781,
+    "ast_hash": "b4a87b14f8fe973188052460845bf672",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-069.json": {
+    "mtime": 1794711318.9553828,
+    "seen": 1795665989.902781,
+    "ast_hash": "286ef0b8bbf02194e2f9d4e73c982205",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-070.json": {
+    "mtime": 1794711335.1925583,
+    "seen": 1795665989.902781,
+    "ast_hash": "f9ba2b28d845b7021b041f91ed773c6d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-071.json": {
+    "mtime": 1794711333.5167434,
+    "seen": 1795665989.902781,
+    "ast_hash": "e10e8227700e23685676fda63007a106",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-072.json": {
+    "mtime": 1794711331.5433042,
+    "seen": 1795665989.902781,
+    "ast_hash": "5c2c06624d8b16c32b3735bfb9951b5f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-073.json": {
+    "mtime": 1794711334.466478,
+    "seen": 1795665989.902781,
+    "ast_hash": "ceb415535dd15d00179b7eb7ea0d3d1d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-074.json": {
+    "mtime": 1794711350.6627734,
+    "seen": 1795665989.902781,
+    "ast_hash": "cacd000a69573660819a21f1d834212e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-075.json": {
+    "mtime": 1794711347.9495986,
+    "seen": 1795665989.902781,
+    "ast_hash": "4f9ba0c30ea1223b23ce08bf65eaf494",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-076.json": {
+    "mtime": 1794711349.7064762,
+    "seen": 1795665989.902781,
+    "ast_hash": "2d0d25010434148cfcdb150dc3596251",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-077.json": {
+    "mtime": 1794711351.3752742,
+    "seen": 1795665989.902781,
+    "ast_hash": "8f1a09ba86de775b179a63b6c0433179",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-078.json": {
+    "mtime": 1794711367.964697,
+    "seen": 1795665989.902781,
+    "ast_hash": "5590baf9bcacee6a1c966258e8a08379",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-079.json": {
+    "mtime": 1794711366.2492602,
+    "seen": 1795665989.902781,
+    "ast_hash": "d2ea05b3c174b4d9e672056f07d655ce",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-080.json": {
+    "mtime": 1794711367.1477063,
+    "seen": 1795665989.902781,
+    "ast_hash": "e7b775e7617430a84c443f6f18d15072",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-081.json": {
+    "mtime": 1794711364.0325978,
+    "seen": 1795665989.902781,
+    "ast_hash": "1cc4cfbe6358bbef7572b56f152a4bc1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-082.json": {
+    "mtime": 1794711382.9262187,
+    "seen": 1795665989.902781,
+    "ast_hash": "ba865f40f511a460facf9983748e98a4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-083.json": {
+    "mtime": 1794711379.961897,
+    "seen": 1795665989.902781,
+    "ast_hash": "1761ef65be49a0ba7c18178167d4b507",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-084.json": {
+    "mtime": 1794711381.784378,
+    "seen": 1795665989.902781,
+    "ast_hash": "8ed83bdec3e27ec3126934395639fa24",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-085.json": {
+    "mtime": 1794711383.7842135,
+    "seen": 1795665989.902781,
+    "ast_hash": "2abbe7e039e6a759e7dc467eb6473e15",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-086.json": {
+    "mtime": 1794711396.051236,
+    "seen": 1795665989.902781,
+    "ast_hash": "aa252f89942c266bfa21ac902237039e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-087.json": {
+    "mtime": 1794711397.5335016,
+    "seen": 1795665989.902781,
+    "ast_hash": "6c2c1378fac1d821ef08f16e9d9e4f42",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-088.json": {
+    "mtime": 1794711396.909572,
+    "seen": 1795665989.902781,
+    "ast_hash": "a67d11dc125f469bfe276d4750288b51",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-089.json": {
+    "mtime": 1794711390.934982,
+    "seen": 1795665989.902781,
+    "ast_hash": "cd06b346444c741c5a336eac1296613f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-090.json": {
+    "mtime": 1794711394.7430112,
+    "seen": 1795665989.902781,
+    "ast_hash": "e89456a124d6c2cbf2dd91ed66ec828f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-091.json": {
+    "mtime": 1794711409.3857358,
+    "seen": 1795665989.902781,
+    "ast_hash": "3eca6ced12a887c10243ad87ad050e08",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-092.json": {
+    "mtime": 1794711406.7355914,
+    "seen": 1795665989.902781,
+    "ast_hash": "693a9e6d3736e007c50a4117b7ec8871",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-093.json": {
+    "mtime": 1794711404.173416,
+    "seen": 1795665989.902781,
+    "ast_hash": "346483ffc0767c2dad6ace2b591b9670",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-094.json": {
+    "mtime": 1794711402.1726222,
+    "seen": 1795665989.902781,
+    "ast_hash": "7e6f9417f954a9748ac762efd72726d7",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-095.json": {
+    "mtime": 1794711415.314626,
+    "seen": 1795665989.902781,
+    "ast_hash": "e88c2fe1119bfee54ae08156c6afc6ab",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-096.json": {
+    "mtime": 1794711412.4708142,
+    "seen": 1795665989.902781,
+    "ast_hash": "fda65d1ee84ce9837ef15763cb7df29d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-097.json": {
+    "mtime": 1794711419.5552566,
+    "seen": 1795665989.902781,
+    "ast_hash": "b098e21107a2a70f85458d820312964a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-098.json": {
+    "mtime": 1794711424.5039892,
+    "seen": 1795665989.902781,
+    "ast_hash": "4a487f7437dfec066459917355cd9c84",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-099.json": {
+    "mtime": 1794711427.5570524,
+    "seen": 1795665989.902781,
+    "ast_hash": "6645b1ddf308da39ca635181b03f571a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-100.json": {
+    "mtime": 1794711425.6718214,
+    "seen": 1795665989.902781,
+    "ast_hash": "5a55e1b908a8a0320412cc65aef17653",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-101.json": {
+    "mtime": 1794711429.2635968,
+    "seen": 1795665989.902781,
+    "ast_hash": "bc556b6654ad075470fb86777813dd4e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-102.json": {
+    "mtime": 1794711428.567955,
+    "seen": 1795665989.902781,
+    "ast_hash": "d18e99ce1029366466802f38e0fb4f43",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-103.json": {
+    "mtime": 1794711441.4866574,
+    "seen": 1795665989.902781,
+    "ast_hash": "6cd964f097911a83f7184084b581849c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-104.json": {
+    "mtime": 1794711438.6851573,
+    "seen": 1795665989.902781,
+    "ast_hash": "db8142751dd8d3610c2a9f1fbeb3cec1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-105.json": {
+    "mtime": 1794711440.133923,
+    "seen": 1795665989.902781,
+    "ast_hash": "e6964d8d5578fe580415934f148e9d3c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-106.json": {
+    "mtime": 1794711440.134949,
+    "seen": 1795665989.902781,
+    "ast_hash": "4087bc8a5cdfcc0a39a336cf1e4ba95e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-107.json": {
+    "mtime": 1794711452.1868496,
+    "seen": 1795665989.902781,
+    "ast_hash": "ae0776c524aa8054a593e4a24a48b171",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-108.json": {
+    "mtime": 1794711450.838681,
+    "seen": 1795665989.902781,
+    "ast_hash": "fcf4011aa9bcd4abf8f2bd59019c353c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-109.json": {
+    "mtime": 1794711445.001134,
+    "seen": 1795665989.902781,
+    "ast_hash": "b42e65c73a138d3efd5a66f20e5ba0c1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-110.json": {
+    "mtime": 1794711445.7959304,
+    "seen": 1795665989.902781,
+    "ast_hash": "450d1d61ac870db82fa8d3f56ca04f2a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-111.json": {
+    "mtime": 1794711449.5818222,
+    "seen": 1795665989.902781,
+    "ast_hash": "fed6edfb9885d0755032ad7705719c16",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-112.json": {
+    "mtime": 1794711454.1816106,
+    "seen": 1795665989.902781,
+    "ast_hash": "a495041503c6c6030783fb24475d9b01",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-113.json": {
+    "mtime": 1794711459.1176012,
+    "seen": 1795665989.902781,
+    "ast_hash": "17cdd9a3f08cce36e0bdd795016e6c34",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-114.json": {
+    "mtime": 1794711455.5357683,
+    "seen": 1795665989.902781,
+    "ast_hash": "3945f0c22b2081f83fe121e9f8062561",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-115.json": {
+    "mtime": 1794711463.3340316,
+    "seen": 1795665989.902781,
+    "ast_hash": "b20be41e6a697ce3b662db0312df5ee9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-116.json": {
+    "mtime": 1794711469.3116696,
+    "seen": 1795665989.902781,
+    "ast_hash": "fb867803134fe90ff10e8e41dd19c794",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-117.json": {
+    "mtime": 1794711472.9915242,
+    "seen": 1795665989.902781,
+    "ast_hash": "b6e4e79421363086b27a3dd638182882",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-118.json": {
+    "mtime": 1794711471.20528,
+    "seen": 1795665989.902781,
+    "ast_hash": "ed9ccf5ff808f2d5b969b4862e8f45a5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-119.json": {
+    "mtime": 1794711475.1150608,
+    "seen": 1795665989.902781,
+    "ast_hash": "4d47b445aeccadedd3e714d55e485f99",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-120.json": {
+    "mtime": 1794711475.4750354,
+    "seen": 1795665989.902781,
+    "ast_hash": "ad44bb6e9f568a8b947b0d0142ab9b84",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-121.json": {
+    "mtime": 1794711480.0636208,
+    "seen": 1795665989.902781,
+    "ast_hash": "3844d0a06872cb50c69da5d522083300",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_145_2020/7667ff02239e/page-122.json": {
+    "mtime": 1794711477.2275462,
+    "seen": 1795665989.902781,
+    "ast_hash": "ae6f460562a814fce51f97f28fc2b73b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-001.json": {
+    "mtime": 1794711490.8977091,
+    "seen": 1795665989.902781,
+    "ast_hash": "0378b13cbc0d806ea5b01497488f0c04",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-002.json": {
+    "mtime": 1794711489.9779773,
+    "seen": 1795665989.902781,
+    "ast_hash": "4392f4f31f8f7f3a17af6d3f8ff3214d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-003.json": {
+    "mtime": 1794711491.6143887,
+    "seen": 1795665989.902781,
+    "ast_hash": "803aee041a965265915e395bf4e69bf1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-004.json": {
+    "mtime": 1794711492.1949935,
+    "seen": 1795665989.902781,
+    "ast_hash": "6a9120f854b98cd1ffce1bb4447f47d0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-005.json": {
+    "mtime": 1794711502.966559,
+    "seen": 1795665989.902781,
+    "ast_hash": "15adab4f29787b06985d3c739932a0a1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-006.json": {
+    "mtime": 1794711505.078062,
+    "seen": 1795665989.902781,
+    "ast_hash": "9c75250807eb6d5b45a32f5be362497c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-007.json": {
+    "mtime": 1794711505.8451276,
+    "seen": 1795665989.902781,
+    "ast_hash": "bd5bd2562e8218a52babebfdc29221dd",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-008.json": {
+    "mtime": 1794711504.2960694,
+    "seen": 1795665989.902781,
+    "ast_hash": "9da460b73209a927fd6539abd4fb261c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-009.json": {
+    "mtime": 1794711514.5862298,
+    "seen": 1795665989.902781,
+    "ast_hash": "07b11f8f9e5a3fe6f7a8cb0ef74dbf33",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-010.json": {
+    "mtime": 1794711518.4376645,
+    "seen": 1795665989.902781,
+    "ast_hash": "9aaa7023057d4cec8fefe4c04ce467cf",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-011.json": {
+    "mtime": 1794711519.1922948,
+    "seen": 1795665989.902781,
+    "ast_hash": "b1bd171829cb3927ec93c7b7a64b6009",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-012.json": {
+    "mtime": 1794711520.5048778,
+    "seen": 1795665989.902781,
+    "ast_hash": "bc16028391ef4f2a0a6c47cfb00f8ad1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-013.json": {
+    "mtime": 1794711524.8963575,
+    "seen": 1795665989.902781,
+    "ast_hash": "2ced3ab163dae98facf381c3f14b366f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-014.json": {
+    "mtime": 1794711533.0094435,
+    "seen": 1795665989.902781,
+    "ast_hash": "acc10060d935e3da970f8a539a4e2d88",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-015.json": {
+    "mtime": 1794711529.9033642,
+    "seen": 1795665989.902781,
+    "ast_hash": "73903a21dfd87454467239024830be8c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-016.json": {
+    "mtime": 1794711532.1230662,
+    "seen": 1795665989.902781,
+    "ast_hash": "cc01afa603194c0b68553e8f3ae4483b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-017.json": {
+    "mtime": 1794711536.1919532,
+    "seen": 1795665989.902781,
+    "ast_hash": "47a3e3dda692715ee145e23fedafc770",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-018.json": {
+    "mtime": 1794711541.5655205,
+    "seen": 1795665989.902781,
+    "ast_hash": "8879ab635c6da751e5f6de8c2943b567",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-019.json": {
+    "mtime": 1794711545.8696632,
+    "seen": 1795665989.902781,
+    "ast_hash": "24f143fe4d997b8b40b0664fd412331c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-020.json": {
+    "mtime": 1794711544.542933,
+    "seen": 1795665989.902781,
+    "ast_hash": "30fa3b5af428cea4234c85274252e37e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-021.json": {
+    "mtime": 1794711547.9395156,
+    "seen": 1795665989.902781,
+    "ast_hash": "1888c18245f60292894fb4274f73e56e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-022.json": {
+    "mtime": 1794711555.3815346,
+    "seen": 1795665989.902781,
+    "ast_hash": "d00be8edf12eef9feb5b89e5d33bf6f5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-023.json": {
+    "mtime": 1794711559.7244456,
+    "seen": 1795665989.902781,
+    "ast_hash": "d1d39cc85bf03519ca4bf739ad207b8f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-024.json": {
+    "mtime": 1794711560.5538197,
+    "seen": 1795665989.902781,
+    "ast_hash": "03e8230366f3e2b94e2ee87c9ff0e974",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-025.json": {
+    "mtime": 1794711561.9446156,
+    "seen": 1795665989.902781,
+    "ast_hash": "998d4a29009fbbf09086d303b22d4081",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-026.json": {
+    "mtime": 1794711563.0844097,
+    "seen": 1795665989.902781,
+    "ast_hash": "1f04323c14aeeb8665b05cb85933e5f6",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-027.json": {
+    "mtime": 1794711570.3295567,
+    "seen": 1795665989.902781,
+    "ast_hash": "6ff44bbbf77b7a663a5cb7d125a8cb2b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-028.json": {
+    "mtime": 1794711570.8804252,
+    "seen": 1795665989.902781,
+    "ast_hash": "f94898808788ec550261e6005205b8dc",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-029.json": {
+    "mtime": 1794711575.9126673,
+    "seen": 1795665989.902781,
+    "ast_hash": "0aad53a5e98e930f0e4998c1a999af90",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-030.json": {
+    "mtime": 1794711573.5516293,
+    "seen": 1795665989.902781,
+    "ast_hash": "807a94eae65e698d5a6017b5a6be5a40",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-031.json": {
+    "mtime": 1794711578.0038853,
+    "seen": 1795665989.902781,
+    "ast_hash": "126ca54511d3f599ddf4a215a0d6ac23",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-032.json": {
+    "mtime": 1794711582.1034577,
+    "seen": 1795665989.902781,
+    "ast_hash": "5debeb04f4d94c6b1af0bb74929fe78c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-033.json": {
+    "mtime": 1794711583.5584114,
+    "seen": 1795665989.902781,
+    "ast_hash": "d925ce1e9c249d045bbd7ff4ac1dc535",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-034.json": {
+    "mtime": 1794711582.9434643,
+    "seen": 1795665989.902781,
+    "ast_hash": "d5ceceac6febc1c3808ac70349192343",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-035.json": {
+    "mtime": 1794711584.3334553,
+    "seen": 1795665989.902781,
+    "ast_hash": "8e9738307224abcf6b62eb65f3ee8192",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-036.json": {
+    "mtime": 1794711591.8645782,
+    "seen": 1795665989.902781,
+    "ast_hash": "e6debde9e8790a336676ffc9d41812ee",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-037.json": {
+    "mtime": 1794711592.4993398,
+    "seen": 1795665989.902781,
+    "ast_hash": "8461b8a4f60b6ab1b020f5939f8737e3",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-038.json": {
+    "mtime": 1794711601.4623764,
+    "seen": 1795665989.902781,
+    "ast_hash": "e75101852983d24c61c4b6f66300bef5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-039.json": {
+    "mtime": 1794711594.35286,
+    "seen": 1795665989.902781,
+    "ast_hash": "a2c82194f4fd08b62fe3ce9b6f0af23f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-040.json": {
+    "mtime": 1794711606.049669,
+    "seen": 1795665989.902781,
+    "ast_hash": "96a7d54f4e107d8adc6510f5f2f5e963",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-041.json": {
+    "mtime": 1794711606.7812111,
+    "seen": 1795665989.902781,
+    "ast_hash": "f9ed8d2d9fd857040b9dda547e3d5caf",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-042.json": {
+    "mtime": 1794711597.3925836,
+    "seen": 1795665989.902781,
+    "ast_hash": "d86d4fee3cf273b3bdcc5c10757641ed",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-043.json": {
+    "mtime": 1794711607.2609315,
+    "seen": 1795665989.902781,
+    "ast_hash": "ec27fcef20783e87e7cdaffac22d178b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-044.json": {
+    "mtime": 1794711611.1877453,
+    "seen": 1795665989.902781,
+    "ast_hash": "e71b980c66eaa235bfd201a1f1fea7fa",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-045.json": {
+    "mtime": 1794711613.0125844,
+    "seen": 1795665989.902781,
+    "ast_hash": "b46ef2b79b79efc52ce7d7716da5999a",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-046.json": {
+    "mtime": 1794711617.942487,
+    "seen": 1795665989.902781,
+    "ast_hash": "f4988c258b1fe267edc9a2913417f6f2",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-047.json": {
+    "mtime": 1794711611.740607,
+    "seen": 1795665989.902781,
+    "ast_hash": "df6ea3d2a63990e04c9e4321727bd64b",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-048.json": {
+    "mtime": 1794711623.3590796,
+    "seen": 1795665989.902781,
+    "ast_hash": "49a6281b30c6ebfebe6f201af7e4a9ce",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-049.json": {
+    "mtime": 1794711622.7202632,
+    "seen": 1795665989.902781,
+    "ast_hash": "53b22e1bedabe21941adc68e0656d5e0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-050.json": {
+    "mtime": 1794711616.6345255,
+    "seen": 1795665989.902781,
+    "ast_hash": "4da54aac0b6dd3b7358bf1a9c1b3f284",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-051.json": {
+    "mtime": 1794711625.3901787,
+    "seen": 1795665989.902781,
+    "ast_hash": "5f564539d03fc76dc410153e8306698e",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-052.json": {
+    "mtime": 1794711627.7730758,
+    "seen": 1795665989.902781,
+    "ast_hash": "86ebe367a6d343f06ba92582e85cb500",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-053.json": {
+    "mtime": 1794711631.9615598,
+    "seen": 1795665989.902781,
+    "ast_hash": "d4185a5ff59041552705836742da5c24",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-054.json": {
+    "mtime": 1794711627.9824848,
+    "seen": 1795665989.902781,
+    "ast_hash": "a90bf2ff797430bfdac516ce881da772",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_152_2020/7667ff02239e/page-055.json": {
+    "mtime": 1794711630.791874,
+    "seen": 1795665989.902781,
+    "ast_hash": "85b8a8e3ebe2acb14e205ed413f54105",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_161_2026/7667ff02239e/page-002.json": {
+    "mtime": 1794711649.8842163,
+    "seen": 1795665989.902781,
+    "ast_hash": "dccf6a717fdeff70141dfbde39138c48",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_161_2026/7667ff02239e/page-003.json": {
+    "mtime": 1794711654.4117515,
+    "seen": 1795665989.902781,
+    "ast_hash": "5d0ed38724038e96665b57f412dad258",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_161_2026/7667ff02239e/page-004.json": {
+    "mtime": 1794711652.8947082,
+    "seen": 1795665989.902781,
+    "ast_hash": "9f62a4de89129b65428f1a2f31afbdf9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_161_2026/7667ff02239e/page-005.json": {
+    "mtime": 1794711654.4117515,
+    "seen": 1795665989.902781,
+    "ast_hash": "22afaae8edc3eaf6d2d11ce3851ae980",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_161_2026/7667ff02239e/page-006.json": {
+    "mtime": 1794711663.063468,
+    "seen": 1795665989.902781,
+    "ast_hash": "9c34ecd0c72881dbfb46bd1f66f7382d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_161_2026/7667ff02239e/page-007.json": {
+    "mtime": 1794711659.749739,
+    "seen": 1795665989.902781,
+    "ast_hash": "a7162d4a275654e57ab971d913dfccd8",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-001.json": {
+    "mtime": 1794711683.3943622,
+    "seen": 1795665989.902781,
+    "ast_hash": "8734ba75ef2d7ccdbca87c787f80c60d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-002.json": {
+    "mtime": 1794711690.0898843,
+    "seen": 1795665989.902781,
+    "ast_hash": "4ca476c30a83d682e01300f7e43c1ca4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-003.json": {
+    "mtime": 1794711688.829959,
+    "seen": 1795665989.902781,
+    "ast_hash": "42ef38acb708b3c28c26960b3322f2f5",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-004.json": {
+    "mtime": 1794711687.2043114,
+    "seen": 1795665989.902781,
+    "ast_hash": "691e2cb4ce2552017303503b3d108604",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-005.json": {
+    "mtime": 1794711698.6328888,
+    "seen": 1795665989.902781,
+    "ast_hash": "f8c6ea9ab01c4002475096e85175120d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-006.json": {
+    "mtime": 1794711718.7840793,
+    "seen": 1795665989.902781,
+    "ast_hash": "2c42f99c7c6fb903b1cadc4232270d52",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-007.json": {
+    "mtime": 1794711712.0524552,
+    "seen": 1795665989.902781,
+    "ast_hash": "c46a2e23d971815f55a2dbf3074f6d72",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-008.json": {
+    "mtime": 1794711714.581264,
+    "seen": 1795665989.902781,
+    "ast_hash": "2ee63dc65bb88ebde4d8e724bf7ab819",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-009.json": {
+    "mtime": 1794711727.7867973,
+    "seen": 1795665989.902781,
+    "ast_hash": "0afe4f5340d23b373f6d3296776e81e9",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-010.json": {
+    "mtime": 1794711755.733668,
+    "seen": 1795665989.902781,
+    "ast_hash": "6face3fbfd38d2b4e9763fe7d918bd66",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-011.json": {
+    "mtime": 1794711752.4960258,
+    "seen": 1795665989.902781,
+    "ast_hash": "16ced82f862d3548af56099007aa13b8",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-012.json": {
+    "mtime": 1794711748.4016001,
+    "seen": 1795665989.902781,
+    "ast_hash": "3caaef15eba09301a60c76e87185a11f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-013.json": {
+    "mtime": 1794711752.5043797,
+    "seen": 1795665989.902781,
+    "ast_hash": "d616ad9c256b9f95193c1832abeaffa1",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-014.json": {
+    "mtime": 1794711791.6591125,
+    "seen": 1795665989.902781,
+    "ast_hash": "c2715087823fa42220a7d260f8a9f8de",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-015.json": {
+    "mtime": 1794711791.3578887,
+    "seen": 1795665989.902781,
+    "ast_hash": "2132b01bdb622f7fdaabd3fadfdefeb0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-016.json": {
+    "mtime": 1794711791.5286708,
+    "seen": 1795665989.902781,
+    "ast_hash": "4e52e8cacb48cf313e1cb1b10244cc89",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-017.json": {
+    "mtime": 1794711788.41768,
+    "seen": 1795665989.902781,
+    "ast_hash": "9e6d1e8f18097abe5517b2d86c20e73f",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_337_2025/7667ff02239e/page-018.json": {
+    "mtime": 1794711801.822351,
+    "seen": 1795665989.902781,
+    "ast_hash": "b226deb9da71e02710a390dff7fbaf98",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-001.json": {
+    "mtime": 1794711828.921208,
+    "seen": 1795665989.902781,
+    "ast_hash": "b217e215a8d83c54d73c7c9b921e559d",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-002.json": {
+    "mtime": 1794711832.9922824,
+    "seen": 1795665989.902781,
+    "ast_hash": "61f654591dc4c9e15ffb5654f2dd1d9c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-003.json": {
+    "mtime": 1794711841.9931328,
+    "seen": 1795665989.902781,
+    "ast_hash": "d39a58c7ad4f6155b9ff965c1325cead",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-004.json": {
+    "mtime": 1794711825.7131176,
+    "seen": 1795665989.902781,
+    "ast_hash": "921614cf41a3e9eb06bb1f5826fdd103",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-005.json": {
+    "mtime": 1794711851.8749275,
+    "seen": 1795665989.902781,
+    "ast_hash": "198a4b7a0adddb1a243e854f16fabc47",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-006.json": {
+    "mtime": 1794711849.62084,
+    "seen": 1795665989.902781,
+    "ast_hash": "d44ce62d565b657c50f9f5b84b3c52a4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-007.json": {
+    "mtime": 1794711851.8294315,
+    "seen": 1795665989.902781,
+    "ast_hash": "3cf94f16fb2afcb78e783e4aba4ecd11",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_38_2022/7667ff02239e/page-008.json": {
+    "mtime": 1794711854.2375321,
+    "seen": 1795665989.902781,
+    "ast_hash": "3b9ade698e1310284aa23b1fb049a66c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-001.json": {
+    "mtime": 1794711873.6138167,
+    "seen": 1795665989.902781,
+    "ast_hash": "3a198cb0729ae234bf96c527324f4531",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-002.json": {
+    "mtime": 1794711876.212291,
+    "seen": 1795665989.902781,
+    "ast_hash": "cbe6f17fa858554634ee9680f63ae49c",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-003.json": {
+    "mtime": 1794711877.937655,
+    "seen": 1795665989.902781,
+    "ast_hash": "9f10eec9e8e343cb17b5efb2f9708d33",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-004.json": {
+    "mtime": 1794711871.521064,
+    "seen": 1795665989.902781,
+    "ast_hash": "6a034e7a58bb42b8d90e102b23ad5243",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-005.json": {
+    "mtime": 1794711888.4331896,
+    "seen": 1795665989.902781,
+    "ast_hash": "7887483761cdc93528157f48208d1594",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-006.json": {
+    "mtime": 1794711886.9062247,
+    "seen": 1795665989.902781,
+    "ast_hash": "0fd5b869ac384558a3768cff81b2ef49",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-007.json": {
+    "mtime": 1794711889.5254781,
+    "seen": 1795665989.902781,
+    "ast_hash": "e201f0558c79f844bb173c6b44ba06a4",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-008.json": {
+    "mtime": 1794711891.47626,
+    "seen": 1795665989.902781,
+    "ast_hash": "13a0c33ad56d0a9156f98ccc64e8eca0",
+    "semantic_hash": ""
+  },
+  "data/ocr/nd_74_2024/7667ff02239e/page-009.json": {
+    "mtime": 1794711892.5305831,
+    "seen": 1795665989.902781,
+    "ast_hash": "c5e2b78de2df7644a45d4ff3420250da",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_01_bld/7667ff02239e/page-001.json": {
+    "mtime": 1794712041.710834,
+    "seen": 1795665989.902781,
+    "ast_hash": "4c822a19f10b720cb92e1d52ea4a9b70",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_01_bld/7667ff02239e/page-002.json": {
+    "mtime": 1794712040.2507095,
+    "seen": 1795665989.902781,
+    "ast_hash": "58d8f58bccf7a1333e11c8bcb044f7bc",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_01_bld/7667ff02239e/page-003.json": {
+    "mtime": 1794712041.3672674,
+    "seen": 1795665989.902781,
+    "ast_hash": "d6d7862636aa7be317b4ae59b85e9110",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-001.json": {
+    "mtime": 1794711905.8771884,
+    "seen": 1795665989.902781,
+    "ast_hash": "60a8e5fc67b5a2bdac66037793e061ca",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-002.json": {
+    "mtime": 1794711907.4837472,
+    "seen": 1795665989.902781,
+    "ast_hash": "3d524b849a77c845775b3ae48d89c30b",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-003.json": {
+    "mtime": 1794711909.178938,
+    "seen": 1795665989.902781,
+    "ast_hash": "49c84be09964663b3d51a929dcc25270",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-004.json": {
+    "mtime": 1794711910.6902227,
+    "seen": 1795665989.902781,
+    "ast_hash": "b6eb570661236a30ee4c1492411e26b6",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-005.json": {
+    "mtime": 1794711921.4288301,
+    "seen": 1795665989.902781,
+    "ast_hash": "f18e2f0fad002f38f25c4bb3926716d8",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-006.json": {
+    "mtime": 1794711919.4510891,
+    "seen": 1795665989.902781,
+    "ast_hash": "14283c059a10ed2c55b111435cc5049f",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-007.json": {
+    "mtime": 1794711922.5968227,
+    "seen": 1795665989.902781,
+    "ast_hash": "5e73f86010e13a79c69437a2cf30c375",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-008.json": {
+    "mtime": 1794711923.3926086,
+    "seen": 1795665989.902781,
+    "ast_hash": "4296d0163833dc2b95c3210a78afe903",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-009.json": {
+    "mtime": 1794711932.9896173,
+    "seen": 1795665989.902781,
+    "ast_hash": "3cc38dc2343d0357f37ecafe9d87550e",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-010.json": {
+    "mtime": 1794711935.425797,
+    "seen": 1795665989.902781,
+    "ast_hash": "97da39bd480458442c3a8f9d63192817",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-011.json": {
+    "mtime": 1794711936.5919836,
+    "seen": 1795665989.902781,
+    "ast_hash": "63ac47e6f63299286d6995bae1e671fd",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-012.json": {
+    "mtime": 1794711939.01226,
+    "seen": 1795665989.902781,
+    "ast_hash": "5bd1bcbb6fe51b09469c77566d58cedf",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-013.json": {
+    "mtime": 1794711947.836343,
+    "seen": 1795665989.902781,
+    "ast_hash": "ecd844a3663d72db948854018428af11",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-014.json": {
+    "mtime": 1794711948.9381883,
+    "seen": 1795665989.902781,
+    "ast_hash": "39c8613e18fd3e6a7be8b3cad649cda8",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-015.json": {
+    "mtime": 1794711952.2604065,
+    "seen": 1795665989.902781,
+    "ast_hash": "942e86bebf246dddfc84fad34e92f83f",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-016.json": {
+    "mtime": 1794711953.2067695,
+    "seen": 1795665989.902781,
+    "ast_hash": "98c83997291cd20a858bc7d5910ecdf8",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-017.json": {
+    "mtime": 1794711959.382998,
+    "seen": 1795665989.902781,
+    "ast_hash": "d5b21c25a896b1db05e46d5544d3fd04",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-018.json": {
+    "mtime": 1794711958.4924657,
+    "seen": 1795665989.902781,
+    "ast_hash": "b66744793922a983c65e540617253aec",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-019.json": {
+    "mtime": 1794711970.0891137,
+    "seen": 1795665989.902781,
+    "ast_hash": "2bd05df9fa7b694db1231418b183468d",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-020.json": {
+    "mtime": 1794711964.2127419,
+    "seen": 1795665989.902781,
+    "ast_hash": "95a86a75e00a94c5785161c1a5ea94a0",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-021.json": {
+    "mtime": 1794711966.2843223,
+    "seen": 1795665989.902781,
+    "ast_hash": "fe58f5c9cf7baa16782bdd93ffd4134d",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-022.json": {
+    "mtime": 1794711964.9145575,
+    "seen": 1795665989.902781,
+    "ast_hash": "1026f83b60af98b347bf611f69bab392",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-023.json": {
+    "mtime": 1794711971.6468346,
+    "seen": 1795665989.902781,
+    "ast_hash": "6f6a332fcd974db2ef92f0929ef3ac51",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_08_2026/7667ff02239e/page-024.json": {
+    "mtime": 1794711971.6603754,
+    "seen": 1795665989.902781,
+    "ast_hash": "4a52f6042749714ffc87dcb960c70489",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_18_2021/7667ff02239e/page-001.json": {
+    "mtime": 1794711998.7344458,
+    "seen": 1795665989.902781,
+    "ast_hash": "ab700c375d3c79999d684b46a3a7d1e5",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_18_2021/7667ff02239e/page-002.json": {
+    "mtime": 1794712000.3906937,
+    "seen": 1795665989.902781,
+    "ast_hash": "cf76bc13efd6e6ed5a4772f5474be111",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_18_2021/7667ff02239e/page-003.json": {
+    "mtime": 1794712000.5226915,
+    "seen": 1795665989.902781,
+    "ast_hash": "070d1e6b6ed636b53614b1e2ad68eaca",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_18_2021/7667ff02239e/page-004.json": {
+    "mtime": 1794711995.6822524,
+    "seen": 1795665989.902781,
+    "ast_hash": "fb8a8c15cc8dd72ffa0d451b9f538bd0",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-001.json": {
+    "mtime": 1794712021.5892484,
+    "seen": 1795665989.902781,
+    "ast_hash": "3bf9a5ed1267e9a22317e093bffda534",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-002.json": {
+    "mtime": 1794712023.2586284,
+    "seen": 1795665989.902781,
+    "ast_hash": "8555d36e683ba87908c385b619e0d230",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-003.json": {
+    "mtime": 1794712024.7388709,
+    "seen": 1795665989.902781,
+    "ast_hash": "91934e21d2064c28326e679a7fabc1a6",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-004.json": {
+    "mtime": 1794712017.4332821,
+    "seen": 1795665989.902781,
+    "ast_hash": "4a6098ff93d46ac49a116789812de8d3",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-005.json": {
+    "mtime": 1794712029.987679,
+    "seen": 1795665989.902781,
+    "ast_hash": "15a671c84bb9ae70cc5eaf419db966d6",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-006.json": {
+    "mtime": 1794712030.2288396,
+    "seen": 1795665989.902781,
+    "ast_hash": "016d31fa2d1642f7fea4b3b6264a88d7",
+    "semantic_hash": ""
+  },
+  "data/ocr/tt_24_2022/7667ff02239e/page-007.json": {
+    "mtime": 1794712031.2759838,
+    "seen": 1795665989.902781,
+    "ast_hash": "e8338c082762824844ee2458d9d3d400",
+    "semantic_hash": ""
+  },
+  "data/ocr/vietocr/base.yml": {
+    "mtime": 1794723645.3093917,
+    "seen": 1795665989.902781,
+    "ast_hash": "af55db29e6587f52cfc1822611449bb2",
+    "semantic_hash": ""
+  },
+  "data/ocr/vietocr/vgg-transformer.yml": {
+    "mtime": 1794723442.6808932,
+    "seen": 1795665989.902781,
+    "ast_hash": "0f0138cbe2fa5ac580f6ccb26028a06a",
+    "semantic_hash": ""
+  },
+  "data/processed/corpus_audit_full.json": {
+    "mtime": 1794653119.6232853,
+    "seen": 1795665989.902781,
+    "ast_hash": "0115b8af5f183cc0d78332561233fe8b",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/1.1/prompt_1_1.py": {
+    "mtime": 1794650836.9211562,
+    "seen": 1795665989.902781,
+    "ast_hash": "42d30eced16b212d69ea6cefef18225a",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/1.2/prompt_1_2.py": {
+    "mtime": 1794650718.4756358,
+    "seen": 1795665989.902781,
+    "ast_hash": "6cc0446ffa688e4727d377c17ee69d99",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/1.3/prompt_1_3.py": {
+    "mtime": 1794650718.5483785,
+    "seen": 1795665989.902781,
+    "ast_hash": "68ce102da26bb50f2a97a33b49169030",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/1.4/prompt_1_4.py": {
+    "mtime": 1794650719.4092145,
+    "seen": 1795665989.902781,
+    "ast_hash": "df3c03c0253aa516925ea36e941a925e",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/1.5/prompt_1_5.py": {
+    "mtime": 1794650719.488932,
+    "seen": 1795665989.902781,
+    "ast_hash": "8e8226930a0ea9dae0b91c12cc806193",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/2.1/prompt_2_1.py": {
+    "mtime": 1794650719.4570775,
+    "seen": 1795665989.902781,
+    "ast_hash": "09b20d9aa22a1eaf9d4daf625c66a3af",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/2.2/prompt_2_2.py": {
+    "mtime": 1794650719.577871,
+    "seen": 1795665989.902781,
+    "ast_hash": "75908231b26f634908800d1cb7fdb636",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/2.3/prompt_2_3.py": {
+    "mtime": 1794650720.370587,
+    "seen": 1795665989.902781,
+    "ast_hash": "57aa4b3e83cec9445eaa885d0ee45730",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/2.4/prompt_2_4.py": {
+    "mtime": 1794650720.295953,
+    "seen": 1795665989.902781,
+    "ast_hash": "d538daf55a5bdc5bdbdb4513b70ae8ff",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/2.5/prompt_2_5.py": {
+    "mtime": 1794650720.4029655,
+    "seen": 1795665989.902781,
+    "ast_hash": "c4deae26eee0e942c3f41b4a5dce303e",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/3.1/prompt_3_1.py": {
+    "mtime": 1794650720.519052,
+    "seen": 1795665989.902781,
+    "ast_hash": "126aaa24cd79553317ccdf0600071f3d",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/3.2/prompt_3_2.py": {
+    "mtime": 1794650721.2166495,
+    "seen": 1795665989.902781,
+    "ast_hash": "98845eae3157e67485adda7e61982e6f",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/3.3/prompt_3_3.py": {
+    "mtime": 1794650721.286582,
+    "seen": 1795665989.902781,
+    "ast_hash": "ff1b3f645569ba645c35cc3d4b21b647",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/3.4/prompt_3_4.py": {
+    "mtime": 1794650721.3015099,
+    "seen": 1795665989.902781,
+    "ast_hash": "daceadfcfa2b5f98f1070aec02dbed45",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/3.5/prompt_3_5.py": {
+    "mtime": 1794650721.3974235,
+    "seen": 1795665989.902781,
+    "ast_hash": "8c4605035e9963bc26b2a81a220c5d57",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/4.1/prompt_4_1.py": {
+    "mtime": 1794650722.1244066,
+    "seen": 1795665989.902781,
+    "ast_hash": "5002bdbc405de77856161cde223f5249",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/4.2/prompt_4_2.py": {
+    "mtime": 1794650722.3033261,
+    "seen": 1795665989.902781,
+    "ast_hash": "6806bda86469416ac655c10daf6ec641",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/4.3/prompt_4_3.py": {
+    "mtime": 1794650722.4028156,
+    "seen": 1795665989.902781,
+    "ast_hash": "d2968ea7ff1b1354a5a3301a352a7716",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/5.1/prompt_5_1.py": {
+    "mtime": 1794650722.4666724,
+    "seen": 1795665989.902781,
+    "ast_hash": "fb6b59f9889df20b33f12f46023320de",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/5.2/prompt_5_2.py": {
+    "mtime": 1794650723.1849372,
+    "seen": 1795665989.902781,
+    "ast_hash": "c680610f19719a3d52b867db1884439a",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/5.3/prompt_5_3_legal_ethics_cases.py": {
+    "mtime": 1794650723.2993653,
+    "seen": 1795665989.902781,
+    "ast_hash": "e25eb590d8a927a5f417871471738953",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/5.4/prompt_5_4.py": {
+    "mtime": 1794650723.9246266,
+    "seen": 1795665989.902781,
+    "ast_hash": "01e255719c282773a090e66927391d3b",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/infer.sh": {
+    "mtime": 1794650724.2581065,
+    "seen": 1795665989.902781,
+    "ast_hash": "e760ed5c4199058fd65f57b0cada8998",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/inference.py": {
+    "mtime": 1794650725.8639073,
+    "seen": 1795665989.902781,
+    "ast_hash": "298cbe6b332055e83183e0759f904e3d",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/pyproject.toml": {
+    "mtime": 1794650725.0674827,
+    "seen": 1795665989.902781,
+    "ast_hash": "d679bb5df038040018bb0fb3b7838af8",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/src/evaluation.py": {
+    "mtime": 1794650725.4170942,
+    "seen": 1795665989.902781,
+    "ast_hash": "6d443a9037213dccf996fb2a9b0501f6",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/llama2_7b.json": {
+    "mtime": 1794650726.8672848,
+    "seen": 1795665989.902781,
+    "ast_hash": "e392a911c1ad4230baecfa4c171b046a",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/vllm_serving.sh": {
+    "mtime": 1794650727.8410156,
+    "seen": 1795665989.902781,
+    "ast_hash": "7c46f702a44ff3c34dbd078f8bdd4f58",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/question.json": {
+    "mtime": 1794636881.7637076,
+    "seen": 1795665989.902781,
+    "ast_hash": "63a77e801f96df46dff1a43912bd812d",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/vlegal_labor_extract.py": {
+    "mtime": 1794651099.7153509,
+    "seen": 1795665989.902781,
+    "ast_hash": "8808ceb5361cd6147c8493ddd210c326",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_300/chunk_stats.json": {
+    "mtime": 1794380788.0916557,
+    "seen": 1795665989.902781,
+    "ast_hash": "0feb312379737fc7accf81e79480d6a9",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_300/corpus_status.json": {
+    "mtime": 1794380788.0856152,
+    "seen": 1795665989.902781,
+    "ast_hash": "b6aa923ed2a83c7c52964fef8de9b74f",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_300/parse_reports/labor_code_2019.json": {
+    "mtime": 1794380788.0668974,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_300/run_manifest.json": {
+    "mtime": 1794380788.152021,
+    "seen": 1795665989.902781,
+    "ast_hash": "8b054b2794e014d01ef675c5ad48d07d",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_500/chunk_stats.json": {
+    "mtime": 1794380788.200071,
+    "seen": 1795665989.902781,
+    "ast_hash": "c212bacaa28019feca78071c3dabb80e",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_500/corpus_status.json": {
+    "mtime": 1794380788.200071,
+    "seen": 1795665989.902781,
+    "ast_hash": "e09c582fb1856d1741b75536a9ef88bb",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_500/parse_reports/labor_code_2019.json": {
+    "mtime": 1794380788.1870818,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_500/run_manifest.json": {
+    "mtime": 1794380788.2635086,
+    "seen": 1795665989.902781,
+    "ast_hash": "dd3bedd82bba3a9a85063782596cf1e5",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_800/chunk_stats.json": {
+    "mtime": 1794380788.8297007,
+    "seen": 1795665989.902781,
+    "ast_hash": "e0f608e746827058b59b96be7ebb97ba",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_800/corpus_status.json": {
+    "mtime": 1794380788.8297007,
+    "seen": 1795665989.902781,
+    "ast_hash": "9d6db01b3929a6ef7d89bc1b7861bf1e",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_800/parse_reports/labor_code_2019.json": {
+    "mtime": 1794380788.813706,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_fixed_800/run_manifest.json": {
+    "mtime": 1794380788.885415,
+    "seen": 1795665989.902781,
+    "ast_hash": "887e1ae3ea7ef359593be1f1971128dc",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_legal_aware/chunk_stats.json": {
+    "mtime": 1794380751.0692203,
+    "seen": 1795665989.902781,
+    "ast_hash": "c10783d5ab7a5dea285af278fd5a2fc9",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_legal_aware/corpus_status.json": {
+    "mtime": 1794380751.0692203,
+    "seen": 1795665989.902781,
+    "ast_hash": "7c787e5a6ee7dc338a191453c0d59966",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_legal_aware/parse_reports/labor_code_2019.json": {
+    "mtime": 1794380751.0532835,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/final_rebuild/rebuild_legal_aware/run_manifest.json": {
+    "mtime": 1794380751.1257324,
+    "seen": 1795665989.902781,
+    "ast_hash": "7968e3aef85ffd2cafb05f4ae1623983",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild2/rebuild_legal_aware/chunk_stats.json": {
+    "mtime": 1794378829.7490654,
+    "seen": 1795665989.902781,
+    "ast_hash": "c10783d5ab7a5dea285af278fd5a2fc9",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild2/rebuild_legal_aware/corpus_status.json": {
+    "mtime": 1794378829.7490654,
+    "seen": 1795665989.902781,
+    "ast_hash": "7c787e5a6ee7dc338a191453c0d59966",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild2/rebuild_legal_aware/parse_reports/labor_code_2019.json": {
+    "mtime": 1794378829.712462,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild2/rebuild_legal_aware/run_manifest.json": {
+    "mtime": 1794378829.8511164,
+    "seen": 1795665989.902781,
+    "ast_hash": "41d1587b1dec038404cbca92d1e8aba0",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild3/rebuild_fixed_300/chunk_stats.json": {
+    "mtime": 1794378867.5284576,
+    "seen": 1795665989.902781,
+    "ast_hash": "0feb312379737fc7accf81e79480d6a9",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild3/rebuild_fixed_300/corpus_status.json": {
+    "mtime": 1794378867.5208187,
+    "seen": 1795665989.902781,
+    "ast_hash": "b6aa923ed2a83c7c52964fef8de9b74f",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild3/rebuild_fixed_300/parse_reports/labor_code_2019.json": {
+    "mtime": 1794378867.5041418,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild3/rebuild_fixed_300/run_manifest.json": {
+    "mtime": 1794378867.6023712,
+    "seen": 1795665989.902781,
+    "ast_hash": "74e6b1b23f15e5a2a1630dd695fcb236",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild4/rebuild_fixed_500/chunk_stats.json": {
+    "mtime": 1794378894.070299,
+    "seen": 1795665989.902781,
+    "ast_hash": "c212bacaa28019feca78071c3dabb80e",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild4/rebuild_fixed_500/corpus_status.json": {
+    "mtime": 1794378894.064369,
+    "seen": 1795665989.902781,
+    "ast_hash": "e09c582fb1856d1741b75536a9ef88bb",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild4/rebuild_fixed_500/parse_reports/labor_code_2019.json": {
+    "mtime": 1794378894.0473723,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild4/rebuild_fixed_500/run_manifest.json": {
+    "mtime": 1794378894.1392765,
+    "seen": 1795665989.902781,
+    "ast_hash": "04570e06805b9dc16fe64bca0f6ec6df",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild5/rebuild_fixed_800/chunk_stats.json": {
+    "mtime": 1794378894.7206485,
+    "seen": 1795665989.902781,
+    "ast_hash": "e0f608e746827058b59b96be7ebb97ba",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild5/rebuild_fixed_800/corpus_status.json": {
+    "mtime": 1794378894.7195942,
+    "seen": 1795665989.902781,
+    "ast_hash": "9d6db01b3929a6ef7d89bc1b7861bf1e",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild5/rebuild_fixed_800/parse_reports/labor_code_2019.json": {
+    "mtime": 1794378894.703046,
+    "seen": 1795665989.902781,
+    "ast_hash": "4429d8e2ad233418d3ed3ee04cecb54d",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild5/rebuild_fixed_800/run_manifest.json": {
+    "mtime": 1794378894.7834158,
+    "seen": 1795665989.902781,
+    "ast_hash": "c56c67c40fc76bc6f168d933a5a313cf",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild/tmp_rebuild/chunk_stats.json": {
+    "mtime": 1794377754.0795927,
+    "seen": 1795665989.902781,
+    "ast_hash": "4c319cf1c6ee793bf78c4fbecff8f27f",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild/tmp_rebuild/corpus_status.json": {
+    "mtime": 1794377754.0795927,
+    "seen": 1795665989.902781,
+    "ast_hash": "c101d139682ac53d5c47b0868fe4e426",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild/tmp_rebuild/parse_reports/labor_code_2019.json": {
+    "mtime": 1794377754.0550625,
+    "seen": 1795665989.902781,
+    "ast_hash": "10382c24252644c333ba6a1df0f25fb8",
+    "semantic_hash": ""
+  },
+  "out/tmp_rebuild/tmp_rebuild/run_manifest.json": {
+    "mtime": 1794377754.1969965,
+    "seen": 1795665989.902781,
+    "ast_hash": "4345d6726c8d43353df298b57dffd13b",
+    "semantic_hash": ""
+  },
+  "scripts/build_gold_retrieval.py": {
+    "mtime": 1794664080.1160269,
+    "seen": 1795665989.902781,
+    "ast_hash": "128069e176f8fa77ed5feef663902483",
+    "semantic_hash": ""
+  },
+  "scripts/measure_chunk_tokens.py": {
+    "mtime": 1794333148.5510144,
+    "seen": 1795665989.902781,
+    "ast_hash": "08f450fa7cc0451087f418e9f553e4bb",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/vietocr_post.py": {
+    "mtime": 1794928995.220096,
+    "seen": 1795665989.902781,
+    "ast_hash": "7b1ee3e234216909b42f0ea867751b89",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/retrieval/chunks.py": {
+    "mtime": 1795665766.978798,
+    "seen": 1795665989.902781,
+    "ast_hash": "95c89dc2e7ccc1079aef2744a342b828",
+    "semantic_hash": ""
+  },
+  "tests/cer/compare_paddle.py": {
+    "mtime": 1795665842.690915,
+    "seen": 1795665989.902781,
+    "ast_hash": "eaa6c87ea2c355b7f4acb9b48aa4b9aa",
+    "semantic_hash": ""
+  },
+  "tests/cer/compute_cer.py": {
+    "mtime": 1796040581.5716567,
+    "seen": 1796040609.0543895,
+    "ast_hash": "090c145f7c7d9d2c214f7b71639d4334",
+    "semantic_hash": ""
+  },
+  "tests/cer/render_dev_pages.py": {
+    "mtime": 1796040581.578168,
+    "seen": 1796040609.0543895,
+    "ast_hash": "8beaa9579f68dce149ba5ebd58f7c36a",
+    "semantic_hash": ""
+  },
+  "tests/cer/runs/9ac7c409f486487b81e77515d7907110/config.json": {
+    "mtime": 1795665874.6613955,
+    "seen": 1795665989.902781,
+    "ast_hash": "e31c9d289c61395fa1110cecd4bed717",
+    "semantic_hash": ""
+  },
+  "tests/cer/runs/9ac7c409f486487b81e77515d7907110/metrics.json": {
+    "mtime": 1795665917.7900946,
+    "seen": 1795665989.902781,
+    "ast_hash": "b06b3a31cf7c6c50fa87c8ad6e3427ce",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1794330703.777672,
+    "seen": 1795665989.902781,
+    "ast_hash": "8b9a94e0071dafb5382cdd2e45341fbf",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796716637.3453462,
+    "seen": 1796716755.64004,
+    "ast_hash": "9f00196a38bc9aa4c6cc5095f5173a48",
+    "semantic_hash": ""
+  },
+  "docs/qa_schema.md": {
+    "mtime": 1794275835.3408468,
+    "seen": 1795665989.902781,
+    "ast_hash": "9b6901bc571d8e09dcfb9bad12e77fdc",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/2.5/intents.txt": {
+    "mtime": 1794650720.338974,
+    "seen": 1795665989.902781,
+    "ast_hash": "ee0888f508b9dcc7c92e2e78b8c0fbe4",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/LICENSE.txt": {
+    "mtime": 1794650724.4942863,
+    "seen": 1795665989.902781,
+    "ast_hash": "7838c2db92497ccf44acc3839e7c1038",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/README.md": {
+    "mtime": 1794650725.0765018,
+    "seen": 1795665989.902781,
+    "ast_hash": "f7d80414f2c51c7b129ad77afb1740e6",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/blossom.jinja": {
+    "mtime": 1794650726.692335,
+    "seen": 1795665989.902781,
+    "ast_hash": "ef21fe776747d9c9059e2246bc5c45a6",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/cmc.jinja": {
+    "mtime": 1794650726.1711235,
+    "seen": 1795665989.902781,
+    "ast_hash": "435dad374a5253ba9a2778ef703fdc59",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/gemma.jinja": {
+    "mtime": 1794650726.2085817,
+    "seen": 1795665989.902781,
+    "ast_hash": "140aa873a2780ddc2f8f6fb91dc11d07",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/gptoss_20b.jinja": {
+    "mtime": 1794650726.0707316,
+    "seen": 1795665989.902781,
+    "ast_hash": "4d4366d7bcdeb848ad0aebc3ef06d514",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/internlm_chat.jinja": {
+    "mtime": 1794650726.3029501,
+    "seen": 1795665989.902781,
+    "ast_hash": "cccfe46b27c406ea33190bf006a64dcc",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/llama2_7b.jinja": {
+    "mtime": 1794650726.7248695,
+    "seen": 1795665989.902781,
+    "ast_hash": "b2b942b5da08efe63350d890bd47e8a2",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/seallm1_5.jinja": {
+    "mtime": 1794650727.2185843,
+    "seen": 1795665989.902781,
+    "ast_hash": "8ff422a26fbcbc71194dab8b88db45e6",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/vlsp-qwen3-4b.jinja": {
+    "mtime": 1794650727.0826352,
+    "seen": 1795665989.902781,
+    "ast_hash": "ae518d20e400c6e67716982491e5c37d",
+    "semantic_hash": ""
+  },
+  "gold_preprocess/data/vlegal/templates/vlsp-qwen3-4b_no_reason.jinja": {
+    "mtime": 1794650727.1221454,
+    "seen": 1795665989.902781,
+    "ast_hash": "6932951e3f344318265445d6ee0ba40d",
+    "semantic_hash": ""
+  },
+  "reports/ocr_pages85-86.txt": {
+    "mtime": 1792225823.2244728,
+    "seen": 1795665989.902781,
+    "ast_hash": "e16b0eda67e1a1dd6424037457646e8e",
+    "semantic_hash": ""
+  },
+  "requirements-dev.txt": {
+    "mtime": 1791358611.6928096,
+    "seen": 1795665989.902781,
+    "ast_hash": "d7068f2dd6152c2e7d9a7cb54aac6d0d",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1791358750.507608,
+    "seen": 1795665989.902781,
+    "ast_hash": "df94ce40aa1589e5860a7dcbd2a0cf86",
+    "semantic_hash": ""
+  },
+  "tests/cer/CER_REPORT.md": {
+    "mtime": 1795666002.307102,
+    "seen": 1795667949.7964156,
+    "ast_hash": "7b2b82e2167f1d3a651868125e949996",
+    "semantic_hash": ""
+  },
+  "tests/cer/runs/9ac7c409f486487b81e77515d7907110/nd_12_2022_p05.txt": {
+    "mtime": 1795665913.6387422,
+    "seen": 1795665989.902781,
+    "ast_hash": "7eaea2e8a1c2f723f9ef5e5c3850e9fa",
+    "semantic_hash": ""
+  },
+  "tests/cer/runs/9ac7c409f486487b81e77515d7907110/nd_145_2020_p01.txt": {
+    "mtime": 1795665883.8316598,
+    "seen": 1795665989.902781,
+    "ast_hash": "2f4ea063d199d00b6cbb78ea0be80ca9",
+    "semantic_hash": ""
+  },
+  "tests/cer/runs/9ac7c409f486487b81e77515d7907110/nd_145_2020_p30.txt": {
+    "mtime": 1795665897.9723275,
+    "seen": 1795665989.902781,
+    "ast_hash": "c74d29cd81ea871ad542b0f02837928e",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/gt/nd_12_2022_p05.txt": {
+    "mtime": 1794928661.3537793,
+    "seen": 1795665989.902781,
+    "ast_hash": "735ff1315c4e002335a8abd88c022c7f",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/gt/nd_145_2020_p01.txt": {
+    "mtime": 1794928627.2507453,
+    "seen": 1795665989.902781,
+    "ast_hash": "497bf7aa07959d699a431b0c6dbe3384",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/gt/nd_145_2020_p30.txt": {
+    "mtime": 1794928639.4496224,
+    "seen": 1795665989.902781,
+    "ast_hash": "005fc78a51663a071c4248dd7abdc2db",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/paddleocr/nd_12_2022_p05.txt": {
+    "mtime": 1794933947.5675151,
+    "seen": 1795665989.902781,
+    "ast_hash": "218ad9770cbbd7e2fe6338277454431b",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/paddleocr/nd_145_2020_p01.txt": {
+    "mtime": 1794933930.9319704,
+    "seen": 1795665989.902781,
+    "ast_hash": "2f4ea063d199d00b6cbb78ea0be80ca9",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/paddleocr/nd_145_2020_p30.txt": {
+    "mtime": 1794933938.5715044,
+    "seen": 1795665989.902781,
+    "ast_hash": "db17216ff27994a5d822809d7b8d7562",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/vietocr/nd_10_2024_p10.txt": {
+    "mtime": 1794928721.570012,
+    "seen": 1795665989.902781,
+    "ast_hash": "c4ca4238a0b923820dcc509a6f75849b",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/vietocr/nd_12_2022_p05.txt": {
+    "mtime": 1794929183.5050128,
+    "seen": 1795665989.902781,
+    "ast_hash": "3108e77f1fa8dd8b8f767eb4020d99d7",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/vietocr/nd_145_2020_p01.txt": {
+    "mtime": 1794929083.2265408,
+    "seen": 1795665989.902781,
+    "ast_hash": "141298cac77541cce595b1e4e558857a",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/vietocr/nd_145_2020_p30.txt": {
+    "mtime": 1794929129.3922315,
+    "seen": 1795665989.902781,
+    "ast_hash": "141ebec80cd0e766d4de8cb2c603189f",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/ocr/vietocr/tt_08_2026_p06.txt": {
+    "mtime": 1794928721.3069212,
+    "seen": 1795665989.902781,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/images/nd_10_2024_p10.png": {
+    "mtime": 1794928608.066945,
+    "seen": 1795665989.902781,
+    "ast_hash": "0097a0c218504c249df1065ec059d558",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/images/nd_12_2022_p05.png": {
+    "mtime": 1794928607.3868425,
+    "seen": 1795665989.902781,
+    "ast_hash": "619507d6b82770068728bc0057bb4015",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/images/nd_145_2020_p01.png": {
+    "mtime": 1794928606.6025631,
+    "seen": 1795665989.902781,
+    "ast_hash": "9a07b56633531057694d49d23c674be0",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/images/nd_145_2020_p30.png": {
+    "mtime": 1794928607.1073115,
+    "seen": 1795665989.902781,
+    "ast_hash": "c21acf2f30124cc74acc03920103b709",
+    "semantic_hash": ""
+  },
+  "tests/data/cer_dev/images/tt_08_2026_p06.png": {
+    "mtime": 1794928607.5378497,
+    "seen": 1795665989.902781,
+    "ast_hash": "05b27f2ae1776dfcc5835921a0bb5d62",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/read_word.ps1": {
+    "mtime": 1796576600.03538,
+    "seen": 1796576842.805019,
+    "ast_hash": "942b406ad4c8d4e9ce36aee06fbb543f",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/word.py": {
+    "mtime": 1795667836.615995,
+    "seen": 1795667949.7964156,
+    "ast_hash": "58814886fffacb583935e794bb60fbaa",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_word.py": {
+    "mtime": 1796576817.9201133,
+    "seen": 1796576842.805019,
+    "ast_hash": "4f6bc644d6dce36b60ae1038de4e1f82",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/ocr_labels.py": {
+    "mtime": 1796039220.848017,
+    "seen": 1796039257.2106183,
+    "ast_hash": "d613121eddc778947237be3b39c67471",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_ocr_labels.py": {
+    "mtime": 1796039210.0892184,
+    "seen": 1796039257.2106183,
+    "ast_hash": "724a6462aa6ccd592d926f1767bd4f60",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-10-2024-N\u0110-CP.pdf": {
+    "mtime": 1794233809.6683252,
+    "seen": 1796040609.0543895,
+    "ast_hash": "fd0afc32da103635baa981a97f876b87",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-12-2022-N\u0110-CP.pdf": {
+    "mtime": 1794233876.2612624,
+    "seen": 1796040609.0543895,
+    "ast_hash": "1b283adefc15065f63fbf33c072db32f",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-135-2020-N\u0110-CP.pdf": {
+    "mtime": 1794233837.5586333,
+    "seen": 1796040609.0543895,
+    "ast_hash": "8d3388050db77f8ec4529d2bcdbfdb37",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-145-2020-N\u0110-CP.pdf": {
+    "mtime": 1794411041.964517,
+    "seen": 1796040609.0543895,
+    "ast_hash": "8b02cb4c9a6a390533932cbb3a16aad7",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-152-2020-N\u0110-CP.pdf": {
+    "mtime": 1794233963.4966319,
+    "seen": 1796040609.0543895,
+    "ast_hash": "e2cdcfa133311ac9a5b85939b56e40e9",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-161-2026-N\u0110-CP.pdf": {
+    "mtime": 1790751076.2521987,
+    "seen": 1796040609.0543895,
+    "ast_hash": "6e09a0bf36f9b614709e6e97f7e7bcc7",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-283-2026-N\u0110-CP.pdf": {
+    "mtime": 1790751070.6210713,
+    "seen": 1796040609.0543895,
+    "ast_hash": "4235b960594a2f2e18c151979c056c9f",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-337-2025-N\u0110-CP.pdf": {
+    "mtime": 1794233941.7348974,
+    "seen": 1796040609.0543895,
+    "ast_hash": "9c13f10ca9f9a2c486775f6b3c201875",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-38-2022-N\u0110-CP.pdf": {
+    "mtime": 1794234018.4086044,
+    "seen": 1796040609.0543895,
+    "ast_hash": "0da31cd019b2fee670c89d15d4000e22",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-70-2023-N\u0110-CP.pdf": {
+    "mtime": 1794233995.6363783,
+    "seen": 1796040609.0543895,
+    "ast_hash": "8026efda93e19dcda240de2a4c3d9120",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Ngh\u1ecb-\u0111\u1ecbnh-74-2024-N\u0110-CP.pdf": {
+    "mtime": 1794233856.321119,
+    "seen": 1796040609.0543895,
+    "ast_hash": "57e3942e468012a4e6f8ebb4e1d8bf47",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Quy\u1ebft-\u0111\u1ecbnh-582-Q\u0110-BNV.pdf": {
+    "mtime": 1790751074.1407702,
+    "seen": 1796040609.0543895,
+    "ast_hash": "5baab416bb92c2102ce0ca17d7677076",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-08-2026-TT-BNV.pdf": {
+    "mtime": 1790751074.8115127,
+    "seen": 1796040609.0543895,
+    "ast_hash": "3cd67ea4d9db35791c8f11a06cf50492",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-09-2020-TT-BL\u0110TBXH.pdf": {
+    "mtime": 1794234066.165629,
+    "seen": 1796040609.0543895,
+    "ast_hash": "2cb8ecab42ba88bff5c1da2e6630d100",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-10-2020-TT-BL\u0110TBXH.pdf": {
+    "mtime": 1794234045.944111,
+    "seen": 1796040609.0543895,
+    "ast_hash": "ab9530f97d5867ef932863dff0d1b8d0",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-11-2020-TT-BL\u0110TBXH.pdf": {
+    "mtime": 1794234082.982688,
+    "seen": 1796040609.0543895,
+    "ast_hash": "d56695a8289357868534e88fbdf97e13",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-13-2026-TT-BNV.pdf": {
+    "mtime": 1790751072.770861,
+    "seen": 1796040609.0543895,
+    "ast_hash": "8da60555fd0760a85f450fedfa97177f",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-18-2021-TT-BVHTTDL.pdf": {
+    "mtime": 1794234105.0104823,
+    "seen": 1796040609.0543895,
+    "ast_hash": "2eb27ab118dfd785ffba7bd21a2bca33",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-19-2021-TT-BL\u0110TBXH.pdf": {
+    "mtime": 1794234122.9278336,
+    "seen": 1796040609.0543895,
+    "ast_hash": "9ebad1b0cff32ab42cb6f055d75f893c",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/Th\u00f4ng-t\u01b0-24-2022-TT-BL\u0110TBXH.pdf": {
+    "mtime": 1794234140.1623669,
+    "seen": 1796040609.0543895,
+    "ast_hash": "1e12198d682d9f5fa06fe0ce943b9740",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/V\u0103n-b\u1ea3n-h\u1ee3p-nh\u1ea5t-125-VBHN-VPQH.pdf": {
+    "mtime": 1790751071.341283,
+    "seen": 1796040609.0543895,
+    "ast_hash": "c11e45c2dc33218b4cd8be0f7a01e727",
+    "semantic_hash": ""
+  },
+  "data/raw/pdf/thong-tu-01-bld.pdf": {
+    "mtime": 1790751075.471142,
+    "seen": 1796040609.0543895,
+    "ast_hash": "d244a0228041430b20c2dcf187fe376f",
+    "semantic_hash": ""
+  },
+  "data/indexes/dense/embed_20261202_073916_ebf93cc0/config.json": {
+    "mtime": 1796197547.1669686,
+    "seen": 1796208706.4918253,
+    "ast_hash": "ead554a39f2e689e3a1d4c894131bd67",
+    "semantic_hash": ""
+  },
+  "data/indexes/dense/embed_20261202_073916_ebf93cc0/metrics.json": {
+    "mtime": 1796197547.1669686,
+    "seen": 1796208706.4918253,
+    "ast_hash": "ed769ea556e2a0d1c2d5974ffc1d7293",
+    "semantic_hash": ""
+  },
+  "scripts/run_colab_generation.py": {
+    "mtime": 1796576817.8900194,
+    "seen": 1796576842.805019,
+    "ast_hash": "c9b49d9f2d16c10a58ed52cf37aa9632",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/generation/__init__.py": {
+    "mtime": 1796219982.806409,
+    "seen": 1796220040.2397358,
+    "ast_hash": "bc926a6e49d2981b73dcc80c7dc6dba4",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/generation/generator.py": {
+    "mtime": 1796219985.170738,
+    "seen": 1796220040.2397358,
+    "ast_hash": "a9d1a5b97ba453e948a5b8851141ded3",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/generation/prompt.py": {
+    "mtime": 1796219983.9268003,
+    "seen": 1796220040.2397358,
+    "ast_hash": "5cc4f580fcfb2a608fd207887eb3f6bb",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_generation.py": {
+    "mtime": 1796219999.1811752,
+    "seen": 1796220040.2397358,
+    "ast_hash": "e6716ac14c1a982366b8b0f4cf02bd1d",
+    "semantic_hash": ""
+  },
+  "configs/corpus/nd12_article30_study_repair.json": {
+    "mtime": 1796469647.4166682,
+    "seen": 1796469883.4147735,
+    "ast_hash": "aa551dd7fb14e369c6406dc152f469cd",
+    "semantic_hash": ""
+  },
+  "scripts/study_clause_intro.py": {
+    "mtime": 1796469701.1218617,
+    "seen": 1796469883.4167728,
+    "ast_hash": "fafcd7ec16844b7db708a04900c63e2e",
+    "semantic_hash": ""
+  },
+  "scripts/compare_dev_hybrid.py": {
+    "mtime": 1796490434.4112275,
+    "seen": 1796490488.600847,
+    "ast_hash": "403e5b99a806f63f67c2d21153386f84",
+    "semantic_hash": ""
+  },
+  "scripts/audit_dev_pipeline.py": {
+    "mtime": 1796493511.3350139,
+    "seen": 1796493954.8329606,
+    "ast_hash": "76c1e26401bdf95c347f1b07bdf6b09f",
+    "semantic_hash": ""
+  },
+  "configs/corpus/tt10_word_layout.json": {
+    "mtime": 1796576562.3760467,
+    "seen": 1796576842.8030217,
+    "ast_hash": "551d0af0998f877ee549df6da3243c4f",
+    "semantic_hash": ""
+  },
+  "data/chunks/docx_v1/metrics.json": {
+    "mtime": 1796576652.1915352,
+    "seen": 1796576842.8030217,
+    "ast_hash": "86576651d34d28af8290be5da58f950a",
+    "semantic_hash": ""
+  },
+  "data/chunks/docx_v1/run_manifest.json": {
+    "mtime": 1796576652.1905744,
+    "seen": 1796576842.8030217,
+    "ast_hash": "8101ff7fac1cdc0d9e1905477de03b16",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/corpus/word_registry.py": {
+    "mtime": 1796576782.590039,
+    "seen": 1796576842.805019,
+    "ast_hash": "73faf57471b79a4e7c4578104c326ff8",
+    "semantic_hash": ""
+  },
+  "data/chunks/docx_legal_v1/metrics.json": {
+    "mtime": 1796576883.24305,
+    "seen": 1796623607.0725782,
+    "ast_hash": "f102fab6f9a9a89f9c70e75a70e6263f",
+    "semantic_hash": ""
+  },
+  "data/chunks/docx_legal_v1/run_manifest.json": {
+    "mtime": 1796576883.24305,
+    "seen": 1796623607.0725782,
+    "ast_hash": "c33cded6afe650212868c2dddbf591fa",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/VCPxnK/chart-data-snapshot.json": {
+    "mtime": 1796042815.150596,
+    "seen": 1796623607.0739763,
+    "ast_hash": "8f2e89a142febd2338fd13e35d4aa05a",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/ZjsGzm/chart-data-snapshot.json": {
+    "mtime": 1796057432.1864653,
+    "seen": 1796623607.0739763,
+    "ast_hash": "5d5a37dae367de1ada15c8bd85403a79",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/gVjAt1/chart-data-snapshot.json": {
+    "mtime": 1796050322.0298488,
+    "seen": 1796623607.0739763,
+    "ast_hash": "e4a3d342d6e21ee15cab9019c51efc87",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/j9spsd/chart-data-snapshot.json": {
+    "mtime": 1796043020.2282135,
+    "seen": 1796623607.0739763,
+    "ast_hash": "fd68b7f56cfe96d36971330d4244dde1",
+    "semantic_hash": ""
+  },
+  "reports/chart-snapshots/wKN3ps/chart-data-snapshot.json": {
+    "mtime": 1796050466.8225353,
+    "seen": 1796623607.0739763,
+    "ast_hash": "4933cea9ce55a5f6e566d7aa9c170d3f",
+    "semantic_hash": ""
+  },
+  "scripts/debug_trace.py": {
+    "mtime": 1794300440.849041,
+    "seen": 1796623607.0739763,
+    "ast_hash": "72be4494b3a1a7edba359644f32392ad",
+    "semantic_hash": ""
+  },
+  "docs/architecture/ARCHITECTURE.md": {
+    "mtime": 1796623581.381595,
+    "seen": 1796623607.0739763,
+    "ast_hash": "decaa0e68eab68295f68b29ac6a867c3",
+    "semantic_hash": ""
+  },
+  "docs/research/LegalRAG_Paper_Research_Plan.md": {
+    "mtime": 1791351539.5065012,
+    "seen": 1796623607.0739763,
+    "ast_hash": "14cd62ad2b5b422e5b0315833d0d5a57",
+    "semantic_hash": ""
+  },
+  "reports/audits/AUDIT_INGEST_EMBED.md": {
+    "mtime": 1794378140.630419,
+    "seen": 1796623607.0739763,
+    "ast_hash": "25046edac0035f212995aade06d1e5c4",
+    "semantic_hash": ""
+  },
+  "scripts/dev_rating/build.py": {
+    "mtime": 1796688323.1827314,
+    "seen": 1796688354.003647,
+    "ast_hash": "73b47dd66f25a4c51ecc5c8b0b370da2",
+    "semantic_hash": ""
+  },
+  "scripts/dev_rating/combine.py": {
+    "mtime": 1796688297.5655315,
+    "seen": 1796688354.003647,
+    "ast_hash": "f82be12f6bb10c7e762ae9ed3a900b75",
+    "semantic_hash": ""
+  },
+  "reports/audits/danh_gia_pipeline_docx_full_9f23cb.md": {
+    "mtime": 1796704554.9024196,
+    "seen": 1796710982.2730317,
+    "ast_hash": "507e6afb7ad6f102d8da83f1f2cc5d0f",
+    "semantic_hash": ""
+  },
+  "scripts/dev_rating/HUONG_DAN.md": {
+    "mtime": 1796688297.5704417,
+    "seen": 1796688354.003647,
+    "ast_hash": "31ba53c42b28b2710e2dbbbb41cfc4d0",
+    "semantic_hash": ""
+  },
+  "scripts/dev_rating/form.html": {
+    "mtime": 1796688323.1827314,
+    "seen": 1796688354.003647,
+    "ast_hash": "30d8e1cb5fbdf7d603e98216bba3b43b",
+    "semantic_hash": ""
+  },
+  "reports/audits/figures/docx_full_9f23cb/citations-test.png": {
+    "mtime": 1796665111.7492993,
+    "seen": 1796688354.0056608,
+    "ast_hash": "ed3f2e5670764be14434b092391afc42",
+    "semantic_hash": ""
+  },
+  "reports/audits/figures/docx_full_9f23cb/grounding-dev.png": {
+    "mtime": 1796665111.6607199,
+    "seen": 1796688354.0056608,
+    "ast_hash": "3093bdc9c0a16f62a47e198ad02e49d9",
+    "semantic_hash": ""
+  },
+  "reports/audits/figures/docx_full_9f23cb/retrieval-dev.png": {
+    "mtime": 1796665111.561494,
+    "seen": 1796688354.0056608,
+    "ast_hash": "f4c319171bade8b53c72f94e5b570eee",
+    "semantic_hash": ""
+  },
+  "reports/audits/figures/docx_full_9f23cb/threshold-scope.png": {
+    "mtime": 1796665111.8744347,
+    "seen": 1796688354.0056608,
+    "ast_hash": "39bb559838f8c9364ff244cba8d06941",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_docx_20261208/evidence.json": {
+    "mtime": 1796710402.4809604,
+    "seen": 1796710982.2730317,
+    "ast_hash": "433abce0fac9ccb0d2aa000301a23896",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_docx_20261208/metrics.json": {
+    "mtime": 1796710456.286413,
+    "seen": 1796710982.2730317,
+    "ast_hash": "aa3998d2e6f7c38e451539237e8ffe7e",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_docx_20261208/README.md": {
+    "mtime": 1796710456.2561288,
+    "seen": 1796710982.2730317,
+    "ast_hash": "2b1fd99de5d16411e01aa2ab6b5f9434",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_docx_20261208/additional.png": {
+    "mtime": 1796710456.2438889,
+    "seen": 1796710982.2730317,
+    "ast_hash": "ca782b71162eb97c08d03f6e3fb652ef",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_docx_20261208/gold-docx.png": {
+    "mtime": 1796710455.9175427,
+    "seen": 1796710982.2730317,
+    "ast_hash": "8599e213faa05236d6be00987cdab1bb",
+    "semantic_hash": ""
+  },
+  "reports/audits/figures/docx_full_9f23cb/dev-hit-outcomes.png": {
+    "mtime": 1796704554.7692943,
+    "seen": 1796710982.2730317,
+    "ast_hash": "87a4e2552987948bcb255871abcfc439",
+    "semantic_hash": ""
+  },
+  "reports/audits/figures/docx_full_9f23cb/dev-rating-protocol.png": {
+    "mtime": 1796704554.9024196,
+    "seen": 1796710982.2730317,
+    "ast_hash": "d8ffdca65576589012845fae535d5c56",
+    "semantic_hash": ""
+  },
+  "compose.yaml": {
+    "mtime": 1796718252.7165856,
+    "seen": 1796719925.0476165,
+    "ast_hash": "9317312abbb230eb9e576f41dad5d323",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_v2_20261208/metrics.json": {
+    "mtime": 1796711170.5881963,
+    "seen": 1796716755.6394806,
+    "ast_hash": "49cced6d156a1b2d8ff089c3f2e86d37",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_v2_20261208/per_query.json": {
+    "mtime": 1796711170.4798405,
+    "seen": 1796716755.6394806,
+    "ast_hash": "15ff5bc484f7829a04d6a3c7105ea7c0",
+    "semantic_hash": ""
+  },
+  "scripts/verify_serving.py": {
+    "mtime": 1796716912.8805487,
+    "seen": 1796716965.2801027,
+    "ast_hash": "a77791462656afaf0d55a5c5e29a6b6f",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/__init__.py": {
+    "mtime": 1796716278.502702,
+    "seen": 1796716755.64004,
+    "ast_hash": "9add5a654f94309dbff78e3371b8b549",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/api.py": {
+    "mtime": 1796718247.2396314,
+    "seen": 1796719925.0497298,
+    "ast_hash": "e0c7dc796ce87dba0616f447a10323c6",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/grounding.py": {
+    "mtime": 1796716501.7239637,
+    "seen": 1796716755.64004,
+    "ast_hash": "646aabc7d8e8754c1f4e9b3306fe0780",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/model_files.json": {
+    "mtime": 1796716324.7672925,
+    "seen": 1796716755.64004,
+    "ast_hash": "ca9cd75c068ca16bf7a205054a9e4513",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/profile.json": {
+    "mtime": 1796716305.0294557,
+    "seen": 1796716755.64004,
+    "ast_hash": "0cc9386faf9fd5e3e0377bb71b3e82a6",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/profile.py": {
+    "mtime": 1796716304.4628088,
+    "seen": 1796716755.64004,
+    "ast_hash": "4f6ad3be5469982c854256a337247a79",
+    "semantic_hash": ""
+  },
+  "src/legal_rag/serving/runtime.py": {
+    "mtime": 1796716355.8967493,
+    "seen": 1796716755.64004,
+    "ast_hash": "c18631318cccad22d90a064063034693",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_serving.py": {
+    "mtime": 1796718380.3099937,
+    "seen": 1796719925.0507505,
+    "ast_hash": "f19b8cb1da5e077aa23e7a46e73c1c9e",
+    "semantic_hash": ""
+  },
+  "deploy/requirements.txt": {
+    "mtime": 1796716277.2978597,
+    "seen": 1796716755.64004,
+    "ast_hash": "a8c11774de78c0f39e61b00db8b1313d",
+    "semantic_hash": ""
+  },
+  "docs/serving.md": {
+    "mtime": 1796739405.4206421,
+    "seen": 1796739431.8149214,
+    "ast_hash": "2d38bea8b022d33d5e706f012d9a72dd",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_v2_20261208/README.md": {
+    "mtime": 1796711208.3760767,
+    "seen": 1796716755.64004,
+    "ast_hash": "6fd3bf1a8f8ce5cc99ae10aefde174bb",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_v2_20261208/changed-hits.png": {
+    "mtime": 1796711208.3745546,
+    "seen": 1796716755.64004,
+    "ast_hash": "0ad01e10d814cc8c2d0c2e8dc0422703",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_gold_v2_20261208/hit-at-k.png": {
+    "mtime": 1796711208.2535892,
+    "seen": 1796716755.64004,
+    "ast_hash": "cbf351d4400f5a8f4be79c2d86857240",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/config.json": {
+    "mtime": 1796739134.3569777,
+    "seen": 1796739431.8149214,
+    "ast_hash": "3719b823020d34aaba412b77dde08bf0",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/metrics.json": {
+    "mtime": 1796739390.7283475,
+    "seen": 1796739431.8149214,
+    "ast_hash": "9f5d54bcffc7ab6cddf34057bd83d0fc",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/per_query.json": {
+    "mtime": 1796739391.0648465,
+    "seen": 1796739431.8149214,
+    "ast_hash": "5c98db7cfd28ba8fc80d0a89e1ee7224",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/sample.json": {
+    "mtime": 1796739007.5106845,
+    "seen": 1796739431.8149214,
+    "ast_hash": "503ca10bf510b659ad4cce4f67919989",
+    "semantic_hash": ""
+  },
+  "scripts/compare_substitute_dev.py": {
+    "mtime": 1796739380.5825968,
+    "seen": 1796739431.8149214,
+    "ast_hash": "c70561955865d3af8e1be7a260f64631",
+    "semantic_hash": ""
+  },
+  "scripts/plot_substitute_dev.py": {
+    "mtime": 1796739287.2540286,
+    "seen": 1796739431.8149214,
+    "ast_hash": "b842e93dc6c82a84a8fb8d211f6e6d7f",
+    "semantic_hash": ""
+  },
+  "scripts/publish_substitute_report.py": {
+    "mtime": 1796739343.998886,
+    "seen": 1796739431.8149214,
+    "ast_hash": "101473d9b5ff2e10fe4de5297105d052",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_compare_substitute.py": {
+    "mtime": 1796739300.5554645,
+    "seen": 1796739431.8149214,
+    "ast_hash": "144d4365e0334f84c69eab9175d70b67",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/README.md": {
+    "mtime": 1796739390.7293952,
+    "seen": 1796739431.8149214,
+    "ast_hash": "445e7bd7a01ba55e787930ed67c6fd30",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/citation_f1.png": {
+    "mtime": 1796739318.2126439,
+    "seen": 1796739431.8149214,
+    "ast_hash": "861ec850bf0e10a64b4db3149fbe2062",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/claim_status.png": {
+    "mtime": 1796739317.8440144,
+    "seen": 1796739431.8149214,
+    "ast_hash": "557eee803c6687b42771d86580e51d41",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/latency.png": {
+    "mtime": 1796739318.337188,
+    "seen": 1796739431.8149214,
+    "ast_hash": "fcffe88d64f7aacd7f9726bd47f0c282",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/outcomes.png": {
+    "mtime": 1796739317.7175405,
+    "seen": 1796739431.8149214,
+    "ast_hash": "c08c9c01b4619c0bc64c46c1c87d5717",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/supported_rate_paired.png": {
+    "mtime": 1796739318.05906,
+    "seen": 1796739431.8149214,
+    "ast_hash": "9b16ba88edc473d603657d1fb378f7f7",
+    "semantic_hash": ""
+  },
+  ".kilo/package-lock.json": {
+    "mtime": 1794330743.7188706,
+    "seen": 1795665989.902781,
+    "ast_hash": "8b66ce77a41b6d8cc994fc077d991b48",
+    "semantic_hash": ""
+  }
+}

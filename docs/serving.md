@@ -2,6 +2,8 @@
 
 Chạy các lệnh PowerShell từ gốc repo với Docker Desktop ở chế độ Linux containers. Image chỉ chứa mã phục vụ, cấu hình suy luận và thư viện CPU. Bộ chunks DOCX và index BGE trong `.env.example` là hai tệp đầu vào. Index được phân phối cùng artifact embedding của run, cần đặt tại đường dẫn cấu hình trên máy triển khai.
 
+Sơ đồ luồng end-to-end: [system_flow.md](system_flow.md).
+
 ## Khởi động
 
 ```powershell

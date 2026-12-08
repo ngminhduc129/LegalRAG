@@ -4528,9 +4528,9 @@
     "semantic_hash": ""
   },
   "docs/serving.md": {
-    "mtime": 1796750653.3662074,
-    "seen": 1796750920.703052,
-    "ast_hash": "28af4912b1fbccb209cf4ac1fa913bb5",
+    "mtime": 1796751573.2078533,
+    "seen": 1796751633.2865229,
+    "ast_hash": "0aeaf9b31e21a98835f2bba3805adf23",
     "semantic_hash": ""
   },
   "reports/audits/dev_gold_v2_20261208/README.md": {
@@ -4645,6 +4645,30 @@
     "mtime": 1796750566.919981,
     "seen": 1796750920.703052,
     "ast_hash": "f0cc1027fb01eb0ee4f76813b81f4509",
+    "semantic_hash": ""
+  },
+  "scripts/plot_system_flow.py": {
+    "mtime": 1796751596.321798,
+    "seen": 1796751633.2865229,
+    "ast_hash": "31d04e682cf52a26e8f54bc7baf2091b",
+    "semantic_hash": ""
+  },
+  "docs/system_flow.md": {
+    "mtime": 1796751615.8845286,
+    "seen": 1796751633.2865229,
+    "ast_hash": "15d56ab20031aed914a152685dd4628d",
+    "semantic_hash": ""
+  },
+  "docs/system_flow.png": {
+    "mtime": 1796751601.6651008,
+    "seen": 1796751633.2865229,
+    "ast_hash": "a42dfee94bed4086082c24899f8da80c",
+    "semantic_hash": ""
+  },
+  "docs/system_flow.svg": {
+    "mtime": 1796751601.8692327,
+    "seen": 1796751633.2865229,
+    "ast_hash": "500ba32f1a4024fc100bd9ca513c6eaf",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

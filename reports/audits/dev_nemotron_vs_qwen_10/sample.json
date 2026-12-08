@@ -1,0 +1,26 @@
+{
+  "query_ids": [
+    "gold_labor_code_2019_0004",
+    "gold_labor_code_2019_0015",
+    "gold_labor_code_2019_0016",
+    "gold_labor_code_2019_0022",
+    "gold_labor_code_2019_0035",
+    "gold_labor_code_2019_0039",
+    "gold_labor_code_2019_0044",
+    "gold_labor_code_2019_0055",
+    "gold_nd_12_2022_0258",
+    "gold_tt_19_2021_0347"
+  ],
+  "count": 10,
+  "seed": 42,
+  "allocation": {
+    "answered": 8,
+    "abstained": 1,
+    "invalid_json": 1
+  },
+  "strata": {
+    "answered": 70,
+    "abstained": 13,
+    "invalid_json": 12
+  }
+}

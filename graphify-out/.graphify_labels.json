@@ -4,7 +4,6 @@
   "7": "LegalAwareChunker",
   "8": "_parser_chunk",
   "9": "BM25Index",
-  "20": ".chunk",
   "31": "documents",
   "34": "BaseRetriever",
   "37": "base.yaml",

@@ -1,0 +1,1040 @@
+[
+  {
+    "query_id": "gold_labor_code_2019_0004",
+    "chunk_ids": [
+      "labor_code_2019_điều_178_6_none_clause",
+      "labor_code_2019_điều_172_4_none_clause",
+      "labor_code_2019_điều_7_4_none_clause",
+      "tt_10_2020_điều_6_1_none_clause",
+      "labor_code_2019_điều_181_3_none_clause"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam để tìm hiểu thủ tục thành lập.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động; về trình tự, thủ tục thành lập tổ chức đại diện người lao động và việc tiến hành các hoạt động đại diện trong quan hệ lao động sau khi được cấp đăng ký.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam để tìm hiểu thủ tục thành lập [Bộ luật Lao động, Điều 178, Khoản 6].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam để tìm hiểu thủ tục thành lập.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động; về trình tự, thủ tục thành lập tổ chức đại diện người lao động và việc tiến hành các hoạt động đại diện trong quan hệ lao động sau khi được cấp đăng ký.",
+          "chunk_id": "labor_code_2019_điều_178_6_none_clause",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_178_6_none_clause",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 178",
+            "article_title": "Quyền và nghĩa vụ của tổ chức đại diện người lao động tại cơ sở trong quan hệ lao động",
+            "clause": "6",
+            "point": null,
+            "page_start": 76,
+            "page_end": 76,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 1130,
+              "page": 76
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 1130,
+              "page": 76
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9971304535865784,
+            "neutral": 0.0027830125764012337,
+            "contradiction": 8.65804759087041e-05
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam để tìm hiểu thủ tục thành lập.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động; về trình tự, thủ tục thành lập tổ chức đại diện người lao động và việc tiến hành các hoạt động đại diện trong quan hệ lao động sau khi được cấp đăng ký.",
+        "chunk_id": "labor_code_2019_điều_178_6_none_clause",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_178_6_none_clause",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 178",
+          "article_title": "Quyền và nghĩa vụ của tổ chức đại diện người lao động tại cơ sở trong quan hệ lao động",
+          "clause": "6",
+          "point": null,
+          "page_start": 76,
+          "page_end": 76,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 1130,
+            "page": 76
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 1130,
+            "page": 76
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.9971304535865784,
+          "neutral": 0.0027830125764012337,
+          "contradiction": 8.65804759087041e-05
+        }
+      }
+    ],
+    "latency_ms": 6891.6,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0015",
+    "chunk_ids": [
+      "labor_code_2019_điều_18_3_c_point",
+      "labor_code_2019_điều_18_5_none_clause",
+      "labor_code_2019_điều_18_3_none_clause_intro",
+      "labor_code_2019_điều_18_3_b_point",
+      "labor_code_2019_điều_18_1_none_clause"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động.\",\n      \"source\": \"S2\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động [Bộ luật Lao động, Điều 18, Khoản 5].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động.",
+          "source": "S2",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động.",
+          "chunk_id": "labor_code_2019_điều_18_5_none_clause",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_18_5_none_clause",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 18",
+            "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+            "clause": "5",
+            "point": null,
+            "page_start": 9,
+            "page_end": 9,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 141,
+              "page": 9
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 141,
+              "page": 9
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9983035326004028,
+            "neutral": 0.0015319864032790065,
+            "contradiction": 0.0001644941803533584
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động.",
+        "source": "S2",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động.",
+        "chunk_id": "labor_code_2019_điều_18_5_none_clause",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_18_5_none_clause",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+          "clause": "5",
+          "point": null,
+          "page_start": 9,
+          "page_end": 9,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 141,
+            "page": 9
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 141,
+            "page": 9
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.9983035326004028,
+          "neutral": 0.0015319864032790065,
+          "contradiction": 0.0001644941803533584
+        }
+      }
+    ],
+    "latency_ms": 6748.1,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0016",
+    "chunk_ids": [
+      "labor_code_2019_điều_142_1_none_clause",
+      "tt_10_2020_điều_11_1_a_point",
+      "tt_10_2020_điều_10_none_none_article_intro",
+      "tt_10_2020_điều_10_1_none_clause",
+      "tt_10_2020_điều_11_1_b_point"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con [Bộ luật Lao động, Điều 142, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.",
+          "chunk_id": "labor_code_2019_điều_142_1_none_clause",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_142_1_none_clause",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 142",
+            "article_title": "Nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+            "clause": "1",
+            "point": null,
+            "page_start": 61,
+            "page_end": 61,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 897,
+              "page": 61
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 897,
+              "page": 61
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.997020423412323,
+            "neutral": 0.0028626390267163515,
+            "contradiction": 0.00011694985732901841
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.",
+        "chunk_id": "labor_code_2019_điều_142_1_none_clause",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_142_1_none_clause",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 142",
+          "article_title": "Nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+          "clause": "1",
+          "point": null,
+          "page_start": 61,
+          "page_end": 61,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 897,
+            "page": 61
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 897,
+            "page": 61
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.997020423412323,
+          "neutral": 0.0028626390267163515,
+          "contradiction": 0.00011694985732901841
+        }
+      }
+    ],
+    "latency_ms": 3732.9,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0022",
+    "chunk_ids": [
+      "labor_code_2019_điều_48_3_b_point",
+      "nd_12_2022_điều_12_4_b_point",
+      "nd_283_2026_điều_18_4_b_point",
+      "labor_code_2019_điều_14_1_none_clause",
+      "nd_145_2020_điều_115_none_none_article_intro"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động chịu chi phí sao và gửi hồ sơ về quá trình làm việc khi người lao động yêu cầu bản sao.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Chi phí sao, gửi tài liệu do người sử dụng lao động trả.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "insufficient_evidence",
+      "outcome": "answered",
+      "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "claims": []
+    },
+    "audit": [
+      {
+        "text": "Người sử dụng lao động chịu chi phí sao và gửi hồ sơ về quá trình làm việc khi người lao động yêu cầu bản sao.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Chi phí sao, gửi tài liệu do người sử dụng lao động trả.",
+        "chunk_id": "labor_code_2019_điều_48_3_b_point",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_48_3_b_point",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 48",
+          "article_title": "Trách nhiệm khi chấm dứt hợp đồng lao động",
+          "clause": "3",
+          "point": "b",
+          "page_start": 23,
+          "page_end": 23,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 340,
+            "page": 23
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 340,
+            "page": 23
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "needs_review",
+        "nli": {
+          "entailment": 0.10454756021499634,
+          "neutral": 0.8952500224113464,
+          "contradiction": 0.00020241642778273672
+        }
+      }
+    ],
+    "latency_ms": 3097.4,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0035",
+    "chunk_ids": [
+      "labor_code_2019_điều_57_6_none_clause",
+      "labor_code_2019_điều_56_6_none_clause",
+      "nd_145_2020_điều_31_2_none_clause",
+      "nd_145_2020_điều_19_1_a_point",
+      "nd_283_2026_điều_19_5_none_clause_intro"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Bên thuê lại phải cung cấp chứng cứ về hành vi vi phạm kỷ luật của người lao động thuê lại cho doanh nghiệp cho thuê lại để xem xét xử lý.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Cung cấp cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật lao động.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Bên thuê lại phải cung cấp chứng cứ về hành vi vi phạm kỷ luật của người lao động thuê lại cho doanh nghiệp cho thuê lại để xem xét xử lý [Bộ luật Lao động, Điều 57, Khoản 6].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Bên thuê lại phải cung cấp chứng cứ về hành vi vi phạm kỷ luật của người lao động thuê lại cho doanh nghiệp cho thuê lại để xem xét xử lý.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Cung cấp cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật lao động.",
+          "chunk_id": "labor_code_2019_điều_57_6_none_clause",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_57_6_none_clause",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 57",
+            "article_title": "Quyền và nghĩa vụ của bên thuê lại lao động",
+            "clause": "6",
+            "point": null,
+            "page_start": 27,
+            "page_end": 27,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 403,
+              "page": 27
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 403,
+              "page": 27
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9989141225814819,
+            "neutral": 0.0009462530142627656,
+            "contradiction": 0.0001396897860104218
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Bên thuê lại phải cung cấp chứng cứ về hành vi vi phạm kỷ luật của người lao động thuê lại cho doanh nghiệp cho thuê lại để xem xét xử lý.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Cung cấp cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật lao động.",
+        "chunk_id": "labor_code_2019_điều_57_6_none_clause",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_57_6_none_clause",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 57",
+          "article_title": "Quyền và nghĩa vụ của bên thuê lại lao động",
+          "clause": "6",
+          "point": null,
+          "page_start": 27,
+          "page_end": 27,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 403,
+            "page": 27
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 403,
+            "page": 27
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.9989141225814819,
+          "neutral": 0.0009462530142627656,
+          "contradiction": 0.0001396897860104218
+        }
+      }
+    ],
+    "latency_ms": 4170.0,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0039",
+    "chunk_ids": [
+      "labor_code_2019_điều_181_1_none_clause",
+      "tt_10_2020_điều_6_4_none_clause_intro",
+      "tt_10_2020_điều_9_2_none_clause",
+      "tt_10_2020_điều_6_1_none_clause",
+      "labor_code_2019_điều_181_3_none_clause"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Cơ quan quản lý nhà nước về lao động phối hợp với tổ chức đại diện người lao động và tổ chức đại diện người sử dụng lao động để hướng dẫn, hỗ trợ, giúp đỡ các bên trong giải quyết tranh chấp lao động.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Cơ quan quản lý nhà nước về lao động có trách nhiệm phối hợp với tổ chức đại diện người lao động, tổ chức đại diện người sử dụng lao động hướng dẫn, hỗ trợ và giúp đỡ các bên trong giải quyết tranh chấp lao động.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Cơ quan quản lý nhà nước về lao động phối hợp với tổ chức đại diện người lao động và tổ chức đại diện người sử dụng lao động để hướng dẫn, hỗ trợ, giúp đỡ các bên trong giải quyết tranh chấp lao động [Bộ luật Lao động, Điều 181, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Cơ quan quản lý nhà nước về lao động phối hợp với tổ chức đại diện người lao động và tổ chức đại diện người sử dụng lao động để hướng dẫn, hỗ trợ, giúp đỡ các bên trong giải quyết tranh chấp lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Cơ quan quản lý nhà nước về lao động có trách nhiệm phối hợp với tổ chức đại diện người lao động, tổ chức đại diện người sử dụng lao động hướng dẫn, hỗ trợ và giúp đỡ các bên trong giải quyết tranh chấp lao động.",
+          "chunk_id": "labor_code_2019_điều_181_1_none_clause",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_181_1_none_clause",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 181",
+            "article_title": "Trách nhiệm của cơ quan, tổ chức trong giải quyết tranh chấp lao động",
+            "clause": "1",
+            "point": null,
+            "page_start": 78,
+            "page_end": 78,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 1158,
+              "page": 78
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 1158,
+              "page": 78
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9985969662666321,
+            "neutral": 0.001272918307222426,
+            "contradiction": 0.000130163854919374
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Cơ quan quản lý nhà nước về lao động phối hợp với tổ chức đại diện người lao động và tổ chức đại diện người sử dụng lao động để hướng dẫn, hỗ trợ, giúp đỡ các bên trong giải quyết tranh chấp lao động.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Cơ quan quản lý nhà nước về lao động có trách nhiệm phối hợp với tổ chức đại diện người lao động, tổ chức đại diện người sử dụng lao động hướng dẫn, hỗ trợ và giúp đỡ các bên trong giải quyết tranh chấp lao động.",
+        "chunk_id": "labor_code_2019_điều_181_1_none_clause",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_181_1_none_clause",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 181",
+          "article_title": "Trách nhiệm của cơ quan, tổ chức trong giải quyết tranh chấp lao động",
+          "clause": "1",
+          "point": null,
+          "page_start": 78,
+          "page_end": 78,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 1158,
+            "page": 78
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 1158,
+            "page": 78
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.9985969662666321,
+          "neutral": 0.001272918307222426,
+          "contradiction": 0.000130163854919374
+        }
+      }
+    ],
+    "latency_ms": 4019.0,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0044",
+    "chunk_ids": [
+      "labor_code_2019_điều_34_10_none_clause",
+      "labor_code_2019_điều_34_9_none_clause",
+      "labor_code_2019_điều_36_1_none_clause_intro",
+      "labor_code_2019_điều_36_1_e_point",
+      "nd_145_2020_điều_89_1_d_point"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động là một trong các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này.\"\n    },\n    {\n      \"text\": \"Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong các trường hợp quy định tại Điều 36.\",\n      \"source\": \"S3\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động là một trong các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động [Bộ luật Lao động, Điều 34, Khoản 10].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động là một trong các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này.",
+          "chunk_id": "labor_code_2019_điều_34_10_none_clause",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_34_10_none_clause",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 34",
+            "article_title": "Các trường hợp chấm dứt hợp đồng lao động",
+            "clause": "10",
+            "point": null,
+            "page_start": 16,
+            "page_end": 16,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 240,
+              "page": 16
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 240,
+              "page": 16
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.8546566367149353,
+            "neutral": 0.1450766623020172,
+            "contradiction": 0.00026671733940020204
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động là một trong các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này.",
+        "chunk_id": "labor_code_2019_điều_34_10_none_clause",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_34_10_none_clause",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 34",
+          "article_title": "Các trường hợp chấm dứt hợp đồng lao động",
+          "clause": "10",
+          "point": null,
+          "page_start": 16,
+          "page_end": 16,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 240,
+            "page": 16
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 240,
+            "page": 16
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.8546566367149353,
+          "neutral": 0.1450766623020172,
+          "contradiction": 0.00026671733940020204
+        }
+      },
+      {
+        "text": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong các trường hợp quy định tại Điều 36.",
+        "source": "S3",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:",
+        "chunk_id": "labor_code_2019_điều_36_1_none_clause_intro",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_36_1_none_clause_intro",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 36",
+          "article_title": "Quyền đơn phương chấm dứt hợp đồng lao động của người sử dụng lao động",
+          "clause": "1",
+          "point": null,
+          "page_start": 17,
+          "page_end": 17,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 259,
+            "page": 17
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 259,
+            "page": 17
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "needs_review",
+        "nli": {
+          "entailment": 0.0009862241568043828,
+          "neutral": 0.9982964396476746,
+          "contradiction": 0.0007173215853981674
+        }
+      }
+    ],
+    "latency_ms": 6018.6,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_labor_code_2019_0055",
+    "chunk_ids": [
+      "labor_code_2019_điều_145_1_d_point",
+      "tt_09_2020_điều_3_none_none_article_intro",
+      "labor_code_2019_điều_145_1_none_clause_intro",
+      "tt_09_2020_điều_3_4_none_clause",
+      "tt_09_2020_điều_3_2_none_clause"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động phải bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Người sử dụng lao động phải bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi [Bộ luật Lao động, Điều 145, Khoản 1, Điểm d].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Người sử dụng lao động phải bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+          "chunk_id": "labor_code_2019_điều_145_1_d_point",
+          "location": {
+            "chunk_id": "labor_code_2019_điều_145_1_d_point",
+            "document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 145",
+            "article_title": "Sử dụng người chưa đủ 15 tuổi làm việc",
+            "clause": "1",
+            "point": "d",
+            "page_start": 62,
+            "page_end": 62,
+            "word_start": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 921,
+              "page": 62
+            },
+            "word_end": {
+              "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+              "part": 1,
+              "paragraph": 921,
+              "page": 62
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9982688426971436,
+            "neutral": 0.001656414708122611,
+            "contradiction": 7.472225115634501e-05
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Người sử dụng lao động phải bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+        "chunk_id": "labor_code_2019_điều_145_1_d_point",
+        "location": {
+          "chunk_id": "labor_code_2019_điều_145_1_d_point",
+          "document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 145",
+          "article_title": "Sử dụng người chưa đủ 15 tuổi làm việc",
+          "clause": "1",
+          "point": "d",
+          "page_start": 62,
+          "page_end": 62,
+          "word_start": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 921,
+            "page": 62
+          },
+          "word_end": {
+            "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.docx",
+            "part": 1,
+            "paragraph": 921,
+            "page": 62
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.9982688426971436,
+          "neutral": 0.001656414708122611,
+          "contradiction": 7.472225115634501e-05
+        }
+      }
+    ],
+    "latency_ms": 7287.8,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_nd_12_2022_0258",
+    "chunk_ids": [
+      "nd_283_2026_điều_48_12_i_point",
+      "nd_12_2022_điều_4_46_none_clause",
+      "nd_12_2022_điều_41_7_b_point",
+      "nd_283_2026_điều_48_10_none_clause",
+      "nd_12_2022_điều_41_2_none_clause"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này.\",\n      \"source\": \"S2\",\n      \"document_id\": \"nd_12_2022\",\n      \"quote\": \"Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "answered",
+      "outcome": "answered",
+      "answer": "Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này [Nghị định 12/2022/NĐ-CP, Điều 4, Khoản 46].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "claims": [
+        {
+          "text": "Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này.",
+          "source": "S2",
+          "cited_document_id": "nd_12_2022",
+          "quote": "Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này.",
+          "chunk_id": "nd_12_2022_điều_4_46_none_clause",
+          "location": {
+            "chunk_id": "nd_12_2022_điều_4_46_none_clause",
+            "document_id": "nd_12_2022",
+            "document_name": "Nghị định 12/2022/NĐ-CP",
+            "document_number": "12/2022/NĐ-CP",
+            "article": "Điều 4",
+            "article_title": "Biện pháp khắc phục hậu quả",
+            "clause": "46",
+            "point": null,
+            "page_start": 8,
+            "page_end": 8,
+            "word_start": {
+              "file": "Nghị-định-12-2022-NĐ-CP.docx",
+              "part": 1,
+              "paragraph": 146,
+              "page": 8
+            },
+            "word_end": {
+              "file": "Nghị-định-12-2022-NĐ-CP.docx",
+              "part": 1,
+              "paragraph": 146,
+              "page": 8
+            },
+            "status": "unknown",
+            "effective_from": null,
+            "effective_to": null,
+            "validity": "Chưa xác minh"
+          },
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9988194108009338,
+            "neutral": 0.0010524336248636246,
+            "contradiction": 0.00012817438982892781
+          }
+        }
+      ]
+    },
+    "audit": [
+      {
+        "text": "Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này.",
+        "source": "S2",
+        "cited_document_id": "nd_12_2022",
+        "quote": "Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động và khoản tiền lãi của số tiền này.",
+        "chunk_id": "nd_12_2022_điều_4_46_none_clause",
+        "location": {
+          "chunk_id": "nd_12_2022_điều_4_46_none_clause",
+          "document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 4",
+          "article_title": "Biện pháp khắc phục hậu quả",
+          "clause": "46",
+          "point": null,
+          "page_start": 8,
+          "page_end": 8,
+          "word_start": {
+            "file": "Nghị-định-12-2022-NĐ-CP.docx",
+            "part": 1,
+            "paragraph": 146,
+            "page": 8
+          },
+          "word_end": {
+            "file": "Nghị-định-12-2022-NĐ-CP.docx",
+            "part": 1,
+            "paragraph": 146,
+            "page": 8
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "automated_support",
+        "nli": {
+          "entailment": 0.9988194108009338,
+          "neutral": 0.0010524336248636246,
+          "contradiction": 0.00012817438982892781
+        }
+      }
+    ],
+    "latency_ms": 14224.8,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "query_id": "gold_tt_19_2021_0347",
+    "chunk_ids": [
+      "tt_19_2021_điều_3_none_none_article_intro",
+      "tt_19_2021_none_none_none_preamble",
+      "tt_19_2021_điều_1_none_none_article_intro",
+      "nd_135_2020_điều_5_1_b_point",
+      "labor_code_2019_điều_219_2_b_point"
+    ],
+    "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Huyện Đakrông thuộc tỉnh Quảng Trị nằm trong danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.\",\n      \"source\": \"S1\",\n      \"document_id\": \"tt_19_2021\",\n      \"quote\": \"Quảng Trị: Huyện Đakrông, Huyện Hướng Hóa.\"\n    },\n    {\n      \"text\": \"Toàn bộ địa bàn huyện Đakrông được xếp vào vùng đặc biệt khó khăn, do đó tất cả các xã thuộc huyện này đều nằm trong danh mục.\",\n      \"source\": \"S1\",\n      \"document_id\": \"tt_19_2021\",\n      \"quote\": \"Quảng Trị: Huyện Đakrông, Huyện Hướng Hóa.\"\n    }\n  ]\n}",
+    "result": {
+      "status": "insufficient_evidence",
+      "outcome": "answered",
+      "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "claims": []
+    },
+    "audit": [
+      {
+        "text": "Huyện Đakrông thuộc tỉnh Quảng Trị nằm trong danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.",
+        "source": "S1",
+        "cited_document_id": "tt_19_2021",
+        "quote": "Quảng Trị: Huyện Đakrông, Huyện Hướng Hóa.",
+        "chunk_id": "tt_19_2021_điều_3_none_none_article_intro",
+        "location": {
+          "chunk_id": "tt_19_2021_điều_3_none_none_article_intro",
+          "document_id": "tt_19_2021",
+          "document_name": "Thông tư 19/2021/TT-BLĐTBXH",
+          "document_number": "19/2021/TT-BLĐTBXH",
+          "article": "Điều 3",
+          "article_title": "Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn để làm căn cứ xác định các trường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường",
+          "clause": null,
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "word_start": {
+            "file": "Thông-tư-19-2021-TT-BLĐTBXH.docx",
+            "part": 1,
+            "paragraph": 25,
+            "page": 2
+          },
+          "word_end": {
+            "file": "Thông-tư-19-2021-TT-BLĐTBXH.docx",
+            "part": 1,
+            "paragraph": 25,
+            "page": 2
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "quote_unverified"
+      },
+      {
+        "text": "Toàn bộ địa bàn huyện Đakrông được xếp vào vùng đặc biệt khó khăn, do đó tất cả các xã thuộc huyện này đều nằm trong danh mục.",
+        "source": "S1",
+        "cited_document_id": "tt_19_2021",
+        "quote": "Quảng Trị: Huyện Đakrông, Huyện Hướng Hóa.",
+        "chunk_id": "tt_19_2021_điều_3_none_none_article_intro",
+        "location": {
+          "chunk_id": "tt_19_2021_điều_3_none_none_article_intro",
+          "document_id": "tt_19_2021",
+          "document_name": "Thông tư 19/2021/TT-BLĐTBXH",
+          "document_number": "19/2021/TT-BLĐTBXH",
+          "article": "Điều 3",
+          "article_title": "Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn để làm căn cứ xác định các trường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường",
+          "clause": null,
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "word_start": {
+            "file": "Thông-tư-19-2021-TT-BLĐTBXH.docx",
+            "part": 1,
+            "paragraph": 25,
+            "page": 2
+          },
+          "word_end": {
+            "file": "Thông-tư-19-2021-TT-BLĐTBXH.docx",
+            "part": 1,
+            "paragraph": 25,
+            "page": 2
+          },
+          "status": "unknown",
+          "effective_from": null,
+          "effective_to": null,
+          "validity": "Chưa xác minh"
+        },
+        "status": "quote_unverified"
+      }
+    ],
+    "latency_ms": 8556.3,
+    "attempts": 1,
+    "error": null
+  }
+]

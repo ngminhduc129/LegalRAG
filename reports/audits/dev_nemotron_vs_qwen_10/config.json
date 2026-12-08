@@ -1,0 +1,69 @@
+{
+  "run_id": "dev_nemotron_vs_qwen_10",
+  "generated_at": "2026-12-08T14:10:07.510684+00:00",
+  "git_commit": "a8758584eda3294078629a4a1cdf2f886fc7002b",
+  "source_run": "output\\diagnostics\\docx_full_9f23cb",
+  "profile": {
+    "run_id": "docx_full_9f23cb",
+    "corpus_sha256": "48c38adc9184fc453820553b69e12fb010c23733632f31e14356c46f275af4e6",
+    "index_sha256": "2519d7598ef3d3de7c9e53883af1bf554666c160845dca1e9407cf23c740d93f",
+    "prompt_sha256": "8a2c82e01b432de13a398182deece271c0a0690fb778c40af671e32400ae6048",
+    "generator": "Qwen/Qwen2.5-7B-Instruct",
+    "generator_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "verifier": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "nli_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "top_k": 5,
+    "max_new_tokens": 512,
+    "semantic_threshold": 0.8,
+    "seed": 42
+  },
+  "generator": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "profile_model": "Qwen/Qwen2.5-7B-Instruct",
+    "substitute": true,
+    "disable_reasoning": true,
+    "info": {
+      "status": "available",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "revision": "TBD",
+      "chat_template": "TBD",
+      "quantization": "TBD",
+      "decoding": "TBD",
+      "profile_model": "Qwen/Qwen2.5-7B-Instruct",
+      "substitute": true
+    }
+  },
+  "sample": {
+    "count": 10,
+    "seed": 42,
+    "allocation": {
+      "answered": 8,
+      "abstained": 1,
+      "invalid_json": 1
+    }
+  },
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "transformers": "5.20.2",
+    "sentence-transformers": "6.1.0",
+    "numpy": "2.3.5",
+    "fastapi": "0.162.0"
+  },
+  "components": {
+    "corpus": "ready",
+    "index": "ready",
+    "encoder": "ready",
+    "verifier": "ready"
+  },
+  "quota": {
+    "used": 15,
+    "limit": 50,
+    "remaining": 35,
+    "needed": 10,
+    "after": {
+      "used": 23,
+      "limit": 50,
+      "remaining": 27
+    }
+  }
+}

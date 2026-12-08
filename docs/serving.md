@@ -40,6 +40,18 @@ QWEN_DISABLE_REASONING=1
 
 Kết quả từ model thay thế chỉ dùng để kiểm tra wiring, health và định dạng phản hồi. Không dùng để kết luận tương đương với run `docx_full_9f23cb` (Qwen2.5-7B-Instruct NF4 trên T4). `/health/ready` ghi `substitute: true` và `profile_model` để phân biệt. Endpoint free có thể ghi log prompt; chỉ dùng với dữ liệu luật công khai.
 
+Để so sánh trực tiếp trên dev, script `scripts/compare_substitute_dev.py` giữ nguyên corpus, index, retriever, top-5, prompt và luật grounding, chỉ đổi generator. Nó chọn mẫu phân tầng theo outcome Qwen đã lưu, ghi `sample.json` trước khi gọi model, rồi lưu `per_query.jsonl`, `metrics.json` và `report.md`. Script không đọc đáp án vàng vào prompt.
+
+```powershell
+$env:CORPUS_PATH="data\chunks\docx_legal_v1\all_legal_aware.jsonl"
+$env:INDEX_PATH="output\embeddings\docx_t4_20261206_173353_43588f5c\bge_m3.pkl"
+python scripts\compare_substitute_dev.py --count 10 --output output\diagnostics\dev_nemotron_vs_qwen_10
+python scripts\plot_substitute_dev.py --run output\diagnostics\dev_nemotron_vs_qwen_10 --output output\diagnostics\dev_nemotron_vs_qwen_10\figures
+python scripts\publish_substitute_report.py --run output\diagnostics\dev_nemotron_vs_qwen_10 --output reports\audits\dev_nemotron_vs_qwen_10
+```
+
+Báo cáo mẫu 10 câu nằm ở `reports/audits/dev_nemotron_vs_qwen_10/`. Đây là mẫu minh hoạ, không phải ước lượng cho toàn dev. Có thể dựng lại metric và báo cáo từ `per_query.jsonl` mà không gọi lại API bằng `--recompute`. Endpoint free giới hạn số request mỗi ngày, nên chạy mẫu lớn cần chia nhiều ngày hoặc dùng endpoint trả phí.
+
 ## Đối chiếu với run nghiên cứu
 
 Cài thư viện kiểm thử và suy luận CPU trong môi trường Python của repo. Lệnh `replay` dùng cache mô hình trên máy chạy script. Trên một máy mới, dùng các biến dưới đây rồi chạy `python -m legal_rag.serving.runtime` một lần để chuẩn bị cache đó. Các đường dẫn host có thể khác đường dẫn mount trong container.

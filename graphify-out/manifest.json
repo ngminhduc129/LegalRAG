@@ -4528,9 +4528,9 @@
     "semantic_hash": ""
   },
   "docs/serving.md": {
-    "mtime": 1796718390.948006,
-    "seen": 1796719925.0507505,
-    "ast_hash": "fbc5b1484b70c1fcdff38dcd0ed229de",
+    "mtime": 1796739405.4206421,
+    "seen": 1796739431.8149214,
+    "ast_hash": "2d38bea8b022d33d5e706f012d9a72dd",
     "semantic_hash": ""
   },
   "reports/audits/dev_gold_v2_20261208/README.md": {
@@ -4549,6 +4549,90 @@
     "mtime": 1796711208.2535892,
     "seen": 1796716755.64004,
     "ast_hash": "cbf351d4400f5a8f4be79c2d86857240",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/config.json": {
+    "mtime": 1796739134.3569777,
+    "seen": 1796739431.8149214,
+    "ast_hash": "3719b823020d34aaba412b77dde08bf0",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/metrics.json": {
+    "mtime": 1796739390.7283475,
+    "seen": 1796739431.8149214,
+    "ast_hash": "9f5d54bcffc7ab6cddf34057bd83d0fc",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/per_query.json": {
+    "mtime": 1796739391.0648465,
+    "seen": 1796739431.8149214,
+    "ast_hash": "5c98db7cfd28ba8fc80d0a89e1ee7224",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/sample.json": {
+    "mtime": 1796739007.5106845,
+    "seen": 1796739431.8149214,
+    "ast_hash": "503ca10bf510b659ad4cce4f67919989",
+    "semantic_hash": ""
+  },
+  "scripts/compare_substitute_dev.py": {
+    "mtime": 1796739380.5825968,
+    "seen": 1796739431.8149214,
+    "ast_hash": "c70561955865d3af8e1be7a260f64631",
+    "semantic_hash": ""
+  },
+  "scripts/plot_substitute_dev.py": {
+    "mtime": 1796739287.2540286,
+    "seen": 1796739431.8149214,
+    "ast_hash": "b842e93dc6c82a84a8fb8d211f6e6d7f",
+    "semantic_hash": ""
+  },
+  "scripts/publish_substitute_report.py": {
+    "mtime": 1796739343.998886,
+    "seen": 1796739431.8149214,
+    "ast_hash": "101473d9b5ff2e10fe4de5297105d052",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_compare_substitute.py": {
+    "mtime": 1796739300.5554645,
+    "seen": 1796739431.8149214,
+    "ast_hash": "144d4365e0334f84c69eab9175d70b67",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/README.md": {
+    "mtime": 1796739390.7293952,
+    "seen": 1796739431.8149214,
+    "ast_hash": "445e7bd7a01ba55e787930ed67c6fd30",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/citation_f1.png": {
+    "mtime": 1796739318.2126439,
+    "seen": 1796739431.8149214,
+    "ast_hash": "861ec850bf0e10a64b4db3149fbe2062",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/claim_status.png": {
+    "mtime": 1796739317.8440144,
+    "seen": 1796739431.8149214,
+    "ast_hash": "557eee803c6687b42771d86580e51d41",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/latency.png": {
+    "mtime": 1796739318.337188,
+    "seen": 1796739431.8149214,
+    "ast_hash": "fcffe88d64f7aacd7f9726bd47f0c282",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/outcomes.png": {
+    "mtime": 1796739317.7175405,
+    "seen": 1796739431.8149214,
+    "ast_hash": "c08c9c01b4619c0bc64c46c1c87d5717",
+    "semantic_hash": ""
+  },
+  "reports/audits/dev_nemotron_vs_qwen_10/figures/supported_rate_paired.png": {
+    "mtime": 1796739318.05906,
+    "seen": 1796739431.8149214,
+    "ast_hash": "9b16ba88edc473d603657d1fb378f7f7",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

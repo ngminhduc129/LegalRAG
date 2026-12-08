@@ -1,0 +1,81 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Phiếu chấm LegalRAG</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:#18332e;font:16px/1.55 "Segoe UI",sans-serif}main{max-width:1060px;margin:auto;padding:24px}header,section,article{background:white;border:1px solid #d6ded7;border-radius:9px;padding:18px;margin:12px 0}h1,h2,h3{line-height:1.25}h1{font-size:24px}h2{font-size:21px}h3{font-size:17px}label,summary{font-weight:600}details{padding:8px 0;border-bottom:1px solid #e1e7df}summary,button{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:8px 0}textarea,select,button,input{font:inherit;border:1px solid #81968d;border-radius:4px;padding:6px}textarea{width:100%;min-height:65px}label{display:block;margin:12px 0 4px}button{background:#165c50;color:white;border:0;margin:3px}button:disabled{opacity:.5}select{max-width:100%}.msg{color:#863912;font-weight:600}small{color:#405950}nav{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+</style><main><header><h1 id="title"></h1><p id="intro"></p><nav><button id="prev">←</button><select id="jump" aria-label="Chọn câu"></select><button id="next">→</button><span id="progress"></span></nav></header>
+<section><button id="backup">Tải bản nháp</button><button id="importBtn">Nhập phiếu / khôi phục nháp</button><button id="finish">Xuất phiếu đã chốt</button><input hidden id="file" type="file" accept=".json"><p role="status" class="msg" id="msg"></p></section><div id="body"></div></main><script>
+const d=/*PAYLOAD*/null;
+const $=id=>document.getElementById(id);
+const evidence=['Đủ','Một phần','Thiếu'];
+const correctness=['Đúng','Có ý sai','Sai toàn bộ','Không có trả lời nội dung','Chưa thể xác định'];
+const completeness=['Đủ ý','Một phần','Thiếu toàn bộ','Chưa thể xác định'];
+const causes=['Không thấy lỗi','Retrieval','Chunking','Qwen','Bộ lọc sau Qwen','Nhiều khâu','Chưa đủ bằng chứng'];
+const key=['legalrag-v1',d.batch,d.person,d.stage].join('-');
+let state={batch:d.batch,person:d.person,stage:d.stage,rows:{},prior:null},index=0;
+function compatible(x){return x && x.batch===d.batch && x.person===d.person}
+try{const x=JSON.parse(localStorage.getItem(key));if(compatible(x)&&x.stage===d.stage)state=x}catch{}
+function say(t){$('msg').textContent=t}
+function persist(){try{localStorage.setItem(key,JSON.stringify(state))}catch{say('Trình duyệt không lưu được. Hãy tải bản nháp trước khi đóng.')}}
+function el(name,parent,text){const n=document.createElement(name);if(text!==undefined)n.textContent=text;parent.append(n);return n}
+function field(parent,row,k,label,options){
+ const lab=el('label',parent,label),n=el(options?'select':'textarea',parent);n.id='field-'+k;lab.htmlFor=n.id;
+ if(options)for(const [i,s] of ['— Chọn —',...options].entries()){const o=el('option',n,s);o.value=i?s:''}
+ n.value=row[k]||'';n.disabled=!!state.final || (k==='benchmark'&&!!row.locked);
+ n.oninput=()=>{row[k]=n.value;persist();progress()};return n
+}
+function detail(parent,title,text,opened=false){const n=el('details',parent);n.open=opened;el('summary',n,title);el('pre',n,text||'—')}
+function complete(r,stage){
+ if(!r)return false;
+ const non=k=>typeof r[k]==='string'&&!!r[k].trim();
+ if(stage===1)return evidence.includes(r.evidence)&&non('expected')&&non('basis')&&(r.evidence==='Đủ'||non('missing'));
+ return r.locked&&non('benchmark')&&correctness.includes(r.correct)&&completeness.includes(r.full)&&correctness.includes(r.screenCorrect)&&completeness.includes(r.screenFull)&&causes.includes(r.cause)&&non('why')
+}
+function progress(){const n=d.order.filter(k=>complete(state.rows[k],d.stage)).length;$('progress').textContent=n+' / '+d.order.length+' câu đủ trường'+(state.final?' · đã chốt':'')}
+function render(){
+ const id=d.order[index],q=d.items[id],r=state.rows[id]||={};$('jump').value=id;$('body').replaceChildren();progress();
+ if(d.stage===2&&!state.prior){el('p',el('section',$('body')),'Nhập phiếu vòng 1 đã chốt của chính bạn để mở vòng 2.');return}
+ const a=el('article',$('body'));el('h2',a,id+' · '+q.question);
+ for(const [i,s] of q.sources.entries())detail(a,'S'+(i+1)+' · '+s.title,s.text);
+ const f=el('section',$('body'));
+ if(d.stage===1){
+ field(f,r,'expected','Câu hỏi đòi hỏi các ý, điều kiện hoặc ngoại lệ nào?');
+ field(f,r,'evidence','Top 5 cung cấp bằng chứng ở mức nào?',evidence);
+ field(f,r,'basis','Ghi mã S1–S5 và trích cụm từ quyết định; nếu không có nguồn phù hợp, giải thích nội dung gần nhất.');
+ field(f,r,'missing','Ý, chủ thể, điều kiện, ngoại lệ hoặc mức tiền còn thiếu (bắt buộc nếu chưa đủ).');
+ }else{
+ const old=state.prior.rows[id];el('p',f,'Vòng 1 đã chốt: '+old.evidence+' · '+old.basis+' '+(old.missing||''));
+ el('h3',f,'Xác lập đáp án đối chiếu');for(const s of q.refs)detail(f,s.title,s.text);
+ el('small',f,'Đây là đoạn Word gợi ý theo nhãn gold. Đối chiếu thêm văn bản nếu cần; chấp nhận nguồn khác trả lời đúng. Ghi tệp, Điều/Khoản/Điểm hoặc số đoạn cho từng ý.');
+ field(f,r,'benchmark','Đáp án đối chiếu: liệt kê các ý bắt buộc, điều kiện và nguồn. Ghi rõ nếu chưa thể xác minh.');
+ if(!r.locked){const b=el('button',f,'Chốt đáp án đối chiếu và xem Qwen');b.onclick=()=>{if(!r.benchmark?.trim()){say('Cần ghi đáp án đối chiếu trước.');return}r.locked=true;persist();render()};return}
+ const ans=el('section',$('body'));el('h3',ans,'Chấm câu trả lời');detail(ans,'Đầu ra thô của Qwen',q.raw||'(Không sinh được nội dung)',true);
+ field(ans,r,'correct','Độ đúng của nội dung Qwen sinh',correctness);field(ans,r,'full','Mức đủ ý của nội dung Qwen sinh',completeness);
+ detail(ans,'Câu trả lời cuối sau lọc',q.final,true);
+ field(ans,r,'screenCorrect','Độ đúng của câu trả lời cuối',correctness);field(ans,r,'screenFull','Mức đủ ý của câu trả lời cuối',completeness);
+ detail(ans,'Truy vết nguồn S1–S5',q.chunk_ids.map((v,i)=>'S'+(i+1)+' · '+v).join('\n'));
+ const pool=el('details',ans);el('summary',pool,'Tra các chunk thuộc Điều gợi ý để xác định nguyên nhân');
+ for(const [cid,text] of Object.entries(q.candidates))detail(pool,(q.chunk_ids.includes(cid)?'Trong top 5 · ':'Ngoài top 5 · ')+cid,text);
+ field(ans,r,'cause','Khâu giải thích kết quả',causes);field(ans,r,'why','Giải thích: ý sai/thiếu, lời Qwen, mã S, đoạn Word và căn cứ phân biệt các khâu. Ghi thêm nếu từ chối hợp lý, có lỗi định dạng hoặc chưa phân biệt được.');
+ }
+}
+function download(x,kind){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(x,null,2)],{type:'application/json'}));a.download=key+'-'+kind+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('title').textContent='Phiếu '+d.person+' · Vòng '+d.stage+' · '+(d.stage===1?'Đọc bằng chứng':'Chấm câu trả lời');
+$('intro').textContent=d.stage===1?'Chỉ dùng câu hỏi và năm nguồn bên dưới. Đủ = có căn cứ cho mọi ý thiết yếu; một phần = có căn cứ cho ít nhất một ý nhưng còn thiếu; thiếu = không trả lời được ý thiết yếu nào.':'Đọc đoạn Word và chốt các ý chuẩn cho từng câu trước khi mở đầu ra Qwen. Chấm độc lập với người còn lại.';
+for(const id of d.order){const o=el('option',$('jump'),id);o.value=id}
+$('jump').onchange=e=>{index=d.order.indexOf(e.target.value);render()};
+$('prev').onclick=()=>{index=Math.max(0,index-1);render()};$('next').onclick=()=>{index=Math.min(d.order.length-1,index+1);render()};
+$('backup').onclick=()=>download(state,'nhap');$('importBtn').onclick=()=>$('file').click();
+$('file').onchange=async e=>{try{
+ const x=JSON.parse(await e.target.files[0].text());
+ if(!compatible(x))throw Error('Sai người chấm hoặc phiên dữ liệu.');
+ if(d.stage===2&&x.stage===1){if(!x.final||!d.order.every(id=>complete(x.rows[id],1)))throw Error('Cần phiếu vòng 1 đã chốt đủ 95 câu.');
+ if(state.prior&&JSON.stringify(state.prior)!==JSON.stringify(x))throw Error('Vòng 2 đang liên kết với phiếu vòng 1 khác.');state.prior=x}
+ else if(x.stage===d.stage&&x.rows){if(state.final)throw Error('Phiếu đã chốt.');if(!confirm('Khôi phục bản nhập và thay nội dung đang mở?'))return;state=x}
+ else throw Error('Không đúng vòng.');persist();say('Đã nhập phiếu.');render()
+ }catch(err){say(err.message)}finally{e.target.value=''}};
+$('finish').onclick=()=>{if(d.stage===2&&!state.prior)return say('Cần nhập vòng 1.');const i=d.order.findIndex(k=>!complete(state.rows[k],d.stage));
+ if(i>=0){index=i;render();say('Chưa đủ trường ở '+d.order[i]+'.');return}
+ if(!state.final&&!confirm('Chốt 95 câu và tải tệp gửi điều phối?'))return;
+ state.final=true;persist();download(state,'chot');render();say('Đã xuất phiếu chốt. Hãy gửi tệp JSON cho điều phối.')};
+render();
+</script></html>
+

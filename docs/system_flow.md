@@ -8,6 +8,8 @@ Sơ đồ PNG/SVG được sinh lại bằng:
 python scripts\plot_system_flow.py --output docs
 ```
 
+Chi tiết tệp nào đọc/ghi tệp nào: [data_flow.md](data_flow.md).
+
 ## Mermaid
 
 ```mermaid

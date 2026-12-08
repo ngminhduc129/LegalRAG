@@ -45,7 +45,7 @@ Các đường dẫn dưới đây tính từ gốc repository.
 | `out/`, `gold_preprocess/` | Các lần dựng corpus lịch sử và công cụ chuẩn bị dữ liệu gold. |
 | `graphify-out/` | Đồ thị mã nguồn do Graphify quản lý. |
 
-**Tài liệu chính** · [Kiến trúc](docs/architecture/ARCHITECTURE.md) · [Sơ đồ Excalidraw](docs/architecture/legal-rag-architecture.excalidraw) · [Kế hoạch nghiên cứu](docs/research/LegalRAG_Paper_Research_Plan.md) · [Kế hoạch Excel](docs/research/LegalRAG_Paper_Research_Plan.xlsx) · [Báo cáo ingest và embedding](reports/audits/AUDIT_INGEST_EMBED.md)
+**Tài liệu chính** · [Kiến trúc](docs/architecture/ARCHITECTURE.md) · [Luồng dữ liệu theo tệp](docs/data_flow.md) · [Sơ đồ Excalidraw](docs/architecture/legal-rag-architecture.excalidraw) · [Kế hoạch nghiên cứu](docs/research/LegalRAG_Paper_Research_Plan.md) · [Kế hoạch Excel](docs/research/LegalRAG_Paper_Research_Plan.xlsx) · [Báo cáo ingest và embedding](reports/audits/AUDIT_INGEST_EMBED.md)
 
 **Corpus DOCX dùng cho retrieval** · [Manifest](data/chunks/docx_legal_v1/run_manifest.json) · [Thống kê chunk](data/chunks/docx_legal_v1/metrics.json)
 

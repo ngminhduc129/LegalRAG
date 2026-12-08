@@ -3,6 +3,7 @@
 import logging
 import os
 from contextlib import asynccontextmanager
+from importlib.metadata import version
 from threading import Lock
 
 import httpx
@@ -87,6 +88,7 @@ class Qwen:
 
 def create_app(loader=load_runtime, provider=Qwen):
     profile = read_profile()
+    packages = {name: version(name) for name in ("torch", "transformers", "sentence-transformers", "numpy")}
     components = dict.fromkeys(("corpus", "index", "encoder", "verifier"), "pending")
     inference = Lock()
 
@@ -123,7 +125,7 @@ def create_app(loader=load_runtime, provider=Qwen):
         available = app.state.runtime is not None
         return JSONResponse(status_code=200 if available else 503, content={
             "run_id": profile["run_id"], "ready": available,
-            "components": components, "qwen": app.state.qwen.info(),
+            "components": components, "qwen": app.state.qwen.info(), "packages": packages,
         })
 
     @app.post("/v1/retrieve")

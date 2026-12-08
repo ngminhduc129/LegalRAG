@@ -29,7 +29,7 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def compare(run, stage, destination, base_url):
+def compare(run, stage, destination, base_url, code_revision=None):
     profile = read_profile()
     lock = read(run / "lock.json")
     if profile != from_lock(lock):
@@ -44,7 +44,7 @@ def compare(run, stage, destination, base_url):
         if pred["chunk_ids"] != rank[:profile["top_k"]]:
             raise ValueError("Frozen generation inputs differ from frozen dev rankings")
     config = {"profile": profile, "stage": stage, "run_id": destination.name,
-              "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+              "git_commit": code_revision or subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
               "packages": {k:version(k) for k in ("torch", "transformers", "sentence-transformers", "numpy", "fastapi")},
               "reference_lock_sha256": hashlib.sha256((run / "lock.json").read_bytes()).hexdigest()}
     write(destination / "config.json", config)
@@ -110,9 +110,10 @@ if __name__ == "__main__":
     parser.add_argument("--run", type=Path, required=True)
     parser.add_argument("--url", default="http://127.0.0.1:8000")
     parser.add_argument("--output", type=Path, default=Path("output/diagnostics"))
+    parser.add_argument("--code-revision", help="Source commit of the image when running outside a checkout")
     args = parser.parse_args()
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     dest = args.output / f"serving_{args.stage}_{stamp}_{uuid4().hex[:8]}"
     dest.mkdir(parents=True, exist_ok=False)
     print(dest, flush=True)
-    sys.exit(compare(args.run, args.stage, dest, args.url)["status"] != "passed")
+    sys.exit(compare(args.run, args.stage, dest, args.url, args.code_revision)["status"] != "passed")

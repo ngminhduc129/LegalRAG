@@ -4468,9 +4468,9 @@
     "semantic_hash": ""
   },
   "scripts/verify_serving.py": {
-    "mtime": 1796716637.1529303,
-    "seen": 1796716755.64004,
-    "ast_hash": "7c91f9298576b16c90ff405e9bae11f8",
+    "mtime": 1796716912.8805487,
+    "seen": 1796716965.2801027,
+    "ast_hash": "a77791462656afaf0d55a5c5e29a6b6f",
     "semantic_hash": ""
   },
   "src/legal_rag/serving/__init__.py": {
@@ -4480,9 +4480,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/serving/api.py": {
-    "mtime": 1796716424.1889143,
-    "seen": 1796716755.64004,
-    "ast_hash": "2146d362c40645779418f38b22c20174",
+    "mtime": 1796716913.166235,
+    "seen": 1796716965.2801027,
+    "ast_hash": "656adc7c85906e7780bf57e57a7b313c",
     "semantic_hash": ""
   },
   "src/legal_rag/serving/grounding.py": {

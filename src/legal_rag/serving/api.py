@@ -31,6 +31,8 @@ class Question(BaseModel):
 class Qwen:
     def __init__(self, profile):
         self.profile = profile
+        self.model = os.getenv("QWEN_MODEL_ID") or profile["generator"]
+        self.disable_reasoning = os.getenv("QWEN_DISABLE_REASONING", "").strip().lower() in {"1", "true", "yes"}
         url = os.getenv("QWEN_BASE_URL", "").rstrip("/")
         key = os.getenv("QWEN_API_KEY")
         self.client = httpx.Client(base_url=url + "/", headers={"Authorization": f"Bearer {key}"} if key else {},
@@ -41,21 +43,23 @@ class Qwen:
             self.client.close()
 
     def info(self):
-        result = dict(status="unconfigured", model="TBD", revision="TBD", chat_template="TBD",
-                      quantization="TBD", decoding="TBD")
+        result = dict(status="unconfigured", model=self.model, revision="TBD", chat_template="TBD",
+                      quantization="TBD", decoding="TBD", profile_model=self.profile["generator"],
+                      substitute=self.model != self.profile["generator"])
         if self.client:
             try:
                 response = self.client.get("models", timeout=3)
                 response.raise_for_status()
                 models = response.json()["data"]
-                model = next((m for m in models if m["id"] == self.profile["generator"]), None)
+                model = next((m for m in models if m["id"] == self.model), None)
                 if model is None:
                     return dict(result, status="model_unavailable")
                 result.update(status="available", model=model["id"])
                 for key in ("revision", "chat_template", "quantization", "decoding"):
                     if model.get(key):
                         result[key] = model[key]
-                if result["revision"] not in ("TBD", self.profile["generator_revision"]):
+                if (not result["substitute"]
+                        and result["revision"] not in ("TBD", self.profile["generator_revision"])):
                     result["status"] = "wrong_revision"
             except (httpx.HTTPError, KeyError, TypeError, ValueError):
                 result["status"] = "unreachable"
@@ -68,13 +72,16 @@ class Qwen:
         if info["status"] != "available":
             raise HTTPException(503, "qwen_" + info["status"])
         try:
-            response = self.client.post("chat/completions", json={
-                "model": self.profile["generator"], "messages": conversation, "temperature": 0,
+            payload = {
+                "model": self.model, "messages": conversation, "temperature": 0,
                 "max_tokens": self.profile["max_new_tokens"], "seed": self.profile["seed"],
-            })
+            }
+            if self.disable_reasoning:
+                payload["reasoning"] = {"enabled": False}
+            response = self.client.post("chat/completions", json=payload)
             response.raise_for_status()
             data = response.json()
-            if data.get("model") != self.profile["generator"]:
+            if data.get("model") != self.model:
                 raise ValueError("Unexpected completion model")
             content = data["choices"][0]["message"]["content"]
             if not isinstance(content, str):

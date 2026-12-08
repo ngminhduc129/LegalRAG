@@ -37,6 +37,34 @@ def test_locked_profile():
     assert from_lock(json.loads(path.read_text(encoding="utf-8"))) == PROFILE
 
 
+def test_qwen_model_override(monkeypatch):
+    monkeypatch.setenv("QWEN_BASE_URL", "http://example.invalid/v1")
+    monkeypatch.setenv("QWEN_MODEL_ID", "nvidia/nemotron-3-ultra-550b-a55b:free")
+    monkeypatch.setenv("QWEN_DISABLE_REASONING", "1")
+    remote = Qwen(PROFILE)
+    assert remote.model == "nvidia/nemotron-3-ultra-550b-a55b:free"
+    assert remote.disable_reasoning
+    request = httpx.Request("GET", "http://example.invalid/models")
+    remote.client.get = Mock(return_value=httpx.Response(200, request=request, json={"data": [
+        {"id": remote.model, "revision": "endpoint-defined"}]}))
+    info = remote.info()
+    assert info["status"] == "available" and info["substitute"] is True
+    assert info["model"] == remote.model and info["revision"] == "endpoint-defined"
+    remote.client.post = Mock(return_value=httpx.Response(200, request=request, json={
+        "model": remote.model, "choices": [{"message": {"content": '{"claims":[]}'}}]}))
+    assert remote.generate([]) == '{"claims":[]}'
+    sent = remote.client.post.call_args.kwargs["json"]
+    assert sent["model"] == remote.model and sent["reasoning"] == {"enabled": False}
+
+
+def test_qwen_defaults(monkeypatch):
+    monkeypatch.delenv("QWEN_MODEL_ID", raising=False)
+    monkeypatch.delenv("QWEN_DISABLE_REASONING", raising=False)
+    remote = Qwen(PROFILE)
+    assert remote.model == PROFILE["generator"]
+    assert remote.disable_reasoning is False
+
+
 def test_messages_match_frozen_runner():
     path = ROOT / "output/diagnostics" / PROFILE["run_id"] / "generate.py"
     if not path.exists():

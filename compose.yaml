@@ -28,6 +28,8 @@ services:
       HF_HUB_OFFLINE: "1"
       QWEN_BASE_URL: ${QWEN_BASE_URL:-}
       QWEN_API_KEY: ${QWEN_API_KEY:-}
+      QWEN_MODEL_ID: ${QWEN_MODEL_ID:-}
+      QWEN_DISABLE_REASONING: ${QWEN_DISABLE_REASONING:-}
     volumes: [*corpus, *index, "model-cache:/cache:ro"]
     ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
     healthcheck:

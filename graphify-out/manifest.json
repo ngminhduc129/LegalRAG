@@ -4450,9 +4450,9 @@
     "semantic_hash": ""
   },
   "compose.yaml": {
-    "mtime": 1796716277.7079191,
-    "seen": 1796716755.637251,
-    "ast_hash": "c34647d2b5a08cb78f3edbbab0d226d4",
+    "mtime": 1796718252.7165856,
+    "seen": 1796719925.0476165,
+    "ast_hash": "9317312abbb230eb9e576f41dad5d323",
     "semantic_hash": ""
   },
   "reports/audits/dev_gold_v2_20261208/metrics.json": {
@@ -4480,9 +4480,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/serving/api.py": {
-    "mtime": 1796716913.166235,
-    "seen": 1796716965.2801027,
-    "ast_hash": "656adc7c85906e7780bf57e57a7b313c",
+    "mtime": 1796718247.2396314,
+    "seen": 1796719925.0497298,
+    "ast_hash": "e0c7dc796ce87dba0616f447a10323c6",
     "semantic_hash": ""
   },
   "src/legal_rag/serving/grounding.py": {
@@ -4516,9 +4516,9 @@
     "semantic_hash": ""
   },
   "tests/unit/test_serving.py": {
-    "mtime": 1796716679.7763143,
-    "seen": 1796716755.64004,
-    "ast_hash": "ebef74b8c97c88a99f8c67a2b1cdf1f2",
+    "mtime": 1796718380.3099937,
+    "seen": 1796719925.0507505,
+    "ast_hash": "f19b8cb1da5e077aa23e7a46e73c1c9e",
     "semantic_hash": ""
   },
   "deploy/requirements.txt": {
@@ -4528,9 +4528,9 @@
     "semantic_hash": ""
   },
   "docs/serving.md": {
-    "mtime": 1796716637.512287,
-    "seen": 1796716755.64004,
-    "ast_hash": "62088d0fe0610eccfcc1e58731e7cadb",
+    "mtime": 1796718390.948006,
+    "seen": 1796719925.0507505,
+    "ast_hash": "fbc5b1484b70c1fcdff38dcd0ed229de",
     "semantic_hash": ""
   },
   "reports/audits/dev_gold_v2_20261208/README.md": {

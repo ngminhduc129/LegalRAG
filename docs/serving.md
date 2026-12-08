@@ -27,6 +27,19 @@ Invoke-RestMethod http://127.0.0.1:8000/v1/answer @params
 
 `hits` trả thứ tự và điểm của năm đoạn. `word_start` và `word_end` xác định tệp, phần, đoạn và trang vật lý của Word. `claims` trong câu trả lời chỉ gồm nhận định vượt kiểm tra nguồn, câu trích và NLI. Mỗi nhận định có `location.validity` để hiển thị hiệu lực ngay cạnh câu trả lời. `status` phân biệt `answered`, `insufficient_evidence` và `invalid_json`. Khi dịch vụ Qwen lỗi, HTTP trả 502, 503 hoặc 504. Hệ thống hỗ trợ tra cứu và cần người có chuyên môn thẩm định trước khi áp dụng vào vụ việc.
 
+## Smoke test với model thay thế (không tương đương run gốc)
+
+Khi chưa có endpoint phục vụ đúng `Qwen/Qwen2.5-7B-Instruct`, có thể kiểm tra toàn tuyến API → Qwen → grounding bằng một model khác. Thêm vào `.env`:
+
+```powershell
+QWEN_MODEL_ID=nvidia/nemotron-3-ultra-550b-a55b:free
+QWEN_DISABLE_REASONING=1
+```
+
+`QWEN_MODEL_ID` thay id model gửi tới endpoint. `QWEN_DISABLE_REASONING=1` gửi thêm `reasoning: {"enabled": false}`, cần cho các model free dạng reasoning để nội dung không bị chiếm hết bởi token suy luận. Mặc định cả hai để trống thì payload giữ nguyên như run khóa; `profile.json` không bị sửa.
+
+Kết quả từ model thay thế chỉ dùng để kiểm tra wiring, health và định dạng phản hồi. Không dùng để kết luận tương đương với run `docx_full_9f23cb` (Qwen2.5-7B-Instruct NF4 trên T4). `/health/ready` ghi `substitute: true` và `profile_model` để phân biệt. Endpoint free có thể ghi log prompt; chỉ dùng với dữ liệu luật công khai.
+
 ## Đối chiếu với run nghiên cứu
 
 Cài thư viện kiểm thử và suy luận CPU trong môi trường Python của repo. Lệnh `replay` dùng cache mô hình trên máy chạy script. Trên một máy mới, dùng các biến dưới đây rồi chạy `python -m legal_rag.serving.runtime` một lần để chuẩn bị cache đó. Các đường dẫn host có thể khác đường dẫn mount trong container.

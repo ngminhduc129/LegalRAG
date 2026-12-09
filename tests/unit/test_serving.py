@@ -47,10 +47,10 @@ def test_evaluation_profile_matches_lock():
 
 def test_generator_model_override(monkeypatch):
     monkeypatch.setenv("GENERATOR_BASE_URL", "http://example.invalid/v1")
-    monkeypatch.setenv("GENERATOR_MODEL_ID", "nvidia/nemotron-3-ultra-550b-a55b:free")
+    monkeypatch.setenv("GENERATOR_MODEL_ID", "example/override-model")
     monkeypatch.setenv("GENERATOR_DISABLE_REASONING", "1")
     remote = Generator(PROFILE)
-    assert remote.model == "nvidia/nemotron-3-ultra-550b-a55b:free"
+    assert remote.model == "example/override-model"
     assert remote.disable_reasoning
     request = httpx.Request("GET", "http://example.invalid/models")
     remote.client.get = Mock(return_value=httpx.Response(200, request=request, json={"data": [
@@ -148,6 +148,18 @@ def test_http_and_evidence(monkeypatch):
     with TestClient(create_app(lambda *_: runtime, lambda _: remote)) as client:
         assert client.post("/v1/answer", json=request).status_code == 504
         assert client.post("/v1/retrieve", json=request).status_code == 200
+
+
+def test_health_reports_generator_profile():
+    runtime = Mock()
+    llm = Mock()
+    llm.info.return_value = {"status": "available", "substitute": False}
+    with TestClient(create_app(lambda *_: runtime, lambda _: llm)) as client:
+        data = client.get("/health/ready").json()
+        assert data["run_id"] == PROFILE["run_id"]
+        assert data["run_mode"] == "exploratory" and data["reproducible"] is False
+        assert data["generator"]["substitute"] is False
+        assert "qwen" not in data
 
 
 def test_ui_is_served():

@@ -28,13 +28,16 @@
   "provider": "openrouter",
   "evaluation": {
     "dev": {
-      "status": "pending",
-      "queries": 0,
-      "metrics": null
+      "status": "incomplete",
+      "queries": 50,
+      "expected": 95,
+      "metrics": null,
+      "progress": "dev/progress.json"
     },
     "test": {
       "status": "not_run",
       "queries": 0,
+      "expected": 300,
       "metrics": null
     }
   }

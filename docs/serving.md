@@ -103,7 +103,7 @@ python scripts\run_generator_dev.py `
 
 Khi đủ 95/95, script ghi `dev/metrics_dev.json` gồm outcome, trạng thái claim, tỉ lệ claim được chấp nhận, citation precision/recall/F1 so với baseline Qwen (giữ quy ước `n/a` khi cả hai phía không có trích dẫn) và latency. Nếu chưa đủ, script chỉ ghi `dev/progress.json` và dừng, không tạo metric.
 
-**Trạng thái hiện tại:** dev đang dở dang, mới có một phần câu được checkpoint. Endpoint free giới hạn 50 request/ngày, nên cần chạy tiếp sau khi quota reset. Không có metric dev cho đến khi đủ 95/95. Test set để `TBD` vì chưa có baseline Qwen test trên máy.
+**Trạng thái hiện tại:** dev dừng ở **50/95 câu**, đã checkpoint và đối chiếu ID. `evaluation.dev.status` là `incomplete`, `metrics` là `null`. Không có metric dev cho đến khi đủ 95/95. Test set để `TBD` vì chưa có baseline Qwen test trên máy. Endpoint free giới hạn 50 request/ngày; muốn chạy tiếp, dùng lại lệnh trên với `--resume` sau khi quota reset.
 
 ## Đánh giá Qwen baseline (chỉ local/Colab)
 

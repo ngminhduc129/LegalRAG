@@ -1,9 +1,9 @@
 {
   "run_id": "docx_nemotron_20261209_f98de17c",
-  "source_commit": "7bbdcc43c65450e274ff6e884693299432e5cd94",
+  "source_commit": "b8c12fed59e3dcd08e07d53b0557aaedb055ca37",
   "corpus_sha256": "48c38adc9184fc453820553b69e12fb010c23733632f31e14356c46f275af4e6",
   "index_sha256": "2519d7598ef3d3de7c9e53883af1bf554666c160845dca1e9407cf23c740d93f",
-  "runner_sha256": "eb2f7fa927a055d922ba44b2de328b5eda1036347fb96170261fc549c3d0ed6e",
+  "runner_sha256": "fb67788b2458e0521ddda1516df0290bae5bf3d48a232ead9d616141713588c0",
   "prompt_sha256": "8a2c82e01b432de13a398182deece271c0a0690fb778c40af671e32400ae6048",
   "encoder": "BAAI/bge-m3",
   "encoder_revision": "5617a9f61b028005a4858fdac845db406aefb181",

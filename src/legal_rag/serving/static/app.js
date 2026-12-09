@@ -23,6 +23,8 @@ const ERROR_LABELS = {
   generator_wrong_revision: "Model không đúng revision đóng băng.",
   generator_timeout: "Model phản hồi quá lâu, vui lòng thử lại.",
   generator_invalid_response: "Model trả về dữ liệu không hợp lệ.",
+  generator_rate_limited: "Endpoint model đang giới hạn số request, vui lòng thử lại sau.",
+  generator_model_mismatch: "Endpoint trả về model khác model đã cấu hình.",
   local_pipeline_unavailable: "Pipeline tra cứu cục bộ chưa sẵn sàng.",
 };
 

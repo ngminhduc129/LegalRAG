@@ -9,9 +9,10 @@ from unittest.mock import Mock
 import httpx
 import numpy as np
 import pytest
+from fastapi import HTTPException
 from fastapi.testclient import TestClient
 
-from legal_rag.serving.api import Generator, create_app
+from legal_rag.serving.api import Generator, GeneratorError, create_app
 from legal_rag.serving.grounding import messages, screen
 from legal_rag.serving.profile import from_lock, read_profile
 from legal_rag.serving.runtime import Runtime, load_artifacts
@@ -63,6 +64,66 @@ def test_generator_model_override(monkeypatch):
     assert remote.generate([]) == '{"claims":[]}'
     sent = remote.client.post.call_args.kwargs["json"]
     assert sent["model"] == remote.model and sent["reasoning"] == {"enabled": False}
+
+
+def generator_with_post(monkeypatch, response):
+    monkeypatch.setenv("GENERATOR_BASE_URL", "http://example.invalid/v1")
+    remote = Generator(PROFILE)
+    monkeypatch.setattr(remote, "info", lambda: {"status": "available"})
+    remote.client.post = Mock(return_value=response)
+    return remote
+
+
+def test_complete_returns_response_metadata(monkeypatch):
+    request = httpx.Request("POST", "http://example.invalid/v1/chat/completions")
+    remote = generator_with_post(monkeypatch, httpx.Response(200, request=request, json={
+        "id": "gen-123", "model": PROFILE["generator"],
+        "choices": [{"message": {"content": '{"claims":[]}'}, "finish_reason": "stop"}],
+        "usage": {"total_tokens": 12}}))
+    result = remote.complete([])
+    assert result["content"] == '{"claims":[]}'
+    assert result["response_model"] == PROFILE["generator"]
+    assert result["response_id"] == "gen-123"
+    assert result["finish_reason"] == "stop"
+    assert result["usage"] == {"total_tokens": 12}
+    assert remote.generate([]) == '{"claims":[]}'
+
+
+def test_empty_content_is_not_a_transport_error(monkeypatch):
+    request = httpx.Request("POST", "http://example.invalid/v1/chat/completions")
+    remote = generator_with_post(monkeypatch, httpx.Response(200, request=request, json={
+        "model": PROFILE["generator"],
+        "choices": [{"message": {"content": ""}, "finish_reason": "length"}]}))
+    assert remote.complete([])["content"] == ""
+    assert remote.complete([])["finish_reason"] == "length"
+
+
+def test_rate_limit_carries_retry_after(monkeypatch):
+    request = httpx.Request("POST", "http://example.invalid/v1/chat/completions")
+    remote = generator_with_post(monkeypatch, httpx.Response(
+        429, request=request, headers={"Retry-After": "17"}))
+    with pytest.raises(GeneratorError) as caught:
+        remote.complete([])
+    assert caught.value.code == "generator_rate_limited"
+    assert caught.value.status_code == 429 and caught.value.retry_after == 17.0
+    with pytest.raises(HTTPException) as http:
+        remote.generate([])
+    assert http.value.status_code == 429 and http.value.detail == "generator_rate_limited"
+    assert http.value.headers["Retry-After"] == "17"
+
+
+def test_model_mismatch_is_not_retried_by_serving(monkeypatch):
+    request = httpx.Request("POST", "http://example.invalid/v1/chat/completions")
+    remote = generator_with_post(monkeypatch, httpx.Response(200, request=request, json={
+        "model": "other/model", "choices": [{"message": {"content": '{"claims":[]}'}}]}))
+    with pytest.raises(GeneratorError) as caught:
+        remote.complete([])
+    assert caught.value.code == "generator_model_mismatch"
+    assert caught.value.observed_model == "other/model"
+    assert caught.value.expected_model == PROFILE["generator"]
+    with pytest.raises(HTTPException) as http:
+        remote.generate([])
+    assert http.value.status_code == 502 and http.value.detail == "generator_model_mismatch"
 
 
 def test_generator_defaults(monkeypatch):

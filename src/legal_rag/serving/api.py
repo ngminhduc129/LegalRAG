@@ -30,6 +30,31 @@ class Question(BaseModel):
         return value
 
 
+class GeneratorError(Exception):
+    """Transport-level failure with enough context for the batch runner."""
+
+    def __init__(self, code, status_code, *, http_status=None, retry_after=None,
+                 observed_model=None, expected_model=None):
+        super().__init__(code)
+        self.code = code
+        self.status_code = status_code
+        self.http_status = http_status
+        self.retry_after = retry_after
+        self.observed_model = observed_model
+        self.expected_model = expected_model
+        self.headers = {"Retry-After": str(int(retry_after))} if retry_after is not None else None
+
+
+def retry_after_seconds(value):
+    if not value:
+        return None
+    try:
+        seconds = float(value)
+    except (TypeError, ValueError):
+        return None
+    return seconds if seconds >= 0 else None
+
+
 class Generator:
     def __init__(self, profile):
         self.profile = profile
@@ -68,11 +93,18 @@ class Generator:
         return result
 
     def generate(self, conversation):
+        try:
+            return self.complete(conversation)["content"]
+        except GeneratorError as exc:
+            raise HTTPException(exc.status_code, exc.code, headers=exc.headers) from exc
+
+    def complete(self, conversation):
+        """Return the content plus the response metadata needed for auditing."""
         if not self.client:
-            raise HTTPException(503, "generator_unconfigured")
+            raise GeneratorError("generator_unconfigured", 503)
         info = self.info()
         if info["status"] != "available":
-            raise HTTPException(503, "generator_" + info["status"])
+            raise GeneratorError("generator_" + info["status"], 503)
         try:
             payload = {
                 "model": self.model, "messages": conversation, "temperature": 0,
@@ -81,18 +113,36 @@ class Generator:
             if self.disable_reasoning:
                 payload["reasoning"] = {"enabled": False}
             response = self.client.post("chat/completions", json=payload)
+            if response.status_code == 429:
+                raise GeneratorError("generator_rate_limited", 429,
+                                     http_status=response.status_code,
+                                     retry_after=retry_after_seconds(response.headers.get("Retry-After")))
             response.raise_for_status()
             data = response.json()
-            if data.get("model") != self.model:
-                raise ValueError("Unexpected completion model")
-            content = data["choices"][0]["message"]["content"]
+            observed = data.get("model")
+            if observed != self.model:
+                raise GeneratorError("generator_model_mismatch", 502, http_status=response.status_code,
+                                     observed_model=observed, expected_model=self.model)
+            choice = data["choices"][0]
+            content = choice["message"]["content"]
             if not isinstance(content, str):
-                raise ValueError("Invalid completion")
-            return content
+                raise GeneratorError("generator_invalid_response", 502, http_status=response.status_code)
+            return {
+                "content": content,
+                "response_model": observed,
+                "response_id": data.get("id"),
+                "finish_reason": choice.get("finish_reason"),
+                "usage": data.get("usage"),
+            }
+        except GeneratorError:
+            raise
         except httpx.TimeoutException as exc:
-            raise HTTPException(504, "generator_timeout") from exc
+            raise GeneratorError("generator_timeout", 504) from exc
+        except httpx.HTTPStatusError as exc:
+            raise GeneratorError("generator_invalid_response", 502,
+                                 http_status=exc.response.status_code) from exc
         except (httpx.HTTPError, ValueError, IndexError, TypeError, KeyError) as exc:
-            raise HTTPException(502, "generator_invalid_response") from exc
+            raise GeneratorError("generator_invalid_response", 502) from exc
 
 
 def create_app(loader=load_runtime, provider=Generator):

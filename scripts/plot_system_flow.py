@@ -78,8 +78,8 @@ def main():
     # B. Runtime startup
     lane(ax, 1.5, 61, 97, 15, "B. KHỞI ĐỘNG API & SỨC KHỎE")
     box(ax, 4, 63.5, 38, 8.5, "Nạp artifact: kiểm tra SHA-256\nnạp BGE-M3 + NLI vào bộ nhớ", "runtime", 9.0)
-    box(ax, 48, 63.5, 20, 8.5, "/health/ready\ncomponents + qwen", "runtime", 9.0)
-    box(ax, 74, 63.5, 22, 8.5, "substitute / revision\n→ cảnh báo trên UI", "runtime", 9.0)
+    box(ax, 48, 63.5, 20, 8.5, "/health/ready\ncomponents + generator", "runtime", 9.0)
+    box(ax, 74, 63.5, 22, 8.5, "exploratory / override\n→ cảnh báo trên UI", "runtime", 9.0)
     arrow(ax, (42, 67.7), (48, 67.7))
     arrow(ax, (68, 67.7), (74, 67.7))
     arrow(ax, (76, 82.4), (35, 72.1), linestyle="--", color="#8a94a3")
@@ -102,7 +102,7 @@ def main():
     # D. Generation and grounding
     lane(ax, 1.5, 7, 97, 28, "D. SINH CÂU TRẢ LỜI & KIỂM CHỨNG")
     y, h = 20, 10.5
-    box(ax, 78, y, 18, h, "Generator\nQwen2.5-7B-Instruct\n(hoặc model thay thế)", "generate", 8.7)
+    box(ax, 78, y, 18, h, "OpenRouter\nNemotron exploratory", "generate", 8.7)
     box(ax, 51, y, 22, h, "Grounding\nsource S1–S5 · document_id\nquote nguyên văn", "generate", 8.7)
     box(ax, 29, y, 17, h, "NLI mDeBERTa\nentailment ≥ 0.8", "generate", 8.9)
     box(ax, 3, y, 21, h, "Câu trả lời\nclaim automated_support\n+ trích dẫn + hiệu lực", "answer", 8.7)
@@ -122,8 +122,8 @@ def main():
     text(ax, 48.5, 18.0, "không claim đạt", 7.6, "#9b5c5c", "right")
 
     text(ax, 3, 3.2,
-         "Ghi chú: top-5, prompt, ngưỡng NLI 0.8 và corpus/index là cấu hình đóng băng của run docx_full_9f23cb. "
-         "Model sinh có thể thay bằng endpoint tương thích OpenAI nhưng không tương đương run gốc.",
+         "Ghi chú: top-5, prompt, ngưỡng NLI 0.8 và corpus/index là cấu hình đóng băng của run Nemotron exploratory. "
+         "Run không tái lập được; Qwen chỉ dùng cho đánh giá local/Colab.",
          8.0, "#6b7686")
 
     figure.savefig(args.output / "system_flow.png", dpi=200, bbox_inches="tight",

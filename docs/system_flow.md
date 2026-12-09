@@ -22,8 +22,8 @@ flowchart LR
     end
 
     subgraph boot["B. Khởi động API"]
-        S1["Nạp artifact<br/>kiểm tra SHA-256<br/>nạp BGE-M3 + NLI"] --> S2["/health/ready<br/>components + qwen"]
-        S2 --> S3["substitute / revision<br/>cảnh báo trên UI"]
+        S1["Nạp artifact<br/>kiểm tra SHA-256<br/>nạp BGE-M3 + NLI"] --> S2["/health/ready<br/>components + generator<br/>run_mode · reproducible"]
+        S2 --> S3["exploratory / override<br/>cảnh báo trên UI"]
     end
     A5 -. "đối chiếu checksum" .-> S1
 
@@ -36,7 +36,7 @@ flowchart LR
     end
 
     subgraph grounding["D. Sinh câu trả lời & kiểm chứng"]
-        C --> G["Generator<br/>Qwen2.5-7B-Instruct<br/>hoặc model thay thế"]
+        C --> G["OpenRouter<br/>Nemotron exploratory"]
         G --> D["Grounding<br/>source S1–S5<br/>document_id · quote"]
         D --> N["NLI mDeBERTa<br/>entailment ≥ 0.8"]
         N --> O["Câu trả lời<br/>claim automated_support<br/>+ trích dẫn + hiệu lực"]
@@ -54,7 +54,7 @@ Văn bản DOCX được parse và chunk theo cấu trúc pháp lý (Chương/M�
 
 ### B. Khởi động API
 
-Khi container khởi động, API kiểm tra SHA-256 của corpus và index trước khi nạp, sau đó nạp BGE-M3 và NLI vào bộ nhớ. `/health/live` kiểm tra tiến trình; `/health/ready` trả trạng thái từng thành phần và thông tin model. Nếu generator khác `Qwen/Qwen2.5-7B-Instruct` trong profile, response ghi `substitute: true` và UI hiện cảnh báo.
+Khi container khởi động, API kiểm tra SHA-256 của corpus và index trước khi nạp, sau đó nạp BGE-M3 và NLI vào bộ nhớ. `/health/live` kiểm tra tiến trình; `/health/ready` trả trạng thái từng thành phần, `run_id`, `run_mode`, `reproducible` và thông tin generator. Với run `docx_nemotron_20261209_f98de17c`, `run_mode` là `exploratory` và `reproducible` là `false`, nên UI luôn hiện cảnh báo. Nếu `GENERATOR_MODEL_ID` khác `generator` trong profile, response ghi thêm `substitute: true`.
 
 ### C. Truy vấn
 
@@ -77,4 +77,5 @@ Chỉ các claim đạt mới được đưa vào câu trả lời, kèm trích 
 - Corpus và index bị khoá bằng SHA-256; mọi thay đổi phải tạo run mới.
 - Câu trả lời chỉ được dẫn các nguồn có trong context đã retrieve.
 - Trạng thái hiệu lực chưa xác minh hiển thị “Chưa xác minh”, không tự nhận còn hiệu lực.
-- Model thay thế chỉ dùng để kiểm tra vận hành, không tương đương run Qwen2.5-7B-Instruct NF4 trên T4.
+- Run Nemotron exploratory không tái lập được vì endpoint free không pin revision/quantization/decoding.
+- Qwen2.5-7B-Instruct NF4 trên T4 chỉ còn là baseline đánh giá local/Colab, không nằm trong đường phục vụ.

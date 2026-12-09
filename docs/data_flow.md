@@ -1,6 +1,6 @@
 # Luồng dữ liệu theo tệp
 
-Tài liệu này ghi rõ tệp nào đọc tệp nào và ghi ra tệp nào, cho đúng run đang phục vụ: `docx_full_9f23cb`. Sơ đồ khối ở [system_flow.md](system_flow.md); tài liệu này đi theo đường dẫn tệp cụ thể.
+Tài liệu này ghi rõ tệp nào đọc tệp nào và ghi ra tệp nào, cho run đang phục vụ `docx_nemotron_20261209_f98de17c` và baseline đánh giá Qwen `docx_full_9f23cb`. Sơ đồ khối ở [system_flow.md](system_flow.md); tài liệu này đi theo đường dẫn tệp cụ thể.
 
 ## Sơ đồ tệp
 
@@ -28,18 +28,22 @@ flowchart TD
     PREP --> LOCK["lock.json<br/>inputs.zip"]
     LOCK --> RETR["retrieve.py (Colab T4)"]
     RETR --> RETJSON["retrieval.json<br/>dev_inputs.json<br/>test_inputs.json"]
-    RETJSON --> GEN["generate.py (Qwen2.5-7B NF4)"]
-    GEN --> PRED["dev/dev_predictions.jsonl<br/>dev/dev_citation_audit.jsonl<br/>dev/metrics_dev.json"]
+    RETJSON --> QGEN["generate.py (Qwen2.5-7B NF4)"]
+    QGEN --> PRED["docx_full_9f23cb/dev/*<br/>baseline Qwen"]
+    LOCK --> QPROFILE["docx_full_9f23cb/profile.json<br/>baseline Qwen"]
 
-    LOCK --> PROFILE["src/legal_rag/serving/profile.json"]
+    RETJSON --> NGEN["run_generator_dev.py<br/>Nemotron qua OpenRouter"]
+    NGEN --> NPRED["docx_nemotron_.../dev/*<br/>checkpoint + metrics"]
+    NLOCK["docx_nemotron_.../lock.json"] --> NPROFILE["src/legal_rag/serving/profile.json"]
+
     CORPUS --> MOUNT1["/artifacts/corpus.jsonl"]
     BGE --> MOUNT2["/artifacts/bge.pkl"]
-    PROFILE --> RUNTIME["src/legal_rag/serving/runtime.py"]
+    NPROFILE --> RUNTIME["src/legal_rag/serving/runtime.py"]
     MOUNT1 --> RUNTIME
     MOUNT2 --> RUNTIME
     RUNTIME --> API["src/legal_rag/serving/api.py"]
     API --> GROUND["src/legal_rag/serving/grounding.py"]
-    API --> QWEN["Qwen endpoint<br/>QWEN_BASE_URL"]
+    API --> GENEP["OpenRouter endpoint<br/>GENERATOR_BASE_URL"]
     API --> UI["src/legal_rag/serving/static/app.js"]
 ```
 
@@ -155,23 +159,41 @@ output/embeddings/.../minilm.pkl ──────────────┘
 | `dev_no_article_numbers_20261203.jsonl` | `3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da` |
 | `gold_retrieval.jsonl` | `858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90` |
 
-## D. Từ lock sang profile phục vụ
+## C2. Run Nemotron exploratory
 
-`src/legal_rag/serving/profile.py` chiếu `lock.json` thành `src/legal_rag/serving/profile.json`.
+Run `docx_nemotron_20261209_f98de17c` dùng lại đúng 95 câu dev và `retrieval.json` của run Qwen, không retrieve lại:
 
-Luồng:
+| Tệp | Vai trò |
+|---|---|
+| `lock.json` | Khoá corpus, index, prompt, top-5, seed; ghi `run_mode=exploratory`, `reproducible=false`, generator Nemotron, revision/quantization/decoding `TBD` |
+| `profile.json` | Bản chiếu của lock, dùng cho script đánh giá |
+| `retrieval.json` | Copy từ run Qwen sau khi kiểm tra top-5 khớp từng câu |
+| `dev/dev_predictions.jsonl` | Output thô + result cho từng câu đã chạy |
+| `dev/dev_citation_audit.jsonl` | Audit nguồn/quote/NLI từng claim |
+| `dev/metrics_dev.json` | Chỉ sinh khi đủ 95/95 |
+| `dev/progress.json` | Sinh khi còn thiếu câu, ghi số đã checkpoint |
+
+`scripts/run_generator_dev.py` gọi generator qua `GENERATOR_BASE_URL`, dùng `messages()`/`screen()` và NLI của profile. Mỗi câu được ghi ngay, nên quota free 50 request/ngày chỉ làm chậm run, không mất kết quả đã chạy.
+
+## D. Từ lock sang profile
+
+`src/legal_rag/serving/profile.py` chiếu `lock.json` thành profile. Serving chỉ đọc một profile cố định; script đánh giá nhận `--profile`.
 
 ```text
-output/diagnostics/docx_full_9f23cb/lock.json
+docx_nemotron_20261209_f98de17c/lock.json
         │  from_lock()
-        v
-src/legal_rag/serving/profile.json
-        │  read_profile() + kiểm tra prompt_sha256
-        v
-src/legal_rag/serving/runtime.py
+        ├──> docx_nemotron_20261209_f98de17c/profile.json   (đánh giá)
+        └──> src/legal_rag/serving/profile.json              (phục vụ)
+                  │  read_profile() + kiểm tra prompt_sha256
+                  v
+             src/legal_rag/serving/runtime.py
+
+docx_full_9f23cb/lock.json
+        │  from_lock()
+        └──> docx_full_9f23cb/profile.json                   (baseline Qwen, chỉ đánh giá)
 ```
 
-`profile.json` là bản đóng băng của run, không sửa khi đổi model hay đổi môi trường. Test `tests/unit/test_serving.py::test_locked_profile` kiểm tra `profile.json == from_lock(lock.json)`.
+Test `tests/unit/test_serving.py::test_locked_profile` kiểm tra profile phục vụ khớp lock Nemotron; `test_evaluation_profile_matches_lock` kiểm tra profile Qwen khớp lock Qwen. Cả hai test bỏ qua nếu artifact `output/` không có trên máy.
 
 ## E. Khởi động API
 
@@ -214,7 +236,7 @@ src/legal_rag/serving/api.py :: answer()
   ├─ src/legal_rag/serving/grounding.py :: messages()
   │    ├─ prompt từ profile.json
   │    ├─ context S1–S5 + Điều/Khoản/Điểm + hiệu lực
-  │    └─ gửi QWEN_BASE_URL /chat/completions
+  │    └─ gửi GENERATOR_BASE_URL /chat/completions
   │
   ├─ src/legal_rag/serving/grounding.py :: screen()
   │    ├─ parse JSON claim
@@ -243,9 +265,11 @@ Lưu ý: `src/legal_rag/generation/prompt.py` là prompt của pipeline nghiên 
 | Văn bản nào được đưa vào? | `configs/corpus/documents.yaml` |
 | Chunk nào được retrieve? | `data/chunks/docx_legal_v1/all_legal_aware.jsonl` |
 | Vector của chunk? | `output/embeddings/docx_t4_20261206_173353_43588f5c/bge_m3.pkl` |
-| Run nghiên cứu khoá gì? | `output/diagnostics/docx_full_9f23cb/lock.json` |
+| Run nghiên cứu Qwen khoá gì? | `output/diagnostics/docx_full_9f23cb/lock.json` |
+| Run đang phục vụ khoá gì? | `output/diagnostics/docx_nemotron_20261209_f98de17c/lock.json` |
 | API đang phục vụ gì? | `src/legal_rag/serving/profile.json` |
-| Câu trả lời mẫu của run gốc? | `output/diagnostics/docx_full_9f23cb/dev/dev_predictions.jsonl` |
+| Baseline Qwen ở đâu? | `output/diagnostics/docx_full_9f23cb/profile.json` + `dev/` |
+| Dev Nemotron đã chạy đến đâu? | `output/diagnostics/docx_nemotron_20261209_f98de17c/dev/progress.json` |
 
 ## H. Kiểm chứng
 
@@ -259,7 +283,15 @@ python -m legal_rag.serving.runtime
 python scripts\verify_serving.py retrieve --run output\diagnostics\docx_full_9f23cb
 
 # 3. Grounding tái lập đúng output Qwen gốc
-python scripts\verify_serving.py replay --run output\diagnostics\docx_full_9f23cb
+python scripts\verify_serving.py replay --run output\diagnostics\docx_full_9f23cb `
+  --profile output\diagnostics\docx_full_9f23cb\profile.json
+
+# 4. Chạy tiếp dev Nemotron (checkpoint, không retrieve lại)
+python scripts\run_generator_dev.py `
+  --run output\diagnostics\docx_full_9f23cb `
+  --output output\diagnostics\docx_nemotron_20261209_f98de17c `
+  --profile output\diagnostics\docx_nemotron_20261209_f98de17c\profile.json `
+  --resume --pause 3
 ```
 
 Mỗi lệnh ghi một thư mục mới trong `output/diagnostics/` gồm `config.json`, `run.log`, `metrics.json`; không ghi đè kết quả cũ. Lần đầu cần cache mô hình cục bộ (chạy `docker compose run --rm prepare` hoặc `python -m legal_rag.serving.runtime` khi có mạng).

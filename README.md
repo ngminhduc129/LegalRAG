@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) system for Vietnamese Labor Law (Bộ lu�
 
 ## Chạy pipeline DOCX qua HTTP
 
-Docker Compose phục vụ run `docx_full_9f23cb` với BGE-M3 dense top 5, Qwen qua API và kiểm tra dẫn chứng bằng mDeBERTa trên CPU. Xem [hướng dẫn chạy, đối chiếu dev và quay lại run cũ](docs/serving.md).
+Docker Compose phục vụ run `docx_nemotron_20261209_f98de17c` (exploratory) với BGE-M3 dense top 5, generator Nemotron qua OpenRouter và kiểm tra dẫn chứng bằng mDeBERTa trên CPU. Qwen chỉ dùng cho đánh giá local/Colab. Xem [hướng dẫn chạy và đánh giá](docs/serving.md).
 
 ## Nguồn dữ liệu của pipeline
 
@@ -12,7 +12,7 @@ Pipeline chính đọc bản Word của từng văn bản theo thứ tự trong 
 
 Corpus DOCX đã dựng nằm ở `data/chunks/docx_legal_v1/all_legal_aware.jsonl`. Trên Windows có Microsoft Word, dùng `legal-rag pipeline --run-id <run_id_mới>` để dựng lại toàn bộ. Mỗi lần chạy lưu checksum nguồn, phiên bản Word, cảnh báo parser và số chunk. Riêng bản Word của Thông tư 10/2020/TT-BLĐTBXH dồn nội dung vào một đoạn. Tệp `configs/corpus/tt10_word_layout.json` lưu vị trí ngắt dòng gắn với checksum của đúng bản này.
 
-BM25 và hai bộ embedding MiniLM, BGE-M3 lấy các chunk có `retrieval_eligible=true` từ cùng một JSONL. Notebook `notebooks/colab_embedding_all.ipynb` dùng corpus DOCX này. Khi đổi nguồn, cần tạo index mới để trích dẫn của Qwen dùng đúng nội dung và phân cấp. Các kết quả đã báo cáo trên nguồn PDF/OCR thuộc lần chạy cũ.
+BM25 và hai bộ embedding MiniLM, BGE-M3 lấy các chunk có `retrieval_eligible=true` từ cùng một JSONL. Notebook `notebooks/colab_embedding_all.ipynb` dùng corpus DOCX này. Khi đổi nguồn, cần tạo index mới để trích dẫn của generator dùng đúng nội dung và phân cấp. Các kết quả đã báo cáo trên nguồn PDF/OCR thuộc lần chạy cũ.
 
 ## Chunk a Word document
 

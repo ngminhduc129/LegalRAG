@@ -98,12 +98,16 @@ python scripts\run_generator_dev.py `
   --run output\diagnostics\docx_full_9f23cb `
   --output output\diagnostics\docx_nemotron_20261209_f98de17c `
   --profile output\diagnostics\docx_nemotron_20261209_f98de17c\profile.json `
-  --resume --pause 3
+  --resume --pause 4 --max-queries 40 --max-requests 48
 ```
 
-Khi đủ 95/95, script ghi `dev/metrics_dev.json` gồm outcome, trạng thái claim, tỉ lệ claim được chấp nhận, citation precision/recall/F1 so với baseline Qwen (giữ quy ước `n/a` khi cả hai phía không có trích dẫn) và latency. Nếu chưa đủ, script chỉ ghi `dev/progress.json` và dừng, không tạo metric.
+Mỗi dòng predictions mới ghi thêm `response_model`, `response_id`, `finish_reason`, `usage` và `technical_error`. `--max-requests` giới hạn tổng request sinh (kể cả retry) trong một lần chạy. Rate limit 429 đọc `Retry-After`; nếu thời gian chờ vượt 120 giây thì dừng batch để giữ quota. Model lệch profile dừng ngay, không retry. `run.log` ghi quota trước/sau mỗi batch và mọi retry kèm HTTP status.
 
-**Trạng thái hiện tại:** dev dừng ở **50/95 câu**, đã checkpoint và đối chiếu ID. `evaluation.dev.status` là `incomplete`, `metrics` là `null`. Không có metric dev cho đến khi đủ 95/95. Test set để `TBD` vì chưa có baseline Qwen test trên máy. Endpoint free giới hạn 50 request/ngày; muốn chạy tiếp, dùng lại lệnh trên với `--resume` sau khi quota reset.
+Khi đủ 95/95, script ghi `dev/metrics_dev.json` gồm outcome, trạng thái claim, tỉ lệ claim được chấp nhận, citation precision/recall/F1 so với baseline Qwen (giữ quy ước `n/a` khi cả hai phía không có trích dẫn) và latency. Nếu chưa đủ, hoặc còn dòng `technical_error`, script chỉ ghi `dev/progress.json` và dừng, không tạo metric. Dùng `--resume --retry-technical-errors` để bỏ riêng các dòng lỗi kỹ thuật và chạy lại chúng.
+
+Nếu predictions và audit lệch số dòng sau khi crash, `--resume` tự đối chiếu theo `query_id`, bỏ dòng mồ côi và giữ nguyên các dòng đã hoàn tất.
+
+**Trạng thái hiện tại:** dev dừng ở **50/95 câu**, đã checkpoint và đối chiếu ID. 50 dòng đầu không có metadata và dùng chính sách lỗi cũ; `dev/manifest.json` ghi rõ mốc thay đổi từ dòng 51. `evaluation.dev.status` là `incomplete`, `metrics` là `null`. Không có metric dev cho đến khi đủ 95/95. Test set để `TBD` vì chưa có baseline Qwen test trên máy. Endpoint free giới hạn 50 request/ngày; muốn chạy tiếp, dùng lại lệnh trên với `--resume` sau khi quota reset.
 
 ## Đánh giá Qwen baseline (chỉ local/Colab)
 

@@ -11,7 +11,7 @@ import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
-from legal_rag.serving.api import Qwen, create_app
+from legal_rag.serving.api import Generator, create_app
 from legal_rag.serving.grounding import messages, screen
 from legal_rag.serving.profile import from_lock, read_profile
 from legal_rag.serving.runtime import Runtime, load_artifacts
@@ -37,11 +37,19 @@ def test_locked_profile():
     assert from_lock(json.loads(path.read_text(encoding="utf-8"))) == PROFILE
 
 
-def test_qwen_model_override(monkeypatch):
-    monkeypatch.setenv("QWEN_BASE_URL", "http://example.invalid/v1")
-    monkeypatch.setenv("QWEN_MODEL_ID", "nvidia/nemotron-3-ultra-550b-a55b:free")
-    monkeypatch.setenv("QWEN_DISABLE_REASONING", "1")
-    remote = Qwen(PROFILE)
+def test_evaluation_profile_matches_lock():
+    run = ROOT / "output/diagnostics/docx_full_9f23cb"
+    profile, lock = run / "profile.json", run / "lock.json"
+    if not profile.exists() or not lock.exists():
+        pytest.skip("Frozen Qwen evaluation artifacts are external to the distribution")
+    assert read_profile(profile) == from_lock(json.loads(lock.read_text(encoding="utf-8")))
+
+
+def test_generator_model_override(monkeypatch):
+    monkeypatch.setenv("GENERATOR_BASE_URL", "http://example.invalid/v1")
+    monkeypatch.setenv("GENERATOR_MODEL_ID", "nvidia/nemotron-3-ultra-550b-a55b:free")
+    monkeypatch.setenv("GENERATOR_DISABLE_REASONING", "1")
+    remote = Generator(PROFILE)
     assert remote.model == "nvidia/nemotron-3-ultra-550b-a55b:free"
     assert remote.disable_reasoning
     request = httpx.Request("GET", "http://example.invalid/models")
@@ -57,10 +65,10 @@ def test_qwen_model_override(monkeypatch):
     assert sent["model"] == remote.model and sent["reasoning"] == {"enabled": False}
 
 
-def test_qwen_defaults(monkeypatch):
-    monkeypatch.delenv("QWEN_MODEL_ID", raising=False)
-    monkeypatch.delenv("QWEN_DISABLE_REASONING", raising=False)
-    remote = Qwen(PROFILE)
+def test_generator_defaults(monkeypatch):
+    monkeypatch.delenv("GENERATOR_MODEL_ID", raising=False)
+    monkeypatch.delenv("GENERATOR_DISABLE_REASONING", raising=False)
+    remote = Generator(PROFILE)
     assert remote.model == PROFILE["generator"]
     assert remote.disable_reasoning is False
 
@@ -133,8 +141,8 @@ def test_http_and_evidence(monkeypatch):
         llm.generate.return_value = '{"claims":[]}'
         assert client.post("/v1/answer", json=request).json()["status"] == "insufficient_evidence"
         assert client.post("/v1/retrieve", json={"question":" "}).status_code == 422
-    monkeypatch.setenv("QWEN_BASE_URL", "http://example.invalid/v1")
-    remote = Qwen(PROFILE)
+    monkeypatch.setenv("GENERATOR_BASE_URL", "http://example.invalid/v1")
+    remote = Generator(PROFILE)
     monkeypatch.setattr(remote, "info", lambda: {"status":"available"})
     monkeypatch.setattr(remote.client, "post", Mock(side_effect=httpx.ReadTimeout("unit")))
     with TestClient(create_app(lambda *_: runtime, lambda _: remote)) as client:

@@ -1,4 +1,4 @@
-"""Serve the frozen DOCX pipeline with a separately configured Qwen endpoint."""
+"""Serve the frozen DOCX pipeline with a separately configured generator endpoint."""
 
 import logging
 import os
@@ -30,13 +30,13 @@ class Question(BaseModel):
         return value
 
 
-class Qwen:
+class Generator:
     def __init__(self, profile):
         self.profile = profile
-        self.model = os.getenv("QWEN_MODEL_ID") or profile["generator"]
-        self.disable_reasoning = os.getenv("QWEN_DISABLE_REASONING", "").strip().lower() in {"1", "true", "yes"}
-        url = os.getenv("QWEN_BASE_URL", "").rstrip("/")
-        key = os.getenv("QWEN_API_KEY")
+        self.model = os.getenv("GENERATOR_MODEL_ID") or profile["generator"]
+        self.disable_reasoning = os.getenv("GENERATOR_DISABLE_REASONING", "").strip().lower() in {"1", "true", "yes"}
+        url = os.getenv("GENERATOR_BASE_URL", "").rstrip("/")
+        key = os.getenv("GENERATOR_API_KEY")
         self.client = httpx.Client(base_url=url + "/", headers={"Authorization": f"Bearer {key}"} if key else {},
                                    timeout=httpx.Timeout(90, connect=5)) if url else None
 
@@ -69,10 +69,10 @@ class Qwen:
 
     def generate(self, conversation):
         if not self.client:
-            raise HTTPException(503, "qwen_unconfigured")
+            raise HTTPException(503, "generator_unconfigured")
         info = self.info()
         if info["status"] != "available":
-            raise HTTPException(503, "qwen_" + info["status"])
+            raise HTTPException(503, "generator_" + info["status"])
         try:
             payload = {
                 "model": self.model, "messages": conversation, "temperature": 0,
@@ -90,12 +90,12 @@ class Qwen:
                 raise ValueError("Invalid completion")
             return content
         except httpx.TimeoutException as exc:
-            raise HTTPException(504, "qwen_timeout") from exc
+            raise HTTPException(504, "generator_timeout") from exc
         except (httpx.HTTPError, ValueError, IndexError, TypeError, KeyError) as exc:
-            raise HTTPException(502, "qwen_invalid_response") from exc
+            raise HTTPException(502, "generator_invalid_response") from exc
 
 
-def create_app(loader=load_runtime, provider=Qwen):
+def create_app(loader=load_runtime, provider=Generator):
     profile = read_profile()
     packages = {name: version(name) for name in ("torch", "transformers", "sentence-transformers", "numpy")}
     components = dict.fromkeys(("corpus", "index", "encoder", "verifier"), "pending")
@@ -103,7 +103,7 @@ def create_app(loader=load_runtime, provider=Qwen):
 
     @asynccontextmanager
     async def lifespan(app):
-        app.state.qwen = provider(profile)
+        app.state.generator = provider(profile)
         app.state.runtime = None
         try:
             app.state.runtime = loader(profile, components)
@@ -114,7 +114,7 @@ def create_app(loader=load_runtime, provider=Qwen):
         try:
             yield
         finally:
-            app.state.qwen.close()
+            app.state.generator.close()
             app.state.runtime = None
 
     app = FastAPI(title="Vietnamese Labor Law RAG", lifespan=lifespan)
@@ -134,7 +134,8 @@ def create_app(loader=load_runtime, provider=Qwen):
         available = app.state.runtime is not None
         return JSONResponse(status_code=200 if available else 503, content={
             "run_id": profile["run_id"], "ready": available,
-            "components": components, "qwen": app.state.qwen.info(), "packages": packages,
+            "run_mode": profile.get("run_mode"), "reproducible": profile.get("reproducible"),
+            "components": components, "generator": app.state.generator.info(), "packages": packages,
         })
 
     @app.post("/v1/retrieve")
@@ -148,7 +149,7 @@ def create_app(loader=load_runtime, provider=Qwen):
     def answer(request: Question):
         hits = search(request.question)
         chunks = [chunk for chunk, _ in hits]
-        raw = app.state.qwen.generate(messages(request.question, chunks, profile["prompt"]))
+        raw = app.state.generator.generate(messages(request.question, chunks, profile["prompt"]))
         with inference:
             result, _ = screen(raw, chunks, app.state.runtime.classify, profile["semantic_threshold"])
         sources = [dict(public_source(chunk), source=f"S{i}", score=score, content=chunk["content"])

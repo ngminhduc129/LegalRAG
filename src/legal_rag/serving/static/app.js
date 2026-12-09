@@ -17,12 +17,12 @@ const STATUS_LABELS = {
 };
 
 const ERROR_LABELS = {
-  qwen_unconfigured: "Chưa cấu hình endpoint model.",
-  qwen_unreachable: "Không kết nối được endpoint model.",
-  qwen_model_unavailable: "Model đã chọn không còn khả dụng.",
-  qwen_wrong_revision: "Model không đúng revision đóng băng.",
-  qwen_timeout: "Model phản hồi quá lâu, vui lòng thử lại.",
-  qwen_invalid_response: "Model trả về dữ liệu không hợp lệ.",
+  generator_unconfigured: "Chưa cấu hình endpoint model.",
+  generator_unreachable: "Không kết nối được endpoint model.",
+  generator_model_unavailable: "Model đã chọn không còn khả dụng.",
+  generator_wrong_revision: "Model không đúng revision đóng băng.",
+  generator_timeout: "Model phản hồi quá lâu, vui lòng thử lại.",
+  generator_invalid_response: "Model trả về dữ liệu không hợp lệ.",
   local_pipeline_unavailable: "Pipeline tra cứu cục bộ chưa sẵn sàng.",
 };
 
@@ -232,6 +232,16 @@ async function ask(question) {
   }
 }
 
+function showBanner(notes) {
+  if (!notes.length) return;
+  banner.textContent = "";
+  notes.forEach((note, index) => {
+    if (index) banner.append(el("br"));
+    banner.append(el("strong", null, note.title + " "), el("span", null, note.text));
+  });
+  banner.classList.remove("hidden");
+}
+
 async function checkHealth() {
   statusPill.className = "status";
   statusText.textContent = "Đang kiểm tra…";
@@ -240,7 +250,7 @@ async function checkHealth() {
     const data = await response.json();
     if (response.ok && data.ready) {
       statusPill.classList.add("ready");
-      const model = (data.qwen && data.qwen.model) || "model";
+      const model = (data.generator && data.generator.model) || "model";
       const name = String(model).split("/").pop();
       const short = name.length > 22 ? name.slice(0, 21) + "…" : name;
       statusText.textContent = `Sẵn sàng · ${short}`;
@@ -249,14 +259,23 @@ async function checkHealth() {
       statusPill.classList.add("degraded");
       statusText.textContent = "Chưa sẵn sàng";
     }
-    const qwen = data.qwen || {};
-    if (qwen.substitute) {
-      banner.textContent = "";
-      const strong = el("strong", null, "Đang dùng model thay thế. ");
-      banner.append(strong, el("span", null,
-        `${qwen.model} thay cho ${qwen.profile_model}. Kết quả chỉ dùng để kiểm tra hệ thống, không tương đương run nghiên cứu.`));
-      banner.classList.remove("hidden");
+    const generator = data.generator || {};
+    const notes = [];
+    if (data.run_mode === "exploratory" || data.reproducible === false) {
+      notes.push({
+        title: "Run exploratory.",
+        text: `Run ${data.run_id || "này"} dùng endpoint free, không pin được revision/quantization/decoding; `
+          + "kết quả có thể thay đổi và không tái lập.",
+      });
     }
+    if (generator.substitute) {
+      notes.push({
+        title: "Đang dùng model override.",
+        text: `${generator.model} khác model của profile (${generator.profile_model}); `
+          + "chưa có đánh giá cho model này.",
+      });
+    }
+    showBanner(notes);
   } catch (error) {
     statusPill.classList.add("down");
     statusText.textContent = "Không kết nối được API";

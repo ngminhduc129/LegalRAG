@@ -29,8 +29,8 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def compare(run, stage, destination, base_url, code_revision=None):
-    profile = read_profile()
+def compare(run, stage, destination, base_url, code_revision=None, profile_path=None):
+    profile = read_profile(profile_path)
     lock = read(run / "lock.json")
     if profile != from_lock(lock):
         raise ValueError("Research lock differs from serving profile")
@@ -110,10 +110,11 @@ if __name__ == "__main__":
     parser.add_argument("--run", type=Path, required=True)
     parser.add_argument("--url", default="http://127.0.0.1:8000")
     parser.add_argument("--output", type=Path, default=Path("output/diagnostics"))
+    parser.add_argument("--profile", type=Path, help="Profile to verify; defaults to the serving profile")
     parser.add_argument("--code-revision", help="Source commit of the image when running outside a checkout")
     args = parser.parse_args()
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     dest = args.output / f"serving_{args.stage}_{stamp}_{uuid4().hex[:8]}"
     dest.mkdir(parents=True, exist_ok=False)
     print(dest, flush=True)
-    sys.exit(compare(args.run, args.stage, dest, args.url, args.code_revision)["status"] != "passed")
+    sys.exit(compare(args.run, args.stage, dest, args.url, args.code_revision, args.profile)["status"] != "passed")

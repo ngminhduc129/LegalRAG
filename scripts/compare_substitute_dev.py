@@ -22,7 +22,7 @@ import httpx
 from dotenv import load_dotenv
 from fastapi import HTTPException
 
-from legal_rag.serving.api import Qwen
+from legal_rag.serving.api import Generator
 from legal_rag.serving.grounding import messages, screen
 from legal_rag.serving.profile import from_lock, read_profile
 from legal_rag.serving.runtime import load_runtime
@@ -186,6 +186,7 @@ def aggregate(selected, records, audits_by_id, model, profile_model, sample_coun
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run", type=Path, default=Path("output/diagnostics/docx_full_9f23cb"))
+    parser.add_argument("--profile", type=Path, help="Profile to test; defaults to the serving profile")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--count", type=int, default=10)
     parser.add_argument("--seed", type=int, default=42)
@@ -200,7 +201,7 @@ def main():
         if value and not Path(value).is_absolute():
             os.environ[name] = str((ROOT / value).resolve())
 
-    profile = read_profile()
+    profile = read_profile(args.profile)
     lock_path = args.run / "lock.json"
     if lock_path.exists():
         lock = json.loads(lock_path.read_text(encoding="utf-8"))
@@ -238,10 +239,10 @@ def main():
         print(destination, flush=True)
         return
 
-    qwen = Qwen(profile)
-    if qwen.client is None:
-        raise SystemExit("QWEN_BASE_URL is not configured")
-    quota = preflight(os.environ["QWEN_BASE_URL"], qwen.client.headers)
+    client = Generator(profile)
+    if client.client is None:
+        raise SystemExit("GENERATOR_BASE_URL is not configured")
+    quota = preflight(os.environ["GENERATOR_BASE_URL"], client.client.headers)
     if quota.get("remaining") is not None and quota["remaining"] < args.count + 3:
         raise SystemExit(f"Free daily quota is too low: {quota['remaining']} remaining, "
                          f"need {args.count + 3}")
@@ -267,10 +268,10 @@ def main():
             "generator_revision", "verifier", "nli_revision", "top_k", "max_new_tokens",
             "semantic_threshold", "seed")},
         "generator": {
-            "model": qwen.model, "profile_model": profile["generator"],
-            "substitute": qwen.model != profile["generator"],
-            "disable_reasoning": qwen.disable_reasoning,
-            "info": qwen.info(),
+            "model": client.model, "profile_model": profile["generator"],
+            "substitute": client.model != profile["generator"],
+            "disable_reasoning": client.disable_reasoning,
+            "info": client.info(),
         },
         "sample": {"count": args.count, "seed": args.seed, "allocation": allocation},
         "packages": {name: version(name) for name in (
@@ -294,11 +295,11 @@ def main():
             while attempts < 3:
                 attempts += 1
                 try:
-                    raw = qwen.generate(conversation)
+                    raw = client.generate(conversation)
                     break
                 except HTTPException as exc:
                     error = exc.detail
-                    if exc.status_code not in {502, 503, 504} or exc.detail == "qwen_unconfigured":
+                    if exc.status_code not in {502, 503, 504} or exc.detail == "generator_unconfigured":
                         raise
                     if attempts < 3:
                         time.sleep(5 * attempts)
@@ -329,12 +330,12 @@ def main():
     finally:
         log.close()
 
-    headers = dict(qwen.client.headers)
-    config["quota"]["after"] = preflight(os.environ["QWEN_BASE_URL"], headers)
+    headers = dict(client.client.headers)
+    config["quota"]["after"] = preflight(os.environ["GENERATOR_BASE_URL"], headers)
     write(destination / "config.json", config)
-    qwen.close()
+    client.close()
 
-    metrics = aggregate(selected, records, audits_by_id, qwen.model, profile["generator"], args.count)
+    metrics = aggregate(selected, records, audits_by_id, client.model, profile["generator"], args.count)
     write(destination / "metrics.json", dict(run_id=destination.name, **metrics))
     (destination / "report.md").write_text(
         render_report(config, dict(run_id=destination.name, **metrics)), encoding="utf-8")

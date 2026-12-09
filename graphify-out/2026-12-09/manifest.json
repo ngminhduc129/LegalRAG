@@ -4498,9 +4498,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/serving/profile.json": {
-    "mtime": 1796818618.8791301,
-    "seen": 1796818787.4364176,
-    "ast_hash": "cdb417ed4fc8cd56d86267c68b3d9128",
+    "mtime": 1796821005.2756214,
+    "seen": 1796821018.008331,
+    "ast_hash": "547c257cbfd07b082da04ab3aaeca9aa",
     "semantic_hash": ""
   },
   "src/legal_rag/serving/profile.py": {
@@ -4528,9 +4528,9 @@
     "semantic_hash": ""
   },
   "docs/serving.md": {
-    "mtime": 1796818674.3123736,
-    "seen": 1796818787.4364176,
-    "ast_hash": "7bd22b2d3b4dbd21aa59c0e69b69a09a",
+    "mtime": 1796821011.4479563,
+    "seen": 1796821018.008331,
+    "ast_hash": "b51d0fd9608e3ff05cc3316da850e76f",
     "semantic_hash": ""
   },
   "reports/audits/dev_gold_v2_20261208/README.md": {
@@ -4675,18 +4675,6 @@
     "mtime": 1796817605.1298711,
     "seen": 1796818787.4364176,
     "ast_hash": "306975664d74b559f4df5905027e4317",
-    "semantic_hash": ""
-  },
-  "tmp/make_nemotron_run.py": {
-    "mtime": 1796817573.2923803,
-    "seen": 1796818787.4364176,
-    "ast_hash": "5f70b7a73e1a9a54d8127ea9cd79b4b1",
-    "semantic_hash": ""
-  },
-  "tmp/repin_nemotron_run.py": {
-    "mtime": 1796818615.9732907,
-    "seen": 1796818787.4364176,
-    "ast_hash": "32c11648ebfcb687577b9f8b3e4d8b4d",
     "semantic_hash": ""
   },
   "docs/data_flow.md": {

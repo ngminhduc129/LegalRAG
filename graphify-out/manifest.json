@@ -196,8 +196,8 @@
     "semantic_hash": "8c61198a53fedd1db79f1d16e59d9062"
   },
   "src/legal_rag/cli/index.py": {
-    "mtime": 1795665800.1723554,
-    "seen": 1795665989.902781,
+    "mtime": 1796821642.6999917,
+    "seen": 1796825829.0877366,
     "ast_hash": "30b29d042f689e509f6554707910fd15",
     "semantic_hash": ""
   },
@@ -4480,9 +4480,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/serving/api.py": {
-    "mtime": 1796817413.8422399,
-    "seen": 1796818787.4364176,
-    "ast_hash": "a6943757a65045513aa314a56fa28a84",
+    "mtime": 1796825607.9425025,
+    "seen": 1796825829.0877366,
+    "ast_hash": "2dd40b2ca0225bfc16c379c5a03f6210",
     "semantic_hash": ""
   },
   "src/legal_rag/serving/grounding.py": {
@@ -4516,9 +4516,9 @@
     "semantic_hash": ""
   },
   "tests/unit/test_serving.py": {
-    "mtime": 1796817593.6928897,
-    "seen": 1796818787.4364176,
-    "ast_hash": "21037795de63dec7173887aae756567d",
+    "mtime": 1796825717.4863105,
+    "seen": 1796825829.0877366,
+    "ast_hash": "d31ef5d1af8f3312e8ec5ed5d13f0b40",
     "semantic_hash": ""
   },
   "deploy/requirements.txt": {
@@ -4636,9 +4636,9 @@
     "semantic_hash": ""
   },
   "src/legal_rag/serving/static/app.js": {
-    "mtime": 1796817424.396934,
-    "seen": 1796818787.4364176,
-    "ast_hash": "e18c19156ec1ea3028eca5e5670aca25",
+    "mtime": 1796825611.416374,
+    "seen": 1796825829.0877366,
+    "ast_hash": "810cbea024386b0e592e92d33169bf3d",
     "semantic_hash": ""
   },
   "src/legal_rag/serving/static/index.html": {
@@ -4672,15 +4672,21 @@
     "semantic_hash": ""
   },
   "scripts/run_generator_dev.py": {
-    "mtime": 1796817605.1298711,
-    "seen": 1796818787.4364176,
-    "ast_hash": "306975664d74b559f4df5905027e4317",
+    "mtime": 1796825760.0064032,
+    "seen": 1796825829.0877366,
+    "ast_hash": "f88993f4b30e56ad1f2becb68b65d819",
     "semantic_hash": ""
   },
   "docs/data_flow.md": {
     "mtime": 1796818721.0289304,
     "seen": 1796818787.4364176,
     "ast_hash": "e74c289f1f97dd9c3841d4ba311ca035",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_run_generator_dev.py": {
+    "mtime": 1796825729.2392907,
+    "seen": 1796825829.0877366,
+    "ast_hash": "0280eeecf4b6cdc23ea91f8cc91e07fc",
     "semantic_hash": ""
   },
   ".kilo/package-lock.json": {

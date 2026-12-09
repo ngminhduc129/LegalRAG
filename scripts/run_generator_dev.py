@@ -229,6 +229,7 @@ def main():
     print(f"profile={profile['run_id']} model={client.model} "
           f"done={len(existing)} pending={len(pending)} quota={quota.get('remaining')}", flush=True)
 
+    (destination / "dev").mkdir(parents=True, exist_ok=True)
     log = (destination / "dev/run.log").open("a", encoding="utf-8")
     processed = 0
     try:

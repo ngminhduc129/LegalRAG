@@ -1,0 +1,37 @@
+{
+  "source": {
+    "pdf": "Thông-tư-08-2026-TT-BNV.pdf",
+    "document_number": "08/2026/TT-BNV",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2026-tt-bnv-469695/65591.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwcreANwQgrm_jd7_xOzo2_Jz39jwfgGiIeGDeYg4m4TWb43t-X42WUUNRSoCsm5qO6VYGS32uV93QpPnbct63zA~~&file_name=2026_332_08%2f2026%2fTT-BNV.docx",
+        "original": "2026_332_08_2026_TT-BNV.docx",
+        "docx": "2026_332_08_2026_TT-BNV.docx",
+        "original_sha256": "b1466633002f62e2cfa6f6754a0c5294090d3f24748a289cfe893a01af14f766",
+        "docx_sha256": "b1466633002f62e2cfa6f6754a0c5294090d3f24748a289cfe893a01af14f766",
+        "body_text_characters": 46002
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "2026_332_08_2026_TT-BNV.docx",
+      "sha256": "b1466633002f62e2cfa6f6754a0c5294090d3f24748a289cfe893a01af14f766",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 24
+    }
+  ],
+  "document_id": "tt_08_2026",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Thông-tư-08-2026-TT-BNV.pdf",
+  "pdf_hash": "4636f09c591f8902a559b49aaf9f8a3504f5eeed735e7d72a853de703bb9f3d3",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\tt_08_2026.jsonl",
+  "pdf_chunks_sha": "7f857ac8b7874dde32fea5c3b5a260d492c91d73f78672f769ec388c4f0e2f90",
+  "word_chunks_sha": "fe626074e5af4337c5c47f64a23cbad9688e192623b9e4df579f3b731e160afa",
+  "parser_warnings": [
+    "Signature block: 8 lines starting on page 298",
+    "Appendix: 156 lines starting on page 313",
+    "Dropped 2 noise lines"
+  ]
+}

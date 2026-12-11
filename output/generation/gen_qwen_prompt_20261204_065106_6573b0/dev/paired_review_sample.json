@@ -1,0 +1,1846 @@
+[
+  {
+    "query_id": "gold_nd_152_2020_0255",
+    "question": "Theo Nghị định 152/2020/NĐ-CP, văn phòng đại diện hoặc chi nhánh đã được cấp phép có thuộc nhóm được sử dụng lao động nước ngoài không?",
+    "reference_metadata": [
+      {
+        "document_id": "nd_152_2020",
+        "article": "2",
+        "clause": "2"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": "1",
+        "point": "a",
+        "page_start": 1,
+        "page_end": 1,
+        "status": "unknown",
+        "content": "Người đứng đầu chi nhánh, văn phòng đại diện hoặc địa điểm kinh\ndoanh của doanh nghiệp."
+      },
+      "S2": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": "11",
+        "point": "đ",
+        "page_start": 6,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Sửa đổi, bổ sung điểm a khoản 6 Điều 30 như sau:\n“a) Thực hiện chấp thuận nhu cầu sử dụng người lao động nước ngoài;\nxác nhận không thuộc diện cấp giấy phép lao động; cấp, cấp lại, gia hạn và thu\nhồi giấy phép lao động đối với người lao động nước ngoài thuộc một trong các\ntrường hợp sau:\nLàm việc cho người sử dụng lao động quy định tại điểm a, b, h, i, k, l\nkhoản 2 Điều 2 và cơ quan, tổ chức quy định tại điểm c, d, e khoản 2 Điều 2\nNghị định này do Ủy ban nhân dân cấp tỉnh, cơ quan chuyên môn thuộc Ủy ban\nnhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện thành lập;\nLàm việc cho người sử dụng lao động tại nhiều địa điểm trong cùng một\ntỉnh, thành phố trực thuộc trung ương.”."
+      },
+      "S3": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": "11",
+        "point": "a",
+        "page_start": 5,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Sửa đổi, bổ sung điểm a khoản 1 Điều 30 như sau:\n“a) Thực hiện chấp thuận nhu cầu sử dụng người lao động nước ngoài;\nxác nhận không thuộc diện cấp giấy phép lao động; cấp, cấp lại, gia hạn và thu\nhồi giấy phép lao động đối với người lao động nước ngoài thuộc một trong các\ntrường hợp sau:\nLàm việc cho người sử dụng lao động quy định tại điểm g khoản 2 Điều 2 và\nngười sử dụng lao động quy định tại điểm c, d, e khoản 2 Điều 2 Nghị định này\ndo Chính phủ, Thủ tướng Chính phủ, bộ, cơ quan ngang bộ, cơ quan thuộc\nChính phủ cho phép thành lập;\nLàm việc cho một người sử dụng lao động tại nhiều tỉnh, thành phố trực\nthuộc trung ương.”."
+      },
+      "S4": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": "1",
+        "point": "b",
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Trường hợp người lao động nước ngoài quy định tại các khoản 3, 4, 5,\n6 và 8 Điều 154 của Bộ luật Lao động và các khoản 1, 2, 4, 5, 7, 8, 9, 10, 11,\n12, 13 và 14 Điều 7 Nghị định này thì người sử dụng lao động không phải thực\nhiện xác định nhu cầu sử dụng người lao động nước ngoài."
+      },
+      "S5": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": null,
+        "point": null,
+        "page_start": 1,
+        "page_end": 1,
+        "status": "unknown",
+        "content": "Việt Nam làm việc cho tổ chức, cá nhân nước ngoài tại Việt Nam"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_152_2020_0255",
+      "question": "Theo Nghị định 152/2020/NĐ-CP, văn phòng đại diện hoặc chi nhánh đã được cấp phép có thuộc nhóm được sử dụng lao động nước ngoài không?",
+      "chunk_ids": [
+        "nd_70_2023_điều_1_1_a_point__occ2",
+        "nd_70_2023_điều_1_11_đ_point",
+        "nd_70_2023_điều_1_11_a_point",
+        "nd_70_2023_điều_1_1_b_point__occ3",
+        "nd_70_2023_điều_1_none_none_article_intro"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_152_2020_0255",
+      "question": "Theo Nghị định 152/2020/NĐ-CP, văn phòng đại diện hoặc chi nhánh đã được cấp phép có thuộc nhóm được sử dụng lao động nước ngoài không?",
+      "chunk_ids": [
+        "nd_70_2023_điều_1_1_a_point__occ2",
+        "nd_70_2023_điều_1_11_đ_point",
+        "nd_70_2023_điều_1_11_a_point",
+        "nd_70_2023_điều_1_1_b_point__occ3",
+        "nd_70_2023_điều_1_none_none_article_intro"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_152_2020_0255",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_152_2020_0255",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_nd_283_2026_0250",
+    "question": "Cơ sở giáo dục nghề nghiệp dạy thiếu thời lượng khóa học đã được hỗ trợ từ bảo hiểm thất nghiệp phải khắc phục thế nào?",
+    "reference_metadata": [
+      {
+        "document_id": "nd_283_2026",
+        "article": "48",
+        "clause": "12"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "48",
+        "point": null,
+        "page_start": 7,
+        "page_end": 7,
+        "status": "unknown",
+        "content": "Buộc các cơ sở giáo dục nghề nghiệp thực hiện dạy đủ thời gian khóa\nhọc mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ học nghề."
+      },
+      "S2": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 48",
+        "article_title": "Vi phạm các quy định khác về bảo hiểm xã hội, bảo hiểm thất nghiệp",
+        "clause": "12",
+        "point": "d",
+        "page_start": 66,
+        "page_end": 66,
+        "status": "unknown",
+        "content": "Buộc cơ sở giáo dục nghề nghiệp thực hiện dạy nghề đủ thời gian\nkhóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ đào tạo,\nnâng cao trình độ kỹ năng nghề đối với hành vi vi phạm quy định tại điểm a\nkhoản 6 Điều này nếu người lao động có yêu cầu;"
+      },
+      "S3": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 48",
+        "article_title": "Vi phạm các quy định khác về bảo hiểm xã hội, bảo hiểm thất nghiệp",
+        "clause": "6",
+        "point": "a",
+        "page_start": 65,
+        "page_end": 65,
+        "status": "unknown",
+        "content": "Tổ chức dạy nghề không đủ thời gian khóa học mà người lao động được\nhỗ trợ đào tạo, nâng cao trình độ kỹ năng nghề;"
+      },
+      "S4": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "49",
+        "point": null,
+        "page_start": 7,
+        "page_end": 7,
+        "status": "unknown",
+        "content": "Buộc cơ sở giáo dục nghề nghiệp triển khai đào tạo, bồi dưỡng, nâng\ncao trình độ kỹ năng nghê cho người lao động theo phương án đã được cơ quan\ncó thẩm quyền phê duyệt, trừ trường hợp đã hoàn thành việc tổ chức, đào tạo,\nbồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động."
+      },
+      "S5": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "47",
+        "point": null,
+        "page_start": 7,
+        "page_end": 7,
+        "status": "unknown",
+        "content": "Buộc các cơ sở giáo dục nghề nghiệp nộp lại số tiền đã trục lợi cho cơ\nquan bảo hiêm xã hội."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_283_2026_0250",
+      "question": "Cơ sở giáo dục nghề nghiệp dạy thiếu thời lượng khóa học đã được hỗ trợ từ bảo hiểm thất nghiệp phải khắc phục thế nào?",
+      "chunk_ids": [
+        "nd_12_2022_điều_4_48_none_clause",
+        "nd_283_2026_điều_48_12_d_point",
+        "nd_283_2026_điều_48_6_a_point",
+        "nd_12_2022_điều_4_49_none_clause",
+        "nd_12_2022_điều_4_47_none_clause"
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Cơ sở giáo dục nghề nghiệp cần dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ.\",\n      \"source\": \"S1\",\n      \"document_id\": \"nd_12_2022\",\n      \"quote\": \"Buộc các cơ sở giáo dục nghề nghiệp thực hiện dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ học nghề.\"\n    },\n    {\n      \"text\": \"Nếu tổ chức dạy nghề không đủ thời gian khóa học, cơ sở giáo dục nghề nghiệp phải triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt.\",\n      \"source\": \"S4\",\n      \"document_id\": \"nd_12_2022\",\n      \"quote\": \"Buộc cơ sở giáo dục nghề nghiệp triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghê cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt, trừ trường hợp đã hoàn thành việc tổ chức, đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động.\"\n    }\n  ]\n}",
+      "claims": [
+        {
+          "text": "Cơ sở giáo dục nghề nghiệp cần dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ.",
+          "source": "S1",
+          "document_id": "nd_12_2022",
+          "quote": "Buộc các cơ sở giáo dục nghề nghiệp thực hiện dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ học nghề."
+        },
+        {
+          "text": "Nếu tổ chức dạy nghề không đủ thời gian khóa học, cơ sở giáo dục nghề nghiệp phải triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt.",
+          "source": "S4",
+          "document_id": "nd_12_2022",
+          "quote": "Buộc cơ sở giáo dục nghề nghiệp triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghê cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt, trừ trường hợp đã hoàn thành việc tổ chức, đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_283_2026_0250",
+      "question": "Cơ sở giáo dục nghề nghiệp dạy thiếu thời lượng khóa học đã được hỗ trợ từ bảo hiểm thất nghiệp phải khắc phục thế nào?",
+      "chunk_ids": [
+        "nd_12_2022_điều_4_48_none_clause",
+        "nd_283_2026_điều_48_12_d_point",
+        "nd_283_2026_điều_48_6_a_point",
+        "nd_12_2022_điều_4_49_none_clause",
+        "nd_12_2022_điều_4_47_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Cơ sở giáo dục nghề nghiệp phải dạy đủ thời lượng khóa học cho người lao động.\",\"source\":\"S1\",\"document_id\":\"nd_12_2022\",\"quote\":\"Buộc các cơ sở giáo dục nghề nghiệp thực hiện dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ học nghề.\"},{\"text\":\"Nếu cơ sở giáo dục nghề nghiệp không tuân thủ, họ phải triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động theo phương án đã được phê duyệt.\",\"source\":\"S4\",\"document_id\":\"nd_12_2022\",\"quote\":\"Buộc cơ sở giáo dục nghề nghiệp triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghê cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt, trừ trường hợp đã hoàn thành việc tổ chức, đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động.\"}]}\\udu{已根据提供的信息，给出了两个直接回答。第一个是基于S1的，确保提供足够的培训时间；第二个是基于S4的，如果未能提供足够的时间，则需要进行额外的培训和提升。}",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_283_2026_0250",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Cơ sở giáo dục nghề nghiệp cần dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ.",
+          "source": "S1",
+          "cited_document_id": "nd_12_2022",
+          "quote": "Buộc các cơ sở giáo dục nghề nghiệp thực hiện dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ học nghề.",
+          "chunk_id": "nd_12_2022_điều_4_48_none_clause",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 4",
+          "clause": "48",
+          "point": null,
+          "page_start": 7,
+          "page_end": 7,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9988471269607544,
+            "neutral": 0.0010131325107067823,
+            "contradiction": 0.00013968041457701474
+          }
+        },
+        {
+          "text": "Nếu tổ chức dạy nghề không đủ thời gian khóa học, cơ sở giáo dục nghề nghiệp phải triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt.",
+          "source": "S4",
+          "cited_document_id": "nd_12_2022",
+          "quote": "Buộc cơ sở giáo dục nghề nghiệp triển khai đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghê cho người lao động theo phương án đã được cơ quan có thẩm quyền phê duyệt, trừ trường hợp đã hoàn thành việc tổ chức, đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề cho người lao động.",
+          "chunk_id": "nd_12_2022_điều_4_49_none_clause",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 4",
+          "clause": "49",
+          "point": null,
+          "page_start": 7,
+          "page_end": 7,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "nli": {
+            "entailment": 0.009884191676974297,
+            "neutral": 0.9896802306175232,
+            "contradiction": 0.00043555523734539747
+          }
+        }
+      ],
+      "screened_answer": "Cơ sở giáo dục nghề nghiệp cần dạy đủ thời gian khóa học mà người lao động tham gia bảo hiểm thất nghiệp được hỗ trợ [Nghị định 12/2022/NĐ-CP, Điều 4, Khoản 48].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_283_2026_0250",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0009",
+    "question": "Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động không?",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "178",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 70",
+        "article_title": "Quy trình thương lượng tập thể tại doanh nghiệp",
+        "clause": "4",
+        "point": null,
+        "page_start": 29,
+        "page_end": 30,
+        "status": "unknown",
+        "content": "Tổ chức đại diện người lao động tại cơ sở có quyền tổ chức thảo luận, lấy\ný kiến người lao động về nội dung, cách thức tiến hành và kết quả của quá trình\nthương lượng tập thể.\nTổ chức đại diện người lao động tại cơ sở quyết định về thời gian, địa điểm và\ncách thức tiến hành thảo luận, lấy ý kiến người lao động nhưng không được làm ảnh\nhưởng đến hoạt động sản xuất, kinh doanh bình thường của doanh nghiệp.\nNgười sử dụng lao động không được gây khó khăn, cản trở hoặc can thiệp vào\nquá trình tổ chức đại diện người lao động thảo luận, lấy ý kiến người lao động."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 68",
+        "article_title": "Quyền thương lượng tập thể của tổ chức đại diện người lao động tại cơ sở trong doanh nghiệp",
+        "clause": "1",
+        "point": null,
+        "page_start": 28,
+        "page_end": 28,
+        "status": "unknown",
+        "content": "Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng\ntập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh\nnghiệp theo quy định của Chính phủ."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 68",
+        "article_title": "Quyền thương lượng tập thể của tổ chức đại diện người lao động tại cơ sở trong doanh nghiệp",
+        "clause": "2",
+        "point": null,
+        "page_start": 28,
+        "page_end": 28,
+        "status": "unknown",
+        "content": "Trường hợp doanh nghiệp có nhiều tổ chức đại diện người lao động tại cơ\nsở đáp ứng quy định tại khoản 1 Điều này thì tổ chức có quyền yêu cầu thương\nlượng là tổ chức có số thành viên nhiều nhất trong doanh nghiệp. Các tổ chức đại\ndiện người lao động tại cơ sở khác có thể tham gia thương lượng tập thể khi được\ntổ chức đại diện người lao động có quyền yêu cầu thương lượng tập thể đồng ý."
+      },
+      "S4": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 6",
+        "article_title": "Thành lập Hội đồng thương lượng tập thể",
+        "clause": "1",
+        "point": null,
+        "page_start": 6,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Khi có nhu cầu thương lượng tập thể có nhiều doanh nghiệp tham gia\nthông qua Hội đồng thương lượng tập thể, trên cơ sở đồng thuận, người sử dụng\nlao động và các tổ chức đại diện người lao động tại cơ sở của các doanh nghiệp\ntham gia thương lượng tập thể nhiều doanh nghiệp (sau đây gọi là các bên) cử một\nngười đại diện gửi văn bản đề nghị thành lập Hội đồng thương lượng tập thể đến\nỦy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là Ủy ban\nnhân dân cấp tỉnh) nơi đặt trụ sở chính của các doanh nghiệp hoặc nơi được các\nbên lựa chọn theo quy định tại khoản 1 Điều 73 của Bộ luật Lao động."
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 68",
+        "article_title": "Quyền thương lượng tập thể của tổ chức đại diện người lao động tại cơ sở trong doanh nghiệp",
+        "clause": "3",
+        "point": null,
+        "page_start": 28,
+        "page_end": 28,
+        "status": "unknown",
+        "content": "Trường hợp doanh nghiệp có nhiều tổ chức đại diện người lao động tại cơ\nsở mà không có tổ chức nào đáp ứng quy định tại khoản 1 Điều này thì các tổ\nchức có quyền tự nguyện kết hợp với nhau để yêu cầu thương lượng tập thể nhưng\ntổng số thành viên của các tổ chức này phải đạt tỷ lệ tối thiểu theo quy định tại\nkhoản 1 Điều này."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0009",
+      "question": "Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động không?",
+      "chunk_ids": [
+        "labor_code_2019_điều_70_4_none_clause",
+        "labor_code_2019_điều_68_1_none_clause",
+        "labor_code_2019_điều_68_2_none_clause",
+        "tt_10_2020_điều_6_1_none_clause",
+        "labor_code_2019_điều_68_3_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"},{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền yêu cầu thương lượng tập thể nếu đạt tỷ lệ thành viên tối thiểu.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"}]}\\uduikai{\"claims\":[{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"},{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền yêu cầu thương lượng tập thể nếu đạt tỷ lệ thành viên tối thiểu.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"}]}",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0009",
+      "question": "Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động không?",
+      "chunk_ids": [
+        "labor_code_2019_điều_70_4_none_clause",
+        "labor_code_2019_điều_68_1_none_clause",
+        "labor_code_2019_điều_68_2_none_clause",
+        "tt_10_2020_điều_6_1_none_clause",
+        "labor_code_2019_điều_68_3_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"},{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể thông qua Hội đồng thương lượng tập thể.\",\"source\":\"S4\",\"document_id\":\"tt_10_2020\",\"quote\":\"Khi có nhu cầu thương lượng tập thể có nhiều doanh nghiệp tham gia thông qua Hội đồng thương lượng tập thể, trên cơ sở đồng thuận, người sử dụng lao động và các tổ chức đại diện người lao động tại cơ sở của các doanh nghiệp tham gia thương lượng tập thể nhiều doanh nghiệp cử một người đại diện gửi văn bản đề nghị thành lập Hội đồng thương lượng tập thể.\"}]}\\uduikai{\"claims\":[{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"}]}",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0009",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0009",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_tt_19_2021_0349",
+    "question": "Những xã nào của huyện Đam Rông có tên trong danh mục địa bàn đặc biệt khó khăn dùng để xem xét nghỉ hưu ở tuổi thấp hơn?",
+    "reference_metadata": [
+      {
+        "document_id": "tt_19_2021",
+        "article": "5",
+        "clause": "3"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "tt_19_2021",
+        "document_name": "Thông tư 19/2021/TT-BLĐTBXH",
+        "document_number": "19/2021/TT-BLĐTBXH",
+        "article": null,
+        "article_title": null,
+        "clause": null,
+        "point": null,
+        "page_start": 1,
+        "page_end": 1,
+        "status": "unknown",
+        "content": "BỘ LAO ĐỘNG - THƯƠNG BINH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nVÀ XÃ HỘI Độc lập - Tự do - Hạnh phúc\nSố: 19/2021/TT-BLĐTBXH Hà Nội, ngày 15 tháng 12 năm 2021\nTHÔNG TƯ\nBan hành Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn để\nlàm căn cứ xác định các trường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi\nnghỉ hưu trong điều kiện lao động bình thường\nCăn cứ Bộ luật Lao động ngày 20 thing 11 năm 2019;\nCăn cứ Nghị định số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của\nChính phủ quy định về tuổi nghỉ hưu;\nCăn cứ Nghị định số 14/2017/NĐ-CP ngày 17 thing 02 năm 2017 của\nChính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ\nLao động - Thương binh và Xã hội;\nTheo đề nghị của Vụ trưởng Vụ Bảo hiểm xã hội;\nBộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành Thông tư Ban\nhành Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn làm cơ sở\nxic định cic trường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều\nkiện lao động bình thường."
+      },
+      "S2": {
+        "document_id": "tt_19_2021",
+        "document_name": "Thông tư 19/2021/TT-BLĐTBXH",
+        "document_number": "19/2021/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn để làm căn cứ xác định các trường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường",
+        "clause": null,
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Ban hành kèm theo Thông tư này Danh mục vùng có điều kiện kinh tế - xã\nhội đặc biệt khó khăn để làm căn cứ xác định các trường hợp có thể nghỉ hưu ở\ntuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động bình thường."
+      },
+      "S3": {
+        "document_id": "tt_19_2021",
+        "document_name": "Thông tư 19/2021/TT-BLĐTBXH",
+        "document_number": "19/2021/TT-BLĐTBXH",
+        "article": "Điều 1",
+        "article_title": "Phạm vi điều chỉnh",
+        "clause": null,
+        "point": null,
+        "page_start": 1,
+        "page_end": 1,
+        "status": "unknown",
+        "content": "Thông tư này quy định Danh mục vùng có điều kiện kinh tế - xã hội đặc\nbiệt khó khăn để làm căn cứ xác định các trường hợp có thể nghỉ hưu ở tuổi thấp\nhơn theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và Điều 5 Nghị\nđịnh số 135/2020/NĐ-CP ngày 18 tháng 11 năm 2020 của Chính phủ quy định về\ntuổi nghỉ hưu."
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 219",
+        "article_title": "Sửa đổi, bổ sung một số điều của các luật có liên quan đến lao động",
+        "clause": "2",
+        "point": "b",
+        "page_start": 84,
+        "page_end": 84,
+        "status": "unknown",
+        "content": "Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3\nĐiều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc\nhại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ\nLao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có\nđiều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có\nphụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021;"
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 169",
+        "article_title": "Tuổi nghỉ hưu",
+        "clause": "3",
+        "point": null,
+        "page_start": 63,
+        "page_end": 63,
+        "status": "unknown",
+        "content": "Người lao động bị suy giảm khả năng lao động; làm nghề, công việc đặc\nbiệt nặng nhọc, độc hại, nguy hiểm; làm nghề, công việc nặng nhọc, độc hại, nguy\nhiểm; làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn có thể nghỉ\nhưu ở tuổi thấp hơn nhưng không quá 05 tuổi so với quy định tại khoản 2 Điều\nnày tại thời điểm nghỉ hưu, trừ trường hợp pháp luật có quy định khác."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_tt_19_2021_0349",
+      "question": "Những xã nào của huyện Đam Rông có tên trong danh mục địa bàn đặc biệt khó khăn dùng để xem xét nghỉ hưu ở tuổi thấp hơn?",
+      "chunk_ids": [
+        "tt_19_2021_none_none_none_preamble",
+        "tt_19_2021_điều_3_none_none_article_intro",
+        "tt_19_2021_điều_1_none_none_article_intro",
+        "labor_code_2019_điều_219_2_b_point",
+        "labor_code_2019_điều_169_3_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_tt_19_2021_0349",
+      "question": "Những xã nào của huyện Đam Rông có tên trong danh mục địa bàn đặc biệt khó khăn dùng để xem xét nghỉ hưu ở tuổi thấp hơn?",
+      "chunk_ids": [
+        "tt_19_2021_none_none_none_preamble",
+        "tt_19_2021_điều_3_none_none_article_intro",
+        "tt_19_2021_điều_1_none_none_article_intro",
+        "labor_code_2019_điều_219_2_b_point",
+        "labor_code_2019_điều_169_3_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "baseline_audit": {
+      "query_id": "gold_tt_19_2021_0349",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_tt_19_2021_0349",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0007",
+    "question": "Lấy tiền lương của giai đoạn nào trước khi mất việc để tính trợ cấp mất việc làm?",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "47",
+        "clause": "3"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 12",
+        "article_title": "Hiệu lực thi hành",
+        "clause": "3",
+        "point": null,
+        "page_start": 10,
+        "page_end": 11,
+        "status": "unknown",
+        "content": "Tiền lương làm căn cứ tính trả trợ cấp thôi việc, trợ cấp mất việc làm là\ntiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương\nvà các khoản bổ sung khác quy định tại điểm a, tiết b1 điểm b và tiết c1 điểm c\nkhoản 5 Điều 3 Thông tư này của 06 tháng liền kề trước khi người lao động thôi\nviệc, mất việc làm.\nTrong quá trình thực hiện nếu có vướng mắc, đề nghị các cơ quan, đơn vị\nvà doanh nghiệp phản ánh về Bộ Lao động - Thương binh và Xã hội để hướng\ndẫn bổ sung kịp thời./."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 47",
+        "article_title": "Trợ cấp mất việc làm",
+        "clause": "3",
+        "point": null,
+        "page_start": 20,
+        "page_end": 20,
+        "status": "unknown",
+        "content": "Tiền lương để tính trợ cấp mất việc làm là tiền lương bình quân của 06\ntháng liền kề theo hợp đồng lao động trước khi người lao động mất việc làm."
+      },
+      "S3": {
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "article": "Điều 8",
+        "article_title": "Trợ cấp thôi việc, trợ cấp mất việc làm",
+        "clause": "5",
+        "point": "a",
+        "page_start": 9,
+        "page_end": 9,
+        "status": "unknown",
+        "content": "Tiền lương để tính trợ cấp thôi việc, trợ cấp mắt việc làm là tiền lương\nbình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao\nđộng thôi việc, mất việc làm."
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 47",
+        "article_title": "Trợ cấp mất việc làm",
+        "clause": "2",
+        "point": null,
+        "page_start": 20,
+        "page_end": 20,
+        "status": "unknown",
+        "content": "Thời gian làm việc để tính trợ cấp mất việc làm là tổng thời gian người lao\nđộng đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao\nđộng đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm\nthất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp\nthôi việc, trợ cấp mất việc làm."
+      },
+      "S5": {
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "article": "Điều 8",
+        "article_title": "Trợ cấp thôi việc, trợ cấp mất việc làm",
+        "clause": "5",
+        "point": "b",
+        "page_start": 9,
+        "page_end": 10,
+        "status": "unknown",
+        "content": "Trường hợp người lao động làm việc cho người sử dụng lao động theo\nnhiều hợp đồng lao động kế tiếp nhau theo quy định tại khoản 2 Điều 20 của\nBộ luật Lao động thì tiền lương đề tính trợ cấp thôi việc, trợ cấp mắt việc làm\nI0\nlà tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi\nchấm dứt hợp đồng lao động cuối cùng. Trường hợp hợp đồng lao động cuối\ncùng bị tuyên bô vô hiệu vì có nội dung tiền lương thấp hơn mức lương tối\nthiêu vùng do Chính phủ công bô hoặc mức lương ghi trong thỏa ước lao\nđộng tập thê thì tiên lương làm căn cứ tính trợ cấp thôi việc do hai bên thỏa\nthuận nhưng không thập hơn mức lương tôi thiêu vùng hoặc mức lương ghi\ntrong thỏa ước lao động tập thê."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0007",
+      "question": "Lấy tiền lương của giai đoạn nào trước khi mất việc để tính trợ cấp mất việc làm?",
+      "chunk_ids": [
+        "tt_10_2020_điều_12_3_none_clause",
+        "labor_code_2019_điều_47_3_none_clause",
+        "nd_145_2020_điều_8_5_a_point",
+        "labor_code_2019_điều_47_2_none_clause",
+        "nd_145_2020_điều_8_5_b_point"
+      ],
+      "raw_model_output": "{\"claims\":[],\"source\":null}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0007",
+      "question": "Lấy tiền lương của giai đoạn nào trước khi mất việc để tính trợ cấp mất việc làm?",
+      "chunk_ids": [
+        "tt_10_2020_điều_12_3_none_clause",
+        "labor_code_2019_điều_47_3_none_clause",
+        "nd_145_2020_điều_8_5_a_point",
+        "labor_code_2019_điều_47_2_none_clause",
+        "nd_145_2020_điều_8_5_b_point"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề trước khi người lao động mất việc làm.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tiền lương để tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động mất việc làm.\"},{\"text\":\"Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác của 06 tháng liền kề trước khi người lao động mất việc làm.\",\"source\":\"S1\",\"document_id\":\"tt_10_2020\",\"quote\":\"tiền lương làm căn cứ tính trả trợ cấp thôi việc, trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác quy định tại điểm a, tiết b1 điểm b và tiết c1 điểm c khoản 5 Điều 3 Thông tư này của 06 tháng liền kề trước khi người lao động thôi việc, mất việc làm.\"}]}",
+      "claims": [
+        {
+          "text": "Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề trước khi người lao động mất việc làm.",
+          "source": "S2",
+          "document_id": "labor_code_2019",
+          "quote": "Tiền lương để tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động mất việc làm."
+        },
+        {
+          "text": "Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác của 06 tháng liền kề trước khi người lao động mất việc làm.",
+          "source": "S1",
+          "document_id": "tt_10_2020",
+          "quote": "tiền lương làm căn cứ tính trả trợ cấp thôi việc, trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác quy định tại điểm a, tiết b1 điểm b và tiết c1 điểm c khoản 5 Điều 3 Thông tư này của 06 tháng liền kề trước khi người lao động thôi việc, mất việc làm."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0007",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0007",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề trước khi người lao động mất việc làm.",
+          "source": "S2",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Tiền lương để tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động mất việc làm.",
+          "chunk_id": "labor_code_2019_điều_47_3_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 47",
+          "clause": "3",
+          "point": null,
+          "page_start": 20,
+          "page_end": 20,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9985688924789429,
+            "neutral": 0.001295455265790224,
+            "contradiction": 0.00013560979277826846
+          }
+        },
+        {
+          "text": "Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác của 06 tháng liền kề trước khi người lao động mất việc làm.",
+          "source": "S1",
+          "cited_document_id": "tt_10_2020",
+          "quote": "tiền lương làm căn cứ tính trả trợ cấp thôi việc, trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác quy định tại điểm a, tiết b1 điểm b và tiết c1 điểm c khoản 5 Điều 3 Thông tư này của 06 tháng liền kề trước khi người lao động thôi việc, mất việc làm.",
+          "chunk_id": "tt_10_2020_điều_12_3_none_clause",
+          "actual_document_id": "tt_10_2020",
+          "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+          "document_number": "10/2020/TT-BLĐTBXH",
+          "article": "Điều 12",
+          "clause": "3",
+          "point": null,
+          "page_start": 10,
+          "page_end": 11,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Tiền lương làm căn cứ tính trợ cấp mất việc làm là tiền lương bình quân của 06 tháng liền kề trước khi người lao động mất việc làm [Bộ luật Lao động, Điều 47, Khoản 3].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0002",
+    "question": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính không?",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "22",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 22",
+        "article_title": "Phụ lục hợp đồng lao động",
+        "clause": "1",
+        "point": null,
+        "page_start": 10,
+        "page_end": 10,
+        "status": "unknown",
+        "content": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu\nlực như hợp đồng lao động."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 22",
+        "article_title": "Phụ lục hợp đồng lao động",
+        "clause": "2",
+        "point": null,
+        "page_start": 10,
+        "page_end": 10,
+        "status": "unknown",
+        "content": "Phụ lục hợp đồng lao động quy định chi tiết, sửa đổi, bổ sung một số điều,\nkhoản của hợp đồng lao động nhưng không được sửa đổi thời hạn của hợp đồng\nlao động.\nTrường hợp phụ lục hợp đồng lao động quy định chi tiết một số điều, khoản\ncủa hợp đồng lao động mà dẫn đến cách hiểu khác với hợp đồng lao động thì thực\nhiện theo nội dung của hợp đồng lao động.\nTrường hợp phụ lục hợp đồng lao động sửa đổi, bổ sung một số điều, khoản\ncủa hợp đồng lao động thì phải ghi rõ nội dung điều, khoản sửa đổi, bổ sung và\nthời điểm có hiệu lực."
+      },
+      "S3": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Nội dung chủ yếu của hợp đồng lao động",
+        "clause": "5",
+        "point": "c",
+        "page_start": 4,
+        "page_end": 4,
+        "status": "unknown",
+        "content": "Các khoản bổ sung khác theo thỏa thuận của hai bên như sau:\nc1) Các khoản bổ sung xác định được mức tiền cụ thể cùng với mức lương\nthỏa thuận trong hợp đồng lao động và trả thường xuyên trong mỗi kỳ trả lương;\nc2) Các khoản bổ sung không xác định được mức tiền cụ thể cùng với mức\nlương thỏa thuận trong hợp đồng lao động, trả thường xuyên hoặc không thường\nxuyên trong mỗi kỳ trả lương gắn với quá trình làm việc, kết quả thực hiện công\nviệc của người lao động.\nĐối với các chế độ và phúc lợi khác như thưởng theo quy định tại Điều 104\ncủa Bộ luật Lao động, tiền thưởng sáng kiến; tiền ăn giữa ca; các khoản hỗ trợ\nxăng xe, điện thoại, đi lại, tiền nhà ở, tiền giữ trẻ, nuôi con nhỏ; hỗ trợ khi người\nlao động có thân nhân bị chết, người lao động có người thân kết hôn, sinh nhật\ncủa người lao động, trợ cấp cho người lao động gặp hoàn cảnh khó khăn khi bị tai\nnạn lao động, bệnh nghề nghiệp và các khoản hỗ trợ, trợ cấp khác thì ghi thành\nmục riêng trong hợp đồng lao động."
+      },
+      "S4": {
+        "document_id": "nd_337_2025",
+        "document_name": "Nghị định 337/2025/NĐ-CP",
+        "document_number": "337/2025/NĐ-CP",
+        "article": "Điều 7",
+        "article_title": "Hiệu lực của hợp đồng lao động điện tử",
+        "clause": "3",
+        "point": null,
+        "page_start": 7,
+        "page_end": 7,
+        "status": "unknown",
+        "content": "Hợp đồng lao động được chuyền đồi có giá trị như bản góc khi đáp ứng\nđủ các điêu kiện theo quy định của pháp luật về giao dịch điện tử."
+      },
+      "S5": {
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "article": "Điều 59",
+        "article_title": "Sự đồng ý của người lao động khi làm thêm giờ",
+        "clause": "2",
+        "point": null,
+        "page_start": 45,
+        "page_end": 45,
+        "status": "unknown",
+        "content": "Trường hợp sự đồng ý của người lao động được ký thành văn\nbản riêng thì tham khảo Mẫu số 01/PLIV Phụ lục IV ban hành kèm theo Nghị\nđịnh này."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0002",
+      "question": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính không?",
+      "chunk_ids": [
+        "labor_code_2019_điều_22_1_none_clause",
+        "labor_code_2019_điều_22_2_none_clause",
+        "tt_10_2020_điều_3_5_c_point",
+        "nd_337_2025_điều_7_3_none_clause",
+        "nd_145_2020_điều_59_2_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Phụ lục hợp đồng lao động có giá trị pháp lý như hợp đồng lao động chính.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động.\"}]}",
+      "claims": [
+        {
+          "text": "Phụ lục hợp đồng lao động có giá trị pháp lý như hợp đồng lao động chính.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0002",
+      "question": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính không?",
+      "chunk_ids": [
+        "labor_code_2019_điều_22_1_none_clause",
+        "labor_code_2019_điều_22_2_none_clause",
+        "tt_10_2020_điều_3_5_c_point",
+        "nd_337_2025_điều_7_3_none_clause",
+        "nd_145_2020_điều_59_2_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động.\"}]}",
+      "claims": [
+        {
+          "text": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0002",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Phụ lục hợp đồng lao động có giá trị pháp lý như hợp đồng lao động chính.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động.",
+          "chunk_id": "labor_code_2019_điều_22_1_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 22",
+          "clause": "1",
+          "point": null,
+          "page_start": 10,
+          "page_end": 10,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "nli": {
+            "entailment": 0.6569846272468567,
+            "neutral": 0.34284207224845886,
+            "contradiction": 0.0001733272656565532
+          }
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0002",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động.",
+          "chunk_id": "labor_code_2019_điều_22_1_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 22",
+          "clause": "1",
+          "point": null,
+          "page_start": 10,
+          "page_end": 10,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9970703125,
+            "neutral": 0.002847447292879224,
+            "contradiction": 8.228862134274095e-05
+          }
+        }
+      ],
+      "screened_answer": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính [Bộ luật Lao động, Điều 22, Khoản 1].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0050",
+    "question": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung nào của thỏa ước?",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "81",
+        "clause": "3"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 81",
+        "article_title": "Quan hệ giữa thỏa ước lao động tập thể doanh nghiệp, thỏa ước lao động tập thể ngành và thỏa ước lao động tập thể có nhiều doanh nghiệp",
+        "clause": "3",
+        "point": null,
+        "page_start": 34,
+        "page_end": 34,
+        "status": "unknown",
+        "content": "Khuyến khích doanh nghiệp chưa tham gia thỏa ước lao động tập thể\nngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp thực hiện nội dung\ncó lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước\nlao động tập thể có nhiều doanh nghiệp."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 84",
+        "article_title": "Mở rộng phạm vi áp dụng của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp",
+        "clause": "1",
+        "point": null,
+        "page_start": 35,
+        "page_end": 35,
+        "status": "unknown",
+        "content": "Khi một thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể\ncó nhiều doanh nghiệp có phạm vi áp dụng chiếm trên 75% người lao động hoặc\ntrên 75% doanh nghiệp cùng ngành, nghề, lĩnh vực trong khu công nghiệp, khu\nkinh tế, khu chế xuất, khu công nghệ cao thì người sử dụng lao động hoặc tổ chức\nđại diện của người lao động tại đó đề nghị cơ quan nhà nước có thẩm quyền quyết\nđịnh mở rộng phạm vi áp dụng một phần hoặc toàn bộ thỏa ước đó đối với các\ndoanh nghiệp cùng ngành, nghề, lĩnh vực trong khu công nghiệp, khu kinh tế, khu\nchế xuất, khu công nghệ cao."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 81",
+        "article_title": "Quan hệ giữa thỏa ước lao động tập thể doanh nghiệp, thỏa ước lao động tập thể ngành và thỏa ước lao động tập thể có nhiều doanh nghiệp",
+        "clause": "2",
+        "point": null,
+        "page_start": 34,
+        "page_end": 34,
+        "status": "unknown",
+        "content": "Doanh nghiệp thuộc đối tượng áp dụng của thỏa ước lao động tập thể ngành\nhoặc thỏa ước lao động tập thể có nhiều doanh nghiệp nhưng chưa có thỏa ước lao\nđộng tập thể doanh nghiệp thì có thể xây dựng thỏa ước lao động tập thể doanh\nnghiệp với những nội dung có lợi hơn cho người lao động so với thỏa ước lao động\ntập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp."
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 85",
+        "article_title": "Gia nhập và rút khỏi thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp",
+        "clause": "1",
+        "point": null,
+        "page_start": 35,
+        "page_end": 35,
+        "status": "unknown",
+        "content": "Doanh nghiệp có thể gia nhập thỏa ước lao động tập thể ngành, thỏa ước\nlao động tập thể có nhiều doanh nghiệp khi có sự đồng thuận của tất cả người sử\ndụng lao động và tổ chức đại diện người lao động tại doanh nghiệp là thành viên\ncủa thỏa ước, trừ trường hợp quy định tại khoản 1 Điều 84 của Bộ luật này."
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 76",
+        "article_title": "Lấy ý kiến và ký kết thỏa ước lao động tập thể",
+        "clause": "2",
+        "point": null,
+        "page_start": 32,
+        "page_end": 32,
+        "status": "unknown",
+        "content": "Đối với thỏa ước lao động tập thể ngành, đối tượng lấy ý kiến bao gồm\ntoàn bộ thành viên ban lãnh đạo của các tổ chức đại diện người lao động tại các\ndoanh nghiệp tham gia thương lượng. Thỏa ước lao động tập thể ngành chỉ được\nký kết khi có trên 50% tổng số người được lấy ý kiến biểu quyết tán thành.\nĐối với thỏa ước lao động tập thể có nhiều doanh nghiệp, đối tượng lấy ý\nkiến bao gồm toàn bộ người lao động tại các doanh nghiệp tham gia thương lượng\nhoặc toàn bộ thành viên ban lãnh đạo của các tổ chức đại diện người lao động tại\ncác doanh nghiệp tham gia thương lượng. Chỉ những doanh nghiệp có trên 50%\nsố người được lấy ý kiến biểu quyết tán thành mới tham gia ký kết thỏa ước lao\nđộng tập thể có nhiều doanh nghiệp."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0050",
+      "question": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung nào của thỏa ước?",
+      "chunk_ids": [
+        "labor_code_2019_điều_81_3_none_clause",
+        "labor_code_2019_điều_84_1_none_clause",
+        "labor_code_2019_điều_81_2_none_clause",
+        "labor_code_2019_điều_85_1_none_clause",
+        "labor_code_2019_điều_76_2_none_clause"
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp có thể áp dụng nội dung có lợi hơn cho người lao động của thỏa ước tập thể ngành hoặc thỏa ước của nhiều doanh nghiệp.\",\n      \"source\": \"S3\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Doanh nghiệp thuộc đối tượng áp dụng của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp nhưng chưa có thỏa ước lao động tập thể doanh nghiệp thì có thể xây dựng thỏa ước lao động tập thể doanh nghiệp với những nội dung có lợi hơn cho người lao động so với thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.\"\n    }\n  ]\n}",
+      "claims": [
+        {
+          "text": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp có thể áp dụng nội dung có lợi hơn cho người lao động của thỏa ước tập thể ngành hoặc thỏa ước của nhiều doanh nghiệp.",
+          "source": "S3",
+          "document_id": "labor_code_2019",
+          "quote": "Doanh nghiệp thuộc đối tượng áp dụng của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp nhưng chưa có thỏa ước lao động tập thể doanh nghiệp thì có thể xây dựng thỏa ước lao động tập thể doanh nghiệp với những nội dung có lợi hơn cho người lao động so với thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0050",
+      "question": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung nào của thỏa ước?",
+      "chunk_ids": [
+        "labor_code_2019_điều_81_3_none_clause",
+        "labor_code_2019_điều_84_1_none_clause",
+        "labor_code_2019_điều_81_2_none_clause",
+        "labor_code_2019_điều_85_1_none_clause",
+        "labor_code_2019_điều_76_2_none_clause"
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Khuyến khích doanh nghiệp chưa tham gia thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp thực hiện nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.\"\n    }\n  ]\n}",
+      "claims": [
+        {
+          "text": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Khuyến khích doanh nghiệp chưa tham gia thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp thực hiện nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0050",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp có thể áp dụng nội dung có lợi hơn cho người lao động của thỏa ước tập thể ngành hoặc thỏa ước của nhiều doanh nghiệp.",
+          "source": "S3",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Doanh nghiệp thuộc đối tượng áp dụng của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp nhưng chưa có thỏa ước lao động tập thể doanh nghiệp thì có thể xây dựng thỏa ước lao động tập thể doanh nghiệp với những nội dung có lợi hơn cho người lao động so với thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.",
+          "chunk_id": "labor_code_2019_điều_81_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 81",
+          "clause": "2",
+          "point": null,
+          "page_start": 34,
+          "page_end": 34,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.997772753238678,
+            "neutral": 0.0016965087270364165,
+            "contradiction": 0.0005307114333845675
+          }
+        }
+      ],
+      "screened_answer": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp có thể áp dụng nội dung có lợi hơn cho người lao động của thỏa ước tập thể ngành hoặc thỏa ước của nhiều doanh nghiệp [Bộ luật Lao động, Điều 81, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0050",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Khuyến khích doanh nghiệp chưa tham gia thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp thực hiện nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp.",
+          "chunk_id": "labor_code_2019_điều_81_3_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 81",
+          "clause": "3",
+          "point": null,
+          "page_start": 34,
+          "page_end": 34,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9986745119094849,
+            "neutral": 0.0011831112205982208,
+            "contradiction": 0.00014241074677556753
+          }
+        }
+      ],
+      "screened_answer": "Doanh nghiệp chưa tham gia thỏa ước tập thể cấp ngành hoặc thỏa ước của nhiều doanh nghiệp được khuyến khích áp dụng nội dung có lợi hơn cho người lao động của thỏa ước lao động tập thể ngành hoặc thỏa ước lao động tập thể có nhiều doanh nghiệp [Bộ luật Lao động, Điều 81, Khoản 3].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_nd_283_2026_0251",
+    "question": "Người sử dụng lao động kê khai thiếu người phải tham gia bảo hiểm xã hội bắt buộc thì bị buộc thực hiện những biện pháp khắc phục nào theo Nghị định 283/2026/NĐ-CP?",
+    "reference_metadata": [
+      {
+        "document_id": "nd_283_2026",
+        "article": "43",
+        "clause": "4"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "26",
+        "point": null,
+        "page_start": 5,
+        "page_end": 5,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức\nđóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người\nlao động cộng với khoản tiền lãi của số tiền đó."
+      },
+      "S2": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "42",
+        "point": null,
+        "page_start": 6,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động đóng đủ số tiền bảo hiểm xã hội bắt\nbuộc, bảo hiêm thật nghiệp phải đóng cho cơ quan bảo hiêm xã hội."
+      },
+      "S3": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 48",
+        "article_title": "Vi phạm các quy định khác về bảo hiểm xã hội, bảo hiểm thất nghiệp",
+        "clause": "12",
+        "point": "b",
+        "page_start": 66,
+        "page_end": 66,
+        "status": "unknown",
+        "content": "Buộc người lao động lập hồ sơ đăng ký tham gia bảo hiểm xã hội bắt buộc,\nđóng đủ số tiền bảo hiểm xã hội bắt buộc phải đóng và số tiền bằng 0,03%/ngày\ntính trên số tiền bảo hiểm xã hội bắt buộc phải đóng và số ngày đóng sau thời hạn\nđóng bảo hiểm xã hội bắt buộc chậm nhất đối với hành vi vi phạm tại điểm b\nkhoản 2 Điều này;"
+      },
+      "S4": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": null,
+        "article_title": null,
+        "clause": null,
+        "point": null,
+        "page_start": 1,
+        "page_end": 1,
+        "status": "unknown",
+        "content": "CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\n________ Độc lập - Tự do - Hạnh phúc\n________________________________________\nSố: 283/2026/NĐ-CP Hà Nội, ngày 15 tháng 7 năm 2026\nNGHỊ ĐỊNH\nQuy định xử phạt vi phạm hành chính trong lĩnh vực lao động,\nbảo hiểm xã hội, người lao động Việt Nam đi làm việc\nở nước ngoài theo hợp đồng\nCăn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;\nCăn cứ Luật Xử lý vi phạm hành chính số 15/2012/QH13 được sửa đổi,\nbổ sung bởi Luật số 67/2020/QH14 và Luật số 88/2025/QH15;\nCăn cứ Bộ luật Lao động số 45/2019/QH14;\nCăn cứ Luật Việc làm số 74/2025/QH15;\nCăn cứ Luật Bảo hiểm xã hội số 41/2024/QH15;\nCăn cứ Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo\nhợp đồng số 69/2020/QH14;\nCăn cứ Luật An toàn, vệ sinh lao động số 84/2015/QH13;\nCăn cứ Luật Công đoàn số 50/2024/QH15 được sửa đổi, bổ sung bởi Luật\nsố 97/2025/QH15;\nCăn cứ Luật Đầu tư số 143/2025/QH15;\nTheo đề nghị của Bộ trưởng Bộ Nội vụ;\nChính phủ ban hành Nghị định quy định xử phạt vi phạm hành chính\ntrong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc\nở nước ngoài theo hợp đồng."
+      },
+      "S5": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 43",
+        "article_title": "Vi phạm về chậm đóng bảo hiểm xã hội bắt buộc",
+        "clause": "4",
+        "point": "a",
+        "page_start": 58,
+        "page_end": 58,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký\nđầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động;\nđóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng\n0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày\nchậm đóng vào quỹ bảo hiểm xã hội đối với hành vi vi phạm quy định tại\nkhoản 2 Điều này;"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_283_2026_0251",
+      "question": "Người sử dụng lao động kê khai thiếu người phải tham gia bảo hiểm xã hội bắt buộc thì bị buộc thực hiện những biện pháp khắc phục nào theo Nghị định 283/2026/NĐ-CP?",
+      "chunk_ids": [
+        "nd_12_2022_điều_4_26_none_clause",
+        "nd_12_2022_điều_4_42_none_clause",
+        "nd_283_2026_điều_48_12_b_point",
+        "nd_283_2026_none_none_none_preamble__occ2",
+        "nd_283_2026_điều_43_4_a_point"
+      ],
+      "raw_model_output": "{\"claims\":[],\"source\":null}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_283_2026_0251",
+      "question": "Người sử dụng lao động kê khai thiếu người phải tham gia bảo hiểm xã hội bắt buộc thì bị buộc thực hiện những biện pháp khắc phục nào theo Nghị định 283/2026/NĐ-CP?",
+      "chunk_ids": [
+        "nd_12_2022_điều_4_26_none_clause",
+        "nd_12_2022_điều_4_42_none_clause",
+        "nd_283_2026_điều_48_12_b_point",
+        "nd_283_2026_none_none_none_preamble__occ2",
+        "nd_283_2026_điều_43_4_a_point"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Buộc người sử dụng lao động lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động; đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội.\",\"source\":\"S5\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động; đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội\"},{\"text\":\"Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động cộng với khoản tiền lãi của số tiền đó.\",\"source\":\"S1\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động cộng với khoản tiền lãi của số tiền đó.\"}]}",
+      "claims": [
+        {
+          "text": "Buộc người sử dụng lao động lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động; đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội.",
+          "source": "S5",
+          "document_id": "283/2026/NĐ-CP",
+          "quote": "Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động; đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội"
+        },
+        {
+          "text": "Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động cộng với khoản tiền lãi của số tiền đó.",
+          "source": "S1",
+          "document_id": "12/2022/NĐ-CP",
+          "quote": "Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động cộng với khoản tiền lãi của số tiền đó."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_283_2026_0251",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_283_2026_0251",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Buộc người sử dụng lao động lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động; đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội.",
+          "source": "S5",
+          "cited_document_id": "283/2026/NĐ-CP",
+          "quote": "Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động; đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội",
+          "chunk_id": "nd_283_2026_điều_43_4_a_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 43",
+          "clause": "4",
+          "point": "a",
+          "page_start": 58,
+          "page_end": 58,
+          "source_status": "unknown",
+          "status": "wrong_document"
+        },
+        {
+          "text": "Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động cộng với khoản tiền lãi của số tiền đó.",
+          "source": "S1",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "Buộc người sử dụng lao động trả đủ khoản tiền tương đương với mức đóng bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp cho người lao động cộng với khoản tiền lãi của số tiền đó.",
+          "chunk_id": "nd_12_2022_điều_4_26_none_clause",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 4",
+          "clause": "26",
+          "point": null,
+          "page_start": 5,
+          "page_end": 5,
+          "source_status": "unknown",
+          "status": "wrong_document"
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_nd_12_2022_0257",
+    "question": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính thế nào với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự?",
+    "reference_metadata": [
+      {
+        "document_id": "nd_12_2022",
+        "article": "43",
+        "clause": "8"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 52",
+        "article_title": "Vi phạm của doanh nghiệp Việt Nam đưa người lao động",
+        "clause": "6",
+        "point": "c",
+        "page_start": 81,
+        "page_end": 81,
+        "status": "unknown",
+        "content": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại\nnước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự."
+      },
+      "S2": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": null,
+        "article_title": null,
+        "clause": null,
+        "point": null,
+        "page_start": 1,
+        "page_end": 1,
+        "status": "unknown",
+        "content": "CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\n— Độc lập - Tự do - Hạnh phúc\nSố: 12/2022/NĐ-CP Hà Nội, ngày. 17 tháng 1 năm 2022\nNGHỊ ĐỊNH\nQuy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội,\nngười lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng\n_. Căn cứ Luật Tổ chức Chính phú ngày 19 tháng 6 năm 2015; Luật sửa đôi,\nbồ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyên\nđịa phương ngày 22 tháng Í Ï năm 2019;\nCăn cứ Luật Xử lý vì phạm hành chính ngày 20 tháng 6 năm 2012; Luật\nsửa đồi, bổ sung một số điều của Luật Xử lý vi phạm hành chính ngày 13 tháng 11\nnăm 2020;\nCăn cứ Bộ luật Lao đồng ngày 20 tháng Ï Ï năm 2019;\nCăn cứ Luật Việc làm ngày l6 tháng Í Ï năm 2013,\nCăn cứ Luật An toàn, vệ sinh lao động ngày 25 tháng 6 năm 2015;\nCăn cứ Luật Công đoàn ngày 20 tháng Ó năm 2012;\nCăn cứ Luật Bảo hiểm xã hội ngày 20 tháng Ï Ï năm 2014;\nCăn cứ Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp\nđồng ngày 13 tháng Ï 1Ì năm 2020;\nTheo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;\nChính phủ ban hành Nghị định quy định xử phạt vi phạm hành chính trong\nHnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở\nnước ngoài theo hợp đồng."
+      },
+      "S3": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Chuyển hồ sơ vụ vi phạm có dấu hiệu tội phạm",
+        "clause": "2",
+        "point": "h",
+        "page_start": 4,
+        "page_end": 4,
+        "status": "unknown",
+        "content": "Hành vi cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam\nở lại nước ngoài trái phép quy định tại điểm c khoản 9 Điều 49; điểm c khoản\n8 Điều 50; điểm c khoản 7 Điều 51; điểm c khoản 6 Điều 52; điểm c khoản 3\nĐiều 53 của Nghị định này;"
+      },
+      "S4": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 51",
+        "article_title": "Vi phạm quy định về đưa người lao động Việt Nam đi làm việc ở nước ngoài của tổ chức, cá nhân Việt Nam đầu tư ra nước ngoài",
+        "clause": "7",
+        "point": "c",
+        "page_start": 79,
+        "page_end": 79,
+        "status": "unknown",
+        "content": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại\nnước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự;"
+      },
+      "S5": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 42",
+        "article_title": "Vi phạm của doanh nghiệp hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng (sau đây viết tắt là doanh nghiệp dịch vụ)",
+        "clause": "8",
+        "point": "c",
+        "page_start": 61,
+        "page_end": 61,
+        "status": "unknown",
+        "content": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại\nnước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự;\n_.d) Phân biệt đối xử đồi với người lao động hoặc xúc phạm danh dự, nhân\nphẩm của người lao động trong hoạt động đưa người lao động Việt Nam đi làm\nviệc ở nước ngoài;"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_12_2022_0257",
+      "question": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính thế nào với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự?",
+      "chunk_ids": [
+        "nd_283_2026_điều_52_6_c_point",
+        "nd_12_2022_none_none_none_preamble__occ2",
+        "nd_283_2026_điều_4_2_h_point",
+        "nd_283_2026_điều_51_7_c_point",
+        "nd_12_2022_điều_42_8_c_point__occ2"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự bằng cách cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt.\",\"source\":\"S2\",\"document_id\":\"nd_12_2022\",\"quote\":\"Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự\"},{\"text\":\"Vi phạm này sẽ bị xử phạt theo Nghị định 12/2022/NĐ-CP.\",\"source\":\"S2\",\"document_id\":\"nd_12_2022\",\"quote\":\"CHÍNH PHÚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM — Độc lập - Tự do - Hạnh phúc Số: 12/2022/NĐ-CP Hà Nội, ngày. 17 tháng 1 năm 2022 NGHỊ ĐỊNH\"},{\"text\":\"Nghị định 283/2026/NĐ-CP cũng quy định hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự sẽ bị xử phạt hành chính.\",\"source\":\"S4\",\"document_id\":\"nd_283_2026\",\"quote\":\"Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự\"}]}",
+      "claims": [
+        {
+          "text": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự bằng cách cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt.",
+          "source": "S2",
+          "document_id": "nd_12_2022",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự"
+        },
+        {
+          "text": "Vi phạm này sẽ bị xử phạt theo Nghị định 12/2022/NĐ-CP.",
+          "source": "S2",
+          "document_id": "nd_12_2022",
+          "quote": "CHÍNH PHÚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM — Độc lập - Tự do - Hạnh phúc Số: 12/2022/NĐ-CP Hà Nội, ngày. 17 tháng 1 năm 2022 NGHỊ ĐỊNH"
+        },
+        {
+          "text": "Nghị định 283/2026/NĐ-CP cũng quy định hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự sẽ bị xử phạt hành chính.",
+          "source": "S4",
+          "document_id": "nd_283_2026",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_12_2022_0257",
+      "question": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính thế nào với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự?",
+      "chunk_ids": [
+        "nd_283_2026_điều_52_6_c_point",
+        "nd_12_2022_none_none_none_preamble__occ2",
+        "nd_283_2026_điều_4_2_h_point",
+        "nd_283_2026_điều_51_7_c_point",
+        "nd_12_2022_điều_42_8_c_point__occ2"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự bằng cách cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt.\",\"source\":\"S2\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự\"},{\"text\":\"Vi phạm này sẽ bị xử phạt theo Nghị định 12/2022/NĐ-CP.\",\"source\":\"S2\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"CHÍNH PHÚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\"}]}",
+      "claims": [
+        {
+          "text": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự bằng cách cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt.",
+          "source": "S2",
+          "document_id": "12/2022/NĐ-CP",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự"
+        },
+        {
+          "text": "Vi phạm này sẽ bị xử phạt theo Nghị định 12/2022/NĐ-CP.",
+          "source": "S2",
+          "document_id": "12/2022/NĐ-CP",
+          "quote": "CHÍNH PHÚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_12_2022_0257",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự bằng cách cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt.",
+          "source": "S2",
+          "cited_document_id": "nd_12_2022",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự",
+          "chunk_id": "nd_12_2022_none_none_none_preamble__occ2",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "page_start": 1,
+          "page_end": 1,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        },
+        {
+          "text": "Vi phạm này sẽ bị xử phạt theo Nghị định 12/2022/NĐ-CP.",
+          "source": "S2",
+          "cited_document_id": "nd_12_2022",
+          "quote": "CHÍNH PHÚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM — Độc lập - Tự do - Hạnh phúc Số: 12/2022/NĐ-CP Hà Nội, ngày. 17 tháng 1 năm 2022 NGHỊ ĐỊNH",
+          "chunk_id": "nd_12_2022_none_none_none_preamble__occ2",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "page_start": 1,
+          "page_end": 1,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        },
+        {
+          "text": "Nghị định 283/2026/NĐ-CP cũng quy định hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự sẽ bị xử phạt hành chính.",
+          "source": "S4",
+          "cited_document_id": "nd_283_2026",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự",
+          "chunk_id": "nd_283_2026_điều_51_7_c_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 51",
+          "clause": "7",
+          "point": "c",
+          "page_start": 79,
+          "page_end": 79,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "nli": {
+            "entailment": 0.06409182399511337,
+            "neutral": 0.9164184927940369,
+            "contradiction": 0.019489720463752747
+          }
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_12_2022_0257",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Nghị định 12/2022/NĐ-CP quy định xử phạt hành chính với hành vi lừa người lao động Việt Nam ở lại nước ngoài trái phép khi chưa đến mức truy cứu hình sự bằng cách cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt.",
+          "source": "S2",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà chưa đền mức truy cứu trách nhiệm hình sự",
+          "chunk_id": "nd_12_2022_none_none_none_preamble__occ2",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "page_start": 1,
+          "page_end": 1,
+          "source_status": "unknown",
+          "status": "wrong_document"
+        },
+        {
+          "text": "Vi phạm này sẽ bị xử phạt theo Nghị định 12/2022/NĐ-CP.",
+          "source": "S2",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "CHÍNH PHÚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+          "chunk_id": "nd_12_2022_none_none_none_preamble__occ2",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "page_start": 1,
+          "page_end": 1,
+          "source_status": "unknown",
+          "status": "wrong_document"
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0028",
+    "question": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định những nội dung gì về phí thành viên và quản lý tài chính?",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "174",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 174",
+        "article_title": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+        "clause": "1",
+        "point": "g",
+        "page_start": 65,
+        "page_end": 65,
+        "status": "unknown",
+        "content": "Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản,\ntài chính của tổ chức.\nViệc thu, chi tài chính của tổ chức của người lao động tại doanh nghiệp phải được\ntheo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức;"
+      },
+      "S2": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 41",
+        "article_title": "Vi phạm quy định về sử dụng các biện pháp kinh tế hoặc các biện pháp khác gây bất lợi đối với tổ chức và hoạt động của tổ chức đại diện người lao động tại cơ sở",
+        "clause": "3",
+        "point": "a",
+        "page_start": 55,
+        "page_end": 55,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động trả lương cho thành viên ban lãnh đạo của\ntổ chức đại diện người lao động tại cơ sở, cán bộ công đoàn không chuyên trách\ntrong thời gian làm việc theo quy định của pháp luật để thực hiện công việc của\ntổ chức đại diện người lao động tại cơ sở đối với hành vi vi phạm quy định tại\nđiểm a, b khoản 1 Điều này;"
+      },
+      "S3": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 37",
+        "article_title": "Vi phạm quy định về sứ dụng các biện pháp kinh tế hoặc các biện pháp khác gây bất lợi đối với tổ chức và hoạt động của tổ chức đại diện người lao động tại cơ sở",
+        "clause": "1",
+        "point": "a",
+        "page_start": 51,
+        "page_end": 51,
+        "status": "unknown",
+        "content": "Không trả lương cho thành viên ban lãnh đạo của tổ chức đại diện người\nlao động tại cơ sở trong thời gian làm việc theo quy định của pháp luật đề thực\nhiện công việc của tô chức đại diện người lao động tại cơ sở;"
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 3",
+        "article_title": "Giải thích từ ngữ",
+        "clause": "3",
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Tổ chức đại diện người lao động tại cơ sở là tổ chức được thành lập trên\ncơ sở tự nguyện của người lao động tại một đơn vị sử dụng lao động nhằm mục\nđích bảo vệ quyền và lợi ích hợp pháp, chính đáng của người lao động trong quan\nhệ lao động thông qua thương lượng tập thể hoặc các hình thức khác theo quy\nđịnh của pháp luật về lao động. Tổ chức đại diện người lao động tại cơ sở bao\ngồm công đoàn cơ sở và tổ chức của người lao động tại doanh nghiệp."
+      },
+      "S5": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 37",
+        "article_title": "Vi phạm quy định về sứ dụng các biện pháp kinh tế hoặc các biện pháp khác gây bất lợi đối với tổ chức và hoạt động của tổ chức đại diện người lao động tại cơ sở",
+        "clause": "2",
+        "point": null,
+        "page_start": 51,
+        "page_end": 51,
+        "status": "unknown",
+        "content": "Phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng đối với người sử\ndụng lao động có hành vi can thiệp, thao túng quá trình thành lập, bầu cử, xây\ndựng kế hoạch công tác hoặc tô chức thực hiện các hoạt động của tô chức đại\ndiện người lao động tại cơ sở, bao gồm cả việc hô trợ tải chính hoặc các biện\npháp kinh tê khác nhăm làm vô hiệu hóa hoặc suy yêu việc thực hiện chức năng\nđại diện của tổ chức đại diện người lao động tại cơ sở hoặc phân biệt đôi xử\ngiữa các tô chức đại diện người lao động tại cơ SỞ.\n3, Biện pháp khắc phục hậu quả\n_..a) Buộc người sử dụng lao động trả lương cho thành viên ban lãnh đạo của\ntô chức đại diện người lao động tại cơ sở trong thời gian làm việc theo quy định\ncủa pháp luật đê thực hiện công việc của tô chức đại diện người lao động tại cơ\nsở đối với hành vi vi phạm quy định tại điểm a khoản 1 Điều này;"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0028",
+      "question": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định những nội dung gì về phí thành viên và quản lý tài chính?",
+      "chunk_ids": [
+        "labor_code_2019_điều_174_1_g_point",
+        "nd_283_2026_điều_41_3_a_point",
+        "nd_12_2022_điều_37_1_a_point",
+        "labor_code_2019_điều_3_3_none_clause",
+        "nd_12_2022_điều_37_2_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[],\"source\":null}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0028",
+      "question": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định những nội dung gì về phí thành viên và quản lý tài chính?",
+      "chunk_ids": [
+        "labor_code_2019_điều_174_1_g_point",
+        "nd_283_2026_điều_41_3_a_point",
+        "nd_12_2022_điều_37_1_a_point",
+        "labor_code_2019_điều_3_3_none_clause",
+        "nd_12_2022_điều_37_2_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0028",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0028",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_nd_12_2022_0246",
+    "question": "Người thuê lao động giúp việc gia đình giữ giấy tờ tùy thân của họ sẽ bị xử phạt thế nào?",
+    "reference_metadata": [
+      {
+        "document_id": "nd_12_2022",
+        "article": "30",
+        "clause": "2"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 30",
+        "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+        "clause": "2",
+        "point": "a",
+        "page_start": 46,
+        "page_end": 46,
+        "status": "unknown",
+        "content": "Giữ giấy tờ tùy thân của lao động là người giúp việc gia đình;"
+      },
+      "S2": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 30",
+        "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+        "clause": "5",
+        "point": "c",
+        "page_start": 46,
+        "page_end": 46,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho lao động là\nngười giúp việc gia đình đôi với hành vi vi phạm quy định tại điểm a khoản 3\nĐiều này;\n_..d) Buộc người sử dụng lao động trả đủ tiền bảo hiểm xã hội, bảo hiểm y\ntế cho lao động là người giúp việc gia đình khi vi phạm quy định tại điểm b khoản\n3 Điều này."
+      },
+      "S3": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 28",
+        "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+        "clause": "3",
+        "point": "a",
+        "page_start": 34,
+        "page_end": 34,
+        "status": "unknown",
+        "content": "Giữ giấy tờ tùy thân của lao động là người giúp việc gia đình;"
+      },
+      "S4": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 28",
+        "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+        "clause": "5",
+        "point": "c",
+        "page_start": 34,
+        "page_end": 34,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho lao động là\nngười giúp việc gia đình đối với hành vi vi phạm quy định tại điểm a khoản 3\nĐiều này;"
+      },
+      "S5": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "5",
+        "point": null,
+        "page_start": 3,
+        "page_end": 3,
+        "status": "unknown",
+        "content": "Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho người giúp\nviệc gia đình."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_12_2022_0246",
+      "question": "Người thuê lao động giúp việc gia đình giữ giấy tờ tùy thân của họ sẽ bị xử phạt thế nào?",
+      "chunk_ids": [
+        "nd_12_2022_điều_30_2_a_point__occ2",
+        "nd_12_2022_điều_30_5_c_point",
+        "nd_283_2026_điều_28_3_a_point",
+        "nd_283_2026_điều_28_5_c_point",
+        "nd_12_2022_điều_4_5_none_clause"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": []\n}\n```\n\nGiải thích: Các nguồn tham chiếu chỉ đề cập đến việc giữ giấy tờ tùy thân của người giúp việc gia đình và yêu cầu trả lại giấy tờ, nhưng không đề cập đến hình thức xử phạt cụ thể đối với hành vi giữ giấy tờ tùy thân của người lao động.",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_12_2022_0246",
+      "question": "Người thuê lao động giúp việc gia đình giữ giấy tờ tùy thân của họ sẽ bị xử phạt thế nào?",
+      "chunk_ids": [
+        "nd_12_2022_điều_30_2_a_point__occ2",
+        "nd_12_2022_điều_30_5_c_point",
+        "nd_283_2026_điều_28_3_a_point",
+        "nd_283_2026_điều_28_5_c_point",
+        "nd_12_2022_điều_4_5_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.\",\"source\":\"S1\",\"document_id\":\"nd_12_2022\",\"quote\":\"Giữ giấy tờ tùy thân của lao động là người giúp việc gia đình;\"},{\"text\":\"Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ và trả đủ tiền bảo hiểm xã hội, bảo hiểm y tế cho người giúp việc gia đình.\",\"source\":\"S2\",\"document_id\":\"nd_12_2022\",\"quote\":\"Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho lao động là người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm a khoản 3 Điều này.\"}]}\\n",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_12_2022_0246",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_12_2022_0246",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_tt_09_2020_0342",
+    "question": "Người sử dụng lao động có phải thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên không?",
+    "reference_metadata": [
+      {
+        "document_id": "tt_09_2020",
+        "article": "12",
+        "clause": "3"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 12",
+        "article_title": "Trách nhiệm của người sử dụng lao động",
+        "clause": "3",
+        "point": null,
+        "page_start": 6,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Thường xuyên kiểm tra, giám sát bảo đảm an toàn cho người chưa\nthành niên tại nơi làm việc."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 144",
+        "article_title": "Nguyên tắc sử dụng lao động chưa thành niên",
+        "clause": "3",
+        "point": null,
+        "page_start": 55,
+        "page_end": 55,
+        "status": "unknown",
+        "content": "Khi sử dụng lao động chưa thành niên, người sử dụng lao động phải có sự\nđồng ý của cha, mẹ hoặc người giám hộ; lập sổ theo dõi riêng, ghi đầy đủ họ tên,\nngày tháng năm sinh, công việc đang làm, kết quả những lần kiểm tra sức khỏe\nđịnh kỳ và xuất trình khi cơ quan nhà nước có thẩm quyền yêu cầu."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 145",
+        "article_title": "Sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "1",
+        "point": "c",
+        "page_start": 55,
+        "page_end": 55,
+        "status": "unknown",
+        "content": "Phải có giấy khám sức khỏe của cơ sở khám bệnh, chữa bệnh có thẩm\nquyền xác nhận sức khỏe của người chưa đủ 15 tuổi phù hợp với công việc và tổ\nchức kiểm tra sức khỏe định kỳ ít nhất một lần trong 06 tháng;"
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 144",
+        "article_title": "Nguyên tắc sử dụng lao động chưa thành niên",
+        "clause": "2",
+        "point": null,
+        "page_start": 54,
+        "page_end": 54,
+        "status": "unknown",
+        "content": "Người sử dụng lao động khi sử dụng lao động chưa thành niên có trách\nnhiệm quan tâm chăm sóc người lao động về các mặt lao động, sức khỏe, học tập\ntrong quá trình lao động."
+      },
+      "S5": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "4",
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Tuân thủ quy định về khám sức khỏe, khám phát hiện bệnh nghề\nnghiệp và bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động quy định tại\nđiểm c và điểm d khoản 1 Điều 145 của Bộ luật Lao động và Luật An toàn, vệ\nsinh lao động."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_tt_09_2020_0342",
+      "question": "Người sử dụng lao động có phải thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên không?",
+      "chunk_ids": [
+        "tt_09_2020_điều_12_3_none_clause",
+        "labor_code_2019_điều_144_3_none_clause",
+        "labor_code_2019_điều_145_1_c_point",
+        "labor_code_2019_điều_144_2_none_clause",
+        "tt_09_2020_điều_3_4_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người sử dụng lao động cần thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên.\",\"source\":\"S1\",\"document_id\":\"tt_09_2020\",\"quote\":\"Trường hợp sử dụng lao động chưa thành niên tại nơi làm việc, người sử dụng lao động phải thường xuyên kiểm tra, giám sát bảo đảm an toàn\"},{\"text\":\"Người sử dụng lao động cần quan tâm chăm sóc về các mặt lao động, sức khỏe, học tập cho người chưa thành niên.\",\"source\":\"S4\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người sử dụng lao động khi sử dụng lao động chưa thành niên có trách nhiệm quan tâm chăm sóc người lao động về các mặt lao động, sức khỏe, học tập trong quá trình lao động.\"}]}\\nejordan",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "revised_prediction": {
+      "query_id": "gold_tt_09_2020_0342",
+      "question": "Người sử dụng lao động có phải thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên không?",
+      "chunk_ids": [
+        "tt_09_2020_điều_12_3_none_clause",
+        "labor_code_2019_điều_144_3_none_clause",
+        "labor_code_2019_điều_145_1_c_point",
+        "labor_code_2019_điều_144_2_none_clause",
+        "tt_09_2020_điều_3_4_none_clause"
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động có trách nhiệm thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên.\",\n      \"source\": \"S1\",\n      \"document_id\": \"tt_09_2020\",\n      \"quote\": \"Trường hợp sử dụng lao động chưa thành niên tại nơi làm việc phải thường xuyên kiểm tra, giám sát bảo đảm an toàn.\"\n    }\n  ]\n}",
+      "claims": [
+        {
+          "text": "Người sử dụng lao động có trách nhiệm thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên.",
+          "source": "S1",
+          "document_id": "tt_09_2020",
+          "quote": "Trường hợp sử dụng lao động chưa thành niên tại nơi làm việc phải thường xuyên kiểm tra, giám sát bảo đảm an toàn."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_tt_09_2020_0342",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_tt_09_2020_0342",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Người sử dụng lao động có trách nhiệm thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên.",
+          "source": "S1",
+          "cited_document_id": "tt_09_2020",
+          "quote": "Trường hợp sử dụng lao động chưa thành niên tại nơi làm việc phải thường xuyên kiểm tra, giám sát bảo đảm an toàn.",
+          "chunk_id": "tt_09_2020_điều_12_3_none_clause",
+          "actual_document_id": "tt_09_2020",
+          "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+          "document_number": "09/2020/TT-BLĐTBXH",
+          "article": "Điều 12",
+          "clause": "3",
+          "point": null,
+          "page_start": 6,
+          "page_end": 6,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  }
+]

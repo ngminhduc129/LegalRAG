@@ -1,0 +1,35 @@
+{
+  "source": {
+    "pdf": "Nghị-định-337-2025-NĐ-CP.pdf",
+    "document_number": "337/2025/NĐ-CP",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-337-2025-nd-cp-467931/60913.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZYJedp14KeeJT5SefUf1IbULy67dPYwMXrRoWeTZcbaRAtGj9Joire748rdmGoOAQDjiT9lkGV_c1XlgN1xbcA~~&file_name=2026_07_337%2f2025%2fN%c4%90-CP.docx",
+        "original": "2026_07_337_2025_NĐ-CP.docx",
+        "docx": "2026_07_337_2025_NĐ-CP.docx",
+        "original_sha256": "7a2b1fce3bfb5ba5550dfcc1a7f4d7f04e70fa1aff94dce700d39cc188982212",
+        "docx_sha256": "7a2b1fce3bfb5ba5550dfcc1a7f4d7f04e70fa1aff94dce700d39cc188982212",
+        "body_text_characters": 34294
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "2026_07_337_2025_NĐ-CP.docx",
+      "sha256": "7a2b1fce3bfb5ba5550dfcc1a7f4d7f04e70fa1aff94dce700d39cc188982212",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 18
+    }
+  ],
+  "document_id": "nd_337_2025",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Nghị-định-337-2025-NĐ-CP.pdf",
+  "pdf_hash": "321da3cb90597e89ed0764a7c605a543bb5cf7592435bc18e181685394354163",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\nd_337_2025.jsonl",
+  "pdf_chunks_sha": "a34fcfd7a3138140ff67ec0cac814a703ffb409620a9a815bd53eeed84d0e212",
+  "word_chunks_sha": "b892fb57edf734c7f3e1e44d41e426160cae399e9e717b970f903eebde11cc4e",
+  "parser_warnings": [
+    "Dropped 1 noise lines"
+  ]
+}

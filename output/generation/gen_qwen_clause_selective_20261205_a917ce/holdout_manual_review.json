@@ -1,0 +1,107 @@
+{
+  "run_id": "gen_qwen_clause_selective_20261205_a917ce",
+  "criterion": "Đối chiếu câu trả lời sau bộ lọc với câu hỏi, đáp án đã khóa và đúng văn bản/Điều/Khoản/Điểm. Một câu đạt khi đủ ý, giữ điều kiện quyết định và không có nhận định ngoài phạm vi được trả về.",
+  "full_answers": {
+    "base": 4,
+    "selective": 3,
+    "questions": 16
+  },
+  "cases": [
+    {
+      "query_id": "hold274_01",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Nhánh nối sinh đúng tỷ lệ và cơ sở tính. Hai trích dẫn bị loại vì document_id dùng số hiệu văn bản."
+    },
+    {
+      "query_id": "hold274_02",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Cả hai nhánh nêu mốc đúng trong bản thô. Bộ kiểm tra để ở trạng thái cần đối chiếu."
+    },
+    {
+      "query_id": "hold274_03",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Nguồn đúng có trong top 5. Trích dẫn không qua kiểm tra nguyên văn, bản thô còn lẫn hạn 25 với hạn đôn đốc hằng tháng."
+    },
+    {
+      "query_id": "hold274_04",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Bản thô đúng cơ quan và thời hạn, bộ kiểm tra loại do document_id."
+    },
+    {
+      "query_id": "hold274_05",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Nhận định thiếu quote."
+    },
+    {
+      "query_id": "hold274_06",
+      "base": "complete",
+      "selective": "complete",
+      "note": "Đúng cơ quan báo cáo và điều kiện có yêu cầu, dẫn đúng Điểm b Khoản 3 Điều 3."
+    },
+    {
+      "query_id": "hold274_07",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Đã retrieve Khoản 1 Điều 4, JSON không hợp lệ."
+    },
+    {
+      "query_id": "hold274_08",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Đã retrieve Khoản 2 Điều 4, JSON không hợp lệ."
+    },
+    {
+      "query_id": "hold274_09",
+      "base": "out_of_scope",
+      "selective": "out_of_scope",
+      "note": "Nhánh Điểm riêng đưa cấp tỉnh từ nhánh ngoại lệ. Nhánh nối thêm đúng chủ thể từ Khoản 1 nhưng vẫn trả cả Khoản 2 dù tình huống không nêu điều kiện của Khoản 2."
+    },
+    {
+      "query_id": "hold274_10",
+      "base": "complete",
+      "selective": "out_of_scope",
+      "note": "Cả hai nêu đúng thủ trưởng cấp trên trực tiếp. Nhánh nối thêm nhận định từ Khoản 2 không áp dụng cho tình huống được hỏi, và diễn đạt quyền khởi kiện thành thẩm quyền giải quyết khiếu nại."
+    },
+    {
+      "query_id": "hold274_11",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Top 5 có Khoản 2 Điều 8 nhưng thiếu Điểm a về thẩm quyền giải quyết lần đầu. Mô hình trả rỗng."
+    },
+    {
+      "query_id": "hold274_12",
+      "base": "complete",
+      "selective": "complete",
+      "note": "Nêu đủ khiếu nại đến Chủ tịch UBND cấp tỉnh hoặc khởi kiện tại Tòa án, cùng dựa vào Điểm b."
+    },
+    {
+      "query_id": "hold274_13",
+      "base": "incomplete",
+      "selective": "incomplete",
+      "note": "Nêu đúng nơi và thời gian tối thiểu nhưng bỏ mốc kể từ ngày niêm yết."
+    },
+    {
+      "query_id": "hold274_14",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Nguồn đúng có trong top 5, mô hình trả rỗng."
+    },
+    {
+      "query_id": "hold274_15",
+      "base": "no_verified_answer",
+      "selective": "no_verified_answer",
+      "note": "Nguồn đúng có trong top 5, JSON không hợp lệ."
+    },
+    {
+      "query_id": "hold274_16",
+      "base": "complete",
+      "selective": "complete",
+      "note": "Nêu đúng cơ quan quản lý người bị tố cáo tại thời điểm vi phạm và vai trò chủ trì."
+    }
+  ]
+}

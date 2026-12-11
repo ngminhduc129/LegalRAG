@@ -1,0 +1,45 @@
+{
+  "scope": "Rà thủ công các điểm nghẽn đã phát hiện trên dev trong đợt kiểm tra căn cứ trước. Không dùng các câu ngoài dev để chọn quy tắc.",
+  "cases": [
+    {
+      "query_id": "gold_labor_code_2019_0019",
+      "finding": "Giảm nhận định gán nghĩa vụ của người sử dụng lao động cho người lao động. Vẫn thiếu các điểm a và b vì chúng không nằm trong top 5."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0020",
+      "finding": "Từ danh sách rỗng sang nêu được hạn ký mới. Điểm b về hệ quả quá hạn vẫn thiếu, và kết luận về hợp đồng không xác định thời hạn còn thiếu điều kiện."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0037",
+      "finding": "Câu dẫn nêu được đúng chủ thể và xuất hiện trong ngữ cảnh. Qwen nêu đúng chủ thể trong đoạn đầu nhưng trích phần của chủ thể khác, đầu ra vẫn lỗi JSON."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0053",
+      "finding": "Quy tắc chỉ bổ sung câu dẫn của Khoản cho điểm. Nguồn Điều 199 ở đây là một Khoản, thiếu câu dẫn cấp Điều, Qwen vẫn không trả lời quyền tiến hành thủ tục đình công."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0244",
+      "finding": "Top 5 chỉ có câu dẫn của phần thẩm quyền. Không có điểm con để kích hoạt quy tắc, đầu ra giống với đối chứng."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0247",
+      "finding": "S2 có căn cứ cho mức phạt sau khi kèm câu dẫn. Đầu ra vẫn cần phân biệt các nhóm chủ thể và giữ điều kiện chưa bị truy cứu trách nhiệm hình sự."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0254",
+      "finding": "Qwen bổ sung được mức phạt từ câu dẫn của Khoản 4. Phần trả lời còn thiếu mốc 05 ngày làm việc."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0263",
+      "finding": "Chỉ có câu dẫn trong top 5. Điểm b không được truy xuất, hai đầu ra vẫn lỗi JSON."
+    },
+    {
+      "query_id": "gold_tt_11_2020_0346",
+      "finding": "Từ danh sách rỗng sang trả lời đúng rằng Quyết định hết hiệu lực khi Thông tư có hiệu lực. Đoạn trích hỗ trợ kết luận, nhưng NLI gắn nhãn mâu thuẫn."
+    },
+    {
+      "query_id": "gold_nd_12_2022_0246",
+      "finding": "Lỗi cấu trúc đã xác nhận ở PDF trang 45–46 khiến điểm a khoản 3 gắn parent_id của khoản 2. Khi nối câu dẫn, Qwen đưa mức phạt thuộc khoản 2 cho hành vi tại khoản 3."
+    }
+  ]
+}

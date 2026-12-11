@@ -1,0 +1,14 @@
+{
+  "questions": 50,
+  "qwen_refused": 5,
+  "invalid_json": 4,
+  "returned_no_supported_claim": 23,
+  "claim_count": 61,
+  "claim_status": {
+    "quote_unverified": 13,
+    "automated_support": 31,
+    "wrong_document": 3,
+    "automated_contradiction": 3,
+    "needs_review": 11
+  }
+}

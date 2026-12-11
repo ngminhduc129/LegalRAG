@@ -1,0 +1,19 @@
+{
+  "run_id": "gen_qwen_clause_selective_20261205_a917ce",
+  "dev": {
+    "dev_base": {
+      "config_sha256": "9e90aeb28f69383b0a08d306cbf3dfeb0f1ec94dd7fff3979256ebdd692bf2d5",
+      "metrics_sha256": "97b7cf068baafd4ef1d5a698e68f7feb95be143038edb371b3960ca550ab8b03"
+    },
+    "dev_selective": {
+      "config_sha256": "6c5a9a3de1c46a1ebc013a413403d1df6c258e51d445b3780276ba9b5daa733f",
+      "metrics_sha256": "a75c8e212618385d133eb551238f282605998594a2647044ec212658e245d02a"
+    }
+  },
+  "dev_input_sha256": "77a6eae570f2fc1d938b2d93d65e726c2f394e9ff648cdb6b7b42a76e39dd194",
+  "holdout_input_sha256": "15d062a05f2729c67be95126475c95c198b0ab1f919cd03add5a9a8e781c2053",
+  "original_test_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+  "selector_sha256": "7c5b020e9ccde5e386dd1d3c610fe52e5a99f2b3a89bb1beabf5ae20678f3939",
+  "repair_sha256": "281203e3ee19ad953876f0c11dc51070edb7eb91f7f49ee6ed7545e1abcf66b3",
+  "protocol": "paired comparison under fixed retrieval and prompt; report both arms on new document"
+}

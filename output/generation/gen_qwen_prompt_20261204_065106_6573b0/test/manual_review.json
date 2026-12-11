@@ -1,0 +1,178 @@
+{
+  "sample_size": 12,
+  "scope": "Single-reviewer judgment against the retrieved passages, paired IDs fixed before experiments. A literal-quote error is recorded in the main audit. Judgment of focus and conditions is independent of the NLI outcome.",
+  "summary": {
+    "baseline": {
+      "focus": {
+        "abstained": 3,
+        "partial": 4,
+        "invalid_json": 2,
+        "full": 3
+      },
+      "material_conditions": {
+        "not_scorable": 5,
+        "partial": 4,
+        "full": 3
+      }
+    },
+    "revised": {
+      "focus": {
+        "invalid_json": 2,
+        "partial": 5,
+        "abstained": 1,
+        "full": 4
+      },
+      "material_conditions": {
+        "not_scorable": 3,
+        "partial": 4,
+        "full": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "query_id": "gold_tt_10_2020_0376",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "note_vi": "Bản cũ trả danh sách rỗng. Bản mới lỗi định dạng."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0168",
+      "baseline": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "revised": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "note_vi": "Cả hai nêu đủ tuổi và năng lực ở S1 nhưng thêm điều kiện tuổi từ S5 về giao kết hợp đồng, thuộc phạm vi khác."
+    },
+    {
+      "query_id": "gold_tt_09_2020_0380",
+      "baseline": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "revised": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "note_vi": "Bản cũ chỉ nêu một nhóm người có thẩm quyền. S2 nói về phía người lao động, khác chủ thể được hỏi. Bản mới lỗi định dạng."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0097",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "partial",
+        "material_conditions": "full"
+      },
+      "note_vi": "Bản mới giữ điều kiện thành viên quyết định theo đa số cho hai nhóm việc đã nêu, nhưng S1 liệt kê thêm các nội dung khác."
+    },
+    {
+      "query_id": "gold_cross_0400",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai trả danh sách rỗng. Top 5 không có nguồn Điều 61 của văn bản thứ nhất để so sánh đủ hai bên."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0276",
+      "baseline": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "note_vi": "Bản mới nêu mức phạt từ S1 nhưng bỏ nhóm ngoại lệ, rồi thêm trường hợp thuộc một nghị định khác từ S4."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0064",
+      "baseline": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Bản mới giữ đúng nhóm tuổi và điều kiện đồng ý bằng văn bản của người đại diện. Bản cũ thêm trường hợp người dưới 15 tuổi từ văn bản khác."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0214",
+      "baseline": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "revised": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "note_vi": "Bản mới giữ phạm vi làm việc tại Việt Nam ở nhận định đầu. Cả hai bỏ phần các bên có thể giao kết hợp đồng xác định thời hạn nhiều lần và thêm nhận định về văn bản không được chứng minh đầy đủ bằng S5."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0113",
+      "baseline": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Cả hai giữ hành vi làm hỏng, mất tài sản và các căn cứ bồi thường nêu trong S1."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0175",
+      "baseline": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Cả hai giữ đối tượng lao động thuê lại và đối tượng đối chiếu về điều kiện lao động."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0092",
+      "baseline": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Cả hai trả lời đúng cơ quan từ S1. Bản mới sai chữ trong đoạn trích, dù nội dung nhận định được đoạn nguồn hỗ trợ."
+    },
+    {
+      "query_id": "gold_nd_12_2022_0272",
+      "baseline": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "note_vi": "Bản mới nêu hành vi không duy trì điều kiện nhưng bỏ phạm vi thời gian và ghi số hiệu được dẫn chiếu khác văn bản OCR trong đoạn nguồn."
+    }
+  ]
+}

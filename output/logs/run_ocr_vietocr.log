@@ -1,0 +1,27 @@
+[WARN] page 6 of E:\LegalRAG\data\raw\Thông-tư-08-2026-TT-BNV.pdf has no text layer and no OCR override; page skipped
+[WARN] page 7 of E:\LegalRAG\data\raw\Thông-tư-08-2026-TT-BNV.pdf has no text layer and no OCR override; page skipped
+=== BUILD COMPLETE ===
+Status counts: {'ok': 21, 'partial_text': 1}
+Total chunks: 3354
+  labor_code_2019  ok           pages= 86 ocr=  0 chunks= 982 error=None
+  nd_10_2024       ok           pages= 53 ocr= 53 chunks= 131 error=None
+  nd_12_2022       ok           pages= 83 ocr= 83 chunks= 148 error=None
+  nd_135_2020      ok           pages= 15 ocr= 15 chunks=  15 error=None
+  nd_145_2020      ok           pages=122 ocr=122 chunks= 212 error=None
+  nd_152_2020      ok           pages= 55 ocr= 55 chunks=  47 error=None
+  nd_161_2026      ok           pages=  7 ocr=  6 chunks=  18 error=None
+  nd_283_2026      ok           pages=100 ocr=  0 chunks=1104 error=None
+  nd_337_2025      ok           pages= 18 ocr= 18 chunks=  28 error=None
+  nd_38_2022       ok           pages=  8 ocr=  8 chunks=  12 error=None
+  nd_70_2023       ok           pages= 21 ocr=  0 chunks=  75 error=None
+  nd_74_2024       ok           pages=  9 ocr=  9 chunks=   3 error=None
+  qd_582_2026      ok           pages= 11 ocr=  0 chunks=  22 error=None
+  tt_08_2026       partial_text pages= 24 ocr= 24 chunks=   5 error=None <== CHECK
+  tt_09_2020       ok           pages= 25 ocr=  0 chunks=  71 error=None
+  tt_10_2020       ok           pages= 19 ocr=  0 chunks=  99 error=None
+  tt_11_2020       ok           pages=114 ocr=  0 chunks= 174 error=None
+  tt_13_2026       ok           pages=  5 ocr=  0 chunks=  30 error=None
+  tt_18_2021       ok           pages= 19 ocr=  4 chunks=  35 error=None
+  tt_19_2021       ok           pages= 13 ocr=  0 chunks= 126 error=None
+  tt_24_2022       ok           pages=  7 ocr=  7 chunks=   9 error=None
+  tt_01_bld        ok           pages=  3 ocr=  3 chunks=   8 error=None

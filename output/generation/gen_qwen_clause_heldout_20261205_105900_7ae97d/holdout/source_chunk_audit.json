@@ -1,0 +1,98 @@
+[
+  {
+    "document_id": "nd_293_2025",
+    "pdf": "nd_293_2025_congbao.pdf",
+    "pdf_sha256": "8ebf219debf9224796c98670d1eb5b8e5757d8ed74590c45ff5eab0dfc4fdbd0",
+    "articles_seen": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_articles": [],
+    "types": {
+      "article_intro": 1,
+      "clause": 45,
+      "clause_intro": 3,
+      "point": 9,
+      "preamble": 1
+    },
+    "eligible": 59,
+    "linked_points": 9,
+    "warnings": [
+      "Dropped 0 noise lines",
+      "PAGE_QUALITY page 1: mixed_alphanum=1.58%"
+    ]
+  },
+  {
+    "document_id": "nd_158_2025",
+    "pdf": "nd_158_2025_congbao.pdf",
+    "pdf_sha256": "8510dd44ff77c794399b8bec9a228c0a4e6c7af671ea5367b597c04e2bce803f",
+    "articles_seen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "missing_articles": [],
+    "types": {
+      "preamble": 1,
+      "article_intro": 16,
+      "clause": 76,
+      "clause_intro": 60,
+      "point": 181,
+      "chapter_intro": 2,
+      "appendix": 4
+    },
+    "eligible": 340,
+    "linked_points": 181,
+    "warnings": [
+      "Appendix without signature: 134 lines starting on page 56",
+      "Dropped 1 noise lines",
+      "PAGE_QUALITY page 3: mixed_alphanum=2.43%",
+      "PAGE_QUALITY page 38: mixed_alphanum=1.56%",
+      "PAGE_QUALITY page 40: mixed_alphanum=1.57%",
+      "PAGE_QUALITY page 49: mixed_alphanum=2.70%",
+      "PAGE_QUALITY page 57: mixed_alphanum=3.08%"
+    ]
+  }
+]

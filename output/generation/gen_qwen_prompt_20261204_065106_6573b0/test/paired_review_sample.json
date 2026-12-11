@@ -1,0 +1,2085 @@
+[
+  {
+    "query_id": "gold_tt_10_2020_0376",
+    "question": "Theo Điều 4 Khoan 2 cua Thông tư 10/2020/TT-BLĐTBXH, Xử lý vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ.",
+    "reference_metadata": [
+      {
+        "document_id": "tt_10_2020",
+        "article": "4",
+        "clause": "2"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Bảo vệ bí mật kinh doanh, bí mật công nghệ",
+        "clause": "2",
+        "point": "e",
+        "page_start": 5,
+        "page_end": 5,
+        "status": "unknown",
+        "content": "Xử lý vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ."
+      },
+      "S2": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Bảo vệ bí mật kinh doanh, bí mật công nghệ",
+        "clause": "4",
+        "point": null,
+        "page_start": 5,
+        "page_end": 5,
+        "status": "unknown",
+        "content": "Đối với bí mật kinh doanh, bí mật công nghệ thuộc danh mục bí mật nhà\nnước thì thực hiện theo quy định của pháp luật về bảo vệ bí mật nhà nước."
+      },
+      "S3": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Bảo vệ bí mật kinh doanh, bí mật công nghệ",
+        "clause": "3",
+        "point": null,
+        "page_start": 5,
+        "page_end": 5,
+        "status": "unknown",
+        "content": "Khi phát hiện người lao động vi phạm thỏa thuận bảo vệ bí mật kinh\ndoanh, bí mật công nghệ thì người sử dụng lao động có quyền yêu cầu người lao\nđộng bồi thường theo thỏa thuận của hai bên. Trình tự, thủ tục xử lý bồi thường\nđược thực hiện như sau:"
+      },
+      "S4": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Bảo vệ bí mật kinh doanh, bí mật công nghệ",
+        "clause": "2",
+        "point": null,
+        "page_start": 5,
+        "page_end": 5,
+        "status": "unknown",
+        "content": "Thỏa thuận về bảo vệ bí mật kinh doanh, bí mật công nghệ có thể gồm\nnhững nội dung chủ yếu sau:"
+      },
+      "S5": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Bảo vệ bí mật kinh doanh, bí mật công nghệ",
+        "clause": "1",
+        "point": null,
+        "page_start": 5,
+        "page_end": 5,
+        "status": "unknown",
+        "content": "Khi người lao động làm việc có liên quan trực tiếp đến bí mật kinh\ndoanh, bí mật công nghệ theo quy định của pháp luật thì người sử dụng lao động\ncó quyền thỏa thuận với người lao động về nội dung bảo vệ bí mật kinh doanh,\nbí mật công nghệ trong hợp đồng lao động hoặc bằng văn bản khác theo quy\nđịnh của pháp luật."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_tt_10_2020_0376",
+      "question": "Theo Điều 4 Khoan 2 cua Thông tư 10/2020/TT-BLĐTBXH, Xử lý vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ.",
+      "chunk_ids": [
+        "tt_10_2020_điều_4_2_e_point",
+        "tt_10_2020_điều_4_4_none_clause",
+        "tt_10_2020_điều_4_3_none_clause_intro",
+        "tt_10_2020_điều_4_2_none_clause_intro",
+        "tt_10_2020_điều_4_1_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_tt_10_2020_0376",
+      "question": "Theo Điều 4 Khoan 2 cua Thông tư 10/2020/TT-BLĐTBXH, Xử lý vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ.",
+      "chunk_ids": [
+        "tt_10_2020_điều_4_2_e_point",
+        "tt_10_2020_điều_4_4_none_clause",
+        "tt_10_2020_điều_4_3_none_clause_intro",
+        "tt_10_2020_điều_4_2_none_clause_intro",
+        "tt_10_2020_điều_4_1_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Thông tư 10/2020/TT-BLĐTBXH quy định xử lý vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ.\",\"source\":\"S1\",\"document_id\":\"tt_10_2020\",\"quote\":\"Xử lý vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ.\"},{\"text\":\"Người sử dụng lao động có quyền yêu cầu người lao động bồi thường khi phát hiện vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ.\",\"source\":\"S3\",\"document_id\":\"tt_10_2020\",\"quote\":\"Khi phát hiện người lao động vi phạm thỏa thuận bảo vệ bí mật kinh doanh, bí mật công nghệ thì người sử dụng lao động có quyền yêu cầu người lao động bồi thường theo thỏa thuận của hai bên.\"}]}\\udu{3}",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "baseline_audit": {
+      "query_id": "gold_tt_10_2020_0376",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_tt_10_2020_0376",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0168",
+    "question": "Theo Điều 151 Khoan 1 cua Bộ luật Lao động, Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "151",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 151",
+        "article_title": "Điều kiện người lao động nước ngoài làm việc tại Việt Nam",
+        "clause": "1",
+        "point": "a",
+        "page_start": 57,
+        "page_end": 57,
+        "status": "unknown",
+        "content": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;"
+      },
+      "S2": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": null,
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi\nsử dụng người chưa đủ 15 tuổi làm việc, với các quy định cụ thể sau:"
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "4",
+        "point": "b",
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng\nvăn bản của người đại diện theo pháp luật của người đó;"
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 219",
+        "article_title": "Sửa đổi, bổ sung một số điều của các luật có liên quan đến lao động",
+        "clause": "1",
+        "point": "b",
+        "page_start": 83,
+        "page_end": 83,
+        "status": "unknown",
+        "content": "Đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có\nđủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng\nnhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã\nhội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc\nbiệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7\ntrở lên trước ngày 01 tháng 01 năm 2021;"
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "4",
+        "point": "a",
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Người lao động từ đủ 18 tuổi trở lên;"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0168",
+      "question": "Theo Điều 151 Khoan 1 cua Bộ luật Lao động, Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;",
+      "chunk_ids": [
+        "labor_code_2019_điều_151_1_a_point",
+        "tt_09_2020_điều_3_none_none_article_intro",
+        "labor_code_2019_điều_18_4_b_point",
+        "labor_code_2019_điều_219_1_b_point",
+        "labor_code_2019_điều_18_4_a_point"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;\"\n    },\n    {\n      \"text\": \"Người lao động từ đủ 18 tuổi trở lên\",\n      \"source\": \"S5\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người lao động từ đủ 18 tuổi trở lên;\"\n    }\n  ]\n}\n```",
+      "claims": [
+        {
+          "text": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;"
+        },
+        {
+          "text": "Người lao động từ đủ 18 tuổi trở lên",
+          "source": "S5",
+          "document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 18 tuổi trở lên;"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0168",
+      "question": "Theo Điều 151 Khoan 1 cua Bộ luật Lao động, Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;",
+      "chunk_ids": [
+        "labor_code_2019_điều_151_1_a_point",
+        "tt_09_2020_điều_3_none_none_article_intro",
+        "labor_code_2019_điều_18_4_b_point",
+        "labor_code_2019_điều_219_1_b_point",
+        "labor_code_2019_điều_18_4_a_point"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ\"},{\"text\":\"Người lao động từ đủ 18 tuổi trở lên\",\"source\":\"S5\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người lao động từ đủ 18 tuổi trở lên\"}]}",
+      "claims": [
+        {
+          "text": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ"
+        },
+        {
+          "text": "Người lao động từ đủ 18 tuổi trở lên",
+          "source": "S5",
+          "document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 18 tuổi trở lên"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0168",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ;",
+          "chunk_id": "labor_code_2019_điều_151_1_a_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 151",
+          "clause": "1",
+          "point": "a",
+          "page_start": 57,
+          "page_end": 57,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.994763195514679,
+            "neutral": 0.004985861945897341,
+            "contradiction": 0.00025091232964769006
+          }
+        },
+        {
+          "text": "Người lao động từ đủ 18 tuổi trở lên",
+          "source": "S5",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 18 tuổi trở lên;",
+          "chunk_id": "labor_code_2019_điều_18_4_a_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "clause": "4",
+          "point": "a",
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.99444580078125,
+            "neutral": 0.005295376293361187,
+            "contradiction": 0.0002587946073617786
+          }
+        }
+      ],
+      "screened_answer": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ [Bộ luật Lao động, Điều 151, Khoản 1, Điểm a].\nNgười lao động từ đủ 18 tuổi trở lên [Bộ luật Lao động, Điều 18, Khoản 4, Điểm a].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0168",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ",
+          "chunk_id": "labor_code_2019_điều_151_1_a_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 151",
+          "clause": "1",
+          "point": "a",
+          "page_start": 57,
+          "page_end": 57,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9934180974960327,
+            "neutral": 0.006334277335554361,
+            "contradiction": 0.0002476538356859237
+          }
+        },
+        {
+          "text": "Người lao động từ đủ 18 tuổi trở lên",
+          "source": "S5",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 18 tuổi trở lên",
+          "chunk_id": "labor_code_2019_điều_18_4_a_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "clause": "4",
+          "point": "a",
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9938052892684937,
+            "neutral": 0.005967373959720135,
+            "contradiction": 0.00022734850062988698
+          }
+        }
+      ],
+      "screened_answer": "Đủ 18 tuổi trở lên và có năng lực hành vi dân sự đầy đủ [Bộ luật Lao động, Điều 151, Khoản 1, Điểm a].\nNgười lao động từ đủ 18 tuổi trở lên [Bộ luật Lao động, Điều 18, Khoản 4, Điểm a].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_tt_09_2020_0380",
+    "question": "Theo Điều 4 Khoan 1 cua Thông tư 09/2020/TT-BLĐTBXH, Người giao kết hợp đồng lao động bên phía người sử dụng lao động thực hiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động và đáp ứng các điều kiện sau:",
+    "reference_metadata": [
+      {
+        "document_id": "tt_09_2020",
+        "article": "4",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Giao kết hợp đồng lao động để sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "1",
+        "point": null,
+        "page_start": 3,
+        "page_end": 3,
+        "status": "unknown",
+        "content": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động\nthực hiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động và đáp ứng\ncác điều kiện sau:"
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "4",
+        "point": null,
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Người giao kết hợp đồng lao động bên phía người lao động là người thuộc\nmột trong các trường hợp sau đây:"
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "3",
+        "point": null,
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động là\nngười thuộc một trong các trường hợp sau đây:"
+      },
+      "S4": {
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Nội dung chủ yếu của hợp đồng lao động",
+        "clause": "1",
+        "point": "c",
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Họ tên, chức danh của người giao kết hợp đồng lao động bên phía người\nsử dụng lao động: ghi theo họ tên, chức danh của người có thẩm quyền giao kết\nhợp đồng lao động theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động."
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "3",
+        "point": "b",
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của\npháp luật hoặc người được ủy quyền theo quy định của pháp luật;"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_tt_09_2020_0380",
+      "question": "Theo Điều 4 Khoan 1 cua Thông tư 09/2020/TT-BLĐTBXH, Người giao kết hợp đồng lao động bên phía người sử dụng lao động thực hiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động và đáp ứng các điều kiện sau:",
+      "chunk_ids": [
+        "tt_09_2020_điều_4_1_none_clause_intro",
+        "labor_code_2019_điều_18_4_none_clause_intro",
+        "labor_code_2019_điều_18_3_none_clause_intro",
+        "tt_10_2020_điều_3_1_c_point",
+        "labor_code_2019_điều_18_3_b_point"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Người giao kết hợp đồng lao động bên phía người sử dụng lao động phải đáp ứng các điều kiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động.\",\n      \"source\": \"S2\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người giao kết hợp đồng lao động bên phía người sử dụng lao động là người thuộc một trong các trường hợp sau đây:\"\n    },\n    {\n      \"text\": \"Người giao kết hợp đồng lao động bên phía người sử dụng lao động có thể là người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật.\",\n      \"source\": \"S5\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật;\"\n    }\n  ]\n}\n```",
+      "claims": [
+        {
+          "text": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động phải đáp ứng các điều kiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động.",
+          "source": "S2",
+          "document_id": "labor_code_2019",
+          "quote": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động là người thuộc một trong các trường hợp sau đây:"
+        },
+        {
+          "text": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động có thể là người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật.",
+          "source": "S5",
+          "document_id": "labor_code_2019",
+          "quote": "Người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật;"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_tt_09_2020_0380",
+      "question": "Theo Điều 4 Khoan 1 cua Thông tư 09/2020/TT-BLĐTBXH, Người giao kết hợp đồng lao động bên phía người sử dụng lao động thực hiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động và đáp ứng các điều kiện sau:",
+      "chunk_ids": [
+        "tt_09_2020_điều_4_1_none_clause_intro",
+        "labor_code_2019_điều_18_4_none_clause_intro",
+        "labor_code_2019_điều_18_3_none_clause_intro",
+        "tt_10_2020_điều_3_1_c_point",
+        "labor_code_2019_điều_18_3_b_point"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người giao kết hợp đồng lao động bên phía người sử dụng lao động phải đáp ứng các điều kiện được quy định tại khoản 3 Điều 18 của Bộ luật Lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người giao kết hợp đồng lao động bên phía người sử dụng lao động là người thuộc một trong các trường hợp sau đây:\"},{\"text\":\"Người giao kết hợp đồng lao động bên phía người sử dụng lao động phải là người có thẩm quyền giao kết hợp đồng lao động.\",\"source\":\"S4\",\"document_id\":\"tt_10_2020\",\"quote\":\"Họ tên, chức danh của người giao kết hợp đồng lao động bên phía người sử dụng lao động: ghi theo họ tên, chức danh của người có thẩm quyền giao kết hợp đồng lao động theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động.\"}]}\\udu{2}",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "baseline_audit": {
+      "query_id": "gold_tt_09_2020_0380",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động phải đáp ứng các điều kiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động.",
+          "source": "S2",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động là người thuộc một trong các trường hợp sau đây:",
+          "chunk_id": "labor_code_2019_điều_18_4_none_clause_intro",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "clause": "4",
+          "point": null,
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        },
+        {
+          "text": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động có thể là người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật.",
+          "source": "S5",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật;",
+          "chunk_id": "labor_code_2019_điều_18_3_b_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "clause": "3",
+          "point": "b",
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9955511093139648,
+            "neutral": 0.004354315809905529,
+            "contradiction": 9.456931002205238e-05
+          }
+        }
+      ],
+      "screened_answer": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động có thể là người đứng đầu cơ quan, tổ chức có tư cách pháp nhân theo quy định của pháp luật hoặc người được ủy quyền theo quy định của pháp luật [Bộ luật Lao động, Điều 18, Khoản 3, Điểm b].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_tt_09_2020_0380",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0097",
+    "question": "Theo Điều 174 Khoan 1 cua Bộ luật Lao động, Thể thức thông qua quyết định của tổ chức. Những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu...",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "174",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 174",
+        "article_title": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+        "clause": "1",
+        "point": "e",
+        "page_start": 65,
+        "page_end": 65,
+        "status": "unknown",
+        "content": "Thể thức thông qua quyết định của tổ chức.\nNhững nội dung phải do thành viên quyết định theo đa số bao gồm thông\nqua, sửa đổi, bổ sung điều lệ của tổ chức; bầu cử, miễn nhiệm người đứng đầu và\nthành viên ban lãnh đạo của tổ chức; chia, tách, hợp nhất, sáp nhập, đổi tên, giải thể,\nliên kết tổ chức; gia nhập Công đoàn Việt Nam;"
+      },
+      "S2": {
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "article": "Điều 45",
+        "article_title": "Nội dung, hình thức người lao động được quyết định",
+        "clause": null,
+        "point": null,
+        "page_start": 35,
+        "page_end": 35,
+        "status": "unknown",
+        "content": "I. Người lao động được quyết định những nội dung sau:\na) Giao kết, sửa đổi, bổ sung, chấm dứt hợp đồng lao động theo quy định\ncủa pháp luật;\nb) Gia nhập hoặc không gia nhập tổ chức đại diện người lao động tại\nCƠ SỞ;\n€) Tham gia hoặc không tham gia dình công theo quy định của pháp luật;\nd) Biêu quyết nội dung thương lượng tập thể đã đạt được để ký kết thỏa\nước lao động tập thể theo quy định của pháp luật;\nd) Nội dung khác theo quy định của pháp luật hoặc theo thỏa thuận của\ncác bên."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 174",
+        "article_title": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+        "clause": "1",
+        "point": "c",
+        "page_start": 64,
+        "page_end": 65,
+        "status": "unknown",
+        "content": "Điều kiện, thủ tục gia nhập và ra khỏi tổ chức của người lao động tại doanh nghiệp.\nTrong một tổ chức của người lao động tại doanh nghiệp không đồng thời có\nthành viên là người lao động thông thường và thành viên là người lao động trực\ntiếp tham gia vào quá trình ra quyết định liên quan đến điều kiện lao động, tuyển\ndụng lao động, kỷ luật lao động, chấm dứt hợp đồng lao động hoặc chuyển người\nlao động làm công việc khác;"
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 174",
+        "article_title": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+        "clause": "1",
+        "point": null,
+        "page_start": 64,
+        "page_end": 64,
+        "status": "unknown",
+        "content": "Điều lệ tổ chức của người lao động tại doanh nghiệp phải có các nội dung\nchủ yếu sau đây:"
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 172",
+        "article_title": "Thành lập, gia nhập tổ chức của người lao động tại doanh nghiệp",
+        "clause": "1",
+        "point": null,
+        "page_start": 63,
+        "page_end": 64,
+        "status": "unknown",
+        "content": "Tổ chức của người lao động tại doanh nghiệp được thành lập và hoạt động\nhợp pháp sau khi cơ quan nhà nước có thẩm quyền cấp đăng ký.\nTổ chức của người lao động tại doanh nghiệp tổ chức và hoạt động phải bảo\nđảm nguyên tắc tuân thủ Hiến pháp, pháp luật và điều lệ; tự nguyện, tự quản, dân\nchủ, minh bạch."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0097",
+      "question": "Theo Điều 174 Khoan 1 cua Bộ luật Lao động, Thể thức thông qua quyết định của tổ chức. Những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu...",
+      "chunk_ids": [
+        "labor_code_2019_điều_174_1_e_point",
+        "nd_145_2020_điều_45_none_none_article_intro",
+        "labor_code_2019_điều_174_1_c_point",
+        "labor_code_2019_điều_174_1_none_clause_intro",
+        "labor_code_2019_điều_172_1_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[],\"source\":null}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0097",
+      "question": "Theo Điều 174 Khoan 1 cua Bộ luật Lao động, Thể thức thông qua quyết định của tổ chức. Những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu...",
+      "chunk_ids": [
+        "labor_code_2019_điều_174_1_e_point",
+        "nd_145_2020_điều_45_none_none_article_intro",
+        "labor_code_2019_điều_174_1_c_point",
+        "labor_code_2019_điều_174_1_none_clause_intro",
+        "labor_code_2019_điều_172_1_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Thông qua, sửa đổi, bổ sung điều lệ của tổ chức là một trong những nội dung phải do thành viên quyết định theo đa số\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức\"},{\"text\":\"Bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức cũng là một trong những nội dung phải do thành viên quyết định theo đa số\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức\"}]}",
+      "claims": [
+        {
+          "text": "Thông qua, sửa đổi, bổ sung điều lệ của tổ chức là một trong những nội dung phải do thành viên quyết định theo đa số",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức"
+        },
+        {
+          "text": "Bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức cũng là một trong những nội dung phải do thành viên quyết định theo đa số",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0097",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0097",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Thông qua, sửa đổi, bổ sung điều lệ của tổ chức là một trong những nội dung phải do thành viên quyết định theo đa số",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức",
+          "chunk_id": "labor_code_2019_điều_174_1_e_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 174",
+          "clause": "1",
+          "point": "e",
+          "page_start": 65,
+          "page_end": 65,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        },
+        {
+          "text": "Bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức cũng là một trong những nội dung phải do thành viên quyết định theo đa số",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "những nội dung phải do thành viên quyết định theo đa số bao gồm thông qua, sửa đổi, bổ sung điều lệ của tổ chức; bầu cử, miễn nhiệm người đứng đầu và thành viên ban lãnh đạo của tổ chức",
+          "chunk_id": "labor_code_2019_điều_174_1_e_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 174",
+          "clause": "1",
+          "point": "e",
+          "page_start": 65,
+          "page_end": 65,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_cross_0400",
+    "question": "So sanh Điều 61 cua Nghị định 145/2020/NĐ-CP va Điều 9 cua Bộ luật Lao động: Ngoài các trường hợp quy định tại các điểm a, điểm b, điểm c, điểm d khoản 3 Điề ... Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.",
+    "reference_metadata": [
+      {
+        "document_id": "nd_145_2020",
+        "article": "61"
+      },
+      {
+        "document_id": "labor_code_2019",
+        "article": "9",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 9",
+        "article_title": "Việc làm, giải quyết việc làm",
+        "clause": "1",
+        "point": null,
+        "page_start": 6,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 4",
+        "article_title": "Chính sách của Nhà nước về lao động",
+        "clause": "3",
+        "point": null,
+        "page_start": 3,
+        "page_end": 3,
+        "status": "unknown",
+        "content": "Tạo điều kiện thuận lợi đối với hoạt động tạo việc làm, tự tạo việc làm,\ndạy nghề và học nghề để có việc làm; hoạt động sản xuất, kinh doanh thu hút\nnhiều lao động; áp dụng một số quy định của Bộ luật này đối với người làm việc\nkhông có quan hệ lao động."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 10",
+        "article_title": "Quyền làm việc của người lao động",
+        "clause": "1",
+        "point": null,
+        "page_start": 6,
+        "page_end": 6,
+        "status": "unknown",
+        "content": "Được tự do lựa chọn việc làm, làm việc cho bất kỳ người sử dụng lao động\nnào và ở bất kỳ nơi nào mà pháp luật không cấm."
+      },
+      "S4": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "5",
+        "point": "b",
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Nơi làm việc không thuộc các trường hợp quy định tại các điểm a, b, c,\nd khoản 2 Điều 147 của Bộ luật Lao động và khoản 2 Điều 9 của Thông tư này."
+      },
+      "S5": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "2",
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại\nkhoản 1 Điều 146 của Bộ luật Lao động. Người chưa đủ 15 tuổi vừa làm việc\nvừa học tập hoặc có nhu cầu học tập thì việc bố trí thời giờ làm việc phải bảo\nđảm không ảnh hưởng đến thời gian học tập của người chưa đủ 15 tuổi."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_cross_0400",
+      "question": "So sanh Điều 61 cua Nghị định 145/2020/NĐ-CP va Điều 9 cua Bộ luật Lao động: Ngoài các trường hợp quy định tại các điểm a, điểm b, điểm c, điểm d khoản 3 Điề ... Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.",
+      "chunk_ids": [
+        "labor_code_2019_điều_9_1_none_clause",
+        "labor_code_2019_điều_4_3_none_clause",
+        "labor_code_2019_điều_10_1_none_clause",
+        "tt_09_2020_điều_3_5_b_point",
+        "tt_09_2020_điều_3_2_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "revised_prediction": {
+      "query_id": "gold_cross_0400",
+      "question": "So sanh Điều 61 cua Nghị định 145/2020/NĐ-CP va Điều 9 cua Bộ luật Lao động: Ngoài các trường hợp quy định tại các điểm a, điểm b, điểm c, điểm d khoản 3 Điề ... Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.",
+      "chunk_ids": [
+        "labor_code_2019_điều_9_1_none_clause",
+        "labor_code_2019_điều_4_3_none_clause",
+        "labor_code_2019_điều_10_1_none_clause",
+        "tt_09_2020_điều_3_5_b_point",
+        "tt_09_2020_điều_3_2_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[]}",
+      "claims": [],
+      "outcome": "abstained"
+    },
+    "baseline_audit": {
+      "query_id": "gold_cross_0400",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_cross_0400",
+      "outcome": "abstained",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_nd_283_2026_0276",
+    "question": "Theo Điều 10 Khoan 1 cua Nghị định 283/2026/NĐ-CP, Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của...",
+    "reference_metadata": [
+      {
+        "document_id": "nd_283_2026",
+        "article": "10",
+        "clause": "1"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 10",
+        "article_title": "Vi phạm quy định về việc làm",
+        "clause": "1",
+        "point": null,
+        "page_start": 9,
+        "page_end": 9,
+        "status": "unknown",
+        "content": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân\ncó hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu\nđặc thù của công việc và các hành vi duy trì, bảo vệ việc làm cho người lao động\ndễ bị tổn thương; trừ các hành vi phân biệt đối xử quy định tại điểm a khoản 2\nĐiều 11, điểm d khoản 1 Điều 19, khoản 2 Điều 34, khoản 1 Điều 40 và điểm a\nkhoản 2 Điều 41 của Nghị định này."
+      },
+      "S2": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 40",
+        "article_title": "Vi phạm quy định về phân biệt đối xử vì lý do thành lập, gia nhập và hoạt động của tổ chức đại diện người lao động tại cơ sở",
+        "clause": "1",
+        "point": null,
+        "page_start": 54,
+        "page_end": 54,
+        "status": "unknown",
+        "content": "Phạt tiền từ 15.000.000 đồng đến 30.000.000 đồng đối với hành vi\nphân biệt đối xử đối với người lao động, thành viên ban lãnh đạo của tổ chức\nđại diện người lao động tại cơ sở, cán bộ công đoàn vì lý do thành lập, gia nhập\nhoặc hoạt động tổ chức đại diện người lao động, bao gồm một trong các hành vi\nsau đây:"
+      },
+      "S3": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 36",
+        "article_title": "Vi phạm quy định về phân biệt đối xử vì lý do thành lập, gia nhập và hoạt động của tổ chức đại diện người lao động tại cơ sở",
+        "clause": "1",
+        "point": null,
+        "page_start": 50,
+        "page_end": 50,
+        "status": "unknown",
+        "content": "Phạt tiền từ 15.000.000 đồng đến 30.000.000 đồng đối với người sử\ndụng lao động có hành vi phân biệt đôi xử đối với người lao động, thành viên\nban lãnh đạo của tô chức đại diện người lao động tại cơ sở vì lý do thành lập,\ngia nhập hoặc hoạt động tô chức đại diện người lao động, bao gồm một trong\ncác hành vì sau đây:"
+      },
+      "S4": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 23",
+        "article_title": "Vi phạm quy định về trách nhiệm của người sử dụng lao động đối với tai nạn lao động, bệnh nghề nghiệp",
+        "clause": "2",
+        "point": null,
+        "page_start": 33,
+        "page_end": 33,
+        "status": "unknown",
+        "content": "Phạt tiền đối với người sử dụng lao động khi có một trong các hành vi:\nphân biệt đối xử vì lý do người lao động từ chối làm công việc hoặc rời bỏ nơi\nlàm việc khi thấy rõ có nguy cơ xảy ra tai nạn lao động đe dọa nghiêm trọng\ntính mạng hoặc sức khỏe của mình; phân biệt đồi xử vì lý do đã thực hiện công\nviệc, nhiệm vụ bảo đảm an toàn, vệ sinh lao động tại cơ sở của người làm công\ntác an toàn, vệ sinh lao động, an toàn, vệ sinh viên, người làm công tác y tê theo\nmột trong các mức sau đây:\n_..a) Từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người\nđên 10 người lao động:"
+      },
+      "S5": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 11",
+        "article_title": "Vi phạm quy định về tuyển dụng, quản lý lao động",
+        "clause": "2",
+        "point": null,
+        "page_start": 11,
+        "page_end": 11,
+        "status": "unknown",
+        "content": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức,\ncá nhân có một trong các hành vi sau đây:"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_283_2026_0276",
+      "question": "Theo Điều 10 Khoan 1 cua Nghị định 283/2026/NĐ-CP, Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của...",
+      "chunk_ids": [
+        "nd_283_2026_điều_10_1_none_clause",
+        "nd_283_2026_điều_40_1_none_clause_intro",
+        "nd_12_2022_điều_36_1_none_clause_intro",
+        "nd_12_2022_điều_23_2_none_clause_intro",
+        "nd_283_2026_điều_11_2_none_clause_intro"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc.\",\n      \"source\": \"S1\",\n      \"document_id\": \"nd_283_2026\",\n      \"quote\": \"Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc và các hành vi duy trì, bảo vệ việc làm cho người lao động dễ bị tổn thương;\"\n    }\n  ]\n}\n```\n\nGiải thích: \n- Nhận định được trích dẫn từ Điều 10, Khoản 1 của Nghị định 283/2026/NĐ-CP.\n- Điều kiện và ngoại lệ: Hành vi phân biệt đối xử phải không xuất phát từ yêu cầu đặc thù của công việc và phải duy trì, bảo vệ việc làm cho người lao động dễ bị tổn thương.",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_283_2026_0276",
+      "question": "Theo Điều 10 Khoan 1 cua Nghị định 283/2026/NĐ-CP, Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của...",
+      "chunk_ids": [
+        "nd_283_2026_điều_10_1_none_clause",
+        "nd_283_2026_điều_40_1_none_clause_intro",
+        "nd_12_2022_điều_36_1_none_clause_intro",
+        "nd_12_2022_điều_23_2_none_clause_intro",
+        "nd_283_2026_điều_11_2_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc\",\"source\":\"S1\",\"document_id\":\"nd_283_2026\",\"quote\":\"Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc\"},{\"text\":\"Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động\",\"source\":\"S4\",\"document_id\":\"nd_12_2022\",\"quote\":\"_..a) Từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động:\"}]}",
+      "claims": [
+        {
+          "text": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc",
+          "source": "S1",
+          "document_id": "nd_283_2026",
+          "quote": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc"
+        },
+        {
+          "text": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động",
+          "source": "S4",
+          "document_id": "nd_12_2022",
+          "quote": "_..a) Từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động:"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_283_2026_0276",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_283_2026_0276",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc",
+          "source": "S1",
+          "cited_document_id": "nd_283_2026",
+          "quote": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc",
+          "chunk_id": "nd_283_2026_điều_10_1_none_clause",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 10",
+          "clause": "1",
+          "point": null,
+          "page_start": 9,
+          "page_end": 9,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9967437982559204,
+            "neutral": 0.003038989380002022,
+            "contradiction": 0.00021715436014346778
+          }
+        },
+        {
+          "text": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động",
+          "source": "S4",
+          "cited_document_id": "nd_12_2022",
+          "quote": "_..a) Từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động:",
+          "chunk_id": "nd_12_2022_điều_23_2_none_clause_intro",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 23",
+          "clause": "2",
+          "point": null,
+          "page_start": 33,
+          "page_end": 33,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với tổ chức, cá nhân có hành vi phân biệt đối xử trong việc làm khi không xuất phát từ yêu cầu đặc thù của công việc [Nghị định 283/2026/NĐ-CP, Điều 10, Khoản 1].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0064",
+    "question": "Theo Điều 18 Khoan 4 cua Bộ luật Lao động, Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "18",
+        "clause": "4"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "4",
+        "point": "b",
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng\nvăn bản của người đại diện theo pháp luật của người đó;"
+      },
+      "S2": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": null,
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi\nsử dụng người chưa đủ 15 tuổi làm việc, với các quy định cụ thể sau:"
+      },
+      "S3": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "1",
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Giao kết hợp đồng lao động bằng văn bản với người chưa đủ 15 tuổi và\nngười đại diện theo pháp luật của người đó theo quy định tại Điều 4 của Thông\ntư này."
+      },
+      "S4": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Giao kết hợp đồng lao động để sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "1",
+        "point": null,
+        "page_start": 3,
+        "page_end": 3,
+        "status": "unknown",
+        "content": "Người giao kết hợp đồng lao động bên phía người sử dụng lao động\nthực hiện theo quy định tại khoản 3 Điều 18 của Bộ luật Lao động và đáp ứng\ncác điều kiện sau:"
+      },
+      "S5": {
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Giao kết hợp đồng lao động để sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "2",
+        "point": null,
+        "page_start": 3,
+        "page_end": 3,
+        "status": "unknown",
+        "content": "Hợp đồng lao động với người chưa đủ 15 tuổi phải có các nội dung\ntheo quy định tại Điều 21 của Bộ luật Lao động và các nội dung sau:"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0064",
+      "question": "Theo Điều 18 Khoan 4 cua Bộ luật Lao động, Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;",
+      "chunk_ids": [
+        "labor_code_2019_điều_18_4_b_point",
+        "tt_09_2020_điều_3_none_none_article_intro",
+        "tt_09_2020_điều_3_1_none_clause",
+        "tt_09_2020_điều_4_1_none_clause_intro",
+        "tt_09_2020_điều_4_2_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó\"},{\"text\":\"Người đại diện theo pháp luật phải ký hợp đồng lao động cho người dưới 15 tuổi\",\"source\":\"S3\",\"document_id\":\"tt_09_2020\",\"quote\":\"Giao kết hợp đồng lao động bằng văn bản với người chưa đủ 15 tuổi và người đại diện theo pháp luật của người đó theo quy định tại Điều 4 của Thông tư này\"}]}",
+      "claims": [
+        {
+          "text": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó"
+        },
+        {
+          "text": "Người đại diện theo pháp luật phải ký hợp đồng lao động cho người dưới 15 tuổi",
+          "source": "S3",
+          "document_id": "tt_09_2020",
+          "quote": "Giao kết hợp đồng lao động bằng văn bản với người chưa đủ 15 tuổi và người đại diện theo pháp luật của người đó theo quy định tại Điều 4 của Thông tư này"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0064",
+      "question": "Theo Điều 18 Khoan 4 cua Bộ luật Lao động, Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;",
+      "chunk_ids": [
+        "labor_code_2019_điều_18_4_b_point",
+        "tt_09_2020_điều_3_none_none_article_intro",
+        "tt_09_2020_điều_3_1_none_clause",
+        "tt_09_2020_điều_4_1_none_clause_intro",
+        "tt_09_2020_điều_4_2_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;\"}]}",
+      "claims": [
+        {
+          "text": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0064",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó",
+          "chunk_id": "labor_code_2019_điều_18_4_b_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "clause": "4",
+          "point": "b",
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.994109034538269,
+            "neutral": 0.005448301322758198,
+            "contradiction": 0.00044266146142035723
+          }
+        },
+        {
+          "text": "Người đại diện theo pháp luật phải ký hợp đồng lao động cho người dưới 15 tuổi",
+          "source": "S3",
+          "cited_document_id": "tt_09_2020",
+          "quote": "Giao kết hợp đồng lao động bằng văn bản với người chưa đủ 15 tuổi và người đại diện theo pháp luật của người đó theo quy định tại Điều 4 của Thông tư này",
+          "chunk_id": "tt_09_2020_điều_3_1_none_clause",
+          "actual_document_id": "tt_09_2020",
+          "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+          "document_number": "09/2020/TT-BLĐTBXH",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9863346815109253,
+            "neutral": 0.011206082999706268,
+            "contradiction": 0.0024592468980699778
+          }
+        }
+      ],
+      "screened_answer": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật [Bộ luật Lao động, Điều 18, Khoản 4, Điểm b].\nNgười đại diện theo pháp luật phải ký hợp đồng lao động cho người dưới 15 tuổi [Thông tư 09/2020/TT-BLĐTBXH, Điều 3, Khoản 1].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0064",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;",
+          "chunk_id": "labor_code_2019_điều_18_4_b_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 18",
+          "clause": "4",
+          "point": "b",
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9949008226394653,
+            "neutral": 0.004707361105829477,
+            "contradiction": 0.000391722860513255
+          }
+        }
+      ],
+      "screened_answer": "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi cần sự đồng ý bằng văn bản của người đại diện theo pháp luật [Bộ luật Lao động, Điều 18, Khoản 4, Điểm b].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0214",
+    "question": "Theo Điều 151 Khoan 2 cua Bộ luật Lao động, Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động. Khi sử dụng người...",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "151",
+        "clause": "2"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 151",
+        "article_title": "Điều kiện người lao động nước ngoài làm việc tại Việt Nam",
+        "clause": "2",
+        "point": null,
+        "page_start": 58,
+        "page_end": 58,
+        "status": "unknown",
+        "content": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm\nviệc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động. Khi sử\ndụng người lao động nước ngoài làm việc tại Việt Nam, hai bên có thể thỏa thuận\ngiao kết nhiều lần hợp đồng lao động xác định thời hạn."
+      },
+      "S2": {
+        "document_id": "nd_152_2020",
+        "document_name": "Nghị định 152/2020/NĐ-CP",
+        "document_number": "152/2020/NĐ-CP",
+        "article": "Điều 10",
+        "article_title": "Thời hạn của giấy phép lao động",
+        "clause": "2",
+        "point": null,
+        "page_start": 13,
+        "page_end": 13,
+        "status": "unknown",
+        "content": "Thời hạn của bên nước ngoài cử người lao động nước ngoài sang làm\nviệc tại Việt Nam."
+      },
+      "S3": {
+        "document_id": "nd_152_2020",
+        "document_name": "Nghị định 152/2020/NĐ-CP",
+        "document_number": "152/2020/NĐ-CP",
+        "article": "Điều 16",
+        "article_title": "Điều kiện được gia hạn giấy phép lao động 1, Giấy phép lao động đã được cấp còn thời hạn ít nhất 05 ngày nhưng không quá 45 ngày. 2, Được cơ quan có thẩm quyền chấp thuận nhu cầu sử dụng người lao động nước ngoài quy định tại Điều 4 hoặc Điều 5 Nghị định này.",
+        "clause": "3",
+        "point": null,
+        "page_start": 16,
+        "page_end": 16,
+        "status": "unknown",
+        "content": "Giấy tờ chứng minh người lao động nước ngoài tiếp tục làm việc cho |\nngười sử dụng lao động theo nội dung giây phép lao động đã được cấp."
+      },
+      "S4": {
+        "document_id": "nd_152_2020",
+        "document_name": "Nghị định 152/2020/NĐ-CP",
+        "document_number": "152/2020/NĐ-CP",
+        "article": "Điều 10",
+        "article_title": "Thời hạn của giấy phép lao động",
+        "clause": "3",
+        "point": null,
+        "page_start": 13,
+        "page_end": 13,
+        "status": "unknown",
+        "content": "Thời hạn hợp đồng hoặc thỏa thuận ký kết giữa đối tác Việt Nam và\nnước ngoài. Lưatlietnam"
+      },
+      "S5": {
+        "document_id": "nd_152_2020",
+        "document_name": "Nghị định 152/2020/NĐ-CP",
+        "document_number": "152/2020/NĐ-CP",
+        "article": "Điều 2",
+        "article_title": "Nghị định này, sau khi người lao động nước ngoài được gia hạn giây phép lao động thì người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động băng văn bản theo quy định của pháp luật lao động",
+        "clause": null,
+        "point": null,
+        "page_start": 17,
+        "page_end": 17,
+        "status": "unknown",
+        "content": "Việt Nam trước ngày dự kiên tiêp tục làm việc cho người sử dụng lao động.\n. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu\ncầu tới cơ quan có thẩm quyền đã gia hạn giây phép lao động đó. Hợp đồng\nlao động là bản gốc hoặc bản sao có chứng thực."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0214",
+      "question": "Theo Điều 151 Khoan 2 cua Bộ luật Lao động, Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động. Khi sử dụng người...",
+      "chunk_ids": [
+        "labor_code_2019_điều_151_2_none_clause",
+        "nd_152_2020_điều_10_2_none_clause",
+        "nd_152_2020_điều_16_3_none_clause",
+        "nd_152_2020_điều_10_3_none_clause",
+        "nd_152_2020_điều_2_none_none_article_intro__occ8"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Thời hạn của hợp đồng lao động đối với người lao động nước ngoài không được vượt quá thời hạn của Giấy phép lao động.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.\"\n    },\n    {\n      \"text\": \"Người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động bằng văn bản theo quy định của pháp luật lao động.\",\n      \"source\": \"S5\",\n      \"document_id\": \"nd_152_2020\",\n      \"quote\": \"Việt Nam trước ngày dự kiến tiếp tục làm việc cho người sử dụng lao động. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu cầu tới cơ quan có thẩm quyền đã gia hạn giấy phép lao động đó. Hợp đồng lao động là bản gốc hoặc bản sao có chứng thực.\"\n    }\n  ]\n}\n```",
+      "claims": [
+        {
+          "text": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài không được vượt quá thời hạn của Giấy phép lao động.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động."
+        },
+        {
+          "text": "Người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động bằng văn bản theo quy định của pháp luật lao động.",
+          "source": "S5",
+          "document_id": "nd_152_2020",
+          "quote": "Việt Nam trước ngày dự kiến tiếp tục làm việc cho người sử dụng lao động. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu cầu tới cơ quan có thẩm quyền đã gia hạn giấy phép lao động đó. Hợp đồng lao động là bản gốc hoặc bản sao có chứng thực."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0214",
+      "question": "Theo Điều 151 Khoan 2 cua Bộ luật Lao động, Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động. Khi sử dụng người...",
+      "chunk_ids": [
+        "labor_code_2019_điều_151_2_none_clause",
+        "nd_152_2020_điều_10_2_none_clause",
+        "nd_152_2020_điều_16_3_none_clause",
+        "nd_152_2020_điều_10_3_none_clause",
+        "nd_152_2020_điều_2_none_none_article_intro__occ8"
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.\"\n    },\n    {\n      \"text\": \"Người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động bằng văn bản theo quy định của pháp luật lao động.\",\n      \"source\": \"S5\",\n      \"document_id\": \"nd_152_2020\",\n      \"quote\": \"Việt Nam trước ngày dự kiên tiếp tục làm việc cho người sử dụng lao động. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu cầu tới cơ quan có thẩm quyền đã gia hạn giấy phép lao động đó. Hợp đồng lao động là bản gốc hoặc bản sao có chứng thực.\"\n    }\n  ]\n}",
+      "claims": [
+        {
+          "text": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động."
+        },
+        {
+          "text": "Người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động bằng văn bản theo quy định của pháp luật lao động.",
+          "source": "S5",
+          "document_id": "nd_152_2020",
+          "quote": "Việt Nam trước ngày dự kiên tiếp tục làm việc cho người sử dụng lao động. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu cầu tới cơ quan có thẩm quyền đã gia hạn giấy phép lao động đó. Hợp đồng lao động là bản gốc hoặc bản sao có chứng thực."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0214",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài không được vượt quá thời hạn của Giấy phép lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.",
+          "chunk_id": "labor_code_2019_điều_151_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 151",
+          "clause": "2",
+          "point": null,
+          "page_start": 58,
+          "page_end": 58,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9986923336982727,
+            "neutral": 0.001176220248453319,
+            "contradiction": 0.00013145376578904688
+          }
+        },
+        {
+          "text": "Người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động bằng văn bản theo quy định của pháp luật lao động.",
+          "source": "S5",
+          "cited_document_id": "nd_152_2020",
+          "quote": "Việt Nam trước ngày dự kiến tiếp tục làm việc cho người sử dụng lao động. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu cầu tới cơ quan có thẩm quyền đã gia hạn giấy phép lao động đó. Hợp đồng lao động là bản gốc hoặc bản sao có chứng thực.",
+          "chunk_id": "nd_152_2020_điều_2_none_none_article_intro__occ8",
+          "actual_document_id": "nd_152_2020",
+          "document_name": "Nghị định 152/2020/NĐ-CP",
+          "document_number": "152/2020/NĐ-CP",
+          "article": "Điều 2",
+          "clause": null,
+          "point": null,
+          "page_start": 17,
+          "page_end": 17,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài không được vượt quá thời hạn của Giấy phép lao động [Bộ luật Lao động, Điều 151, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0214",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động.",
+          "chunk_id": "labor_code_2019_điều_151_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 151",
+          "clause": "2",
+          "point": null,
+          "page_start": 58,
+          "page_end": 58,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9987360835075378,
+            "neutral": 0.0011411955347284675,
+            "contradiction": 0.0001227733155246824
+          }
+        },
+        {
+          "text": "Người sử dụng lao động và người lao động nước ngoài phải ký kết hợp đồng lao động bằng văn bản theo quy định của pháp luật lao động.",
+          "source": "S5",
+          "cited_document_id": "nd_152_2020",
+          "quote": "Việt Nam trước ngày dự kiên tiếp tục làm việc cho người sử dụng lao động. Người sử dụng lao dộng phải gửi hợp đồng lao động đã ký kết theo yêu cầu tới cơ quan có thẩm quyền đã gia hạn giấy phép lao động đó. Hợp đồng lao động là bản gốc hoặc bản sao có chứng thực.",
+          "chunk_id": "nd_152_2020_điều_2_none_none_article_intro__occ8",
+          "actual_document_id": "nd_152_2020",
+          "document_name": "Nghị định 152/2020/NĐ-CP",
+          "document_number": "152/2020/NĐ-CP",
+          "article": "Điều 2",
+          "clause": null,
+          "point": null,
+          "page_start": 17,
+          "page_end": 17,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Thời hạn của hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam không được vượt quá thời hạn của Giấy phép lao động [Bộ luật Lao động, Điều 151, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0113",
+    "question": "Theo Điều 164 Khoan 2 cua Bộ luật Lao động, Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "164",
+        "clause": "2"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 164",
+        "article_title": "Nghĩa vụ của lao động là người giúp việc gia đình",
+        "clause": "2",
+        "point": null,
+        "page_start": 61,
+        "page_end": 61,
+        "status": "unknown",
+        "content": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm\nhỏng, mất tài sản của người sử dụng lao động."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 129",
+        "article_title": "Bồi thường thiệt hại",
+        "clause": "2",
+        "point": null,
+        "page_start": 50,
+        "page_end": 50,
+        "status": "unknown",
+        "content": "Người lao động làm mất dụng cụ, thiết bị, tài sản của người sử dụng lao\nđộng hoặc tài sản khác do người sử dụng lao động giao hoặc tiêu hao vật tư quá\nđịnh mức cho phép thì phải bồi thường thiệt hại một phần hoặc toàn bộ theo thời\ngiá thị trường hoặc nội quy lao động; trường hợp có hợp đồng trách nhiệm thì phải\nbồi thường theo hợp đồng trách nhiệm; trường hợp do thiên tai, hỏa hoạn, địch\nhọa, dịch bệnh nguy hiểm, thảm họa, sự kiện xảy ra khách quan không thể lường\ntrước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần\nthiết và khả năng cho phép thì không phải bồi thường."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 129",
+        "article_title": "Bồi thường thiệt hại",
+        "clause": "1",
+        "point": null,
+        "page_start": 50,
+        "page_end": 50,
+        "status": "unknown",
+        "content": "Người lao động làm hư hỏng dụng cụ, thiết bị hoặc có hành vi khác gây\nthiệt hại tài sản của người sử dụng lao động thì phải bồi thường theo quy định của\npháp luật hoặc nội quy lao động của người sử dụng lao động.\nTrường hợp người lao động gây thiệt hại không nghiêm trọng do sơ suất với\ngiá trị không quá 10 tháng lương tối thiểu vùng do Chính phủ công bố được áp\ndụng tại nơi người lao động làm việc thì người lao động phải bồi thường nhiều\nnhất là 03 tháng tiền lương và bị khấu trừ hằng tháng vào lương theo quy định tại\nkhoản 3 Điều 102 của Bộ luật này."
+      },
+      "S4": {
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "article": "Điều 71",
+        "article_title": "Trình tự, thủ tục xử lý bồi thường thiệt hại",
+        "clause": null,
+        "point": null,
+        "page_start": 52,
+        "page_end": 52,
+        "status": "unknown",
+        "content": "Trình tự, thủ tục xử lý bồi thường thiệt hại tại khoản 2 Điều 130 của Bộ\nluật Lao động được quy dịnh như sau:\nl. Khi phát hiện người lao động có hành vi làm hư hỏng, làm mắt dụng\ncụ, thiết bị hoặc làm mất tài sản của người sử dụng lao động hoặc tài sản khác\ndo người sử dụng lao động giao hoặc có hành vi khác gây thiệt hại tài sản của\nngười sử dụng lao động hoặc tiêu hao vật tư quá định mức cho phép thì người\nsử dụng lao động yêu câu người lao động tường trình bằng văn bản về vụ việc."
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 40",
+        "article_title": "Nghĩa vụ của người lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật",
+        "clause": "2",
+        "point": null,
+        "page_start": 17,
+        "page_end": 17,
+        "status": "unknown",
+        "content": "Phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo\nhợp đồng lao động và một khoản tiền tương ứng với tiền lương theo hợp đồng lao\nđộng trong những ngày không báo trước."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0113",
+      "question": "Theo Điều 164 Khoan 2 cua Bộ luật Lao động, Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+      "chunk_ids": [
+        "labor_code_2019_điều_164_2_none_clause",
+        "labor_code_2019_điều_129_2_none_clause",
+        "labor_code_2019_điều_129_1_none_clause",
+        "nd_145_2020_điều_71_none_none_article_intro",
+        "labor_code_2019_điều_40_2_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.\"}]}",
+      "claims": [
+        {
+          "text": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0113",
+      "question": "Theo Điều 164 Khoan 2 cua Bộ luật Lao động, Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+      "chunk_ids": [
+        "labor_code_2019_điều_164_2_none_clause",
+        "labor_code_2019_điều_129_2_none_clause",
+        "labor_code_2019_điều_129_1_none_clause",
+        "nd_145_2020_điều_71_none_none_article_intro",
+        "labor_code_2019_điều_40_2_none_clause"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.\"}]}",
+      "claims": [
+        {
+          "text": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0113",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+          "chunk_id": "labor_code_2019_điều_164_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 164",
+          "clause": "2",
+          "point": null,
+          "page_start": 61,
+          "page_end": 61,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9975316524505615,
+            "neutral": 0.0022845801431685686,
+            "contradiction": 0.0001837231102399528
+          }
+        }
+      ],
+      "screened_answer": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động [Bộ luật Lao động, Điều 164, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0113",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động.",
+          "chunk_id": "labor_code_2019_điều_164_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 164",
+          "clause": "2",
+          "point": null,
+          "page_start": 61,
+          "page_end": 61,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9975497126579285,
+            "neutral": 0.002269057324156165,
+            "contradiction": 0.00018123164772987366
+          }
+        }
+      ],
+      "screened_answer": "Phải bồi thường theo thỏa thuận hoặc theo quy định của pháp luật nếu làm hỏng, mất tài sản của người sử dụng lao động [Bộ luật Lao động, Điều 164, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0175",
+    "question": "Theo Điều 57 Khoan 2 cua Bộ luật Lao động, Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "57",
+        "clause": "2"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 57",
+        "article_title": "Quyền và nghĩa vụ của bên thuê lại lao động",
+        "clause": "2",
+        "point": null,
+        "page_start": 24,
+        "page_end": 24,
+        "status": "unknown",
+        "content": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động\nthuê lại so với người lao động của mình."
+      },
+      "S2": {
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "article": "Điều 19",
+        "article_title": "Vi phạm quy định về cho thuê lại lao động",
+        "clause": "1",
+        "point": "d",
+        "page_start": 20,
+        "page_end": 20,
+        "status": "unknown",
+        "content": "Phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại\nso với người lao động của mình."
+      },
+      "S3": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 13",
+        "article_title": "Vi phạm quy định về cho thuê lại lao động",
+        "clause": "1",
+        "point": "d",
+        "page_start": 17,
+        "page_end": 17,
+        "status": "unknown",
+        "content": "Phân biệt đối xử về điều kiện lao động đổi với người lao động thuê lại\nso với người lao động của mình."
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 53",
+        "article_title": "Nguyên tắc hoạt động cho thuê lại lao động",
+        "clause": "4",
+        "point": null,
+        "page_start": 22,
+        "page_end": 22,
+        "status": "unknown",
+        "content": "Bên thuê lại lao động không được chuyển người lao động thuê lại cho\nngười sử dụng lao động khác; không được sử dụng người lao động thuê lại được\ncung cấp bởi doanh nghiệp không có Giấy phép hoạt động cho thuê lại lao động."
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 53",
+        "article_title": "Nguyên tắc hoạt động cho thuê lại lao động",
+        "clause": "3",
+        "point": null,
+        "page_start": 22,
+        "page_end": 22,
+        "status": "unknown",
+        "content": "Bên thuê lại lao động không được sử dụng lao động thuê lại trong trường\nhợp sau đây:"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0175",
+      "question": "Theo Điều 57 Khoan 2 cua Bộ luật Lao động, Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+      "chunk_ids": [
+        "labor_code_2019_điều_57_2_none_clause",
+        "nd_283_2026_điều_19_1_d_point",
+        "nd_12_2022_điều_13_1_d_point",
+        "labor_code_2019_điều_53_4_none_clause",
+        "labor_code_2019_điều_53_3_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.\"}]}",
+      "claims": [
+        {
+          "text": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0175",
+      "question": "Theo Điều 57 Khoan 2 cua Bộ luật Lao động, Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+      "chunk_ids": [
+        "labor_code_2019_điều_57_2_none_clause",
+        "nd_283_2026_điều_19_1_d_point",
+        "nd_12_2022_điều_13_1_d_point",
+        "labor_code_2019_điều_53_4_none_clause",
+        "labor_code_2019_điều_53_3_none_clause_intro"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.\"}]}",
+      "claims": [
+        {
+          "text": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0175",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+          "chunk_id": "labor_code_2019_điều_57_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 57",
+          "clause": "2",
+          "point": null,
+          "page_start": 24,
+          "page_end": 24,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9975661039352417,
+            "neutral": 0.0022165311966091394,
+            "contradiction": 0.0002173335087718442
+          }
+        }
+      ],
+      "screened_answer": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình [Bộ luật Lao động, Điều 57, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0175",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình.",
+          "chunk_id": "labor_code_2019_điều_57_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 57",
+          "clause": "2",
+          "point": null,
+          "page_start": 24,
+          "page_end": 24,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9975453019142151,
+            "neutral": 0.00223605171777308,
+            "contradiction": 0.0002186061319662258
+          }
+        }
+      ],
+      "screened_answer": "Không được phân biệt đối xử về điều kiện lao động đối với người lao động thuê lại so với người lao động của mình [Bộ luật Lao động, Điều 57, Khoản 2].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    }
+  },
+  {
+    "query_id": "gold_labor_code_2019_0092",
+    "question": "Theo Điều 87 cua Bộ luật Lao động, Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+    "reference_metadata": [
+      {
+        "document_id": "labor_code_2019",
+        "article": "87"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 87",
+        "article_title": "Thẩm quyền tuyên bố thỏa ước lao động tập thể vô hiệu",
+        "clause": null,
+        "point": null,
+        "page_start": 36,
+        "page_end": 36,
+        "status": "unknown",
+        "content": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu."
+      },
+      "S2": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 50",
+        "article_title": "Thẩm quyền tuyên bố hợp đồng lao động vô hiệu",
+        "clause": null,
+        "point": null,
+        "page_start": 21,
+        "page_end": 21,
+        "status": "unknown",
+        "content": "Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu."
+      },
+      "S3": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 88",
+        "article_title": "Xử lý thỏa ước lao động tập thể vô hiệu",
+        "clause": null,
+        "point": null,
+        "page_start": 36,
+        "page_end": 36,
+        "status": "unknown",
+        "content": "Khi thỏa ước lao động tập thể bị tuyên bố vô hiệu thì quyền, nghĩa vụ và lợi\ních của các bên ghi trong thỏa ước lao động tập thể tương ứng với toàn bộ hoặc\nphần bị tuyên bố vô hiệu được giải quyết theo quy định của pháp luật và các thỏa\nthuận hợp pháp trong hợp đồng lao động."
+      },
+      "S4": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 86",
+        "article_title": "Thỏa ước lao động tập thể vô hiệu",
+        "clause": "1",
+        "point": null,
+        "page_start": 36,
+        "page_end": 36,
+        "status": "unknown",
+        "content": "Thỏa ước lao động tập thể vô hiệu từng phần khi một hoặc một số nội dung\ntrong thỏa ước lao động tập thể vi phạm pháp luật."
+      },
+      "S5": {
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "article": "Điều 86",
+        "article_title": "Thỏa ước lao động tập thể vô hiệu",
+        "clause": "2",
+        "point": "a",
+        "page_start": 36,
+        "page_end": 36,
+        "status": "unknown",
+        "content": "Toàn bộ nội dung thỏa ước lao động tập thể vi phạm pháp luật;"
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_labor_code_2019_0092",
+      "question": "Theo Điều 87 cua Bộ luật Lao động, Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+      "chunk_ids": [
+        "labor_code_2019_điều_87_none_none_article_intro",
+        "labor_code_2019_điều_50_none_none_article_intro",
+        "labor_code_2019_điều_88_none_none_article_intro",
+        "labor_code_2019_điều_86_1_none_clause",
+        "labor_code_2019_điều_86_2_a_point"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.\"\n    }\n  ]\n}\n```",
+      "claims": [
+        {
+          "text": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "revised_prediction": {
+      "query_id": "gold_labor_code_2019_0092",
+      "question": "Theo Điều 87 cua Bộ luật Lao động, Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+      "chunk_ids": [
+        "labor_code_2019_điều_87_none_none_article_intro",
+        "labor_code_2019_điều_50_none_none_article_intro",
+        "labor_code_2019_điều_88_none_none_article_intro",
+        "labor_code_2019_điều_86_1_none_clause",
+        "labor_code_2019_điều_86_2_a_point"
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tòa án nhân dân có quyền tuyên bố thỏa ước la động tập thể vô hiệu.\"}]}",
+      "claims": [
+        {
+          "text": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+          "source": "S1",
+          "document_id": "labor_code_2019",
+          "quote": "Tòa án nhân dân có quyền tuyên bố thỏa ước la động tập thể vô hiệu."
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_labor_code_2019_0092",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+          "chunk_id": "labor_code_2019_điều_87_none_none_article_intro",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 87",
+          "clause": null,
+          "point": null,
+          "page_start": 36,
+          "page_end": 36,
+          "source_status": "unknown",
+          "status": "automated_support",
+          "nli": {
+            "entailment": 0.9983962178230286,
+            "neutral": 0.0014393016463145614,
+            "contradiction": 0.00016450944531243294
+          }
+        }
+      ],
+      "screened_answer": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu [Bộ luật Lao động, Điều 87].\nChưa xác minh được hiệu lực của nguồn trong corpus."
+    },
+    "revised_audit": {
+      "query_id": "gold_labor_code_2019_0092",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Tòa án nhân dân có quyền tuyên bố thỏa ước lao động tập thể vô hiệu.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Tòa án nhân dân có quyền tuyên bố thỏa ước la động tập thể vô hiệu.",
+          "chunk_id": "labor_code_2019_điều_87_none_none_article_intro",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 87",
+          "clause": null,
+          "point": null,
+          "page_start": 36,
+          "page_end": 36,
+          "source_status": "unknown",
+          "status": "quote_unverified"
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  },
+  {
+    "query_id": "gold_nd_12_2022_0272",
+    "question": "Theo Điều 42 Khoan 4 cua Nghị định 12/2022/NĐ-CP, Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định chỉ tiết một số...",
+    "reference_metadata": [
+      {
+        "document_id": "nd_12_2022",
+        "article": "42",
+        "clause": "4"
+      }
+    ],
+    "retrieved": {
+      "S1": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 2",
+        "article_title": "Bãi bỏ một số quy định của Nghị định số 35/2022/NĐ-CP ngày 28 tháng 5 năm 2022 của Chính phủ quy định về quản lý khu công nghiệp và khu kinh tế",
+        "clause": "2",
+        "point": null,
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Bãi bỏ đoạn “tiếp nhận báo cáo giải trình của doanh nghiệp trong khu công\nnghiệp, khu kinh tế về nhu cầu sử dụng người nước ngoài đối với từng vị trí công\nviệc mà người Việt Nam chưa đáp ứng được” tại điểm c khoản 3 Điều 68."
+      },
+      "S2": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": "14",
+        "point": null,
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Bãi bỏ một số điểm, khoản sau:"
+      },
+      "S3": {
+        "document_id": "nd_70_2023",
+        "document_name": "Nghị định 70/2023/NĐ-CP",
+        "document_number": "70/2023/NĐ-CP",
+        "article": "Điều 1",
+        "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 152/2020/NĐ-CP ngày 30 tháng 12 năm 2020 của Chính phủ quy định về người lao động nước ngoài làm việc tại Việt Nam và tuyển dụng, quản lý người lao động",
+        "clause": "14",
+        "point": "a",
+        "page_start": 8,
+        "page_end": 8,
+        "status": "unknown",
+        "content": "Bãi bỏ khoản 4 Điều 13;"
+      },
+      "S4": {
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "article": "Điều 42",
+        "article_title": "Vi phạm của doanh nghiệp hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng (sau đây viết tắt là doanh nghiệp dịch vụ)",
+        "clause": "4",
+        "point": "b",
+        "page_start": 59,
+        "page_end": 59,
+        "status": "unknown",
+        "content": "Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị\nđịnh sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định\nchỉ tiết một số điều và biện pháp thi hành Luật Người lao động Việt Nam đi\nlàm việc ở nước ngoài theo hợp đông trong suôt thời gian hoạt động dịch vụ\nđưa người lao động Việt Nam đi làm giúp việc gia đình ở nước ngoài và trong\nthời gian người lao động Việt Nam do doanh nghiệp đưa đi đang làm giúp việc\ngia đình ở nước ngoài;"
+      },
+      "S5": {
+        "document_id": "tt_19_2021",
+        "document_name": "Thông tư 19/2021/TT-BLĐTBXH",
+        "document_number": "19/2021/TT-BLĐTBXH",
+        "article": "Điều 4",
+        "article_title": "Hiệu lực thi hành",
+        "clause": "2",
+        "point": null,
+        "page_start": 2,
+        "page_end": 2,
+        "status": "unknown",
+        "content": "Các quy định tại Thông tư này được áp dụng từ ngày 01 tháng 01 năm 2021.\nThời gian người lao động làm việc trước ngày 01 tháng 01 năm 2021 được\ncăn cứ theo nơi có phụ cấp khu vực hệ số 0,7 trở lên để làm cơ sở xác định các\ntrường hợp có thể nghỉ hưu ở tuổi thấp hơn tuổi nghỉ hưu trong điều kiện lao động\nbình thường."
+      }
+    },
+    "baseline_prediction": {
+      "query_id": "gold_nd_12_2022_0272",
+      "question": "Theo Điều 42 Khoan 4 cua Nghị định 12/2022/NĐ-CP, Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định chỉ tiết một số...",
+      "chunk_ids": [
+        "nd_70_2023_điều_2_2_none_clause",
+        "nd_70_2023_điều_1_14_none_clause_intro",
+        "nd_70_2023_điều_1_14_a_point",
+        "nd_12_2022_điều_42_4_b_point",
+        "tt_19_2021_điều_4_2_none_clause"
+      ],
+      "raw_model_output": "```json\n{\"claims\":[],\"source\":null}\n```\n\nGiải thích: Trong các nguồn tham chiếu, không có thông tin cụ thể về điều kiện hay ngoại lệ liên quan đến điểm b khoản 2 Điều 20 của Nghị định 12/2021/NĐ-CP mà Điều 42 Khoản 4 của Nghị định 12/2022/NĐ-CP đề cập đến. Do đó, không có căn cứ để đưa ra nhận định về điều kiện hay ngoại lệ.",
+      "claims": [],
+      "outcome": "invalid_json"
+    },
+    "revised_prediction": {
+      "query_id": "gold_nd_12_2022_0272",
+      "question": "Theo Điều 42 Khoan 4 cua Nghị định 12/2022/NĐ-CP, Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định chỉ tiết một số...",
+      "chunk_ids": [
+        "nd_70_2023_điều_2_2_none_clause",
+        "nd_70_2023_điều_1_14_none_clause_intro",
+        "nd_70_2023_điều_1_14_a_point",
+        "nd_12_2022_điều_42_4_b_point",
+        "tt_19_2021_điều_4_2_none_clause"
+      ],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định số 12/2021/NĐ-CP.\",\n      \"source\": \"S4\",\n      \"document_id\": \"12/2022/NĐ-CP\",\n      \"quote\": \"Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định chỉ tiết một số điều và biện pháp thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đông trong suôt thời gian hoạt động dịch vụ đưa người lao động Việt Nam đi làm giúp việc gia đình ở nước ngoài và trong thời gian người lao động Việt Nam do doanh nghiệp đưa đi đang làm giúp việc gia đình ở nước ngoài;\"\n    }\n  ]\n}\n```",
+      "claims": [
+        {
+          "text": "Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định số 12/2021/NĐ-CP.",
+          "source": "S4",
+          "document_id": "12/2022/NĐ-CP",
+          "quote": "Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định chỉ tiết một số điều và biện pháp thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đông trong suôt thời gian hoạt động dịch vụ đưa người lao động Việt Nam đi làm giúp việc gia đình ở nước ngoài và trong thời gian người lao động Việt Nam do doanh nghiệp đưa đi đang làm giúp việc gia đình ở nước ngoài;"
+        }
+      ],
+      "outcome": "answered"
+    },
+    "baseline_audit": {
+      "query_id": "gold_nd_12_2022_0272",
+      "outcome": "invalid_json",
+      "claims": [],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    },
+    "revised_audit": {
+      "query_id": "gold_nd_12_2022_0272",
+      "outcome": "answered",
+      "claims": [
+        {
+          "text": "Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định số 12/2021/NĐ-CP.",
+          "source": "S4",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "Không duy trì điều kiện quy định tại điểm b khoản 2 Điều 20 của Nghị định sô 1 12/2021/NĐ-CP ngày 10 tháng 12 năm 2021 của Chính phủ quy định chỉ tiết một số điều và biện pháp thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đông trong suôt thời gian hoạt động dịch vụ đưa người lao động Việt Nam đi làm giúp việc gia đình ở nước ngoài và trong thời gian người lao động Việt Nam do doanh nghiệp đưa đi đang làm giúp việc gia đình ở nước ngoài;",
+          "chunk_id": "nd_12_2022_điều_42_4_b_point",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 42",
+          "clause": "4",
+          "point": "b",
+          "page_start": 59,
+          "page_end": 59,
+          "source_status": "unknown",
+          "status": "wrong_document"
+        }
+      ],
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời."
+    }
+  }
+]

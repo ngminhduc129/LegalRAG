@@ -1,0 +1,403 @@
+{
+  "rows": [
+    {
+      "id": "nli_1",
+      "expected": "entailment",
+      "quote": "Người nộp hồ sơ phải gửi trong 05 ngày làm việc.",
+      "claim": "Hạn gửi hồ sơ là 5 ngày làm việc.",
+      "scores": {
+        "entailment": 0.9989066123962402,
+        "neutral": 0.0008828599820844829,
+        "contradiction": 0.00021051835210528225
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_2",
+      "expected": "contradiction",
+      "quote": "Người nộp hồ sơ phải gửi trong 05 ngày làm việc.",
+      "claim": "Hạn gửi hồ sơ là 10 ngày làm việc.",
+      "scores": {
+        "entailment": 0.0015966729260981083,
+        "neutral": 0.0007338711875490844,
+        "contradiction": 0.9976693987846375
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_3",
+      "expected": "neutral",
+      "quote": "Người nộp hồ sơ phải gửi trong 05 ngày làm việc.",
+      "claim": "Hồ sơ phải kèm bản sao căn cước.",
+      "scores": {
+        "entailment": 0.0003052799147553742,
+        "neutral": 0.9994687438011169,
+        "contradiction": 0.0002259803150082007
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_4",
+      "expected": "entailment",
+      "quote": "Chỉ người được ủy quyền mới được nhận bản sao.",
+      "claim": "Người không được ủy quyền không được nhận bản sao.",
+      "scores": {
+        "entailment": 0.36805248260498047,
+        "neutral": 0.6291428804397583,
+        "contradiction": 0.0028046322986483574
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": false
+    },
+    {
+      "id": "nli_5",
+      "expected": "contradiction",
+      "quote": "Chỉ người được ủy quyền mới được nhận bản sao.",
+      "claim": "Người không được ủy quyền vẫn được nhận bản sao.",
+      "scores": {
+        "entailment": 0.004499133210629225,
+        "neutral": 0.02205917425453663,
+        "contradiction": 0.9734417796134949
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_6",
+      "expected": "neutral",
+      "quote": "Chỉ người được ủy quyền mới được nhận bản sao.",
+      "claim": "Phí mỗi bản sao là 20.000 đồng.",
+      "scores": {
+        "entailment": 0.00023772205167915672,
+        "neutral": 0.9993417859077454,
+        "contradiction": 0.000420487456722185
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_7",
+      "expected": "entailment",
+      "quote": "Mức phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
+      "claim": "Mức phạt nằm trong khoảng 10 đến 15 triệu đồng.",
+      "scores": {
+        "entailment": 0.99822598695755,
+        "neutral": 0.0013893434079363942,
+        "contradiction": 0.00038467804552055895
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_8",
+      "expected": "contradiction",
+      "quote": "Mức phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
+      "claim": "Mức phạt tối đa là 20 triệu đồng.",
+      "scores": {
+        "entailment": 0.17394937574863434,
+        "neutral": 0.7143421173095703,
+        "contradiction": 0.11170855164527893
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": false
+    },
+    {
+      "id": "nli_9",
+      "expected": "neutral",
+      "quote": "Mức phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
+      "claim": "Người vi phạm phải nộp tiền phạt trong 10 ngày.",
+      "scores": {
+        "entailment": 0.00034234178019687533,
+        "neutral": 0.9988152980804443,
+        "contradiction": 0.0008423538529314101
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_10",
+      "expected": "entailment",
+      "quote": "Hồ sơ có thể nộp trực tiếp hoặc qua bưu điện.",
+      "claim": "Nộp hồ sơ qua bưu điện được chấp nhận.",
+      "scores": {
+        "entailment": 0.9974027276039124,
+        "neutral": 0.00252600503154099,
+        "contradiction": 7.123860996216536e-05
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_11",
+      "expected": "contradiction",
+      "quote": "Hồ sơ có thể nộp trực tiếp hoặc qua bưu điện.",
+      "claim": "Hồ sơ không được nộp qua bưu điện.",
+      "scores": {
+        "entailment": 0.00034453399712219834,
+        "neutral": 0.00031678026425652206,
+        "contradiction": 0.999338686466217
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_12",
+      "expected": "neutral",
+      "quote": "Hồ sơ có thể nộp trực tiếp hoặc qua bưu điện.",
+      "claim": "Bưu điện phải trả lại hồ sơ trong 03 ngày.",
+      "scores": {
+        "entailment": 0.0001599119568709284,
+        "neutral": 0.9993475079536438,
+        "contradiction": 0.0004925635876134038
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_13",
+      "expected": "entailment",
+      "quote": "Quyết định phải được công khai, trừ quyết định chứa bí mật nhà nước.",
+      "claim": "Quyết định chứa bí mật nhà nước được miễn yêu cầu công khai này.",
+      "scores": {
+        "entailment": 0.9984351992607117,
+        "neutral": 0.0010706849861890078,
+        "contradiction": 0.000494039966724813
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_14",
+      "expected": "contradiction",
+      "quote": "Quyết định phải được công khai, trừ quyết định chứa bí mật nhà nước.",
+      "claim": "Mọi quyết định đều phải công khai, kể cả quyết định chứa bí mật nhà nước.",
+      "scores": {
+        "entailment": 0.0025915501173585653,
+        "neutral": 0.0007534479955211282,
+        "contradiction": 0.9966549873352051
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_15",
+      "expected": "neutral",
+      "quote": "Quyết định phải được công khai, trừ quyết định chứa bí mật nhà nước.",
+      "claim": "Cơ quan phải công khai quyết định trên trang thông tin điện tử.",
+      "scores": {
+        "entailment": 0.0005526379682123661,
+        "neutral": 0.9991928935050964,
+        "contradiction": 0.00025450295652262866
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_16",
+      "expected": "entailment",
+      "quote": "Trưởng bộ phận giải quyết khiếu nại lần đầu trong tình huống A.",
+      "claim": "Ở tình huống A, trưởng bộ phận có thẩm quyền giải quyết lần đầu.",
+      "scores": {
+        "entailment": 0.9987586736679077,
+        "neutral": 0.0011535466182976961,
+        "contradiction": 8.774411253398284e-05
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_17",
+      "expected": "contradiction",
+      "quote": "Trưởng bộ phận giải quyết khiếu nại lần đầu trong tình huống A.",
+      "claim": "Trưởng bộ phận không có thẩm quyền giải quyết lần đầu ở tình huống A.",
+      "scores": {
+        "entailment": 0.0003949118545278907,
+        "neutral": 0.00051506218733266,
+        "contradiction": 0.9990899562835693
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_18",
+      "expected": "neutral",
+      "quote": "Trưởng bộ phận giải quyết khiếu nại lần đầu trong tình huống A.",
+      "claim": "Giám đốc giải quyết khiếu nại lần hai ở tình huống A.",
+      "scores": {
+        "entailment": 0.00042034764192067087,
+        "neutral": 0.0005700759356841445,
+        "contradiction": 0.9990094900131226
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_19",
+      "expected": "entailment",
+      "quote": "Mọi hợp đồng mẫu phải nêu ngày bắt đầu và mức lương.",
+      "claim": "Hợp đồng mẫu phải có ngày bắt đầu.",
+      "scores": {
+        "entailment": 0.9991227984428406,
+        "neutral": 0.000724960642401129,
+        "contradiction": 0.00015225709648802876
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_20",
+      "expected": "contradiction",
+      "quote": "Mọi hợp đồng mẫu phải nêu ngày bắt đầu và mức lương.",
+      "claim": "Hợp đồng mẫu được phép bỏ ngày bắt đầu.",
+      "scores": {
+        "entailment": 0.00021691512665711343,
+        "neutral": 0.0002405725681455806,
+        "contradiction": 0.9995425939559937
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_21",
+      "expected": "neutral",
+      "quote": "Mọi hợp đồng mẫu phải nêu ngày bắt đầu và mức lương.",
+      "claim": "Hợp đồng mẫu bắt buộc ghi số tài khoản ngân hàng.",
+      "scores": {
+        "entailment": 0.00017418331117369235,
+        "neutral": 0.0354379303753376,
+        "contradiction": 0.9643879532814026
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_22",
+      "expected": "entailment",
+      "quote": "Sau ngày hết hạn, người nộp phải xin gia hạn trước khi tiếp tục sử dụng giấy phép.",
+      "claim": "Người nộp không thể tiếp tục sử dụng giấy phép hết hạn nếu chưa xin gia hạn.",
+      "scores": {
+        "entailment": 0.9943935871124268,
+        "neutral": 0.00532881636172533,
+        "contradiction": 0.00027763147954829037
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_23",
+      "expected": "contradiction",
+      "quote": "Sau ngày hết hạn, người nộp phải xin gia hạn trước khi tiếp tục sử dụng giấy phép.",
+      "claim": "Người nộp được tiếp tục sử dụng giấy phép hết hạn mà không cần xin gia hạn.",
+      "scores": {
+        "entailment": 0.0008324520895257592,
+        "neutral": 0.00045793139724992216,
+        "contradiction": 0.9987096786499023
+      },
+      "prediction": "contradiction",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "nli_24",
+      "expected": "neutral",
+      "quote": "Sau ngày hết hạn, người nộp phải xin gia hạn trước khi tiếp tục sử dụng giấy phép.",
+      "claim": "Giấy phép được gia hạn tối đa hai lần.",
+      "scores": {
+        "entailment": 0.0002676673175301403,
+        "neutral": 0.9988442659378052,
+        "contradiction": 0.0008879927336238325
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    },
+    {
+      "id": "gold_labor_code_2019_0038:S2",
+      "expected": null,
+      "quote": "Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.",
+      "claim": "Theo tiêu chí quản lý và trả lương, một người được xác định là người lao động.",
+      "scores": {
+        "entailment": 0.9988671541213989,
+        "neutral": 0.0008180759032256901,
+        "contradiction": 0.00031478097662329674
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "gold_labor_code_2019_0038:S1",
+      "expected": null,
+      "quote": "Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.",
+      "claim": "Người lao động cũng cần được doanh nghiệp thuê mướn và giao kết hợp đồng lao động.",
+      "scores": {
+        "entailment": 0.9968444108963013,
+        "neutral": 0.0030691223219037056,
+        "contradiction": 8.655565034132451e-05
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "gold_labor_code_2019_0049:S1",
+      "expected": null,
+      "quote": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+      "claim": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+      "scores": {
+        "entailment": 0.9986741542816162,
+        "neutral": 0.0011636315612122416,
+        "contradiction": 0.00016232076450251043
+      },
+      "prediction": "entailment",
+      "passes_support_gate": true,
+      "high_confidence": true
+    },
+    {
+      "id": "gold_labor_code_2019_0049:S1",
+      "expected": null,
+      "quote": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+      "claim": "Hợp đồng lao động xác định thời hạn có thể kéo dài tối đa 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+      "scores": {
+        "entailment": 0.021830713376402855,
+        "neutral": 0.9032270908355713,
+        "contradiction": 0.07494212687015533
+      },
+      "prediction": "neutral",
+      "passes_support_gate": false,
+      "high_confidence": true
+    }
+  ],
+  "synthetic_total": 24,
+  "argmax_correct": 20,
+  "high_confidence": 22,
+  "high_confidence_correct": 20,
+  "true_support_at_threshold": 7,
+  "false_support_at_threshold": 0,
+  "recovery_claims_passing": 3
+}

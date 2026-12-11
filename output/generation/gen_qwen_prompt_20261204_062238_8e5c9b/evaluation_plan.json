@@ -1,0 +1,51 @@
+{
+  "run_id": "gen_qwen_prompt_20261204_062238_8e5c9b",
+  "baseline_run_id": "gen_qwen_t4_20261203_122122_b06222",
+  "input_sha256": "a1313a8c88a3a8fa5bd3f41538fce48368c97773bcd1a05f5303193373779489",
+  "prompt_sha256": "96cef1de8816618a3f703232c5d0d6df647f7e2e2ce28f932646393dc98d378d",
+  "manual_sampling": "12 paired questions per split, fixed before the new results; sample for checking focus and material conditions, not a population estimate",
+  "rubric": {
+    "direct": "answers the requested question or every requested part",
+    "conditions": "preserves material subjects, conditions, exceptions, and units in cited evidence",
+    "sources": "per claim, one retrieved chunk and canonical document code"
+  },
+  "splits": {
+    "dev": {
+      "qa_sha256": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+      "manual_sample_query_ids": [
+        "gold_nd_152_2020_0255",
+        "gold_nd_283_2026_0250",
+        "gold_labor_code_2019_0009",
+        "gold_tt_19_2021_0349",
+        "gold_labor_code_2019_0007",
+        "gold_labor_code_2019_0002",
+        "gold_labor_code_2019_0050",
+        "gold_nd_283_2026_0251",
+        "gold_nd_12_2022_0257",
+        "gold_labor_code_2019_0028",
+        "gold_nd_12_2022_0246",
+        "gold_tt_09_2020_0342"
+      ],
+      "queries": 95
+    },
+    "test": {
+      "qa_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+      "manual_sample_query_ids": [
+        "gold_tt_10_2020_0376",
+        "gold_labor_code_2019_0168",
+        "gold_tt_09_2020_0380",
+        "gold_labor_code_2019_0097",
+        "gold_cross_0400",
+        "gold_nd_283_2026_0276",
+        "gold_labor_code_2019_0064",
+        "gold_labor_code_2019_0214",
+        "gold_labor_code_2019_0113",
+        "gold_labor_code_2019_0175",
+        "gold_labor_code_2019_0092",
+        "gold_nd_12_2022_0272"
+      ],
+      "queries": 300
+    }
+  },
+  "previous_dev_try": "gen_qwen_prompt_20261204_035105_7551fe"
+}

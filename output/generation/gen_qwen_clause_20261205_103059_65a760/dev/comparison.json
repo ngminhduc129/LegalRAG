@@ -1,0 +1,196 @@
+{
+  "split": "dev",
+  "control": {
+    "baseline": {
+      "questions": 95,
+      "outcomes": {
+        "answered": 68,
+        "invalid_json": 13,
+        "abstained": 14
+      },
+      "parsed_claims": 122,
+      "claims_with_automated_support": 54,
+      "claims_need_review": 11,
+      "claim_status": {
+        "automated_support": 54,
+        "quote_unverified": 29,
+        "automated_contradiction": 3,
+        "wrong_document": 21,
+        "needs_review": 11,
+        "invalid_claim": 3,
+        "source_outside_context": 1
+      },
+      "questions_with_automated_support": 40,
+      "claims_with_verified_quote": 68,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 95,
+      "outcomes": {
+        "answered": 71,
+        "invalid_json": 10,
+        "abstained": 14
+      },
+      "parsed_claims": 123,
+      "claims_with_automated_support": 58,
+      "claims_need_review": 12,
+      "claim_status": {
+        "automated_support": 58,
+        "quote_unverified": 26,
+        "automated_contradiction": 4,
+        "wrong_document": 18,
+        "needs_review": 12,
+        "invalid_claim": 5
+      },
+      "questions_with_automated_support": 46,
+      "claims_with_verified_quote": 74,
+      "verified_quotes_using_clause_intro": 11,
+      "automatically_supported_claims_using_clause_intro": 8
+    },
+    "gained_support_ids": [
+      "gold_labor_code_2019_0020",
+      "gold_labor_code_2019_0024",
+      "gold_labor_code_2019_0028",
+      "gold_labor_code_2019_0044",
+      "gold_labor_code_2019_0049",
+      "gold_labor_code_2019_0052",
+      "gold_nd_12_2022_0241",
+      "gold_nd_145_2020_0260",
+      "gold_nd_283_2026_0247",
+      "gold_nd_283_2026_0250",
+      "gold_nd_283_2026_0254"
+    ],
+    "lost_support_ids": [
+      "gold_labor_code_2019_0015",
+      "gold_labor_code_2019_0051",
+      "gold_labor_code_2019_0059",
+      "gold_nd_12_2022_0264",
+      "gold_nd_283_2026_0242"
+    ],
+    "same_raw_text_count": 40
+  },
+  "expanded_context": {
+    "baseline": {
+      "questions": 71,
+      "outcomes": {
+        "answered": 50,
+        "abstained": 12,
+        "invalid_json": 9
+      },
+      "parsed_claims": 91,
+      "claims_with_automated_support": 43,
+      "claims_need_review": 8,
+      "claim_status": {
+        "automated_support": 43,
+        "quote_unverified": 20,
+        "wrong_document": 18,
+        "needs_review": 8,
+        "source_outside_context": 1,
+        "automated_contradiction": 1
+      },
+      "questions_with_automated_support": 30,
+      "claims_with_verified_quote": 52,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 71,
+      "outcomes": {
+        "answered": 53,
+        "abstained": 12,
+        "invalid_json": 6
+      },
+      "parsed_claims": 92,
+      "claims_with_automated_support": 47,
+      "claims_need_review": 9,
+      "claim_status": {
+        "automated_support": 47,
+        "quote_unverified": 17,
+        "wrong_document": 15,
+        "needs_review": 9,
+        "invalid_claim": 2,
+        "automated_contradiction": 2
+      },
+      "questions_with_automated_support": 36,
+      "claims_with_verified_quote": 58,
+      "verified_quotes_using_clause_intro": 11,
+      "automatically_supported_claims_using_clause_intro": 8
+    },
+    "gained_support_ids": [
+      "gold_labor_code_2019_0020",
+      "gold_labor_code_2019_0024",
+      "gold_labor_code_2019_0028",
+      "gold_labor_code_2019_0044",
+      "gold_labor_code_2019_0049",
+      "gold_labor_code_2019_0052",
+      "gold_nd_12_2022_0241",
+      "gold_nd_145_2020_0260",
+      "gold_nd_283_2026_0247",
+      "gold_nd_283_2026_0250",
+      "gold_nd_283_2026_0254"
+    ],
+    "lost_support_ids": [
+      "gold_labor_code_2019_0015",
+      "gold_labor_code_2019_0051",
+      "gold_labor_code_2019_0059",
+      "gold_nd_12_2022_0264",
+      "gold_nd_283_2026_0242"
+    ],
+    "same_raw_text_count": 17
+  },
+  "identical_context": {
+    "baseline": {
+      "questions": 24,
+      "outcomes": {
+        "answered": 18,
+        "invalid_json": 4,
+        "abstained": 2
+      },
+      "parsed_claims": 31,
+      "claims_with_automated_support": 11,
+      "claims_need_review": 3,
+      "claim_status": {
+        "automated_support": 11,
+        "quote_unverified": 9,
+        "automated_contradiction": 2,
+        "needs_review": 3,
+        "invalid_claim": 3,
+        "wrong_document": 3
+      },
+      "questions_with_automated_support": 10,
+      "claims_with_verified_quote": 16,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 24,
+      "outcomes": {
+        "answered": 18,
+        "invalid_json": 4,
+        "abstained": 2
+      },
+      "parsed_claims": 31,
+      "claims_with_automated_support": 11,
+      "claims_need_review": 3,
+      "claim_status": {
+        "automated_support": 11,
+        "quote_unverified": 9,
+        "automated_contradiction": 2,
+        "needs_review": 3,
+        "invalid_claim": 3,
+        "wrong_document": 3
+      },
+      "questions_with_automated_support": 10,
+      "claims_with_verified_quote": 16,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "gained_support_ids": [],
+    "lost_support_ids": [],
+    "same_raw_text_count": 23
+  },
+  "archive_sha256": "3382c3922bac562c06cdc5d460b309e2c97ead416b1badb7f2271878aee6f7ca",
+  "same_ranking_confirmed": true,
+  "same_prompt_and_model_confirmed": true
+}

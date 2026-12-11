@@ -1,0 +1,38 @@
+{
+  "run_id": "joined",
+  "source_format": "docx",
+  "strategy": "legal_aware",
+  "git_commit": "8a7e4255dac8bc2f756ec0e2fd966f49091e828b",
+  "documents": {
+    "joined": {
+      "parts": [
+        {
+          "file": "first.docx",
+          "sha256": "a7937b64b8caa58f03721bb6bacf5c78cb235febe0e70b1b84cd99541461a08e",
+          "pages": 1,
+          "word_version": "fixture",
+          "word_build": "fixture"
+        },
+        {
+          "file": "second.docx",
+          "sha256": "16367aacb67a4a017c8da8ab95682ccb390863780f7114dda0a0e0c55644c7c4",
+          "pages": 1,
+          "word_version": "fixture",
+          "word_build": "fixture"
+        }
+      ],
+      "chunks": 2,
+      "eligible": 2,
+      "articles": [
+        21
+      ],
+      "missing_articles": [],
+      "parser_warnings": [
+        "Dropped 0 noise lines"
+      ],
+      "layout_sha256": null
+    }
+  },
+  "page_basis": "Word physical pages concatenated in registry part order",
+  "chunks_sha256": "259647609f26d98dc2ae54b1b7c70cd4ab268009ccd66cf24a3e747fad9a51ae"
+}

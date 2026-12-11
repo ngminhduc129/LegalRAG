@@ -1,0 +1,313 @@
+{
+  "invalid_on_baseline": 12,
+  "recovered_json": 6,
+  "source_valid_quote_awaiting_nli": 4,
+  "cases": [
+    {
+      "query_id": "gold_labor_code_2019_0009",
+      "repair": null,
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"},{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể thông qua Hội đồng thương lượng tập thể.\",\"source\":\"S4\",\"document_id\":\"tt_10_2020\",\"quote\":\"Khi có nhu cầu thương lượng tập thể có nhiều doanh nghiệp tham gia thông qua Hội đồng thương lượng tập thể, trên cơ sở đồng thuận, người sử dụng lao động và các tổ chức đại diện người lao động tại cơ sở của các doanh nghiệp tham gia thương lượng tập thể nhiều doanh nghiệp cử một người đại diện gửi văn bản đề nghị thành lập Hội đồng thương lượng tập thể.\"}]}\\uduikai{\"claims\":[{\"text\":\"Tổ chức đại diện người lao động tại doanh nghiệp có quyền thay mặt người lao động đàm phán tập thể với người sử dụng lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Tổ chức đại diện người lao động tại cơ sở có quyền yêu cầu thương lượng tập thể khi đạt tỷ lệ thành viên tối thiểu trên tổng số người lao động trong doanh nghiệp theo quy định của Chính phủ.\"}]}",
+      "dense_article_hit": false
+    },
+    {
+      "query_id": "gold_labor_code_2019_0012",
+      "repair": "strict_complete_prefix",
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công.\",\n      \"source\": \"S2\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công theo quy định tại Điều 198 của Bộ luật này.\"\n    }\n  ]\n}\n```\nLý do: Căn cứ vào Điều 203 của Bộ luật Lao động (S2), tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công.",
+      "dense_article_hit": true,
+      "audit_before_nli": {
+        "query_id": "gold_labor_code_2019_0012",
+        "outcome": "answered",
+        "claims": [
+          {
+            "text": "Tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công.",
+            "source": "S2",
+            "cited_document_id": "labor_code_2019",
+            "quote": "Tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công theo quy định tại Điều 198 của Bộ luật này.",
+            "chunk_id": "labor_code_2019_điều_203_2_none_clause_intro",
+            "actual_document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 203",
+            "clause": "2",
+            "point": null,
+            "page_start": 78,
+            "page_end": 78,
+            "source_status": "unknown",
+            "status": "quote_unverified",
+            "quote_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0037",
+      "repair": null,
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tòa án có quyền tuyên một cuộc đình công là hợp pháp.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Yêu cầu Tòa án tuyên bố cuộc đình công là hợp pháp.\"},{\"text\":\"Người sử dụng lao động cũng có quyền yêu cầu Tòa án tuyên một cuộc đình công là bất hợp pháp.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Yêu cầu Tòa án tuyên bố cuộc đình công là bất hợp pháp.\"}]}\\uduikai{\"claims\":[]}",
+      "dense_article_hit": true
+    },
+    {
+      "query_id": "gold_labor_code_2019_0038",
+      "repair": "strict_complete_prefix",
+      "raw_model_output": "{\"claims\":[{\"text\":\"Theo tiêu chí quản lý và trả lương, một người được xác định là người lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.\"},{\"text\":\"Người lao động cũng cần được doanh nghiệp thuê mướn và giao kết hợp đồng lao động.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.\"}]}\\udu{1}",
+      "dense_article_hit": true,
+      "audit_before_nli": {
+        "query_id": "gold_labor_code_2019_0038",
+        "outcome": "answered",
+        "claims": [
+          {
+            "text": "Theo tiêu chí quản lý và trả lương, một người được xác định là người lao động.",
+            "source": "S2",
+            "cited_document_id": "labor_code_2019",
+            "quote": "Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.",
+            "chunk_id": "labor_code_2019_điều_13_1_none_clause",
+            "actual_document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 13",
+            "clause": "1",
+            "point": null,
+            "page_start": 6,
+            "page_end": 7,
+            "source_status": "unknown",
+            "status": "awaiting_nli",
+            "quote_origin": "point_or_original_chunk"
+          },
+          {
+            "text": "Người lao động cũng cần được doanh nghiệp thuê mướn và giao kết hợp đồng lao động.",
+            "source": "S1",
+            "cited_document_id": "labor_code_2019",
+            "quote": "Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.",
+            "chunk_id": "labor_code_2019_điều_3_2_none_clause",
+            "actual_document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 3",
+            "clause": "2",
+            "point": null,
+            "page_start": 2,
+            "page_end": 2,
+            "source_status": "unknown",
+            "status": "awaiting_nli",
+            "quote_origin": "point_or_original_chunk"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0041",
+      "repair": "strict_complete_prefix",
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Người lao động muốn nghỉ việc theo quyền đơn phương chấm dứt hợp đồng phải báo trước ít nhất 15 ngày.\",\n      \"source\": \"S1\",\n      \"document_id\": \"nd_145_2020\",\n      \"quote\": \"người lao động có quyền đơn phương chấm dứt hợp đồng lao động mà không cần lý do nhưng phải báo trước ít nhất 15 ngày\"\n    },\n    {\n      \"text\": \"Trong một số trường hợp đặc biệt, thời hạn báo trước có thể dài hơn hoặc bằng một phần tư thời hạn của hợp đồng lao động.\",\n      \"source\": \"S5\",\n      \"document_id\": \"nd_145_2020\",\n      \"quote\": \"Ít nhất bằng một phân tư thời hạn của hợp đồng lao động đối với hợp đồng lao động có thời hạn dưới 12 tháng.\"\n    }\n  ]\n}\n```\nGiải thích:\n- Nhận định đầu tiên dựa trên Điều 162 của Nghị định 145/2020/NĐ-CP, cho thấy thời hạn báo trước là ít nhất 15 ngày.\n- Nhận định thứ hai dựa trên điểm b của khoản 2 Điều 7 của Nghị định 145/2020/NĐ-CP, nêu rõ thời hạn báo trước có thể bằng một phần tư thời hạn của hợp đồng lao động trong trường hợp có thời hạn dưới 12 tháng.",
+      "dense_article_hit": false,
+      "audit_before_nli": {
+        "query_id": "gold_labor_code_2019_0041",
+        "outcome": "answered",
+        "claims": [
+          {
+            "text": "Người lao động muốn nghỉ việc theo quyền đơn phương chấm dứt hợp đồng phải báo trước ít nhất 15 ngày.",
+            "source": "S1",
+            "cited_document_id": "nd_145_2020",
+            "quote": "người lao động có quyền đơn phương chấm dứt hợp đồng lao động mà không cần lý do nhưng phải báo trước ít nhất 15 ngày",
+            "chunk_id": "nd_145_2020_điều_162_none_none_article_intro__occ2",
+            "actual_document_id": "nd_145_2020",
+            "document_name": "Nghị định 145/2020/NĐ-CP",
+            "document_number": "145/2020/NĐ-CP",
+            "article": "Điều 162",
+            "clause": null,
+            "point": null,
+            "page_start": 62,
+            "page_end": 63,
+            "source_status": "unknown",
+            "status": "quote_unverified",
+            "quote_origin": null
+          },
+          {
+            "text": "Trong một số trường hợp đặc biệt, thời hạn báo trước có thể dài hơn hoặc bằng một phần tư thời hạn của hợp đồng lao động.",
+            "source": "S5",
+            "cited_document_id": "nd_145_2020",
+            "quote": "Ít nhất bằng một phân tư thời hạn của hợp đồng lao động đối với hợp đồng lao động có thời hạn dưới 12 tháng.",
+            "chunk_id": "nd_145_2020_điều_7_2_a_point",
+            "actual_document_id": "nd_145_2020",
+            "document_name": "Nghị định 145/2020/NĐ-CP",
+            "document_number": "145/2020/NĐ-CP",
+            "article": "Điều 7",
+            "clause": "2",
+            "point": "a",
+            "page_start": 6,
+            "page_end": 6,
+            "source_status": "unknown",
+            "status": "quote_unverified",
+            "quote_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0049",
+      "repair": "strict_complete_prefix",
+      "raw_model_output": "{\"claims\":[{\"text\":\"Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\"},{\"text\":\"Hợp đồng lao động xác định thời hạn có thể kéo dài tối đa 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\"}]}\\udu{已根据提供的信息，合同期限合同可以最长持续36个月。}",
+      "dense_article_hit": true,
+      "audit_before_nli": {
+        "query_id": "gold_labor_code_2019_0049",
+        "outcome": "answered",
+        "claims": [
+          {
+            "text": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+            "source": "S1",
+            "cited_document_id": "labor_code_2019",
+            "quote": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+            "chunk_id": "labor_code_2019_điều_20_1_b_point",
+            "actual_document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 20",
+            "clause": "1",
+            "point": "b",
+            "page_start": 9,
+            "page_end": 9,
+            "source_status": "unknown",
+            "status": "awaiting_nli",
+            "quote_origin": "point_or_original_chunk"
+          },
+          {
+            "text": "Hợp đồng lao động xác định thời hạn có thể kéo dài tối đa 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+            "source": "S1",
+            "cited_document_id": "labor_code_2019",
+            "quote": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+            "chunk_id": "labor_code_2019_điều_20_1_b_point",
+            "actual_document_id": "labor_code_2019",
+            "document_name": "Bộ luật Lao động",
+            "document_number": "125/VBHN-VPQH",
+            "article": "Điều 20",
+            "clause": "1",
+            "point": "b",
+            "page_start": 9,
+            "page_end": 9,
+            "source_status": "unknown",
+            "status": "awaiting_nli",
+            "quote_origin": "point_or_original_chunk"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0052",
+      "repair": null,
+      "raw_model_output": "{\"claims\":[{\"text\":\"Chủ tịch Hội đồng thương lượng tập thể có trách nhiệm hỗ trợ các bên đạt thỏa thuận bằng cách điều phối hoạt động của Hội đồng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Chủ tịch Hội đồng do các bên quyết định và có trách nhiệm điều phối hoạt động của Hội đồng thương lượng tập thể, hỗ trợ cho việc thương lượng tập thể của các bên;\"},{\"text\":\"Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thương lượng tập thể để hỗ trợ các bên đạt thỏa thuận.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Khi nhận được yêu cầu của các bên thương lượng tập thể có nhiều doanh nghiệp tham gia, Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thương lượng tập thể để tổ chức việc thương lượng tập thể.\"}]}\\uduikai{\"claims\":[{\"text\":\"Chủ tịch Hội đồng thương lượng tập thể có trách nhiệm hỗ trợ các bên đạt thỏa thuận bằng cách điều phối hoạt động của Hội đồng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Chủ tịch Hội đồng do các bên quyết định và có trách nhiệm điều phối hoạt động của Hội đồng thương lượng tập thể, hỗ trợ cho việc thương lượng tập thể của các bên;\"},{\"text\":\"Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thương lượng tập thể để hỗ trợ các bên đạt thỏa thuận.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Khi nhận được yêu cầu của các bên thương lượng tập thể có nhiều doanh nghiệp tham gia, Ủy ban nhân dân cấp tỉnh quyết định thành lập Hội đồng thương lượng tập thể để tổ chức việc thương lượng tập thể.\"}]}",
+      "dense_article_hit": false
+    },
+    {
+      "query_id": "gold_labor_code_2019_0054",
+      "repair": null,
+      "raw_model_output": "{\"claims\":[{\"text\":\"Nếu hết thời hạn thương lượng mà các bên vẫn chưa đạt thỏa thuận, trường hợp đó được xác định là thương lượng tập体不擅长英语，让我用中文回答：\n\n根据提供的信息，如果在规定的时间内未能达成协议，则被视为集体谈判失败。具体来说：\n\n- 根据S1和S2，如果在规定时间内没有达成协议，这将被视为集体谈判未成功。\n- 根据S3，此时应按照劳动法的规定解决劳资纠纷。\n\n因此，可以得出结论：如果在规定时间内未能达成协议，这将被视为集体谈判未成功。\"}]}",
+      "dense_article_hit": true
+    },
+    {
+      "query_id": "gold_nd_12_2022_0246",
+      "repair": "strict_complete_prefix",
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.\",\"source\":\"S2\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho lao động là người giúp việc gia đình\"},{\"text\":\"Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.\",\"source\":\"S5\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho người giúp việc gia đình.\"}]}\\uduikai注释：根据提供的信息，只有在2026年9月10日生效的《283/2026/NĐ-CP》中有提到处罚措施，但该文件尚未生效。因此，选择2022年的法规作为依据。",
+      "dense_article_hit": true,
+      "audit_before_nli": {
+        "query_id": "gold_nd_12_2022_0246",
+        "outcome": "answered",
+        "claims": [
+          {
+            "text": "Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.",
+            "source": "S2",
+            "cited_document_id": "12/2022/NĐ-CP",
+            "quote": "Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho lao động là người giúp việc gia đình",
+            "chunk_id": "nd_12_2022_điều_30_5_c_point",
+            "actual_document_id": "nd_12_2022",
+            "document_name": "Nghị định 12/2022/NĐ-CP",
+            "document_number": "12/2022/NĐ-CP",
+            "article": "Điều 30",
+            "clause": "5",
+            "point": "c",
+            "page_start": 46,
+            "page_end": 46,
+            "source_status": "repealed",
+            "status": "wrong_document",
+            "quote_origin": null
+          },
+          {
+            "text": "Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.",
+            "source": "S5",
+            "cited_document_id": "12/2022/NĐ-CP",
+            "quote": "Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho người giúp việc gia đình.",
+            "chunk_id": "nd_12_2022_điều_4_5_none_clause",
+            "actual_document_id": "nd_12_2022",
+            "document_name": "Nghị định 12/2022/NĐ-CP",
+            "document_number": "12/2022/NĐ-CP",
+            "article": "Điều 4",
+            "clause": "5",
+            "point": null,
+            "page_start": 3,
+            "page_end": 3,
+            "source_status": "repealed",
+            "status": "wrong_document",
+            "quote_origin": null
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "gold_nd_12_2022_0258",
+      "repair": null,
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\",\"source\":\"S3\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\"},{\"text\":\"Người sử dụng lao động cũng phải hoàn trả khoản tiền lãi của số tiền này\",\"source\":\"S3\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"khoản tiền lãi của sô tiên này.\"}]}\\uduikai{\"claims\":[{\"text\":\"Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\",\"source\":\"S4\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\"},{\"text\":\"Người sử dụng lao động cũng phải hoàn trả khoản tiền lãi của số tiền này\",\"source\":\"S4\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"khoản tiền lãi của sô tiên này.\"}]}",
+      "dense_article_hit": true
+    },
+    {
+      "query_id": "gold_nd_145_2020_0253",
+      "repair": null,
+      "raw_model_output": "{\"claims\":[{\"text\":\"Chủ tịch UBND cấp tỉnh phải họp lấy ý kiến trong thời hạn 05 ngày làm việc kể từ khi nhận được phương án giải quyết tranh chấp lao động.\",\"source\":\"S1\",\"document_id\":\"nd_145_2020\",\"quote\":\"Trong thời hạn 05 ngày làm việc, kê từ ngày nhận được phương án giải quyêt tranh chập lao động do Sở Lao động - Thương binh và Xã hội đề xuất, Chủ tịch Uy ban nhân dân cân tĩnh chủ trì cuộc họp\"},{\"text\":\"Chủ tịch UBND cấp tỉnh phải ra quyết định ngừng đình công trong thời hạn 12 giờ kể từ khi nhận ý kiến của Giám đốc Sở Lao động - Thương binh và Xã hội.\",\"source\":\"S5\",\"document_id\":\"nd_145_2020\",\"quote\":\"Trong thời hạn 12 giờ kể từ khi nhận dược ý kiến của Giám đắc Sở Lao động - Thương binh và Xã hội, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, ra quyết định ngừng đình công.\"}]}\\uduikai{\"claims\":[]}",
+      "dense_article_hit": true
+    },
+    {
+      "query_id": "gold_nd_283_2026_0254",
+      "repair": "strict_complete_prefix",
+      "raw_model_output": "{\"claims\":[{\"text\":\"Doanh nghiệp hoạt động dịch vụ việc làm bị xử phạt nếu không báo Sở Nội vụ trước khi bắt đầu hoặc chấm dứt hoạt động, qua sàn giao dịch việc làm quốc gia.\",\"source\":\"S1\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Không thông báo cho Sở Nội vụ nơi doanh nghiệp đặt trụ sở chính\\nthông qua Sàn giao dịch việc làm quốc gia trong thời hạn 05 ngày làm việc\\ntrước ngày bắt đầu hoạt động dịch vụ việc làm hoặc chấm dứt hoạt động dịch vụ\\nviệc làm.\"},{\"text\":\"Vi phạm quy định này có thể dẫn đến xử phạt doanh nghiệp hoạt động dịch vụ việc làm.\",\"source\":\"S1\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Không thông báo cho Sở Nội vụ nơi doanh nghiệp đặt trụ sở chính\\nthông qua Sàn giao dịch việc làm quốc gia trong thời hạn 05 ngày làm việc\\ntrước ngày bắt đầu hoạt động dịch vụ việc làm hoặc chấm dứt hoạt động dịch vụ\\nviệc làm.\"}]}\\n\\nLưu ý: Mức xử phạt không được chỉ ra trong văn bản nguồn, nên không thể xác định cụ thể.",
+      "dense_article_hit": true,
+      "audit_before_nli": {
+        "query_id": "gold_nd_283_2026_0254",
+        "outcome": "answered",
+        "claims": [
+          {
+            "text": "Doanh nghiệp hoạt động dịch vụ việc làm bị xử phạt nếu không báo Sở Nội vụ trước khi bắt đầu hoặc chấm dứt hoạt động, qua sàn giao dịch việc làm quốc gia.",
+            "source": "S1",
+            "cited_document_id": "283/2026/NĐ-CP",
+            "quote": "Không thông báo cho Sở Nội vụ nơi doanh nghiệp đặt trụ sở chính\nthông qua Sàn giao dịch việc làm quốc gia trong thời hạn 05 ngày làm việc\ntrước ngày bắt đầu hoạt động dịch vụ việc làm hoặc chấm dứt hoạt động dịch vụ\nviệc làm.",
+            "chunk_id": "nd_283_2026_điều_9_4_b_point",
+            "actual_document_id": "nd_283_2026",
+            "document_name": "Nghị định 283/2026/NĐ-CP",
+            "document_number": "283/2026/NĐ-CP",
+            "article": "Điều 9",
+            "clause": "4",
+            "point": "b",
+            "page_start": 9,
+            "page_end": 9,
+            "source_status": "unknown",
+            "status": "wrong_document",
+            "quote_origin": null
+          },
+          {
+            "text": "Vi phạm quy định này có thể dẫn đến xử phạt doanh nghiệp hoạt động dịch vụ việc làm.",
+            "source": "S1",
+            "cited_document_id": "283/2026/NĐ-CP",
+            "quote": "Không thông báo cho Sở Nội vụ nơi doanh nghiệp đặt trụ sở chính\nthông qua Sàn giao dịch việc làm quốc gia trong thời hạn 05 ngày làm việc\ntrước ngày bắt đầu hoạt động dịch vụ việc làm hoặc chấm dứt hoạt động dịch vụ\nviệc làm.",
+            "chunk_id": "nd_283_2026_điều_9_4_b_point",
+            "actual_document_id": "nd_283_2026",
+            "document_name": "Nghị định 283/2026/NĐ-CP",
+            "document_number": "283/2026/NĐ-CP",
+            "article": "Điều 9",
+            "clause": "4",
+            "point": "b",
+            "page_start": 9,
+            "page_end": 9,
+            "source_status": "unknown",
+            "status": "wrong_document",
+            "quote_origin": null
+          }
+        ]
+      }
+    }
+  ]
+}

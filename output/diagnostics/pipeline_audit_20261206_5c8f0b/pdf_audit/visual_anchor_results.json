@@ -1,0 +1,458 @@
+{
+  "summary": {
+    "pages": 26,
+    "routes_ok": 25,
+    "pages_with_all_anchors": 18,
+    "anchors": 89,
+    "anchors_preserved": 78,
+    "scope": "Verified visually selected number, amount, date and structure anchors, not exhaustive CER."
+  },
+  "cases": [
+    {
+      "document_id": "labor_code_2019",
+      "page": 2,
+      "expected_route": "text_layer",
+      "anchors": [
+        "đủ 15 tuổi",
+        "Mục 1 Chương XI"
+      ],
+      "file": "labor_code_2019_002.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "labor_code_2019",
+      "page": 10,
+      "expected_route": "text_layer",
+      "anchors": [
+        "Điều 22",
+        "Điều 23",
+        "Điều 24"
+      ],
+      "file": "labor_code_2019_010.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "labor_code_2019",
+      "page": 23,
+      "expected_route": "text_layer",
+      "anchors": [
+        "Điều 55",
+        "02 bản",
+        "01 bản",
+        "Điều 56",
+        "Điều 57"
+      ],
+      "file": "labor_code_2019_023.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "labor_code_2019",
+      "page": 46,
+      "expected_route": "text_layer",
+      "anchors": [
+        "Điều 119",
+        "10 người lao động",
+        "10 ngày",
+        "07 ngày làm việc",
+        "Điều 120"
+      ],
+      "file": "labor_code_2019_046.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "labor_code_2019",
+      "page": 74,
+      "expected_route": "text_layer",
+      "anchors": [
+        "Điều 191",
+        "Điều 192",
+        "Điều 193",
+        "07 ngày làm việc"
+      ],
+      "file": "labor_code_2019_074.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "labor_code_2019",
+      "page": 86,
+      "expected_route": "ocr_or_verified_patch",
+      "anchors": [
+        "Điều 220",
+        "01 tháng 01 năm 2021"
+      ],
+      "file": "labor_code_2019_086.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": false,
+      "missing_or_changed_anchors": [
+        "Điều 220",
+        "01 tháng 01 năm 2021"
+      ]
+    },
+    {
+      "document_id": "nd_283_2026",
+      "page": 1,
+      "expected_route": "text_layer",
+      "anchors": [
+        "283/2026/NĐ-CP",
+        "15 tháng 7 năm 2026",
+        "Điều 1"
+      ],
+      "file": "nd_283_2026_001.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_283_2026",
+      "page": 33,
+      "expected_route": "text_layer",
+      "anchors": [
+        "50.000.000 đồng đến 75.000.000 đồng",
+        "Điều 28"
+      ],
+      "file": "nd_283_2026_033.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_283_2026",
+      "page": 34,
+      "expected_route": "text_layer",
+      "anchors": [
+        "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng",
+        "Điều 29"
+      ],
+      "file": "nd_283_2026_034.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_283_2026",
+      "page": 64,
+      "expected_route": "text_layer",
+      "anchors": [
+        "500.000 đồng đến 1.000.000 đồng",
+        "Điều 33",
+        "2.000.000 đồng đến 4.000.000 đồng",
+        "75.000.000 đồng",
+        "05 ngày"
+      ],
+      "file": "nd_283_2026_064.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_12_2022",
+      "page": 2,
+      "expected_route": "ocr",
+      "anchors": [
+        "Điều 2",
+        "Điều 3",
+        "1. Người sử dụng lao động",
+        "06 tháng đến 12 tháng"
+      ],
+      "file": "nd_12_2022_002.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "1. Người sử dụng lao động"
+      ]
+    },
+    {
+      "document_id": "nd_12_2022",
+      "page": 3,
+      "expected_route": "ocr",
+      "anchors": [
+        "Điều 9",
+        "Điều 4",
+        "03 tháng"
+      ],
+      "file": "nd_12_2022_003.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_12_2022",
+      "page": 45,
+      "expected_route": "ocr",
+      "anchors": [
+        "Điều 146",
+        "Điều 30",
+        "1.000.000 đồng đến 3.000.000 đồng",
+        "1 Điều này nhưng lại tiếp tục vi phạm"
+      ],
+      "file": "nd_12_2022_045.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "1 Điều này nhưng lại tiếp tục vi phạm"
+      ]
+    },
+    {
+      "document_id": "nd_12_2022",
+      "page": 46,
+      "expected_route": "ocr",
+      "anchors": [
+        "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng",
+        "Điều 31"
+      ],
+      "file": "nd_12_2022_046.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng"
+      ]
+    },
+    {
+      "document_id": "nd_12_2022",
+      "page": 60,
+      "expected_route": "ocr",
+      "anchors": [
+        "50.000.000 đồng đến 70.000.000 đồng",
+        "200.000.000 đồng",
+        "80.000.000 đồng đến 100.000.000 đồng"
+      ],
+      "file": "nd_12_2022_060.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "200.000.000 đồng"
+      ]
+    },
+    {
+      "document_id": "nd_12_2022",
+      "page": 61,
+      "expected_route": "ocr",
+      "anchors": [
+        "9. Phạt tiền từ 150.000.000 đồng đến 180.000.000 đồng"
+      ],
+      "file": "nd_12_2022_061.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "9. Phạt tiền từ 150.000.000 đồng đến 180.000.000 đồng"
+      ]
+    },
+    {
+      "document_id": "nd_145_2020",
+      "page": 1,
+      "expected_route": "ocr",
+      "anchors": [
+        "145/2020/NĐ-CP",
+        "14 tháng 12 năm 2020",
+        "20 tháng 11 năm 2019",
+        "Điều 1",
+        "khoản 1 Điều 35"
+      ],
+      "file": "nd_145_2020_001.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "145/2020/NĐ-CP",
+        "14 tháng 12 năm 2020",
+        "20 tháng 11 năm 2019"
+      ]
+    },
+    {
+      "document_id": "nd_145_2020",
+      "page": 10,
+      "expected_route": "ocr",
+      "anchors": [
+        "06 tháng liền kề",
+        "Điều 9",
+        "khoản 1 Điều 51"
+      ],
+      "file": "nd_145_2020_010.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_145_2020",
+      "page": 45,
+      "expected_route": "ocr",
+      "anchors": [
+        "Điều 59",
+        "Điều 60",
+        "50%",
+        "12 giờ",
+        "Điều 61"
+      ],
+      "file": "nd_145_2020_045.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_145_2020",
+      "page": 81,
+      "expected_route": "ocr",
+      "anchors": [
+        "Điều 105",
+        "Điều 106",
+        "Điều 107"
+      ],
+      "file": "nd_145_2020_081.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_161_2026",
+      "page": 1,
+      "expected_route": "text_layer",
+      "anchors": [
+        "161/2026/NĐ-CP",
+        "15 tháng 5 năm 2026",
+        "Điều 1",
+        "Điều 2"
+      ],
+      "file": "nd_161_2026_001.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_161_2026",
+      "page": 2,
+      "expected_route": "ocr",
+      "anchors": [
+        "204/2004/NĐ-CP",
+        "14 tháng 12 năm",
+        "Điều 3"
+      ],
+      "file": "nd_161_2026_002.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_161_2026",
+      "page": 3,
+      "expected_route": "ocr",
+      "anchors": [
+        "01 tháng 7 năm 2026",
+        "2.530.000 đồng/tháng",
+        "Điều 4"
+      ],
+      "file": "nd_161_2026_003.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "nd_161_2026",
+      "page": 5,
+      "expected_route": "ocr",
+      "anchors": [
+        "70%",
+        "50%",
+        "10%",
+        "40%",
+        "35%",
+        "năm 2025"
+      ],
+      "file": "nd_161_2026_005.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    },
+    {
+      "document_id": "tt_18_2021",
+      "page": 1,
+      "expected_route": "ocr",
+      "anchors": [
+        "31 tháng 12 năm 2021",
+        "Điều 1",
+        "Điều 2",
+        "Điều 3"
+      ],
+      "file": "tt_18_2021_001.txt",
+      "actual_source": [
+        "ocr"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": [
+        "31 tháng 12 năm 2021"
+      ]
+    },
+    {
+      "document_id": "tt_18_2021",
+      "page": 10,
+      "expected_route": "text_layer",
+      "anchors": [
+        "31 tháng 12 năm 2021",
+        "Ngày 20 tháng sau tháng báo cáo",
+        "Ngày 20 tháng 2 năm sau"
+      ],
+      "file": "tt_18_2021_010.txt",
+      "actual_source": [
+        "text_layer"
+      ],
+      "route_ok": true,
+      "missing_or_changed_anchors": []
+    }
+  ]
+}

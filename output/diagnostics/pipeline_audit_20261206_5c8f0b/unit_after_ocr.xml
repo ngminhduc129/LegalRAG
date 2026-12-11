@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="20.913" timestamp="2026-12-06T01:05:40.060486+07:00" hostname="MinhDuc"><testcase classname="" name="tests.unit.test_audit" time="0.000"><error message="collection failure">ImportError while importing test module 'E:\LegalRAG\tests\unit\test_audit.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Program Files\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\unit\test_audit.py:5: in &lt;module&gt;
+    from legal_rag.corpus.audit import (
+src\legal_rag\corpus\audit.py:16: in &lt;module&gt;
+    from legal_rag.corpus.extractor import check_page_quality
+src\legal_rag\corpus\extractor.py:10: in &lt;module&gt;
+    from legal_rag.corpus.patches import apply_page_patches
+src\legal_rag\corpus\patches.py:34: in &lt;module&gt;
+    from legal_rag.parsing.classifier import normalize_vi
+src\legal_rag\parsing\__init__.py:3: in &lt;module&gt;
+    from legal_rag.parsing.parser import LegalStructureParser, parse_legal_structure
+src\legal_rag\parsing\parser.py:6: in &lt;module&gt;
+    from legal_rag.corpus.extractor import extract_pdf_lines
+E   ImportError: cannot import name 'extract_pdf_lines' from partially initialized module 'legal_rag.corpus.extractor' (most likely due to a circular import) (E:\LegalRAG\src\legal_rag\corpus\extractor.py)</error></testcase></testsuite></testsuites>

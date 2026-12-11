@@ -1,0 +1,87 @@
+{
+  "questions": 60,
+  "mentions_article": 60,
+  "structure": {
+    "shared": 982,
+    "extra_pdf": [
+      "labor_code_45_2019_điều_152_none_none_article_intro"
+    ],
+    "extra_docx": [],
+    "counts": {
+      "docx": {
+        "preamble": 1,
+        "article_intro": 49,
+        "clause": 570,
+        "clause_intro": 75,
+        "point": 287
+      },
+      "pdf": {
+        "preamble": 1,
+        "article_intro": 50,
+        "clause": 570,
+        "clause_intro": 75,
+        "point": 287
+      }
+    },
+    "different_content": [
+      "labor_code_45_2019_none_none_none_preamble__occ2"
+    ],
+    "different_article_title": [
+      "labor_code_45_2019_điều_152_1_none_clause",
+      "labor_code_45_2019_điều_152_2_none_clause",
+      "labor_code_45_2019_điều_152_3_none_clause"
+    ]
+  },
+  "at_k": {
+    "1": {
+      "same_order": 60,
+      "same_set_reordered": 0,
+      "different_set": 0,
+      "same_order_different_scores": 60
+    },
+    "3": {
+      "same_order": 60,
+      "same_set_reordered": 0,
+      "different_set": 0,
+      "same_order_different_scores": 60
+    },
+    "5": {
+      "same_order": 60,
+      "same_set_reordered": 0,
+      "different_set": 0,
+      "same_order_different_scores": 60
+    },
+    "10": {
+      "same_order": 60,
+      "same_set_reordered": 0,
+      "different_set": 0,
+      "same_order_different_scores": 60
+    },
+    "20": {
+      "same_order": 57,
+      "same_set_reordered": 3,
+      "different_set": 0,
+      "same_order_different_scores": 57
+    }
+  },
+  "examples": [
+    [
+      "gold_labor_code_2019_0008",
+      20,
+      "same_set_reordered",
+      17
+    ],
+    [
+      "gold_labor_code_2019_0009",
+      20,
+      "same_set_reordered",
+      19
+    ],
+    [
+      "gold_labor_code_2019_0043",
+      20,
+      "same_set_reordered",
+      11
+    ]
+  ]
+}

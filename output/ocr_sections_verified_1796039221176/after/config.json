@@ -1,0 +1,13 @@
+{
+  "source_raw_run": "E:\\LegalRAG\\output\\ocr_sections_verified_1796039221176",
+  "sha256_config": "12e46cf898bd06cdb6c818b58c9cf095847c4adfdabead4cad8569270bb22ef2",
+  "normalization": "NFC, collapse whitespace, case-insensitive label detection. Start of paragraph/manual line in Word vs OCR line. Exclude clauses before an article and points without a clause. Stop at first recognized recipients or standalone appendix heading after first article.",
+  "patterns": [
+    "^chương\\s+([ivxlcdm]+|\\d+)\\b",
+    "^mục\\s+(\\d+[a-zđ]?)\\b",
+    "^điều\\s+(\\d+[a-zđ]?)\\s*\\.(?=\\s|$)",
+    "^(\\d+[a-zđ]?)\\s*\\.(?=\\s|$)",
+    "^([a-zđ])\\s*\\)(?=\\s|$)"
+  ],
+  "matching": "Exact ordered longest common subsequence within a document. Strict: label, all five ancestor slots up to level, and order. Label-only: level, label, order. Repeated markers count once per occurrence; main text only to detected cutoff. No legal chunker or parser."
+}

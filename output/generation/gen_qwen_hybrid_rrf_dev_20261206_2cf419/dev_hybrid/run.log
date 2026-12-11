@@ -1,0 +1,10 @@
+gen_qwen_hybrid_rrf_dev_20261206_2cf419 | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+Loaded Qwen in 4-bit on CUDA.
+dev_hybrid generation 0/95
+dev_hybrid generation 20/95
+dev_hybrid generation 40/95
+dev_hybrid generation 60/95
+dev_hybrid generation 80/95
+dev_hybrid generation 95/95
+Starting citation and evidence checks.
+dev_hybrid audited 95: {'automated_support': 59, 'quote_unverified': 28, 'needs_review': 19, 'wrong_document': 16, 'invalid_claim': 2, 'automated_contradiction': 3}

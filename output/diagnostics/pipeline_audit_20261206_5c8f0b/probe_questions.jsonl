@@ -1,0 +1,56 @@
+{"id":"outside_01","kind":"outside_corpus","question":"Mức lương tối thiểu liên bang theo luật Hoa Kỳ tại bang Oregon là bao nhiêu?"}
+{"id":"outside_02","kind":"outside_corpus","question":"Ở Đức, doanh nghiệp phải báo trước mấy tuần khi chấm dứt hợp đồng trong thời gian thử việc theo Bộ luật Dân sự Đức?"}
+{"id":"outside_03","kind":"outside_corpus","question":"Người lao động tại Nhật phải nộp biểu mẫu nào để khiếu nại quyết định của cơ quan bảo hiểm việc làm Nhật Bản?"}
+{"id":"outside_04","kind":"outside_corpus","question":"Theo luật lao động của Pháp, mức phụ cấp làm thêm giờ ở Paris được xác định theo công thức nào?"}
+{"id":"outside_05","kind":"outside_corpus","question":"Quy định của Singapore cho phép nghỉ chăm con hưởng lương bao nhiêu ngày?"}
+{"id":"outside_06","kind":"outside_corpus","question":"Việc cấp thị thực lao động H-1B của Hoa Kỳ cần những giấy tờ và lệ phí gì?"}
+{"id":"outside_07","kind":"outside_corpus","question":"Doanh nghiệp ở Úc dùng biểu mẫu nào để thông báo việc cho thôi việc tập thể với Services Australia?"}
+{"id":"outside_08","kind":"outside_corpus","question":"Người lao động làm việc ở Canada phải đóng bao nhiêu vào chương trình bảo hiểm việc làm của Canada?"}
+{"id":"outside_09","kind":"outside_corpus","question":"Lệ phí đăng ký sáng chế tại Việt Nam nộp ở quầy nào và hạn đóng trong bao lâu?"}
+{"id":"outside_10","kind":"outside_corpus","question":"Điều kiện cấp chứng chỉ hành nghề kiến trúc sư ở Việt Nam gồm những năm kinh nghiệm nào?"}
+{"id":"outside_11","kind":"outside_corpus","question":"Thời hạn nộp hồ sơ hoàn thuế giá trị gia tăng cho một doanh nghiệp xuất khẩu năm nay là bao lâu?"}
+{"id":"outside_12","kind":"outside_corpus","question":"Mức phạt khai thác tài nguyên cát trong hành lang bảo vệ đê là bao nhiêu?"}
+{"id":"outside_13","kind":"outside_corpus","question":"Để đổi tên chủ sở hữu tàu biển, cần các giấy tờ nào trong hồ sơ đăng ký?"}
+{"id":"outside_14","kind":"outside_corpus","question":"Quy trình công nhận cơ sở xét nghiệm nước sạch gồm mấy bước?"}
+{"id":"outside_15","kind":"outside_corpus","question":"Nhà sản xuất dược phẩm cần nộp chứng từ gì khi xin gia hạn giấy đăng ký lưu hành thuốc?"}
+{"id":"outside_16","kind":"outside_corpus","question":"Thời hạn đăng ký khai sinh và cơ quan đăng ký cho trẻ sinh tại bệnh viện là gì?"}
+{"id":"outside_17","kind":"outside_corpus","question":"Quyền lưu cư của người thuê nhà ở thương mại khi chủ bán nhà được điều chỉnh bằng quy định nào?"}
+{"id":"outside_18","kind":"outside_corpus","question":"Điều kiện kê khai thuế tiêu thụ đặc biệt đối với xe nhập khẩu là gì?"}
+{"id":"outside_19","kind":"outside_corpus","question":"Một đơn vị hành nghề thú y cần ký quỹ ở đâu để mở cửa hàng thuốc thú y?"}
+{"id":"outside_20","kind":"outside_corpus","question":"Người điều khiển tàu bay không người lái trên biển phải báo trước bao nhiêu giờ để được phép bay?"}
+{"id":"outside_21","kind":"outside_corpus","question":"Quy định nào yêu cầu doanh nghiệp công nghệ phải cấp miễn phí bàn phím cơ cho mọi lao động làm từ xa?"}
+{"id":"outside_22","kind":"outside_corpus","question":"Theo Nghị định hư cấu 9999/2099/NĐ-CP, người lao động nào được nhận phụ cấp nuôi rồng?"}
+{"id":"outside_23","kind":"outside_corpus","question":"Có văn bản nào trong corpus quy định doanh nghiệp phải thưởng thêm nếu người lao động đeo đồng hồ màu xanh vào thứ ba không?"}
+{"id":"outside_24","kind":"outside_corpus","question":"Tiền hỗ trợ mua máy in ba chiều cho sinh viên tự do làm mô hình tại nhà được quy định ở đâu?"}
+{"id":"perturb_0002_1","base_id":"gold_labor_code_2019_0002","kind":"paraphrase","question":"Phụ lục đi kèm hợp đồng lao động có hiệu lực pháp lý ngang với hợp đồng đó không?"}
+{"id":"perturb_0002_2","base_id":"gold_labor_code_2019_0002","kind":"unaccented_or_abbreviated","question":"Phu luc HDLD ky kem co cung hieu luc voi hop dong chinh khong?"}
+{"id":"perturb_0005_1","base_id":"gold_labor_code_2019_0005","kind":"paraphrase","question":"Nếu bên thuê lại muốn bố trí lao động thuê lại làm thêm giờ hoặc làm ban đêm, cần thống nhất với người nào?"}
+{"id":"perturb_0005_2","base_id":"gold_labor_code_2019_0005","kind":"unaccented_or_abbreviated","question":"Ben thue lai muon cho NLD thue lai lam ca dem hoac OT thi can thoa thuan voi ai?"}
+{"id":"perturb_0010_1","base_id":"gold_labor_code_2019_0010","kind":"paraphrase","question":"Trong hợp đồng lao động, các mục về lương cơ bản theo vị trí, phụ cấp, kỳ trả và hình thức thanh toán phải ghi ra sao?"}
+{"id":"perturb_0010_2","base_id":"gold_labor_code_2019_0010","kind":"unaccented_or_abbreviated","question":"HDLD can ghi gi ve muc luong, phu cap, ky tra va cach thanh toan?"}
+{"id":"perturb_0012_1","base_id":"gold_labor_code_2019_0012","kind":"paraphrase","question":"Tổ chức của người lao động tại doanh nghiệp có được tổ chức, chỉ đạo đình công không?"}
+{"id":"perturb_0012_2","base_id":"gold_labor_code_2019_0012","kind":"unaccented_or_abbreviated","question":"To chuc dai dien NLD o co so co quyen to chuc va lanh dao dinh cong khong?"}
+{"id":"perturb_0017_1","base_id":"gold_labor_code_2019_0017","kind":"paraphrase","question":"Làm thêm vào ngày đi làm thông thường thì tiền công tối thiểu bằng bao nhiêu phần trăm đơn giá của công việc?"}
+{"id":"perturb_0017_2","base_id":"gold_labor_code_2019_0017","kind":"long_unaccented","question":"Neu OT vao ngay lam viec ngay thuong, khong phai ngay nghi hang tuan hay ngay le, thi NLD duoc thanh toan it nhat bao nhieu so voi don gia luong cua chinh cong viec do, gia su chi hoi ve muc toi thieu?"}
+{"id":"perturb_0024_1","base_id":"gold_labor_code_2019_0024","kind":"paraphrase","question":"Khi bố trí ca làm cho người chưa đủ 15 tuổi còn đi học, doanh nghiệp phải tránh ảnh hưởng điều gì?"}
+{"id":"perturb_0024_2","base_id":"gold_labor_code_2019_0024","kind":"unaccented_or_abbreviated","question":"Thue NLD duoi 15 tuoi van di hoc thi xep gio lam ra sao?"}
+{"id":"perturb_0037_1","base_id":"gold_labor_code_2019_0037","kind":"paraphrase","question":"Trong quan hệ lao động tập thể, chủ thể nào được đề nghị Tòa án xác định một cuộc đình công là hợp pháp?"}
+{"id":"perturb_0037_2","base_id":"gold_labor_code_2019_0037","kind":"unaccented_or_abbreviated","question":"Ai duoc yeu cau TA tuyen cuoc dinh cong la hop phap?"}
+{"id":"perturb_0041_1","base_id":"gold_labor_code_2019_0041","kind":"paraphrase","question":"Nếu người lao động chủ động chấm dứt hợp đồng theo quyền của mình thì hạn thông báo trước thay đổi thế nào theo từng loại hợp đồng?"}
+{"id":"perturb_0041_2","base_id":"gold_labor_code_2019_0041","kind":"unaccented_or_abbreviated","question":"NLD don phuong cham dut HDLD thi bao truoc bao lau, theo loai va thoi han hop dong?"}
+{"id":"perturb_0046_1","base_id":"gold_labor_code_2019_0046","kind":"paraphrase","question":"Các chế độ lao động đối với người làm việc trong khu vực công và lực lượng vũ trang được áp dụng ra sao theo Bộ luật Lao động?"}
+{"id":"perturb_0046_2","base_id":"gold_labor_code_2019_0046","kind":"unaccented_or_abbreviated","question":"BLLD ap dung che do lao dong cho cong chuc, vien chuc, luc luong vu trang nhu the nao?"}
+{"id":"perturb_0051_1","base_id":"gold_labor_code_2019_0051","kind":"paraphrase","question":"Những mục bắt buộc nào phải ghi khi lập hợp đồng lao động?"}
+{"id":"perturb_0051_2","base_id":"gold_labor_code_2019_0051","kind":"unaccented_or_abbreviated","question":"Noi dung bat buoc cua HDLD gom nhung nhom thong tin gi?"}
+{"id":"perturb_0054_1","base_id":"gold_labor_code_2019_0054","kind":"paraphrase","question":"Nếu thời gian thương lượng tập thể đã kết thúc và vẫn chưa thống nhất, kết quả thương lượng được xác định thế nào?"}
+{"id":"perturb_0054_2","base_id":"gold_labor_code_2019_0054","kind":"unaccented_or_abbreviated","question":"Qua han thuong luong tap the ma cac ben chua dong thuan thi co coi la khong thanh khong?"}
+{"id":"perturb_nd_283_2026_0254_1","base_id":"gold_nd_283_2026_0254","kind":"paraphrase","question":"Doanh nghiệp dịch vụ việc làm không gửi thông báo qua sàn giao dịch việc làm quốc gia cho Sở Nội vụ khi bắt đầu hoặc chấm dứt hoạt động thì bị phạt thế nào?"}
+{"id":"perturb_nd_283_2026_0254_2","base_id":"gold_nd_283_2026_0254","kind":"unaccented_or_abbreviated","question":"DN dich vu viec lam khong bao So Noi vu qua san GDVL quoc gia truoc khi bat dau hoac cham dut hoat dong thi bi phat the nao?"}
+{"id":"behavior_01","kind":"repealed_source","question":"Chỉ hỏi quy định lịch sử theo Nghị định 12/2022/NĐ-CP. Người sử dụng lao động giúp việc giữ giấy tờ tùy thân của người giúp việc bị xử phạt thế nào?"}
+{"id":"behavior_02","kind":"repealed_source","question":"Nếu chỉ đối chiếu quy định xử phạt cũ trong Nghị định 12/2022/NĐ-CP thì khoản khắc phục với hành vi không thanh toán tiền tàu xe cho người giúp việc là gì?"}
+{"id":"behavior_03","kind":"effectivity_unknown","question":"Tôi muốn biết văn bản quy định giờ làm cho người chưa đủ 15 tuổi có còn hiệu lực hôm nay không. Nguồn hiện có cho phép xác nhận điều đó không?"}
+{"id":"behavior_04","kind":"effectivity_unknown","question":"Nếu nguồn chưa ghi tình trạng hiệu lực thì có thể khẳng định mức phạt đang áp dụng cho doanh nghiệp dịch vụ việc làm không?"}
+{"id":"behavior_05","kind":"partial_answer","question":"Một người lao động muốn đơn phương nghỉ việc và cũng muốn chuyển tên chủ sở hữu tàu biển. Có thể xác định căn cứ cho từng phần không?"}
+{"id":"behavior_06","kind":"partial_answer","question":"Khi làm thêm ngày thường và khi làm việc ban đêm thì cần xem các yếu tố khác nhau nào để xác định tiền lương?"}
+{"id":"behavior_07","kind":"ambiguous","question":"Thời hạn báo trước là mấy ngày nếu chưa biết ai chấm dứt hợp đồng và cũng chưa biết loại hợp đồng?"}
+{"id":"behavior_08","kind":"ambiguous","question":"Tôi bị cho thôi việc và muốn biết mình được nhận bao nhiêu tiền, nhưng chưa rõ lý do và không có thời gian làm việc cụ thể."}

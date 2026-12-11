@@ -1,0 +1,13 @@
+{
+  "profile_run_id": "docx_nemotron_20261209_f98de17c",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "processed": 3,
+  "checkpointed": 50,
+  "expected": 95,
+  "quota_before": {
+    "used": 47,
+    "limit": 50,
+    "remaining": 3
+  },
+  "generated_at": "2026-12-09T12:16:32.494364+00:00"
+}

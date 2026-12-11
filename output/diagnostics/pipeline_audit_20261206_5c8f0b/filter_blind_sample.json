@@ -1,0 +1,1044 @@
+{
+  "cases": [
+    {
+      "question": "Nếu doanh nghiệp không gia hạn hợp đồng của người đang trong ban lãnh đạo tổ chức đại diện người lao động, biện pháp khắc phục về thời hạn hợp đồng là gì?",
+      "claim": {
+        "text": "Người sử dụng lao động phải gia hạn hợp đồng lao động đến hết nhiệm kỳ cho người lao động là thành viên ban lãnh đạo tổ chức đại diện người lao động tại cơ sở.",
+        "source": "S1",
+        "cited_document_id": "nd_283_2026",
+        "quote": "Buộc người sử dụng lao động gia hạn hợp đồng lao động, hợp đồnglàm việc đã giao kết đến hết nhiệm kỳ"
+      },
+      "source_chunk": {
+        "article": "Điều 39",
+        "article_title": "Vi phạm quy định về bảo đảm thực hiện quyền của tổ chức đại diện người lao động tại cơ sở và hoạt động công đoàn",
+        "clause": "4",
+        "content": "Buộc người sử dụng lao động gia hạn hợp đồng lao động, hợp đồng\nlàm việc đã giao kết đến hết nhiệm kỳ cho người lao động là thành viên ban\nlãnh đạo của tổ chức đại diện người lao động tại cơ sở, cán bộ công đoàn không\nchuyên trách đang trong nhiệm kỳ mà hết hạn hợp đồng lao động, hợp đồng\nlàm việc đối với vi phạm quy định tại điểm d khoản 2 Điều này;",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 53,
+        "page_start": 53,
+        "point": "b",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_01"
+    },
+    {
+      "question": "Theo Nghị định 283/2026/NĐ-CP, hành vi ép hoặc dụ người lao động Việt Nam ở lại nước ngoài trái phép bị xử phạt hành chính ra sao khi không bị truy cứu hình sự?",
+      "claim": {
+        "text": "Hành vi này bị xử phạt theo Nghị định 283/2026/NĐ-CP.",
+        "source": "S2",
+        "cited_document_id": "nd_283_2026",
+        "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự;"
+      },
+      "source_chunk": {
+        "article": "Điều 53",
+        "article_title": "Vi phạm của người lao động Việt Nam đi làm việc ở nước ngoài và tổ chức, cá nhân liên quan khác",
+        "clause": "3",
+        "content": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại\nnước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự;",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 82,
+        "page_start": 82,
+        "point": "c",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_02"
+    },
+    {
+      "question": "Theo Nghị định 283/2026/NĐ-CP, doanh nghiệp cho thuê lại một người lao động quá thời hạn tối đa sẽ bị xử phạt thế nào?",
+      "claim": {
+        "text": "Theo Nghị định 283/2026/NĐ-CP, doanh nghiệp cho thuê lại một người lao động quá thời hạn tối đa sẽ bị phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng.",
+        "source": "S2",
+        "cited_document_id": "283/2026/NĐ-CP",
+        "quote": "Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với doanh nghiệp cho thuê lại lao động"
+      },
+      "source_chunk": {
+        "article": "Điều 19",
+        "article_title": "Vi phạm quy định về cho thuê lại lao động",
+        "clause": "6",
+        "content": "Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với doanh nghiệp\ncho thuê lại lao động có một trong các hành vi sau đây:",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 22,
+        "page_start": 22,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_03"
+    },
+    {
+      "question": "Người lao động tăng ca vào ngày làm việc bình thường được trả tối thiểu bao nhiêu so với đơn giá lương của công việc đó?",
+      "claim": {
+        "text": "Tối thiểu này cũng có thể là 200% hoặc 300% tùy thuộc vào loại ngày làm thêm.",
+        "source": "S1",
+        "cited_document_id": "nd_145_2020",
+        "quote": "mức ít nhât bằng 200% so với tiền lương giờ thực trả của công việc đang làm vào ngày làm việc bình thường, áp dụng đối với giờ làm thêm vào ngày nghĩ hẳng tuân; mức ít nhât bằng 300% so với tiền lương giờ thực trả của công việc đang làm vào ngày làm việc bình thường, áp dụng đồi với giờ làm thêm vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương, chưa kể tiền lương của ngày nghĩ lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày."
+      },
+      "source_chunk": {
+        "article": "Điều 55",
+        "article_title": "Tiền lương làm thêm giờ",
+        "clause": "2",
+        "content": "Đối với người lao động hưởng lương theo sản phẩm, được trả lương\nlàm thêm giờ khi làm việc ngoài thời giờ làm việc bình thường đề làm thêm\nsố lượng, khói lượng sản phẩm ngoài số lượng, khối lượng sản phẩm theo\nđịnh mức lao động theo thỏa thuận với người sử dụng lao động và được tính\ntheo công thức sau:\nTiền Đơn giá tiền lương sản Mức ít nhất 150% Số sản\nlươnglàm = phẩmcủangàylàm việc x hoặc200%hoặc x phẩm làm\nthêm giờ bình thường 300% thêm\nTrong đó:\nMức ít nhất bằng 150% so với đơn giá tiền lương sản phẩm của ngày làm\nviệc bình thường, áp dụng đối với sản phẩm làm thêm vào ngày thường; mức\nít nhât bằng 200% so với đơn giá tiền lương sản phầm của ngày làm việc bình\nthường, áp dụng đối với sản phẩm làm thêm vào ngày nghỉ hằng tuần; mức ít\nnhất băng 3007 so với đơn giá tiên lương sản phâm của ngày làm việc bình\nthường, áp dụng đôi với sản phâm làm thêm vào ngày nghỉ lễ, tết, ngày nghỉ\ncó hưởng lương.\n„ 3. Người lao động làm thêm giờ vào ngày lễ, tết trùng vào ngày nghỉ\nhăng tuân thì được trả lương làm thêm giờ vào ngày nghỉ lê, tết. Trường hợp\nlàm thêm giờ vào ngày nghỉ bù khi ngày lễ, tết trùng vào ngày nghỉ hăng tuần\nthì người lao động được trả lương làm thêm giờ vào ngày nghỉ hằng tuần.",
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 42,
+        "page_start": 41,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_04"
+    },
+    {
+      "question": "Khi doanh nghiệp tổ chức làm thêm vượt mức thông thường trong trường hợp được phép, phải gửi thông báo bằng văn bản cho cơ quan nào?",
+      "claim": {
+        "text": "Người sử dụng lao động phải thông báo bằng văn bản cho cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "người sử dụng lao động phải thông báo bằng văn bản cho cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh"
+      },
+      "source_chunk": {
+        "article": "Điều 107",
+        "article_title": "Làm thêm giờ",
+        "clause": "4",
+        "content": "Khi tổ chức làm thêm giờ theo quy định tại khoản 3 Điều này, người sử\ndụng lao động phải thông báo bằng văn bản cho cơ quan chuyên môn về lao động\nthuộc Ủy ban nhân dân cấp tỉnh.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 42,
+        "page_start": 42,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_05"
+    },
+    {
+      "question": "Những nhóm thông tin nào bắt buộc phải có trong một hợp đồng lao động?",
+      "claim": {
+        "text": "Hợp đồng lao động cần có thông tin về số điện thoại, địa chỉ thư điện tử (nếu có) của người lao động.",
+        "source": "S5",
+        "cited_document_id": "tt_10_2020",
+        "quote": "Họ tên, ngày tháng năm sinh, giới tính, địa chỉ nơi cư trú, số điện thoại, địa chỉ thư điện tử (nếu có)..."
+      },
+      "source_chunk": {
+        "article": "Điều 3",
+        "article_title": "Nội dung chủ yếu của hợp đồng lao động",
+        "clause": "2",
+        "content": "Họ tên, ngày tháng năm sinh, giới tính, địa chỉ nơi cư trú, số điện thoại,\nđịa chỉ thư điện tử (nếu có), số thẻ Căn cước công dân hoặc Chứng minh nhân\ndân hoặc hộ chiếu do cơ quan có thẩm quyền cấp của người giao kết hợp đồng\nlao động bên phía người lao động theo quy định tại khoản 4 Điều 18 của Bộ luật\nLao động;",
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 3,
+        "page_start": 3,
+        "point": "a",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_06"
+    },
+    {
+      "question": "Nếu người thuê giúp việc gia đình không thanh toán đầy đủ tiền đi đường cho họ, biện pháp khắc phục theo Nghị định 283/2026/NĐ-CP là gì?",
+      "claim": {
+        "text": "Theo Nghị định 283/2026/NĐ-CP, người sử dụng lao động phải trả đủ tiền tàu xe đi đường cho lao động là người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này.",
+        "source": "S3",
+        "cited_document_id": "nd_283_2026",
+        "quote": "Buộc người sử dụng lao động trả đủ tiền tàu xe đi đường cho lao động là người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này"
+      },
+      "source_chunk": {
+        "article": "Điều 28",
+        "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+        "clause": "5",
+        "content": "Buộc người sử dụng lao động trả đủ tiền tàu xe đi đường cho lao động\nlà người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm b khoản 1\nĐiều này;",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 34,
+        "page_start": 34,
+        "point": "b",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_07"
+    },
+    {
+      "question": "Doanh nghiệp tạm chuyển người lao động sang công việc khác với hợp đồng không đúng quy định thì bị phạt thế nào theo Nghị định 283/2026/NĐ-CP?",
+      "claim": {
+        "text": "Doanh nghiệp tạm chuyển người lao động làm công việc khác so với hợp đồng lao động mà không báo trước 03 ngày làm việc hoặc không thông báo rõ thời hạn làm tạm thời hoặc bố trí công việc không phù hợp với sức khỏe, giới tính của người lao động sẽ bị phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng.",
+        "source": "S1",
+        "cited_document_id": "nd_283_2026",
+        "quote": "Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với người sử dụng lao động có hành vi tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động nhưng không báo cho người lao động trước 03 ngày làm việc hoặc không thông báo hoặc thông báo không rõ thời hạn làm tạm thời hoặc bố trí công việc không phù hợp với sức khỏe, giới tính của người lao động."
+      },
+      "source_chunk": {
+        "article": "Điều 17",
+        "article_title": "Vi phạm quy định về thực hiện hợp đồng lao động",
+        "clause": "1",
+        "content": "Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với người sử dụng\nlao động có hành vi tạm thời chuyển người lao động làm công việc khác so với\nhợp đồng lao động nhưng không báo cho người lao động trước 03 ngày làm việc\nhoặc không thông báo hoặc thông báo không rõ thời hạn làm tạm thời hoặc bố trí\ncông việc không phù hợp với sức khỏe, giới tính của người lao động.",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 17,
+        "page_start": 17,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_08"
+    },
+    {
+      "question": "Bộ luật Lao động quy định những nghĩa vụ cơ bản nào của người lao động?",
+      "claim": {
+        "text": "Người lao động có nghĩa vụ thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động."
+      },
+      "source_chunk": {
+        "article": "Điều 5",
+        "article_title": "Quyền và nghĩa vụ của người lao động",
+        "clause": "2",
+        "content": "Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề\nnghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh\nlao động.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 4,
+        "page_start": 4,
+        "point": "c",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_09"
+    },
+    {
+      "question": "Người lao động tăng ca vào ngày làm việc bình thường được trả tối thiểu bao nhiêu so với đơn giá lương của công việc đó?",
+      "claim": {
+        "text": "Người lao động tăng ca vào ngày làm việc bình thường được trả tối thiểu bằng 150% so với tiền lương giờ thực trả của công việc đang làm vào ngày làm việc bình thường.",
+        "source": "S1",
+        "cited_document_id": "nd_145_2020",
+        "quote": "Mức ít nhất bằng 150% so với tiền lương giờ thực trả của công việc đang làm vào ngày làm việc bình thường, áp dụng đối với giờ làm thêm vào ngày thường."
+      },
+      "source_chunk": {
+        "article": "Điều 55",
+        "article_title": "Tiền lương làm thêm giờ",
+        "clause": "2",
+        "content": "Đối với người lao động hưởng lương theo sản phẩm, được trả lương\nlàm thêm giờ khi làm việc ngoài thời giờ làm việc bình thường đề làm thêm\nsố lượng, khói lượng sản phẩm ngoài số lượng, khối lượng sản phẩm theo\nđịnh mức lao động theo thỏa thuận với người sử dụng lao động và được tính\ntheo công thức sau:\nTiền Đơn giá tiền lương sản Mức ít nhất 150% Số sản\nlươnglàm = phẩmcủangàylàm việc x hoặc200%hoặc x phẩm làm\nthêm giờ bình thường 300% thêm\nTrong đó:\nMức ít nhất bằng 150% so với đơn giá tiền lương sản phẩm của ngày làm\nviệc bình thường, áp dụng đối với sản phẩm làm thêm vào ngày thường; mức\nít nhât bằng 200% so với đơn giá tiền lương sản phầm của ngày làm việc bình\nthường, áp dụng đối với sản phẩm làm thêm vào ngày nghỉ hằng tuần; mức ít\nnhất băng 3007 so với đơn giá tiên lương sản phâm của ngày làm việc bình\nthường, áp dụng đôi với sản phâm làm thêm vào ngày nghỉ lễ, tết, ngày nghỉ\ncó hưởng lương.\n„ 3. Người lao động làm thêm giờ vào ngày lễ, tết trùng vào ngày nghỉ\nhăng tuân thì được trả lương làm thêm giờ vào ngày nghỉ lê, tết. Trường hợp\nlàm thêm giờ vào ngày nghỉ bù khi ngày lễ, tết trùng vào ngày nghỉ hăng tuần\nthì người lao động được trả lương làm thêm giờ vào ngày nghỉ hằng tuần.",
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 42,
+        "page_start": 41,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_10"
+    },
+    {
+      "question": "Khi thuê người dưới 15 tuổi vẫn đang đi học, người sử dụng lao động phải bố trí giờ làm ra sao?",
+      "claim": {
+        "text": "Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại khoản 1 Điều 146 của Bộ luật Lao động.",
+        "source": "S1",
+        "cited_document_id": "09/2020/TT-BLĐTBXH",
+        "quote": "Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại khoản 1 Điều 146 của Bộ luật Lao động. Người chưa đủ 15 tuổi vừa làm việc vừa học tập hoặc có nhu cầu học tập thì việc bố trí thời gian làm việc phải đảm bảo không ảnh hưởng đến thời gian học tập của người chưa đủ 15 tuổi."
+      },
+      "source_chunk": {
+        "article": "Điều 3",
+        "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "2",
+        "content": "Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại\nkhoản 1 Điều 146 của Bộ luật Lao động. Người chưa đủ 15 tuổi vừa làm việc\nvừa học tập hoặc có nhu cầu học tập thì việc bố trí thời giờ làm việc phải bảo\nđảm không ảnh hưởng đến thời gian học tập của người chưa đủ 15 tuổi.",
+        "document_id": "tt_09_2020",
+        "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+        "document_number": "09/2020/TT-BLĐTBXH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 2,
+        "page_start": 2,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_11"
+    },
+    {
+      "question": "Những nhóm thông tin nào bắt buộc phải có trong một hợp đồng lao động?",
+      "claim": {
+        "text": "Hợp đồng lao động cũng bắt buộc phải có thông tin về số thẻ Căn cước công dân hoặc Chứng minh nhân dân hoặc hộ chiếu của người lao động.",
+        "source": "S4",
+        "cited_document_id": "tt_10_2020",
+        "quote": "Thông tin về họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, số thẻ Căn cước công dân hoặc Chứng minh nhân dân hoặc hộ chiếu của người giao kết hợp đồng lao động bên phía người lao động"
+      },
+      "source_chunk": {
+        "article": "Điều 3",
+        "article_title": "Nội dung chủ yếu của hợp đồng lao động",
+        "clause": "2",
+        "content": "Thông tin về họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, số thẻ\nCăn cước công dân hoặc Chứng minh nhân dân hoặc hộ chiếu của người giao kết\nhợp đồng lao động bên phía người lao động và một số thông tin khác, gồm:",
+        "document_id": "tt_10_2020",
+        "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+        "document_number": "10/2020/TT-BLĐTBXH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 3,
+        "page_start": 3,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_12"
+    },
+    {
+      "question": "Khi hòa giải tranh chấp lao động tập thể về lợi ích không thành hoặc hòa giải viên không tiến hành đúng hạn, bên người lao động có thể bắt đầu thủ tục đình công không?",
+      "claim": {
+        "text": "Khi hết thời hạn quy định tại khoản 2 Điều 197 của Bộ luật Lao động mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều 197 của Bộ luật Lao động mà Ban trọng tài không ra quyết định giải quyết tranh chấp, tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.",
+        "source": "S2",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Khi hết thời hạn quy định tại khoản 2 Điều này mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều này mà Ban trọng tai không ra quyết định giải quyết tranh chấp hoặc người sử dụng lao động là bên tranh chấp không thực hiện quyết định giải quyết tranh chấp của Ban trọng tai lao động thì tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công."
+      },
+      "source_chunk": {
+        "article": "Điều 197",
+        "article_title": "Giải quyết tranh chấp lao động tập thể về lợi ích của Hội đồng trọng tài lao động",
+        "clause": "4",
+        "content": "Khi các bên lựa chọn giải quyết tranh chấp thông qua Hội đồng trọng tài\nlao động theo quy định tại Điều này thì tổ chức đại diện người lao động không\nđược tiến hành đình công trong thời gian Hội đồng trọng tài lao động đang tiến\nhành giải quyết tranh chấp.\nKhi hết thời hạn quy định tại khoản 2 Điều này mà Ban trọng tài lao động\nkhông được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều này mà Ban\ntrọng tài không ra quyết định giải quyết tranh chấp hoặc người sử dụng lao động là\nbên tranh chấp không thực hiện quyết định giải quyết tranh chấp của Ban trọng tài\nlao động thì tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành\nthủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 77,
+        "page_start": 76,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_13"
+    },
+    {
+      "question": "Khi sử dụng người dưới 15 tuổi, người sử dụng lao động phải bảo đảm môi trường làm việc và an toàn phù hợp với lứa tuổi như thế nào?",
+      "claim": {
+        "text": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi."
+      },
+      "source_chunk": {
+        "article": "Điều 145",
+        "article_title": "Sử dụng người chưa đủ 15 tuổi làm việc",
+        "clause": "1",
+        "content": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 55,
+        "page_start": 55,
+        "point": "d",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_14"
+    },
+    {
+      "question": "Trong quan hệ lao động, người lao động có quyền lập hoặc tham gia tổ chức đại diện của mình không?",
+      "claim": {
+        "text": "Người lao động có quyền lập hoặc tham gia tổ chức đại diện của mình.",
+        "source": "S2",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Thành lập, gia nhập, hoạt động trong tổ chức đại diện người lao động"
+      },
+      "source_chunk": {
+        "article": "Điều 5",
+        "article_title": "Quyền và nghĩa vụ của người lao động",
+        "clause": "1",
+        "content": "Thành lập, gia nhập, hoạt động trong tổ chức đại diện người lao động, tổ\nchức nghề nghiệp và tổ chức khác theo quy định của pháp luật; yêu cầu và tham\ngia đối thoại, thực hiện quy chế dân chủ, thương lượng tập thể với người sử dụng\nlao động và được tham vấn tại nơi làm việc để bảo vệ quyền và lợi ích hợp pháp,\nchính đáng của mình; tham gia quản lý theo nội quy của người sử dụng lao động;",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 4,
+        "page_start": 3,
+        "point": "c",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_15"
+    },
+    {
+      "question": "Sau khi nhận được yêu cầu giải quyết tranh chấp lao động cá nhân, ban trọng tài phải được thành lập trong thời hạn bao lâu?",
+      "claim": {
+        "text": "Ban trọng tai lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.",
+        "source": "S4",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp."
+      },
+      "source_chunk": {
+        "article": "Điều 197",
+        "article_title": "Giải quyết tranh chấp lao động tập thể về lợi ích của Hội đồng trọng tài lao động",
+        "clause": "2",
+        "content": "Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải\nquyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tài lao động phải\nđược thành lập để giải quyết tranh chấp.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 76,
+        "page_start": 76,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_16"
+    },
+    {
+      "question": "Thế nào là thời giờ làm thêm khi doanh nghiệp đã quy định giờ làm việc bình thường trong nội quy?",
+      "claim": {
+        "text": "Thời gian làm thêm giờ là khoảng thời gian làm việc ngoài thời giờ làm việc bình thường theo quy định của pháp luật, thỏa ước lao động tập thể hoặc nội quy lao động.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Thời gian làm thêm giờ là khoảng thời gian làm việc ngoài thời giờ làm việc bình thường theo quy định của pháp luật, thỏa ước lao động tập thể hoặc nội quy lao động."
+      },
+      "source_chunk": {
+        "article": "Điều 107",
+        "article_title": "Làm thêm giờ",
+        "clause": "1",
+        "content": "Thời gian làm thêm giờ là khoảng thời gian làm việc ngoài thời giờ làm\nviệc bình thường theo quy định của pháp luật, thỏa ước lao động tập thể hoặc nội\nquy lao động.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 41,
+        "page_start": 41,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_17"
+    },
+    {
+      "question": "Người được giao quyền ký hợp đồng lao động thay người khác có được chuyển quyền ký đó cho một người thứ ba không?",
+      "claim": {
+        "text": "Người được giao quyền ký hợp đồng lao động không được chuyển quyền ký đó cho một người thứ ba.",
+        "source": "S2",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động."
+      },
+      "source_chunk": {
+        "article": "Điều 18",
+        "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+        "clause": "5",
+        "content": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền\nlại cho người khác giao kết hợp đồng lao động.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 8,
+        "page_start": 8,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_18"
+    },
+    {
+      "question": "Khi giải quyết tranh chấp lao động, một bên có thể cử người đại diện tham gia thay vì trực tiếp có mặt không?",
+      "claim": {
+        "text": "Một bên trong tranh chấp lao động có thể cử người đại diện tham gia phiên họp giải quyết tranh chấp thay vì trực tiếp có mặt.",
+        "source": "S3",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Trực tiếp hoặc thông qua đại diện để tham gia vào quá trình giải quyết"
+      },
+      "source_chunk": {
+        "article": "Điều 182",
+        "article_title": "Quyền và nghĩa vụ của hai bên trong giải quyết tranh chấp lao động",
+        "clause": "1",
+        "content": "Trực tiếp hoặc thông qua đại diện để tham gia vào quá trình giải quyết;",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 69,
+        "page_start": 69,
+        "point": "a",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_19"
+    },
+    {
+      "question": "Trong quan hệ lao động, người lao động có quyền lập hoặc tham gia tổ chức đại diện của mình không?",
+      "claim": {
+        "text": "Người lao động có quyền thành lập, gia nhập và tham gia hoạt động của tổ chức đại diện người lao động tại doanh nghiệp.",
+        "source": "S3",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người lao động trong doanh nghiệp có quyền thành lập, gia nhập và tham gia hoạt động của tổ chức của người lao động tại doanh nghiệp"
+      },
+      "source_chunk": {
+        "article": "Điều 170",
+        "article_title": "Quyền thành lập, gia nhập và tham gia hoạt động của tổ chức đại diện người lao động tại cơ sở",
+        "clause": "2",
+        "content": "Người lao động trong doanh nghiệp có quyền thành lập, gia nhập và tham\ngia hoạt động của tổ chức của người lao động tại doanh nghiệp theo quy định tại\ncác điều 172, 173 và 174 của Bộ luật này.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 63,
+        "page_start": 63,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_20"
+    },
+    {
+      "question": "Trưởng Công an cấp xã có thẩm quyền xử phạt như thế nào đối với vi phạm hành chính trong lĩnh vực lao động theo Nghị định 283/2026/NĐ-CP?",
+      "claim": {
+        "text": "Trưởng Công an cấp xã có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực lao động.",
+        "source": "S3",
+        "cited_document_id": "nd_283_2026",
+        "quote": "Trưởng Công an cấp xã có quyền:"
+      },
+      "source_chunk": {
+        "article": "Điều 58",
+        "article_title": "Thẩm quyền xử phạt của Công an nhân dân",
+        "clause": "4",
+        "content": "Trưởng Công an cấp xã có quyền:",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 87,
+        "page_start": 87,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_21"
+    },
+    {
+      "question": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định những nội dung gì về phí thành viên và quản lý tài chính?",
+      "claim": {
+        "text": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định về phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản, tài chính của tổ chức.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản,tài chính của tổ chức."
+      },
+      "source_chunk": {
+        "article": "Điều 174",
+        "article_title": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+        "clause": "1",
+        "content": "Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản,\ntài chính của tổ chức.\nViệc thu, chi tài chính của tổ chức của người lao động tại doanh nghiệp phải được\ntheo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức;",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 65,
+        "page_start": 65,
+        "point": "g",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_22"
+    },
+    {
+      "question": "Hệ thống thông tin và cơ sở dữ liệu phục vụ hợp đồng lao động điện tử phải tuân theo khung kiến trúc và các tiêu chuẩn kỹ thuật nào?",
+      "claim": {
+        "text": "Hạ tằng kỹ thuật Nền tảng hợp đồng lao động điện tử bao gồm hệ thống máy chủ, máy trạm, các thiết bị bảo đảm kết nối mạng, thiết bị bảo đảm an toàn, an ninh mạng, thiết bị mã hóa, thiết bị lưu trữ, hệ thống đường truyền kết nối Internet và các thiết bị khác.",
+        "source": "S4",
+        "cited_document_id": "nd_337_2025",
+        "quote": "Hạ tằng kỹ thuật Nền tảng hợp đồng lao động điện tử bao gồm: hệ thống máy chủ, máy trạm, các trang thiết bị bảo đảm kết nối mạng, thiết bị bảo đảm an toàn, an ninh mạng, thiết bị mã hóa, thiết bị lưu trữ, hệ thống đường truyền kết nối Internet và các thiết bị khác."
+      },
+      "source_chunk": {
+        "article": "Điều 13",
+        "article_title": "Hạ tằng kỹ thuật Nền tảng hợp đồng lao động điện tử",
+        "clause": "1",
+        "content": "Hạ tằng kỹ thuật Nền tảng hợp đồng lao động điện tử bao gỒm: hệ thống\nmáy chủ, máy trạm, các trang thiệt bị bảo đám kêt nôi mạng, thiệt bị bảo đảm\nan toàn, an ninh mạng, thiêt bị mã hóa, thiêt bị lưu trữ, hệ thông đường truyền\nkêt nôi Internet và các thiêt bị khác.",
+        "document_id": "nd_337_2025",
+        "document_name": "Nghị định 337/2025/NĐ-CP",
+        "document_number": "337/2025/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 8,
+        "page_start": 8,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_23"
+    },
+    {
+      "question": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính không?",
+      "claim": {
+        "text": "Phần phụ lục ký kèm có giá trị pháp lý như hợp đồng lao động chính.",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động."
+      },
+      "source_chunk": {
+        "article": "Điều 22",
+        "article_title": "Phụ lục hợp đồng lao động",
+        "clause": "1",
+        "content": "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu\nlực như hợp đồng lao động.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 10,
+        "page_start": 10,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_24"
+    },
+    {
+      "question": "Người sử dụng lao động phải tuân thủ những nhóm quy định pháp luật nào về việc làm, bảo hiểm và an toàn lao động?",
+      "claim": {
+        "text": "Người sử dụng lao động cũng phải tuân thủ quy định về an toàn và vệ sinh lao động.",
+        "source": "S3",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động."
+      },
+      "source_chunk": {
+        "article": "Điều 132",
+        "article_title": "Tuân thủ pháp luật về an toàn, vệ sinh lao động",
+        "clause": null,
+        "content": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên\nquan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về\nan toàn, vệ sinh lao động.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 51,
+        "page_start": 50,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_25"
+    },
+    {
+      "question": "Nhà nước ưu tiên những hình thức hỗ trợ vốn và tín dụng nào cho giải phóng mặt bằng và xây dựng hạ tầng khu công nghệ cao?",
+      "claim": {
+        "text": "Nhà nước ưu tiên hỗ trợ vốn đầu tư phát triển từ ngân sách nhà nước, vốn hỗ trợ phát triển chính thức (ODA), hỗ trợ tín dụng, cập bù lãi suất tín dụng ưu đãi và các hỗ trợ khác theo quy định của pháp luật để chuẩn bị đầu tư, giải phóng mặt bằng, xây dựng hệ thống kết nối hạ tầng kỹ thuật, hạ tầng xã hội, kết nối hạ tầng phục vụ phát triển khoa học và công nghệ trong khu công nghệ cao.",
+        "source": "S1",
+        "cited_document_id": "nd_10_2024",
+        "quote": "Nhà nước ưu tiên hỗ trợ vốn đầu tư phát triển từ ngân sách nhà nước, vôn hỗ trợ phát triển chính thức (ODA), hỗ trợ tín dụng, cập bù lãi suât tín dụng ưu đãi và các hỗ trợ khác theo quy định của pháp luật đề chuân bị đâu tư, giải phóng mặt băng, xây dựng hệ thông kêt câu hạ tâng kỹ thuật, hạ tâng xã hội, kêt câu hạ tâng phục vụ phát triên khoa học và công nghệ trong khu công nghệ cao."
+      },
+      "source_chunk": {
+        "article": "Điều 10",
+        "article_title": "Các nguồn vốn để đầu tư xây dựng, phát triển khu công nghệ cao",
+        "clause": "2",
+        "content": "Nhà nước ưu tiên hỗ trợ vốn đầu tư phát triển từ ngân sách nhà nước,\nvôn hỗ trợ phát triển chính thức (ODA), hỗ trợ tín dụng, cập bù lãi suât tín dụng\nưu đãi và các hỗ trợ khác theo quy định của pháp luật đề chuân bị đâu tư, giải\nphóng mặt băng, xây dựng hệ thông kêt câu hạ tâng kỹ thuật, hạ tâng xã hội,\nkêt câu hạ tâng phục vụ phát triên khoa học và công nghệ trong khu công nghệ cao.\nlà",
+        "document_id": "nd_10_2024",
+        "document_name": "Nghị định 10/2024/NĐ-CP",
+        "document_number": "10/2024/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 11,
+        "page_start": 10,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_26"
+    },
+    {
+      "question": "Các quyền và nghĩa vụ trong thời gian thực hiện hợp đồng lao động bị tuyên vô hiệu từng phần được giải quyết thế nào trước khi phần sai được sửa?",
+      "claim": {
+        "text": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu làm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đến khi hợp đồng lao động được sửa đổi, bổ sung được giải quyết theo thỏa ước lao động tập thể đang áp dụng, trường hợp không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật.",
+        "source": "S1",
+        "cited_document_id": "nd_145_2020",
+        "quote": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu làm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đên khi hợp đồng lao động được sửa đôi, bô sung thì được giải quyết theo thỏa ước lao động tập thê đang áp dụng, trường hợp không có thỏa ước lao động tập thê thì thực hiện theo quy định của pháp luật."
+      },
+      "source_chunk": {
+        "article": "Điều 9",
+        "article_title": "Xử lý hợp đồng lao động vô hiệu từng phần",
+        "clause": "2",
+        "content": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu\nlàm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đên khi hợp\nđồng lao động được sửa đôi, bô sung thì được giải quyết theo thỏa ước lao\nđộng tập thê đang áp dụng, trường hợp không có thỏa ước lao động tập thê thì\nthực hiện theo quy định của pháp luật.\nTrường hợp hợp đồng lao động bị tuyên bố vô hiệu có tiền lương thấp\nhơn so với quy định của pháp luật về lao động, thỏa ước lao động tập thê đang\náp dụng thì hai bên phải thỏa thuận lại mức lương cho đúng quy định và\nngười sử dụng lao động có trách nhiệm xác định phân chênh lệch giữa tiền\nlương đã thỏa thuận lại so với tiền lương trong hợp đồng lao động bị tuyên bô\nvô hiệu đề hoàn trả cho người lao động tương ứng với thời gian làm việc thực\ntế theo hợp đông lao động bị tuyên bó vô hiệu.",
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 10,
+        "page_start": 10,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_27"
+    },
+    {
+      "question": "Số ngày nghỉ hằng năm được tính thế nào cho người bắt đầu làm việc khi tháng đó chỉ làm một phần thời gian?",
+      "claim": {
+        "text": "Nếu người lao động làm việc chưa đủ tháng nhưng tổng số ngày làm việc và ngày nghỉ chiếm tỷ lệ từ 50% số ngày làm việc bình thường trong tháng, tháng đó được tính là 1 tháng để tính ngày nghỉ hằng năm.",
+        "source": "S1",
+        "cited_document_id": "145/2020/NĐ-CP",
+        "quote": "Trường hợp người lao động làm việc chưa đủ tháng, nếu tổng số ngàylàm việc và ngày nghỉ có hưởng lương của người lao động (nghỉ lễ, tết, nghỉhăng năm, nghỉ việc riêng có hưởng lương theo Điêu ] 12, Điêu 113, Điều 114và Điêu 115 của Bộ luật Lao động) chiếm tỷ lệ từ 50% sô ngày làm việc bìnhthường trong tháng theo thỏa thuận thì tháng đó được tính là 01 tháng làmviệc đê tính ngày nghỉ hăng năm."
+      },
+      "source_chunk": {
+        "article": "Điều 66",
+        "article_title": "Cách tính ngày nghĩ hằng năm trong một số trường hợp đặc biệt",
+        "clause": "2",
+        "content": "Trường hợp người lao động làm việc chưa đủ tháng, nếu tổng số ngày\nlàm việc và ngày nghỉ có hưởng lương của người lao động (nghỉ lễ, tết, nghỉ\nhăng năm, nghỉ việc riêng có hưởng lương theo Điêu ] 12, Điêu 113, Điều 114\nvà Điêu 115 của Bộ luật Lao động) chiếm tỷ lệ từ 50% sô ngày làm việc bình\nthường trong tháng theo thỏa thuận thì tháng đó được tính là 01 tháng làm\nviệc đê tính ngày nghỉ hăng năm.",
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 48,
+        "page_start": 48,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_28"
+    },
+    {
+      "question": "Việc bồi dưỡng bằng hiện vật cho người lao động phải được bố trí vào thời điểm nào trong ca hoặc ngày làm việc và phải bảo đảm những yêu cầu gì?",
+      "claim": {
+        "text": "Việc bồi dưỡng bằng hiện vật phải được bố trí trong ca hoặc ngày làm việc.",
+        "source": "S1",
+        "cited_document_id": "24/2022/TT-BLĐTBXH",
+        "quote": "Việc tổ chức bồi dưỡng bằng hiện vật phải thực hiện trong ca, ngày làm việc"
+      },
+      "source_chunk": {
+        "article": "Điều 5",
+        "article_title": "Nguyên tắc tổ chức bồi dưỡng bằng hiện vật",
+        "clause": "1",
+        "content": "Việc tổ chức bồi dưỡng bằng hiện vật phải thực hiện trong ca, ngày làm\nviệc, bảo đảm thuận tiện, an toàn, vệ sinh thực phẩm. Trường hợp người lao\nđộng làm công việc lưu động, phân tán, ít người hoặc các công việc khác có tổ\nchức lao động không ồn định mà không thể tổ chức bồi dưỡng tập trung tại chỗ,\nngười sử dụng lao động phải cấp hiện vật cho người lao động đề người lao động\ncó trách nhiệm tự bồi dưỡng theo quy định. Trong trường hợp này, người sử\ndụng lao động phải lập danh sách cấp phát, có ký nhận của người lao động:\nthường xuyên kiểm tra việc thực hiện bồi dưỡng của người lao động.",
+        "document_id": "tt_24_2022",
+        "document_name": "Thông tư 24/2022/TT-BLĐTBXH",
+        "document_number": "24/2022/TT-BLĐTBXH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 2,
+        "page_start": 2,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_29"
+    },
+    {
+      "question": "Người sử dụng lao động kê khai thiếu người phải tham gia bảo hiểm xã hội bắt buộc thì bị buộc thực hiện những biện pháp khắc phục nào theo Nghị định 283/2026/NĐ-CP?",
+      "claim": {
+        "text": "Người sử dụng lao động bị buộc đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng và nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội.",
+        "source": "S5",
+        "cited_document_id": "283/2026/NĐ-CP",
+        "quote": "đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng"
+      },
+      "source_chunk": {
+        "article": "Điều 43",
+        "article_title": "Vi phạm về chậm đóng bảo hiểm xã hội bắt buộc",
+        "clause": "4",
+        "content": "Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký\nđầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động;\nđóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng\n0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày\nchậm đóng vào quỹ bảo hiểm xã hội đối với hành vi vi phạm quy định tại\nkhoản 2 Điều này;",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 58,
+        "page_start": 58,
+        "point": "a",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_30"
+    },
+    {
+      "question": "Nội quy lao động có phải nêu rõ những hành vi vi phạm kỷ luật và hình thức xử lý tương ứng không?",
+      "claim": {
+        "text": "Nội quy lao động phải nêu rõ những hành vi vi phạm kỷ luật và hình thức xử lý tương ứng.",
+        "source": "S3",
+        "cited_document_id": "nd_145_2020",
+        "quote": "Các hành vi ví phạm kỷ luật lao động của người lao động và các hình thức xử lý kỷ luật lao động: quy định cụ thê hành vi vì phạm kỷ luật lao động; hình thức xứ lý kỷ luật lao động tương ứng với hành vi vi phạm;"
+      },
+      "source_chunk": {
+        "article": "Điều 69",
+        "article_title": "Nội quy lao động",
+        "clause": "2",
+        "content": "Các hành vi ví phạm kỷ luật lao động của người lao động và các hình\nthức xử lý kỹ luật lao động: quy định cụ thê hành vi vì phạm kỷ luật lao động;\nhình thức xứ lý kỷ luật lao động tương ứng với hành vi vi phạm;",
+        "document_id": "nd_145_2020",
+        "document_name": "Nghị định 145/2020/NĐ-CP",
+        "document_number": "145/2020/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 50,
+        "page_start": 50,
+        "point": "g",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_31"
+    },
+    {
+      "question": "Nghị định 12/2022/NĐ-CP tính mức phạt như thế nào khi doanh nghiệp dịch vụ nhận tiền người lao động đóng quỹ hỗ trợ việc làm ngoài nước nhưng không nộp vào quỹ?",
+      "claim": {
+        "text": "Phạt tiền từ 20% đến 30% tổng số tiền phải đóng vào Quỹ hỗ trợ việc làm ngoài nước theo quy định của pháp luật tại thời điểm lập biên bản vi phạm hành chính nhưng không quá 200.000.000 đồng khi có hành vi không đóng hoặc đóng không đầy đủ vào Quỹ hỗ trợ việc làm ngoài nước theo quy định của pháp luật.",
+        "source": "S3",
+        "cited_document_id": "nd_283_2026",
+        "quote": "Phạt tiền từ 20% đến 30% tổng số tiền phải đóng vào Quỹ hỗ trợ việc làm ngoài nước theo quy định của pháp luật tại thời điểm lập biên bản vi phạm hành chính nhưng không quá 200.000.000 đồng khi có hành vi không đóng hoặc đóng không đầy đủ vào Quỹ hỗ trợ việc làm ngoài nước theo quy định của pháp luật."
+      },
+      "source_chunk": {
+        "article": "Điều 49",
+        "article_title": "Vi phạm của doanh nghiệp hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng (sau đây viết tắt là doanh nghiệp dịch vụ)",
+        "clause": "3",
+        "content": "Phạt tiền từ 20% đến 30% tổng số tiền phải đóng vào Quỹ hỗ trợ việc\nlàm ngoài nước theo quy định của pháp luật tại thời điểm lập biên bản vi phạm\nhành chính nhưng không quá 200.000.000 đồng khi có hành vi không đóng\nhoặc đóng không đầy đủ vào Quỹ hỗ trợ việc làm ngoài nước theo quy định của\npháp luật.",
+        "document_id": "nd_283_2026",
+        "document_name": "Nghị định 283/2026/NĐ-CP",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "effective_to": null,
+        "page_end": 69,
+        "page_start": 69,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_32"
+    },
+    {
+      "question": "Những chủ thể nào có trách nhiệm tuân thủ quy định về an toàn và vệ sinh lao động trong hoạt động sản xuất kinh doanh?",
+      "claim": {
+        "text": "Người sử dụng lao động có trách nhiệm tuân thủ quy định về an toàn và vệ sinh lao động.",
+        "source": "S4",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người sử dụng lao động có trách nhiệm thực hiện đầy đủ các giải pháp nhằm bảo đảm an toàn, vệ sinh lao động tại nơi làm việc."
+      },
+      "source_chunk": {
+        "article": "Điều 134",
+        "article_title": "Bảo đảm an toàn, vệ sinh lao động tại nơi làm việc",
+        "clause": "1",
+        "content": "Người sử dụng lao động có trách nhiệm thực hiện đầy đủ các giải pháp\nnhằm bảo đảm an toàn, vệ sinh lao động tại nơi làm việc.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 51,
+        "page_start": 51,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_33"
+    },
+    {
+      "question": "Khi doanh nghiệp tổ chức làm thêm vượt mức thông thường trong trường hợp được phép, phải gửi thông báo bằng văn bản cho cơ quan nào?",
+      "claim": {
+        "text": "Trường hợp người sử dụng lao động đặt trụ sở chính hoặc tổ chức làm thêm từ trên 200 giờ đến 300 giờ trong một năm trên địa bàn khu công nghệ cao thì phải thông báo cho Ban quản lý khu công nghệ cao.",
+        "source": "S4",
+        "cited_document_id": "nd_10_2024",
+        "quote": " Trường hợp người sử dụng lao động đặt trụ sở chính hoặc tổ chức làm thêm từ trên 200 giờ đên 300 giờ trong một năm trên địa bàn khu công nghệ cao thì phải thông báo cho Ban quản lý khu công nghệ cao về việc tô chức làm thêm theo thời gian và biêu mâu quy định tại khoản 2 và khoản 3 Điều này."
+      },
+      "source_chunk": {
+        "article": "Điều 49",
+        "article_title": "Sửa đối, bổ sung Nghị định số 145/2020/NĐ-CP ngày 14 tháng 12 năm 2020 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động như sau:",
+        "clause": "3",
+        "content": "Bồ sung khoản 4 Điều 62 như sau:\n“4. Trường hợp người sử dụng lao động đặt trụ sở chính hoặc tổ chức làm\nthêm từ trên 200 giờ đên 300 giờ trong một năm trên địa bàn khu công nghệ\ncao thì phải thông báo cho Ban quản lý khu công nghệ cao về việc tô chức làm\nthêm theo thời gian và biêu mâu quy định tại khoản 2 và khoản 3 Điều này.”.",
+        "document_id": "nd_10_2024",
+        "document_name": "Nghị định 10/2024/NĐ-CP",
+        "document_number": "10/2024/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 52,
+        "page_start": 52,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_34"
+    },
+    {
+      "question": "Cơ quan hoặc chức danh nào ban hành danh mục công việc gây ảnh hưởng xấu đến sức khỏe sinh sản và việc nuôi con?",
+      "claim": {
+        "text": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+        "source": "S1",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con."
+      },
+      "source_chunk": {
+        "article": "Điều 142",
+        "article_title": "Nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con",
+        "clause": "1",
+        "content": "Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục\nnghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 54,
+        "page_start": 54,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_35"
+    },
+    {
+      "question": "Doanh nghiệp đưa người đi làm việc ở nước ngoài bị buộc nộp bù khoản đóng còn thiếu vào quỹ hỗ trợ việc làm ngoài nước thì tiền lãi được tính theo căn cứ nào?",
+      "claim": {
+        "text": "Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.",
+        "source": "S1",
+        "cited_document_id": "12/2022/NĐ-CP",
+        "quote": "tính theo mức lãi suât tiên gửi không kỳ hạn cao nhật của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt"
+      },
+      "source_chunk": {
+        "article": "Điều 4",
+        "article_title": "Biện pháp khắc phục hậu quả",
+        "clause": "54",
+        "content": "Buộc doanh nghiệp dịch vụ đóng đủ số tiền phải đóng và khoản tiên\nlãi của sô tiên này tính theo mức lãi suât tiên gửi không kỳ hạn cao nhật của\ncác ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt vào Quỹ hỗ\ntrợ việc làm ngoài nước.",
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "effective_from": null,
+        "effective_to": "2026-09-09",
+        "page_end": 7,
+        "page_start": 7,
+        "point": null,
+        "status": "repealed"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_36"
+    },
+    {
+      "question": "Bộ Khoa học và Công nghệ gửi đề xuất xúc tiến đầu tư vào khu công nghệ cao cho cơ quan nào để tổng hợp vào chương trình quốc gia?",
+      "claim": {
+        "text": "Bộ Khoa học và Công nghệ gửi đề xuất xúc tiến đầu tư vào khu công nghệ cao cho Bộ Kế hoạch và Đầu tư.",
+        "source": "S1",
+        "cited_document_id": "10/2024/NĐ-CP",
+        "quote": "Đề xuất nội dung về xúc tiến đầu tư vào khu công nghệ cao trong Chương trình xúc tiền đầu tư quốc gia gửi Bộ Kế hoạch và Đầu tư"
+      },
+      "source_chunk": {
+        "article": "Điều 42",
+        "article_title": "Quyền hạn, trách nhiệm quản lý nhà nước của Bộ Khoa học và Công nghệ",
+        "clause": "3",
+        "content": "Đề xuất nội dung về xúc tiến đầu tư vào khu công nghệ cao trong\nChương trình xúc tiền đầu tư quốc gia gửi Bộ Kế hoạch và Đầu tư đề tổng hợp;\ntham gia ý kiến về danh mục dự án thu hút đầu tư vào khu công nghệ cao với\nỦy ban nhân dân cấp tỉnh; phối hợp xây dựng và triển khai các hoạt động hợp\ntác quốc tế và hội nhập quốc tế về khoa học và công nghệ đối với các khu công\nnghệ cao;",
+        "document_id": "nd_10_2024",
+        "document_name": "Nghị định 10/2024/NĐ-CP",
+        "document_number": "10/2024/NĐ-CP",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 37,
+        "page_start": 37,
+        "point": "d",
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_37"
+    },
+    {
+      "question": "Nghị định 12/2022/NĐ-CP tính mức phạt như thế nào khi doanh nghiệp dịch vụ nhận tiền người lao động đóng quỹ hỗ trợ việc làm ngoài nước nhưng không nộp vào quỹ?",
+      "claim": {
+        "text": "Phạt tiền từ 40% đến 50% tổng số tiền người lao động đóng vào Quỹ hỗ trợ việc làm ngoài nước thông qua doanh nghiệp dịch vụ mà doanh nghiệp dịch vụ không đóng hoặc đóng không đầy đủ vào Quỹ hỗ trợ việc làm ngoài nước tại thời điểm lập biên bản vi phạm hành chính nhưng không quá 200.000.000 đồng.",
+        "source": "S1",
+        "cited_document_id": "nd_12_2022",
+        "quote": "Phạt tiền từ 40% đến 50% tổng số tiền người lao động đóng vào Quỹ hỗ trợ việc làm ngoài nước thông qua doanh nghiệp dịch vụ mà doanh nghiệp dịch vụ không đóng hoặc đóng không đây đủ vào Quỹ hỗ trợ việc làm ngoài nước tại thời điểm lập biên bản vi phạm hành chính nhưng không quá 200.000.000 đồng."
+      },
+      "source_chunk": {
+        "article": "Điều 42",
+        "article_title": "Vi phạm của doanh nghiệp hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng (sau đây viết tắt là doanh nghiệp dịch vụ)",
+        "clause": "4",
+        "content": "Phạt tiền từ 40% đến 50% tổng số tiền người lao động đóng vào Quỹ\nhỗ trợ việc làm ngoài nước thông qua doanh nghiệp dịch vụ mà doanh nghiệp\ndịch vụ không đóng hoặc đóng không đây đủ vào Quỹ hỗ trợ việc làm ngoài\nnước tại thời điểm lập biên bản vi phạm hành chính nhưng không quá\n200.000.000 đồng.\n5, Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng khi có một trong các\nhành vi sau đây:",
+        "document_id": "nd_12_2022",
+        "document_name": "Nghị định 12/2022/NĐ-CP",
+        "document_number": "12/2022/NĐ-CP",
+        "effective_from": null,
+        "effective_to": "2026-09-09",
+        "page_end": 59,
+        "page_start": 59,
+        "point": null,
+        "status": "repealed"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_38"
+    },
+    {
+      "question": "Khi nghỉ việc để khám thai hoặc chăm con nhỏ bị ốm, người lao động được hưởng chế độ theo pháp luật nào?",
+      "claim": {
+        "text": "Người lao động khi nghỉ việc để khám thai hoặc chăm con nhỏ bị ốm được hưởng trợ cấp theo quy định của pháp luật về bảo hiểm xã hội.",
+        "source": "S2",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Thời gian nghỉ việc khi chăm sóc con dưới 07 tuổi ốm đau, khám thai, sẩy thai, nạo, hút thai, thai chết lưu, phá thai bệnh lý, thực hiện các biện pháp tránh thai, triệt sản, người lao động được hưởng trợ cấp theo quy định của pháp luật về bảo hiểm xã hội."
+      },
+      "source_chunk": {
+        "article": "Điều 141",
+        "article_title": "Trợ cấp trong thời gian chăm sóc con ốm đau, thai sản và thực hiện các biện pháp tránh thai",
+        "clause": null,
+        "content": "Thời gian nghỉ việc khi chăm sóc con dưới 07 tuổi ốm đau, khám thai, sẩy\nthai, nạo, hút thai, thai chết lưu, phá thai bệnh lý, thực hiện các biện pháp tránh\nthai, triệt sản, người lao động được hưởng trợ cấp theo quy định của pháp luật về\nbảo hiểm xã hội.",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 54,
+        "page_start": 54,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_39"
+    },
+    {
+      "question": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng có thuộc các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động không?",
+      "claim": {
+        "text": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng lao động được quy định tại Điều 36 của Bộ luật Lao động.",
+        "source": "S3",
+        "cited_document_id": "labor_code_2019",
+        "quote": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:"
+      },
+      "source_chunk": {
+        "article": "Điều 36",
+        "article_title": "Quyền đơn phương chấm dứt hợp đồng lao động của người sử dụng lao động",
+        "clause": "1",
+        "content": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao\nđộng trong trường hợp sau đây:",
+        "document_id": "labor_code_2019",
+        "document_name": "Bộ luật Lao động",
+        "document_number": "125/VBHN-VPQH",
+        "effective_from": null,
+        "effective_to": null,
+        "page_end": 15,
+        "page_start": 15,
+        "point": null,
+        "status": "unknown"
+      },
+      "reviewer_valid": null,
+      "review_id": "filter_40"
+    }
+  ]
+}

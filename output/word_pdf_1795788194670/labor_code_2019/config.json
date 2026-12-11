@@ -1,0 +1,36 @@
+{
+  "source": {
+    "pdf": "Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "document_number": "125/VBHN-VPQH",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-125-vbhn-vpqh-46084.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKThr8wqcWyoXFJipKh4AxJTvo8M7nfr43xy-pBdQgc_YCLpqXCD6E77_Z0knJuGAAwbv-FE2iRNnRTNPGqopKQ~~&file_name=2025_1309+%2b+1310_125-VBHN-VPQH.doc",
+        "original": "2025_1309 + 1310_125-VBHN-VPQH.doc",
+        "docx": "converted/2025_1309 + 1310_125-VBHN-VPQH.docx",
+        "original_sha256": "9cfba3fafaf066c7b99050133fbc8839d0ffee27ce57f77712c811c7564791d6",
+        "docx_sha256": "7e21cbf77e7cbcb473ec9ae2c5a0d5c05f1556587faff5cca89e12a5d5dc4387",
+        "body_text_characters": 188577
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "converted/2025_1309 + 1310_125-VBHN-VPQH.docx",
+      "sha256": "7e21cbf77e7cbcb473ec9ae2c5a0d5c05f1556587faff5cca89e12a5d5dc4387",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 99
+    }
+  ],
+  "document_id": "labor_code_2019",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+  "pdf_hash": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\labor_code_2019.jsonl",
+  "pdf_chunks_sha": "bc0d44841a87b97992469896ebc76d477e1770de584f3c9332d4fc729a76bc4b",
+  "word_chunks_sha": "0dba04d507a9a1396bb56861a1402aa2cd8996f5a5cf3f03d0f9e94e5f739d45",
+  "parser_warnings": [
+    "Signature block: 6 lines starting on page 1445",
+    "Dropped 0 noise lines"
+  ]
+}

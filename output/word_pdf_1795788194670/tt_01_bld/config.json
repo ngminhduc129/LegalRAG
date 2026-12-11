@@ -1,0 +1,35 @@
+{
+  "source": {
+    "pdf": "thong-tu-01-bld.pdf",
+    "document_number": "01/2025/TT-BLĐTBXH",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2025-tt-bldtbxh-43956.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLWE1hvuWe6GoKseQjoOFEVEZYiAtdjpMw6s3RaDGC0WN8ancu1mmlzkxojFpNh9IlorS1CYbthBwHINNNo9QZA~~&file_name=2025_231+%2b+232_01-2025-TT-BL%c4%90TBXH.doc",
+        "original": "2025_231 + 232_01-2025-TT-BLĐTBXH.doc",
+        "docx": "converted/2025_231 + 232_01-2025-TT-BLĐTBXH.docx",
+        "original_sha256": "5e53f224105a9d80df21dedbe4db27551c30499956dc80af25095efd70d36cc7",
+        "docx_sha256": "e0b31732f020446fdc6b5e1f979f3c0b522cc0514b7af0e62dd47ce7325782c9",
+        "body_text_characters": 5580
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "converted/2025_231 + 232_01-2025-TT-BLĐTBXH.docx",
+      "sha256": "e0b31732f020446fdc6b5e1f979f3c0b522cc0514b7af0e62dd47ce7325782c9",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 4
+    }
+  ],
+  "document_id": "tt_01_bld",
+  "pdf": "E:\\LegalRAG\\data\\raw\\thong-tu-01-bld.pdf",
+  "pdf_hash": "b5657e5dfa0e59932efe25b582d41370e8cab962cc9da92d65b4e853864f24bf",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\tt_01_bld.jsonl",
+  "pdf_chunks_sha": "3def500e02d2dc23aa901e0586c49110c8cead74e459bed233f2519a34a0d6bd",
+  "word_chunks_sha": "2f4cdd7486ce5514a7b9f5873f5af24e2598786bfcf0d2f01f5c67d382f5c5ff",
+  "parser_warnings": [
+    "Dropped 0 noise lines"
+  ]
+}

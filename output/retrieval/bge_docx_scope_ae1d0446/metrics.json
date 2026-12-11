@@ -1,0 +1,26 @@
+{
+  "1": {
+    "labor_hits": 38,
+    "labor_hit_rate": 0.76,
+    "outside_gold_hit_rate": null,
+    "outside_returned": 50
+  },
+  "3": {
+    "labor_hits": 44,
+    "labor_hit_rate": 0.88,
+    "outside_gold_hit_rate": null,
+    "outside_returned": 50
+  },
+  "5": {
+    "labor_hits": 46,
+    "labor_hit_rate": 0.92,
+    "outside_gold_hit_rate": null,
+    "outside_returned": 50
+  },
+  "10": {
+    "labor_hits": 49,
+    "labor_hit_rate": 0.98,
+    "outside_gold_hit_rate": null,
+    "outside_returned": 50
+  }
+}

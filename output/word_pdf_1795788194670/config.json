@@ -1,0 +1,11 @@
+{
+  "run_id": "word_pdf_1795788194670",
+  "git": "121072542f352e988b9625f83f56bfafbf2ee28b",
+  "pdf_run": "ocr_rerun_20261115",
+  "pdf_git": "7da774b3c3cbf371480c833e48ec2bb1f61d33fb",
+  "pdf_ocr": "tesseract",
+  "dpi": 300,
+  "psm": 6,
+  "word_strategy": "legal_aware",
+  "parts": "manifest order; parse combined main stories once per document"
+}

@@ -1,0 +1,30 @@
+{
+  "page": 86,
+  "source_pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+  "pages_needing_ocr": [
+    86
+  ],
+  "text_sources": [
+    "ocr"
+  ],
+  "article220_detected": true,
+  "anchor_article": true,
+  "anchor_date": true,
+  "clauses": [
+    [
+      "1",
+      86,
+      "Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.\nBộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật\nnày có hiệu lực."
+    ],
+    [
+      "2",
+      86,
+      "Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước\nlao động tập thê, các thỏa thuận hợp pháp đã giao kêt có nội dung không trái hoặc\nbảo đảm cho người lao động có quyên và điêu kiện thuận "
+    ],
+    [
+      "3",
+      86,
+      "Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực\nlượng Quân đội nhân dân, Công an nhân dân, tô chức xã hội, xã viên hợp tác xã,\nngười làm việc không có quan hệ lao động do các văn bản pháp "
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+gen_qwen_clause_heldout_20261205_105900_7ae97d | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+holdout_base generation 0/24
+holdout_base generation 20/24
+holdout_base generation 24/24
+Starting citation and evidence checks.
+holdout_base audited 24: {'wrong_document': 12, 'quote_unverified': 4, 'needs_review': 3, 'automated_support': 6, 'automated_contradiction': 1}
+COMPLETE holdout_base gen_qwen_clause_heldout_20261205_105900_7ae97d_holdout_base.zip 1d21e1bfcc751f60e5b897fb2da1c83f24a410fbb8ff0a27a7d43d38d02edb12 13840
+gen_qwen_clause_heldout_20261205_105900_7ae97d | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+holdout_parent generation 0/24
+holdout_parent generation 20/24
+holdout_parent generation 24/24
+Starting citation and evidence checks.
+holdout_parent audited 24: {'wrong_document': 9, 'quote_unverified': 5, 'needs_review': 2, 'automated_support': 5}

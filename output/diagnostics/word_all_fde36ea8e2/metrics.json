@@ -1,0 +1,228 @@
+{
+  "total": {
+    "text_diff_review": 2285,
+    "exact_all": 1781,
+    "ambiguous_exact": 386,
+    "exact_metadata_diff": 647,
+    "flat_text_diff_review": 2,
+    "flat_text_exact_structure_unverified": 97
+  },
+  "documents": {
+    "labor_code_2019": {
+      "chunks": 982,
+      "word_chunks": 980,
+      "word_without_unique_exact": 63,
+      "statuses": {
+        "text_diff_review": 14,
+        "exact_all": 892,
+        "ambiguous_exact": 51,
+        "exact_metadata_diff": 25
+      }
+    },
+    "nd_10_2024": {
+      "chunks": 394,
+      "word_chunks": 445,
+      "word_without_unique_exact": 368,
+      "statuses": {
+        "text_diff_review": 310,
+        "exact_metadata_diff": 77,
+        "ambiguous_exact": 7
+      }
+    },
+    "nd_12_2022": {
+      "chunks": 797,
+      "word_chunks": 913,
+      "word_without_unique_exact": 730,
+      "statuses": {
+        "text_diff_review": 539,
+        "exact_all": 18,
+        "exact_metadata_diff": 165,
+        "ambiguous_exact": 75
+      }
+    },
+    "nd_135_2020": {
+      "chunks": 27,
+      "word_chunks": 35,
+      "word_without_unique_exact": 32,
+      "statuses": {
+        "text_diff_review": 24,
+        "exact_metadata_diff": 2,
+        "exact_all": 1
+      }
+    },
+    "nd_145_2020": {
+      "chunks": 650,
+      "word_chunks": 819,
+      "word_without_unique_exact": 697,
+      "statuses": {
+        "text_diff_review": 520,
+        "exact_metadata_diff": 122,
+        "ambiguous_exact": 8
+      }
+    },
+    "nd_152_2020": {
+      "chunks": 180,
+      "word_chunks": 256,
+      "word_without_unique_exact": 236,
+      "statuses": {
+        "text_diff_review": 160,
+        "exact_metadata_diff": 20
+      }
+    },
+    "nd_161_2026": {
+      "chunks": 42,
+      "word_chunks": 51,
+      "word_without_unique_exact": 38,
+      "statuses": {
+        "exact_all": 12,
+        "text_diff_review": 29,
+        "exact_metadata_diff": 1
+      }
+    },
+    "nd_283_2026": {
+      "chunks": 1104,
+      "word_chunks": 1101,
+      "word_without_unique_exact": 247,
+      "statuses": {
+        "text_diff_review": 8,
+        "exact_all": 712,
+        "ambiguous_exact": 242,
+        "exact_metadata_diff": 142
+      }
+    },
+    "nd_337_2025": {
+      "chunks": 144,
+      "word_chunks": 167,
+      "word_without_unique_exact": 141,
+      "statuses": {
+        "text_diff_review": 115,
+        "exact_all": 1,
+        "exact_metadata_diff": 25,
+        "ambiguous_exact": 3
+      }
+    },
+    "nd_38_2022": {
+      "chunks": 27,
+      "word_chunks": 28,
+      "word_without_unique_exact": 20,
+      "statuses": {
+        "exact_all": 8,
+        "text_diff_review": 19
+      }
+    },
+    "nd_70_2023": {
+      "chunks": 75,
+      "word_chunks": 75,
+      "word_without_unique_exact": 23,
+      "statuses": {
+        "text_diff_review": 23,
+        "exact_metadata_diff": 49,
+        "exact_all": 3
+      }
+    },
+    "nd_74_2024": {
+      "chunks": 25,
+      "word_chunks": 28,
+      "word_without_unique_exact": 22,
+      "statuses": {
+        "text_diff_review": 19,
+        "exact_metadata_diff": 3,
+        "exact_all": 3
+      }
+    },
+    "qd_582_2026": {
+      "chunks": 22,
+      "word_chunks": 22,
+      "word_without_unique_exact": 12,
+      "statuses": {
+        "exact_all": 10,
+        "text_diff_review": 12
+      }
+    },
+    "tt_08_2026": {
+      "chunks": 124,
+      "word_chunks": 165,
+      "word_without_unique_exact": 157,
+      "statuses": {
+        "text_diff_review": 116,
+        "exact_metadata_diff": 7,
+        "exact_all": 1
+      }
+    },
+    "tt_09_2020": {
+      "chunks": 71,
+      "word_chunks": 81,
+      "word_without_unique_exact": 27,
+      "statuses": {
+        "text_diff_review": 17,
+        "exact_all": 51,
+        "exact_metadata_diff": 3
+      }
+    },
+    "tt_10_2020": {
+      "chunks": 99,
+      "word_chunks": null,
+      "word_without_unique_exact": null,
+      "statuses": {
+        "flat_text_diff_review": 2,
+        "flat_text_exact_structure_unverified": 97
+      }
+    },
+    "tt_11_2020": {
+      "chunks": 174,
+      "word_chunks": 15,
+      "word_without_unique_exact": 2,
+      "statuses": {
+        "exact_all": 13,
+        "text_diff_review": 161
+      }
+    },
+    "tt_13_2026": {
+      "chunks": 30,
+      "word_chunks": 31,
+      "word_without_unique_exact": 6,
+      "statuses": {
+        "exact_all": 25,
+        "text_diff_review": 5
+      }
+    },
+    "tt_18_2021": {
+      "chunks": 53,
+      "word_chunks": 45,
+      "word_without_unique_exact": 36,
+      "statuses": {
+        "text_diff_review": 44,
+        "exact_metadata_diff": 4,
+        "exact_all": 5
+      }
+    },
+    "tt_19_2021": {
+      "chunks": 126,
+      "word_chunks": 125,
+      "word_without_unique_exact": 117,
+      "statuses": {
+        "exact_all": 8,
+        "text_diff_review": 118
+      }
+    },
+    "tt_24_2022": {
+      "chunks": 39,
+      "word_chunks": 40,
+      "word_without_unique_exact": 23,
+      "statuses": {
+        "exact_all": 15,
+        "text_diff_review": 22,
+        "exact_metadata_diff": 2
+      }
+    },
+    "tt_01_bld": {
+      "chunks": 13,
+      "word_chunks": 12,
+      "word_without_unique_exact": 9,
+      "statuses": {
+        "exact_all": 3,
+        "text_diff_review": 10
+      }
+    }
+  }
+}

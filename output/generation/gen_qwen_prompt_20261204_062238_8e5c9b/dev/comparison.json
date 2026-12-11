@@ -1,0 +1,88 @@
+{
+  "split": "dev",
+  "baseline_run_id": "gen_qwen_t4_20261203_122122_b06222",
+  "revised_run_id": "gen_qwen_prompt_20261204_062238_8e5c9b",
+  "archive_sha256": "66636d4fff8ae3c85fd1f43d4e6da16b11d48b26bf2e62db25d6e26c71a389b1",
+  "same_question_ids_text_and_ranked_retrieved_chunks": true,
+  "same_config_except_run_id_and_prompt": true,
+  "baseline": {
+    "query_count": 95,
+    "outcomes": {
+      "answered": 58,
+      "abstained": 21,
+      "invalid_json": 16
+    },
+    "parsed_claims": 109,
+    "single_retrieved_source": 109,
+    "multiple_source_codes": 0,
+    "correct_canonical_document": 107,
+    "literal_quote": 73,
+    "automated_support": 56,
+    "automated_contradiction": 2,
+    "needs_review": 15,
+    "wrong_document_id": 2,
+    "source_outside_context": 0,
+    "unsupported_or_unverified_claims": 53,
+    "questions_with_supported_claim": 39,
+    "source_status_unknown": 109
+  },
+  "revised": {
+    "query_count": 95,
+    "outcomes": {
+      "invalid_json": 38,
+      "answered": 56,
+      "abstained": 1
+    },
+    "parsed_claims": 62,
+    "single_retrieved_source": 62,
+    "multiple_source_codes": 0,
+    "correct_canonical_document": 62,
+    "literal_quote": 48,
+    "automated_support": 34,
+    "automated_contradiction": 1,
+    "needs_review": 13,
+    "wrong_document_id": 0,
+    "source_outside_context": 0,
+    "unsupported_or_unverified_claims": 28,
+    "questions_with_supported_claim": 31,
+    "source_status_unknown": 62
+  },
+  "paired_questions": {
+    "gained_support": [
+      "gold_labor_code_2019_0002",
+      "gold_labor_code_2019_0007",
+      "gold_labor_code_2019_0010",
+      "gold_labor_code_2019_0031",
+      "gold_labor_code_2019_0034",
+      "gold_labor_code_2019_0038",
+      "gold_labor_code_2019_0041",
+      "gold_labor_code_2019_0045",
+      "gold_nd_10_2024_0261",
+      "gold_nd_283_2026_0251",
+      "gold_nd_283_2026_0265",
+      "gold_tt_09_2020_0342"
+    ],
+    "lost_support": [
+      "gold_labor_code_2019_0001",
+      "gold_labor_code_2019_0005",
+      "gold_labor_code_2019_0006",
+      "gold_labor_code_2019_0011",
+      "gold_labor_code_2019_0016",
+      "gold_labor_code_2019_0018",
+      "gold_labor_code_2019_0019",
+      "gold_labor_code_2019_0020",
+      "gold_labor_code_2019_0027",
+      "gold_labor_code_2019_0030",
+      "gold_labor_code_2019_0033",
+      "gold_labor_code_2019_0035",
+      "gold_labor_code_2019_0046",
+      "gold_labor_code_2019_0047",
+      "gold_labor_code_2019_0052",
+      "gold_labor_code_2019_0055",
+      "gold_nd_12_2022_0256",
+      "gold_nd_12_2022_0264",
+      "gold_nd_283_2026_0250",
+      "gold_nd_283_2026_0254"
+    ]
+  }
+}

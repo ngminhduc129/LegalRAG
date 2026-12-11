@@ -1,0 +1,9 @@
+gen_qwen_prompt_20261204_065106_6573b0 | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+dev generation 0/95
+dev generation 20/95
+dev generation 40/95
+dev generation 60/95
+dev generation 80/95
+dev generation 95/95
+Starting citation and evidence checks.
+dev audited 95: {'automated_support': 54, 'quote_unverified': 29, 'automated_contradiction': 3, 'wrong_document': 21, 'needs_review': 11, 'invalid_claim': 3, 'source_outside_context': 1}

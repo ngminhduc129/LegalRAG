@@ -1,0 +1,58 @@
+{
+  "groups": [
+    {
+      "group": "Có dùng OCR",
+      "documents": 12,
+      "pairs": 1946,
+      "matches": 505,
+      "accent": 3670
+    },
+    {
+      "group": "Chỉ lớp chữ",
+      "documents": 6,
+      "pairs": 2156,
+      "matches": 2131,
+      "accent": 4
+    }
+  ],
+  "verified": [
+    [
+      "145/2020/NĐ-CP",
+      "Khoản 1 Điều 89",
+      "Dẫn chiếu “Điều 162” đứng đầu dòng trong một câu. PDF sinh nhầm chunk Điều 162.",
+      "nd145_p62.png"
+    ],
+    [
+      "10/2024/NĐ-CP",
+      "Khoản 1 Điều 1",
+      "PDF gốc ghi “1.”. Chunk PDF chứa “„ 1.” và gộp nội dung vào phần mở đầu Điều 1.",
+      "nd10_p2.png"
+    ],
+    [
+      "12/2022/NĐ-CP",
+      "Điểm c Khoản 1 Điều 13",
+      "PDF gốc ghi “c)”. Đầu ra OCR có “©)” và nội dung điểm c nối vào cuối điểm b.",
+      "nd12_p17.png"
+    ],
+    [
+      "12/2022/NĐ-CP",
+      "Điểm e Khoản 3 Điều 6",
+      "Cả trang PDF gốc và DOCX ghi “tổ chức phát hành”; chunk PDF ghi “tô chức phát hành”.",
+      "nd12_p9.png"
+    ]
+  ],
+  "word_outlier": {
+    "chunk": "tt_11_2020_điều_3_4_none_clause",
+    "characters": 255736,
+    "start": {
+      "part": 1,
+      "paragraph": 71,
+      "page": 4
+    },
+    "end": {
+      "part": 2,
+      "paragraph": 3111,
+      "page": 64
+    }
+  }
+}

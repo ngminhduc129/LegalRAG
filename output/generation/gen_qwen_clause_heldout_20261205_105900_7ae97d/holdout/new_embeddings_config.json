@@ -1,0 +1,18 @@
+{
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "model": "BAAI/bge-m3",
+  "device": "cpu",
+  "max_length": 512,
+  "eligible_chunks": 399,
+  "oversize_averaged_chunks": 4,
+  "ordinary_metadata_prefix": "chapter section article article_title clause point",
+  "headers_cleaned": 76,
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "transformers": "5.20.2",
+    "sentence-transformers": "6.1.0",
+    "numpy": "2.3.5"
+  },
+  "parsed_source_sha256": "bcfb4c50646d1a73d09eeb99519b9a9c02689591979c6c9485c611687b3d9013",
+  "embeddings_sha256": "10bc99f5731213a02dedaa2e47cca8fc3b99d0313cb3d4d17b99861b8ddfb7ef"
+}

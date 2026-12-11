@@ -1,0 +1,40 @@
+{
+  "document_id": "doc",
+  "warnings": [
+    "Dropped 0 noise lines",
+    "PAGE_QUALITY page 1: vi_diacritic=0.00%",
+    "PAGE_QUALITY page 2: strange_chars=21.74%; mixed_alphanum=11.11%; vi_diacritic=0.00%"
+  ],
+  "dropped_lines": 0,
+  "articles_seen": [
+    1
+  ],
+  "missing_articles": [],
+  "duplicate_article_numbers": [],
+  "signature_lines": 0,
+  "appendix_chunks": 0,
+  "page_quality_warnings": [
+    {
+      "page": 1,
+      "reasons": [
+        "vi_diacritic=0.00%"
+      ],
+      "strange_ratio": 0.0,
+      "mixed_ratio": 0.0,
+      "vi_diacritic_ratio": 0.0,
+      "total_chars": 27
+    },
+    {
+      "page": 2,
+      "reasons": [
+        "strange_chars=21.74%",
+        "mixed_alphanum=11.11%",
+        "vi_diacritic=0.00%"
+      ],
+      "strange_ratio": 0.2174,
+      "mixed_ratio": 0.1111,
+      "vi_diacritic_ratio": 0.0,
+      "total_chars": 46
+    }
+  ]
+}

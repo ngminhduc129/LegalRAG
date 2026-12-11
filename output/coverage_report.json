@@ -1,0 +1,14 @@
+{
+  "qa_path": "data\\qa\\gold_retrieval.jsonl",
+  "chunks_path": "data\\chunks\\full_gold_20261114\\all_legal_aware.jsonl",
+  "split": null,
+  "level": "article",
+  "chunks": 5197,
+  "total_queries": 400,
+  "queries_with_all_refs": 400,
+  "query_coverage": 1.0,
+  "total_refs": 420,
+  "covered_refs": 420,
+  "ref_coverage": 1.0,
+  "missing_refs": []
+}

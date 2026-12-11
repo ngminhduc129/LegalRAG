@@ -1,0 +1,160 @@
+{
+  "counts": {
+    "word_paragraphs": 19193,
+    "literal_match": 5469,
+    "cross_article_parent": 113,
+    "unconfirmed_text": 56,
+    "cross_part": 2,
+    "duplicate_id": 0,
+    "nonempty_source_outside_chunk_span": 998,
+    "outside_heading": 700,
+    "outside_other": 298
+  },
+  "examples": {
+    "cross_article_parent": "labor_code_2019_điều_3_none_none_article_intro",
+    "unconfirmed_text": "nd_145_2020_điều_55_1_none_clause_intro",
+    "cross_part": "nd_145_2020_điều_101_5_b_point"
+  },
+  "label_checks": {
+    "checkable": 4782
+  },
+  "article21": [
+    {
+      "paragraph": 260,
+      "text": "3. Các doanh nghiệp nhà nước về cấp điện, nước, viễn thông tổ chức quản lý, khai thác, vận hành, duy tu đối với các công trình kết cấu hạ tầng kỹ thuật điện, nước, viễn thông do mình đầu tư và được Chủ đầu tư hạ tầng bàn giao tại khoản 2 Điều này.",
+      "list_label": ""
+    },
+    {
+      "paragraph": 261,
+      "text": "4. Việc đầu tư xây dựng, duy tu, bảo dưỡng và vận hành các công trình kết cấu hạ tầng kỹ thuật khu công nghệ cao phải bảo đảm các yêu cầu sau đây:",
+      "list_label": ""
+    },
+    {
+      "paragraph": 262,
+      "text": "a) Phù hợp với quy hoạch xây dựng, thiết kế xây dựng đã được cấp có thẩm quyền phê duyệt;",
+      "list_label": ""
+    }
+  ],
+  "outside_span_examples": [
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      15,
+      "Chương I"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      16,
+      "NHỮNG QUY ĐỊNH CHUNG"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      18,
+      "Điều 1. Phạm vi điều chỉnh"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      20,
+      "Điều 2. Đối tượng áp dụng"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      25,
+      "Điều 3. Giải thích từ ngữ"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      38,
+      "Điều 4. Chính sách của Nhà nước về lao động"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      46,
+      "Điều 5. Quyền và nghĩa vụ của người lao động"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      59,
+      "Điều 6. Quyền và nghĩa vụ của người sử dụng lao động"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      72,
+      "Điều 7. Xây dựng quan hệ lao động"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      77,
+      "Điều 8. Các hành vi bị nghiêm cấm trong lĩnh vực lao động"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      86,
+      "Chương II"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      87,
+      "VIỆC LÀM, TUYỂN DỤNG VÀ QUẢN LÝ LAO ĐỘNG"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      89,
+      "Điều 9. Việc làm, giải quyết việc làm"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      92,
+      "Điều 10. Quyền làm việc của người lao động"
+    ],
+    [
+      [
+        "labor_code_2019",
+        1
+      ],
+      95,
+      "Điều 11. Tuyển dụng lao động"
+    ]
+  ]
+}

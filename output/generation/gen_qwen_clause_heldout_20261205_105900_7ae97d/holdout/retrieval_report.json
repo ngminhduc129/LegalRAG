@@ -1,0 +1,4174 @@
+{
+  "config": {
+    "holdout": {
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "qa_sha256": "37d7e3953fc7c3a7ee0ca96361b371e2516dde206a72eea83eb9e7410ddf4f84",
+      "existing_index_sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+      "additional_embeddings_sha256": "10bc99f5731213a02dedaa2e47cca8fc3b99d0313cb3d4d17b99861b8ddfb7ef",
+      "combined_corpus_fingerprint": "698ee73f650611200fc5567d9e72790eeb6906ccca5dd09a95cc882a07470346",
+      "old_chunk_count": 4938,
+      "old_eligible_corpus_fingerprint": "aa5125b1d4af90240ac8b2d40b73461df9620ecffd09eeafdb69817e4c816263",
+      "new_chunk_count": 399,
+      "top_k": 5,
+      "scoring": "cosine similarity of normalized dense vectors",
+      "embedding_settings": {
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "model": "BAAI/bge-m3",
+        "device": "cpu",
+        "max_length": 512,
+        "eligible_chunks": 399,
+        "oversize_averaged_chunks": 4,
+        "ordinary_metadata_prefix": "chapter section article article_title clause point",
+        "headers_cleaned": 76,
+        "packages": {
+          "torch": "2.14.1+cpu",
+          "transformers": "5.20.2",
+          "sentence-transformers": "6.1.0",
+          "numpy": "2.3.5"
+        },
+        "parsed_source_sha256": "bcfb4c50646d1a73d09eeb99519b9a9c02689591979c6c9485c611687b3d9013",
+        "embeddings_sha256": "10bc99f5731213a02dedaa2e47cca8fc3b99d0313cb3d4d17b99861b8ddfb7ef"
+      }
+    }
+  },
+  "payload_sha256": "3fcd9dd2f88110ac85b8449b909e3a47f07b0637c1a19060f847b202e1651fb3",
+  "summary": {
+    "gold_document_top5": 23,
+    "gold_article_top5": 22,
+    "gold_clause_top5": 22,
+    "exact_gold_chunk_top5": 22,
+    "exact_parent_added_for_gold_point": 13,
+    "context_changes": 22
+  },
+  "per_query": [
+    {
+      "query_id": "heldout_293_01",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_38_2022_điều_2_2_b_point",
+          "score": 0.6005103588104248,
+          "document_id": "nd_38_2022",
+          "article": "Điều 2",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_2_2_b_point",
+          "score": 0.6005103588104248,
+          "document_id": "nd_293_2025",
+          "article": "Điều 2",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_38_2022_none_none_none_preamble",
+          "score": 0.5995046496391296,
+          "document_id": "nd_38_2022",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_none_none_none_preamble",
+          "score": 0.5918222665786743,
+          "document_id": "nd_293_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_1_none_none_article_intro",
+          "score": 0.5900647044181824,
+          "document_id": "nd_38_2022",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_1_none_none_article_intro",
+          "score": 0.5900646448135376,
+          "document_id": "nd_293_2025",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_none_none_none_preamble",
+          "score": 0.588886022567749,
+          "document_id": "nd_74_2024",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_1_none_none_article_intro__occ2",
+          "score": 0.5863114595413208,
+          "document_id": "nd_161_2026",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_1_none_none_article_intro",
+          "score": 0.5845429301261902,
+          "document_id": "nd_74_2024",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_2_2_b_point",
+          "score": 0.583771824836731,
+          "document_id": "nd_74_2024",
+          "article": "Điều 2",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_162_2_none_clause",
+          "score": 0.5832321047782898,
+          "document_id": "nd_145_2020",
+          "article": "Điều 162",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.5751493573188782,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_5_2_none_clause",
+          "score": 0.568107545375824,
+          "document_id": "nd_74_2024",
+          "article": "Điều 5",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_5_3_none_clause",
+          "score": 0.5680126547813416,
+          "document_id": "nd_74_2024",
+          "article": "Điều 5",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_1_8_none_clause",
+          "score": 0.5652283430099487,
+          "document_id": "tt_13_2026",
+          "article": "Điều 1",
+          "clause": "8",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_162_3_none_clause",
+          "score": 0.5608342885971069,
+          "document_id": "labor_code_2019",
+          "article": "Điều 162",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_96_none_none_article_intro",
+          "score": 0.5607708692550659,
+          "document_id": "nd_145_2020",
+          "article": "Điều 96",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_162_1_none_clause",
+          "score": 0.560767650604248,
+          "document_id": "labor_code_2019",
+          "article": "Điều 162",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_none_none_article_intro",
+          "score": 0.559740424156189,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_1_none_none_article_intro",
+          "score": 0.5595060586929321,
+          "document_id": "nd_161_2026",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_02",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_b_point",
+          "score": 0.5908600687980652,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_a_point",
+          "score": 0.588482677936554,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_3_3_none_clause",
+          "score": 0.5875542759895325,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_none_clause_intro",
+          "score": 0.5756475329399109,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_none_clause_intro",
+          "score": 0.5756475329399109,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_none_clause_intro",
+          "score": 0.5756475329399109,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_b_point",
+          "score": 0.5756122469902039,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_e_point",
+          "score": 0.5737125873565674,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_12_3_none_clause",
+          "score": 0.5735205411911011,
+          "document_id": "nd_158_2025",
+          "article": "Điều 12",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_b_point",
+          "score": 0.5716682076454163,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_32_2_a_point",
+          "score": 0.5656111240386963,
+          "document_id": "nd_158_2025",
+          "article": "Điều 32",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_32_2_b_point",
+          "score": 0.5581204891204834,
+          "document_id": "nd_158_2025",
+          "article": "Điều 32",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_2_none_clause",
+          "score": 0.5567511916160583,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_a_point",
+          "score": 0.5559446811676025,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_a_point",
+          "score": 0.5559446811676025,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_152_2020_điều_2_6_b_point",
+          "score": 0.5540496110916138,
+          "document_id": "nd_152_2020",
+          "article": "Điều 2",
+          "clause": "6",
+          "point": "b"
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_1_a_point",
+          "score": 0.553804874420166,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_2_none_clause",
+          "score": 0.5529071092605591,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_32_1_b_point",
+          "score": 0.5523264408111572,
+          "document_id": "nd_158_2025",
+          "article": "Điều 32",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_32_4_b_point",
+          "score": 0.5516703128814697,
+          "document_id": "nd_158_2025",
+          "article": "Điều 32",
+          "clause": "4",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": false,
+      "gold_article_top5": false,
+      "gold_clause_top5": false,
+      "exact_gold_chunk_top5": false,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_03",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_c_point",
+          "score": 0.6676858067512512,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_c_point",
+          "score": 0.6164432764053345,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_b_point",
+          "score": 0.5674910545349121,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_e_point",
+          "score": 0.5584275126457214,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_none_clause_intro",
+          "score": 0.5547105669975281,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_none_clause_intro",
+          "score": 0.5547103881835938,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_none_clause_intro",
+          "score": 0.5547103881835938,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_a_point",
+          "score": 0.5509936809539795,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_a_point",
+          "score": 0.550966203212738,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_a_point",
+          "score": 0.5509661436080933,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_91_2_none_clause",
+          "score": 0.5486569404602051,
+          "document_id": "labor_code_2019",
+          "article": "Điều 91",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_e_point",
+          "score": 0.547961950302124,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_2_none_clause",
+          "score": 0.5414835214614868,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_2_none_clause",
+          "score": 0.5409828424453735,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_2_none_clause",
+          "score": 0.5388363003730774,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_10_2024_điều_3_2_b_point",
+          "score": 0.5332858562469482,
+          "document_id": "nd_10_2024",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_10_2024_điều_12_1_none_clause",
+          "score": 0.5325955748558044,
+          "document_id": "nd_10_2024",
+          "article": "Điều 12",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_1_none_clause",
+          "score": 0.5312490463256836,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_đ_point",
+          "score": 0.5307124853134155,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_đ_point",
+          "score": 0.5305083394050598,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_04",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_d_point",
+          "score": 0.6846439242362976,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_d_point",
+          "score": 0.6771055459976196,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_d_point",
+          "score": 0.6759674549102783,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_8_4_c_point",
+          "score": 0.6476498246192932,
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_e_point",
+          "score": 0.6245397329330444,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_none_clause_intro",
+          "score": 0.6156428456306458,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_none_clause_intro",
+          "score": 0.6156428456306458,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_none_clause_intro",
+          "score": 0.6156428456306458,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.6146606802940369,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_1_none_none_article_intro",
+          "score": 0.6141213178634644,
+          "document_id": "nd_161_2026",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_e_point",
+          "score": 0.6043549180030823,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_b_point",
+          "score": 0.6014773845672607,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_đ_point",
+          "score": 0.5982503294944763,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_12_3_none_clause",
+          "score": 0.5972920656204224,
+          "document_id": "nd_158_2025",
+          "article": "Điều 12",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_a_point",
+          "score": 0.5969549417495728,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_đ_point",
+          "score": 0.5966821908950806,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_3_none_none_article_intro__occ2",
+          "score": 0.5925343036651611,
+          "document_id": "nd_145_2020",
+          "article": "Điều 3",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_5_2_none_clause",
+          "score": 0.5899991393089294,
+          "document_id": "nd_38_2022",
+          "article": "Điều 5",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_3_3_none_clause",
+          "score": 0.5892277956008911,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_2_none_clause",
+          "score": 0.5853502154350281,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_05",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_d_point",
+          "score": 0.6158611178398132,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_e_point",
+          "score": 0.6142944693565369,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_d_point",
+          "score": 0.6124210953712463,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_đ_point",
+          "score": 0.5983202457427979,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_đ_point",
+          "score": 0.5982201099395752,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_d_point",
+          "score": 0.5974873304367065,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_e_point",
+          "score": 0.5906974673271179,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_đ_point",
+          "score": 0.5876517295837402,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_b_point",
+          "score": 0.5656028389930725,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_c_point",
+          "score": 0.5583931803703308,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_a_point",
+          "score": 0.5552582144737244,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_b_point",
+          "score": 0.5538820624351501,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_3_3_none_clause",
+          "score": 0.5537842512130737,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_96_none_none_article_intro",
+          "score": 0.5505821108818054,
+          "document_id": "nd_145_2020",
+          "article": "Điều 96",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_8_4_c_point",
+          "score": 0.5498202443122864,
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_c_point",
+          "score": 0.548363208770752,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_b_point",
+          "score": 0.547965943813324,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.544743537902832,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_1_none_none_article_intro",
+          "score": 0.5440481305122375,
+          "document_id": "nd_161_2026",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_115_20_none_clause",
+          "score": 0.543430507183075,
+          "document_id": "nd_145_2020",
+          "article": "Điều 115",
+          "clause": "20",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_06",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_161_2026_điều_3_3_none_clause",
+          "score": 0.6098775863647461,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_1_a_point",
+          "score": 0.5869369506835938,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_161_2026_none_none_none_preamble",
+          "score": 0.5829399824142456,
+          "document_id": "nd_161_2026",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.5816857218742371,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_none_clause_intro",
+          "score": 0.5800505876541138,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_a_point",
+          "score": 0.5768899321556091,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_a_point",
+          "score": 0.5749476552009583,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "tt_13_2026_none_none_none_preamble",
+          "score": 0.5733128786087036,
+          "document_id": "tt_13_2026",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_5_2_none_clause",
+          "score": 0.5705751180648804,
+          "document_id": "tt_13_2026",
+          "article": "Điều 5",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_01_bld_none_none_none_preamble",
+          "score": 0.5704145431518555,
+          "document_id": "tt_01_bld",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_1_c_point",
+          "score": 0.5654397010803223,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_1_none_clause",
+          "score": 0.5634294748306274,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_1_b_point",
+          "score": 0.5596094131469727,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_b_point",
+          "score": 0.5577975511550903,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_1_none_clause_intro",
+          "score": 0.5575864315032959,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_41_2_none_clause",
+          "score": 0.556993842124939,
+          "document_id": "nd_158_2025",
+          "article": "Điều 41",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_26_3_b_point",
+          "score": 0.5537393093109131,
+          "document_id": "nd_283_2026",
+          "article": "Điều 26",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_70_2023_điều_1_13_h_point",
+          "score": 0.5535906553268433,
+          "document_id": "nd_70_2023",
+          "article": "Điều 1",
+          "clause": "13",
+          "point": "h"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_5_2_none_clause",
+          "score": 0.5516456365585327,
+          "document_id": "nd_74_2024",
+          "article": "Điều 5",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_none_clause_intro",
+          "score": 0.5502844452857971,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": false,
+      "gold_clause_top5": false,
+      "exact_gold_chunk_top5": false,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_07",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_b_point",
+          "score": 0.7039996981620789,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_b_point",
+          "score": 0.6651396155357361,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_54_none_none_article_intro",
+          "score": 0.6531956791877747,
+          "document_id": "nd_145_2020",
+          "article": "Điều 54",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_none_clause_intro",
+          "score": 0.6506385803222656,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_97_3_none_clause",
+          "score": 0.6427399516105652,
+          "document_id": "labor_code_2019",
+          "article": "Điều 97",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_none_clause_intro",
+          "score": 0.6294330358505249,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_a_point",
+          "score": 0.6247830390930176,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_b_point",
+          "score": 0.6247519254684448,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_55_1_none_clause_intro",
+          "score": 0.601089358329773,
+          "document_id": "nd_145_2020",
+          "article": "Điều 55",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_55_1_a_point",
+          "score": 0.5948833227157593,
+          "document_id": "nd_145_2020",
+          "article": "Điều 55",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_29_3_none_clause",
+          "score": 0.5946275591850281,
+          "document_id": "labor_code_2019",
+          "article": "Điều 29",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_none_clause_intro",
+          "score": 0.5883733630180359,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_55_2_none_clause",
+          "score": 0.5865022540092468,
+          "document_id": "nd_145_2020",
+          "article": "Điều 55",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_10_2020_điều_3_5_a_point",
+          "score": 0.5860422849655151,
+          "document_id": "tt_10_2020",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_50_4_none_clause",
+          "score": 0.5859364867210388,
+          "document_id": "nd_145_2020",
+          "article": "Điều 50",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_57_1_b_point",
+          "score": 0.5844895839691162,
+          "document_id": "nd_145_2020",
+          "article": "Điều 57",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_a_point",
+          "score": 0.5818294882774353,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_98_1_none_clause_intro",
+          "score": 0.5741586089134216,
+          "document_id": "labor_code_2019",
+          "article": "Điều 98",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_56_none_none_article_intro",
+          "score": 0.5724856853485107,
+          "document_id": "nd_145_2020",
+          "article": "Điều 56",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_96_1_none_clause",
+          "score": 0.5721251368522644,
+          "document_id": "labor_code_2019",
+          "article": "Điều 96",
+          "clause": "1",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_08",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_161_2026_điều_3_2_none_clause",
+          "score": 0.6135110855102539,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_3_3_none_clause",
+          "score": 0.5863804221153259,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_1_none_clause",
+          "score": 0.5839868783950806,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_1_none_clause",
+          "score": 0.5799845457077026,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_1_none_clause",
+          "score": 0.5669388175010681,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_91_2_none_clause",
+          "score": 0.5526658296585083,
+          "document_id": "labor_code_2019",
+          "article": "Điều 91",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_1_a_point",
+          "score": 0.547948956489563,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_2_none_clause",
+          "score": 0.5468916296958923,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_24_4_đ_point",
+          "score": 0.5458698272705078,
+          "document_id": "nd_283_2026",
+          "article": "Điều 24",
+          "clause": "4",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_2_none_clause",
+          "score": 0.544605016708374,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_2_none_clause",
+          "score": 0.5441004037857056,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_24_4_d_point",
+          "score": 0.5397894978523254,
+          "document_id": "nd_283_2026",
+          "article": "Điều 24",
+          "clause": "4",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_96_none_none_article_intro",
+          "score": 0.5389523506164551,
+          "document_id": "nd_145_2020",
+          "article": "Điều 96",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_24_4_b_point",
+          "score": 0.5363022089004517,
+          "document_id": "nd_283_2026",
+          "article": "Điều 24",
+          "clause": "4",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_23_2_đ_point",
+          "score": 0.5362579226493835,
+          "document_id": "nd_283_2026",
+          "article": "Điều 23",
+          "clause": "2",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_23_2_d_point",
+          "score": 0.535958468914032,
+          "document_id": "nd_283_2026",
+          "article": "Điều 23",
+          "clause": "2",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_24_4_c_point",
+          "score": 0.5353313684463501,
+          "document_id": "nd_283_2026",
+          "article": "Điều 24",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_23_2_c_point",
+          "score": 0.5339584946632385,
+          "document_id": "nd_283_2026",
+          "article": "Điều 23",
+          "clause": "2",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_5_2_none_clause",
+          "score": 0.533240556716919,
+          "document_id": "nd_38_2022",
+          "article": "Điều 5",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_23_2_b_point",
+          "score": 0.5330647230148315,
+          "document_id": "nd_283_2026",
+          "article": "Điều 23",
+          "clause": "2",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": false
+    },
+    {
+      "query_id": "heldout_293_09",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_74_2024_điều_4_1_none_clause",
+          "score": 0.7074565887451172,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_none_none_article_intro",
+          "score": 0.7074262499809265,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_1_none_clause",
+          "score": 0.701632022857666,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_none_clause_intro",
+          "score": 0.686099648475647,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_b_point",
+          "score": 0.667789876461029,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_2_none_clause",
+          "score": 0.66437166929245,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.6514448523521423,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_a_point",
+          "score": 0.6387026906013489,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_a_point",
+          "score": 0.6318212747573853,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_91_3_none_clause",
+          "score": 0.6221880912780762,
+          "document_id": "labor_code_2019",
+          "article": "Điều 91",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_e_point",
+          "score": 0.6193363666534424,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_5_3_none_clause",
+          "score": 0.6185896396636963,
+          "document_id": "nd_74_2024",
+          "article": "Điều 5",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_1_none_none_article_intro",
+          "score": 0.6172033548355103,
+          "document_id": "nd_38_2022",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_1_none_none_article_intro",
+          "score": 0.6172032952308655,
+          "document_id": "nd_293_2025",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_91_1_none_clause",
+          "score": 0.6151300668716431,
+          "document_id": "labor_code_2019",
+          "article": "Điều 91",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_e_point",
+          "score": 0.6133025288581848,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_1_none_none_article_intro",
+          "score": 0.6104945540428162,
+          "document_id": "nd_74_2024",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_49_1_none_clause",
+          "score": 0.6099569797515869,
+          "document_id": "nd_145_2020",
+          "article": "Điều 49",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_91_2_none_clause",
+          "score": 0.6079891324043274,
+          "document_id": "labor_code_2019",
+          "article": "Điều 91",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_d_point",
+          "score": 0.6077427864074707,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_10",
+      "ranked_top20": [
+        {
+          "chunk_id": "tt_10_2020_điều_3_5_a_point",
+          "score": 0.6316226720809937,
+          "document_id": "tt_10_2020",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_b_point",
+          "score": 0.629279613494873,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_none_clause_intro",
+          "score": 0.6292049884796143,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_2_none_clause",
+          "score": 0.6291398406028748,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_2_none_clause",
+          "score": 0.626825213432312,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_b_point",
+          "score": 0.6225191354751587,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_54_none_none_article_intro",
+          "score": 0.6160026788711548,
+          "document_id": "nd_145_2020",
+          "article": "Điều 54",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_55_1_none_clause_intro",
+          "score": 0.6157860159873962,
+          "document_id": "nd_145_2020",
+          "article": "Điều 55",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_162_2_none_clause",
+          "score": 0.615226686000824,
+          "document_id": "nd_145_2020",
+          "article": "Điều 162",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_b_point",
+          "score": 0.6133999228477478,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_55_2_none_clause",
+          "score": 0.6121254563331604,
+          "document_id": "nd_145_2020",
+          "article": "Điều 55",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_57_1_b_point",
+          "score": 0.611960768699646,
+          "document_id": "nd_145_2020",
+          "article": "Điều 57",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_55_1_a_point",
+          "score": 0.6097167134284973,
+          "document_id": "nd_145_2020",
+          "article": "Điều 55",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_2_none_clause",
+          "score": 0.608176589012146,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_97_3_none_clause",
+          "score": 0.6057054400444031,
+          "document_id": "labor_code_2019",
+          "article": "Điều 97",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_10_2020_điều_3_7_none_clause",
+          "score": 0.6048400402069092,
+          "document_id": "tt_10_2020",
+          "article": "Điều 3",
+          "clause": "7",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_a_point",
+          "score": 0.6033141613006592,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_162_3_none_clause",
+          "score": 0.6027978658676147,
+          "document_id": "labor_code_2019",
+          "article": "Điều 162",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_c_point",
+          "score": 0.6023271083831787,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_none_clause_intro",
+          "score": 0.6010268926620483,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_293_11",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_74_2024_điều_5_3_none_clause",
+          "score": 0.6682434678077698,
+          "document_id": "nd_74_2024",
+          "article": "Điều 5",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_4_none_clause",
+          "score": 0.6538667678833008,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_96_none_none_article_intro",
+          "score": 0.6118723750114441,
+          "document_id": "nd_145_2020",
+          "article": "Điều 96",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_none_none_none_preamble",
+          "score": 0.5972963571548462,
+          "document_id": "nd_38_2022",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_5_3_none_clause",
+          "score": 0.5972115993499756,
+          "document_id": "nd_38_2022",
+          "article": "Điều 5",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_103_none_none_article_intro",
+          "score": 0.5895580649375916,
+          "document_id": "nd_145_2020",
+          "article": "Điều 103",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_24_2022_điều_5_3_none_clause",
+          "score": 0.5877232551574707,
+          "document_id": "tt_24_2022",
+          "article": "Điều 5",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_none_none_none_preamble",
+          "score": 0.5874227285385132,
+          "document_id": "nd_74_2024",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_4_2_none_clause_intro",
+          "score": 0.585694432258606,
+          "document_id": "nd_74_2024",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.5824524164199829,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_24_2022_none_none_none_preamble",
+          "score": 0.5797545909881592,
+          "document_id": "tt_24_2022",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_none_none_none_preamble",
+          "score": 0.5767701268196106,
+          "document_id": "nd_293_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_none_clause_intro",
+          "score": 0.5761146545410156,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_4_3_none_clause_intro",
+          "score": 0.574979841709137,
+          "document_id": "nd_38_2022",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_24_2022_điều_6_2_none_clause",
+          "score": 0.5749245285987854,
+          "document_id": "tt_24_2022",
+          "article": "Điều 6",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_1_none_none_article_intro",
+          "score": 0.5748817324638367,
+          "document_id": "nd_38_2022",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_1_none_none_article_intro",
+          "score": 0.5748816728591919,
+          "document_id": "nd_293_2025",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_24_2022_điều_1_none_none_article_intro",
+          "score": 0.5736306309700012,
+          "document_id": "tt_24_2022",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_24_2022_điều_3_2_b_point",
+          "score": 0.5710098743438721,
+          "document_id": "tt_24_2022",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_4_3_b_point",
+          "score": 0.5700322389602661,
+          "document_id": "nd_293_2025",
+          "article": "Điều 4",
+          "clause": "3",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": false
+    },
+    {
+      "query_id": "heldout_293_12",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_161_2026_điều_3_3_none_clause",
+          "score": 0.5932049751281738,
+          "document_id": "nd_161_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_5_5_none_clause",
+          "score": 0.5859124660491943,
+          "document_id": "nd_293_2025",
+          "article": "Điều 5",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_293_2025_điều_3_3_d_point",
+          "score": 0.5655834078788757,
+          "document_id": "nd_293_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_d_point",
+          "score": 0.565552830696106,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_7_3_b_point",
+          "score": 0.5648185014724731,
+          "document_id": "nd_135_2020",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_d_point",
+          "score": 0.5580122470855713,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_7_3_none_clause_intro",
+          "score": 0.5570040941238403,
+          "document_id": "nd_135_2020",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_1_none_none_article_intro",
+          "score": 0.5559616088867188,
+          "document_id": "nd_161_2026",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_1_b_point",
+          "score": 0.5552218556404114,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_29_3_none_clause",
+          "score": 0.5514700412750244,
+          "document_id": "labor_code_2019",
+          "article": "Điều 29",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_8_4_c_point",
+          "score": 0.5498887896537781,
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_42_6_none_clause",
+          "score": 0.5479486584663391,
+          "document_id": "labor_code_2019",
+          "article": "Điều 42",
+          "clause": "6",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_điều_1_none_none_article_intro__occ2",
+          "score": 0.5473116040229797,
+          "document_id": "nd_161_2026",
+          "article": "Điều 1",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_161_2026_none_none_none_preamble",
+          "score": 0.5470836162567139,
+          "document_id": "nd_161_2026",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_115_2_none_clause",
+          "score": 0.5429654121398926,
+          "document_id": "nd_145_2020",
+          "article": "Điều 115",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_e_point",
+          "score": 0.5398896932601929,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_38_2022_điều_3_3_e_point",
+          "score": 0.53932785987854,
+          "document_id": "nd_38_2022",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "e"
+        },
+        {
+          "chunk_id": "nd_74_2024_điều_3_3_b_point",
+          "score": 0.5388274788856506,
+          "document_id": "nd_74_2024",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_145_2020_điều_96_none_none_article_intro",
+          "score": 0.5356960296630859,
+          "document_id": "nd_145_2020",
+          "article": "Điều 96",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_4_2_none_clause",
+          "score": 0.5327399969100952,
+          "document_id": "tt_13_2026",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_01",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_3_2_a_point",
+          "score": 0.7229503393173218,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_2_b_point",
+          "score": 0.7226417660713196,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_2_none_clause_intro",
+          "score": 0.7135950326919556,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_14_1_b_point",
+          "score": 0.6273139119148254,
+          "document_id": "nd_158_2025",
+          "article": "Điều 14",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_5_none_clause",
+          "score": 0.6214056015014648,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_1_none_clause",
+          "score": 0.620330810546875,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_3_none_clause_intro",
+          "score": 0.6138042211532593,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_3_none_clause",
+          "score": 0.6134922504425049,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_3_a_point",
+          "score": 0.6128668785095215,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_6_1_none_clause",
+          "score": 0.6117491126060486,
+          "document_id": "nd_158_2025",
+          "article": "Điều 6",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_2_a_point",
+          "score": 0.6098617911338806,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_3_b_point",
+          "score": 0.6085358262062073,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_none_none_none_chapter_intro",
+          "score": 0.6071642637252808,
+          "document_id": "nd_158_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_3_none_clause",
+          "score": 0.6015568375587463,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_44_1_none_clause_intro",
+          "score": 0.601334810256958,
+          "document_id": "nd_283_2026",
+          "article": "Điều 44",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point__occ2",
+          "score": 0.5995180606842041,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_b_point",
+          "score": 0.5947179794311523,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_none_none_article_intro",
+          "score": 0.5941653251647949,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point",
+          "score": 0.5925742387771606,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_4_b_point",
+          "score": 0.5909143686294556,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "4",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_02",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_3_2_b_point",
+          "score": 0.745965838432312,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_2_a_point",
+          "score": 0.6614251136779785,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_2_none_clause_intro",
+          "score": 0.6418581604957581,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_14_1_b_point",
+          "score": 0.6357235312461853,
+          "document_id": "nd_158_2025",
+          "article": "Điều 14",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_44_1_none_clause_intro",
+          "score": 0.6068351864814758,
+          "document_id": "nd_283_2026",
+          "article": "Điều 44",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_b_point",
+          "score": 0.5954091548919678,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_5_none_clause",
+          "score": 0.5937374234199524,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_43_2_none_clause_intro",
+          "score": 0.5821267366409302,
+          "document_id": "nd_283_2026",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_2_a_point",
+          "score": 0.5812198519706726,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_3_none_clause",
+          "score": 0.5669537782669067,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_c_point",
+          "score": 0.5668221712112427,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_3_a_point",
+          "score": 0.5648228526115417,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_3_b_point",
+          "score": 0.5614396333694458,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_d_point",
+          "score": 0.5596263408660889,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_3_none_clause",
+          "score": 0.5586878061294556,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_1_none_clause",
+          "score": 0.556585431098938,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_none_clause_intro",
+          "score": 0.5559505224227905,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_44_2_b_point",
+          "score": 0.5558359622955322,
+          "document_id": "nd_283_2026",
+          "article": "Điều 44",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_43_3_a_point",
+          "score": 0.5557173490524292,
+          "document_id": "nd_283_2026",
+          "article": "Điều 43",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_none_none_article_intro",
+          "score": 0.5549817681312561,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": null,
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_03",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_c_point",
+          "score": 0.7444385886192322,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_a_point",
+          "score": 0.7417352199554443,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_none_clause_intro",
+          "score": 0.7176137566566467,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_40_none_none_article_intro",
+          "score": 0.7150850892066956,
+          "document_id": "nd_158_2025",
+          "article": "Điều 40",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_40_1_b_point",
+          "score": 0.7125072479248047,
+          "document_id": "nd_158_2025",
+          "article": "Điều 40",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_đ_point",
+          "score": 0.7068995237350464,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "đ"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_14_1_b_point",
+          "score": 0.7024378776550293,
+          "document_id": "nd_158_2025",
+          "article": "Điều 14",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_5_none_clause",
+          "score": 0.6953542828559875,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_40_2_none_clause",
+          "score": 0.6908414363861084,
+          "document_id": "nd_158_2025",
+          "article": "Điều 40",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_d_point",
+          "score": 0.690646767616272,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_23_1_b_point",
+          "score": 0.6759746670722961,
+          "document_id": "nd_158_2025",
+          "article": "Điều 23",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_25_2_a_point",
+          "score": 0.6755209565162659,
+          "document_id": "nd_158_2025",
+          "article": "Điều 25",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_3_none_clause",
+          "score": 0.6729958057403564,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_40_1_none_clause_intro",
+          "score": 0.6724628806114197,
+          "document_id": "nd_158_2025",
+          "article": "Điều 40",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_1_none_clause",
+          "score": 0.6708263754844666,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_4_b_point",
+          "score": 0.6667299866676331,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_4_b_point",
+          "score": 0.6655007004737854,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "4",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_19_1_b_point",
+          "score": 0.6643083095550537,
+          "document_id": "nd_158_2025",
+          "article": "Điều 19",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_168_1_none_clause",
+          "score": 0.6639990210533142,
+          "document_id": "labor_code_2019",
+          "article": "Điều 168",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_none_none_article_intro",
+          "score": 0.6606186628341675,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": null,
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_04",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_b_point",
+          "score": 0.6852864623069763,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_2_none_clause",
+          "score": 0.6663468480110168,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_3_none_clause",
+          "score": 0.6614052057266235,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_c_point",
+          "score": 0.6600474119186401,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_none_clause_intro",
+          "score": 0.6550149321556091,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_b_point",
+          "score": 0.6548357009887695,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_none_clause_intro",
+          "score": 0.6541421413421631,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_23_1_b_point",
+          "score": 0.6490862369537354,
+          "document_id": "nd_158_2025",
+          "article": "Điều 23",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "tt_01_bld_none_none_none_preamble",
+          "score": 0.64357590675354,
+          "document_id": "tt_01_bld",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_a_point",
+          "score": 0.643275260925293,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_a_point",
+          "score": 0.6418752670288086,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point__occ2",
+          "score": 0.6418575644493103,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point",
+          "score": 0.6409870386123657,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_2_none_clause",
+          "score": 0.6390345096588135,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_a_point",
+          "score": 0.6346608400344849,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_5_none_clause",
+          "score": 0.6342854499816895,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_01_bld_điều_3_2_none_clause",
+          "score": 0.6319106221199036,
+          "document_id": "tt_01_bld",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_none_none_article_intro",
+          "score": 0.6315609812736511,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_a_point",
+          "score": 0.6250127553939819,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_b_point",
+          "score": 0.6242612600326538,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_05",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_c_point",
+          "score": 0.7342120409011841,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_b_point",
+          "score": 0.6934089064598083,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_5_none_clause",
+          "score": 0.6731002330780029,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_2_none_clause",
+          "score": 0.6730266809463501,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_none_clause_intro",
+          "score": 0.6691290140151978,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_1_a_point",
+          "score": 0.6606283187866211,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_none_clause_intro",
+          "score": 0.6580202579498291,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_b_point",
+          "score": 0.6564238667488098,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point",
+          "score": 0.6541060209274292,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_168_3_none_clause",
+          "score": 0.6529721021652222,
+          "document_id": "labor_code_2019",
+          "article": "Điều 168",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point__occ2",
+          "score": 0.6527741551399231,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_a_point",
+          "score": 0.6465891003608704,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "tt_10_2020_điều_3_5_c_point",
+          "score": 0.6464656591415405,
+          "document_id": "tt_10_2020",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_2_none_clause",
+          "score": 0.6456290483474731,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_none_none_article_intro",
+          "score": 0.6441842317581177,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_a_point",
+          "score": 0.6432746648788452,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_a_point",
+          "score": 0.6415121555328369,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_2_a_point",
+          "score": 0.6376044154167175,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_23_1_b_point",
+          "score": 0.636585533618927,
+          "document_id": "nd_158_2025",
+          "article": "Điều 23",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_none_none_article_intro",
+          "score": 0.6350224018096924,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": null,
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_06",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_7_3_none_clause",
+          "score": 0.7453912496566772,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_5_none_clause",
+          "score": 0.6591097116470337,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_13_2026_điều_3_3_none_clause",
+          "score": 0.6586790084838867,
+          "document_id": "tt_13_2026",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_1_b_point",
+          "score": 0.6412537693977356,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_3_5_none_clause",
+          "score": 0.6393435597419739,
+          "document_id": "nd_158_2025",
+          "article": "Điều 3",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_c_point",
+          "score": 0.6330887079238892,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_b_point",
+          "score": 0.6247334480285645,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_a_point",
+          "score": 0.6226098537445068,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point__occ2",
+          "score": 0.6206785440444946,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_b_point",
+          "score": 0.6204013228416443,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_a_point",
+          "score": 0.619556188583374,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_1_b_point",
+          "score": 0.6175470948219299,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_6_none_clause",
+          "score": 0.6165657043457031,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "6",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_c_point",
+          "score": 0.6122217774391174,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_b_point",
+          "score": 0.6121746897697449,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_a_point",
+          "score": 0.6118704676628113,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_2_none_clause",
+          "score": 0.6077251434326172,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_none_clause_intro",
+          "score": 0.6076828241348267,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point",
+          "score": 0.6058859825134277,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_23_1_b_point",
+          "score": 0.6055805087089539,
+          "document_id": "nd_158_2025",
+          "article": "Điều 23",
+          "clause": "1",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_07",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_7_5_none_clause",
+          "score": 0.7833412885665894,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_2_none_clause",
+          "score": 0.7007020711898804,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_35_4_c_point",
+          "score": 0.6995097994804382,
+          "document_id": "nd_158_2025",
+          "article": "Điều 35",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_2_none_clause",
+          "score": 0.6905524730682373,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_1_a_point",
+          "score": 0.6893249154090881,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_a_point",
+          "score": 0.6793015003204346,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_a_point",
+          "score": 0.6703818440437317,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_a_point",
+          "score": 0.6677703261375427,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_4_none_clause",
+          "score": 0.6656437516212463,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_5_none_clause",
+          "score": 0.6610663533210754,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_c_point",
+          "score": 0.6606011390686035,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_a_point",
+          "score": 0.6601880192756653,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_none_clause_intro",
+          "score": 0.6598585844039917,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_1_b_point",
+          "score": 0.6580034494400024,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_6_none_clause",
+          "score": 0.6520963907241821,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "6",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_35_4_a_point",
+          "score": 0.6514947414398193,
+          "document_id": "nd_158_2025",
+          "article": "Điều 35",
+          "clause": "4",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_2_b_point",
+          "score": 0.6507721543312073,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point",
+          "score": 0.6507463455200195,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_1_none_clause_intro",
+          "score": 0.6506880521774292,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_3_b_point",
+          "score": 0.6502141952514648,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "3",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_08",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_8_1_a_point",
+          "score": 0.7500676512718201,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_2_a_point",
+          "score": 0.6816603541374207,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "tt_01_bld_điều_2_1_none_clause",
+          "score": 0.6658531427383423,
+          "document_id": "tt_01_bld",
+          "article": "Điều 2",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_none_none_article_intro",
+          "score": 0.6608791947364807,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_01_bld_none_none_none_preamble",
+          "score": 0.659197211265564,
+          "document_id": "tt_01_bld",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "tt_01_bld_điều_3_1_none_clause",
+          "score": 0.6573413610458374,
+          "document_id": "tt_01_bld",
+          "article": "Điều 3",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_01_bld_điều_3_2_none_clause",
+          "score": 0.6512423157691956,
+          "document_id": "tt_01_bld",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_1_c_point",
+          "score": 0.6455245018005371,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "tt_01_bld_điều_2_2_none_clause",
+          "score": 0.6454185843467712,
+          "document_id": "tt_01_bld",
+          "article": "Điều 2",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_1_none_clause_intro",
+          "score": 0.6449679136276245,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_a_point",
+          "score": 0.6410807371139526,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_43_2_b_point",
+          "score": 0.6367942094802856,
+          "document_id": "nd_158_2025",
+          "article": "Điều 43",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_12_2022_điều_4_43_none_clause",
+          "score": 0.6359186172485352,
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "43",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_12_2022_điều_4_42_none_clause",
+          "score": 0.6352768540382385,
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "42",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_01_bld_điều_4_2_none_clause",
+          "score": 0.6335703730583191,
+          "document_id": "tt_01_bld",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_16_2_none_clause",
+          "score": 0.632153332233429,
+          "document_id": "nd_158_2025",
+          "article": "Điều 16",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_2_none_clause",
+          "score": 0.6299043893814087,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_1_b_point__occ2",
+          "score": 0.6298282742500305,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_3_none_clause",
+          "score": 0.6297097206115723,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_12_2022_điều_4_26_none_clause",
+          "score": 0.6293577551841736,
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "26",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_09",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_8_1_b_point",
+          "score": 0.7974022626876831,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_3_none_clause",
+          "score": 0.6780173778533936,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_appendix_phụ_lục_ii",
+          "score": 0.6704557538032532,
+          "document_id": "nd_158_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_152_2020_điều_2_none_none_article_intro__occ8",
+          "score": 0.6619002223014832,
+          "document_id": "nd_152_2020",
+          "article": "Điều 2",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_29_2_none_clause",
+          "score": 0.6608355641365051,
+          "document_id": "nd_158_2025",
+          "article": "Điều 29",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_18_2_none_clause",
+          "score": 0.6565564274787903,
+          "document_id": "nd_158_2025",
+          "article": "Điều 18",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_appendix_phụ_lục_ii__occ2",
+          "score": 0.6561495065689087,
+          "document_id": "nd_158_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_152_2020_điều_29_2_b_point",
+          "score": 0.6552290916442871,
+          "document_id": "nd_152_2020",
+          "article": "Điều 29",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_67_2_none_clause",
+          "score": 0.6540529131889343,
+          "document_id": "nd_283_2026",
+          "article": "Điều 67",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_12_2022_none_none_none_preamble__occ2",
+          "score": 0.6537262201309204,
+          "document_id": "nd_12_2022",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_3_none_clause",
+          "score": 0.6536122560501099,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_35_1_none_clause",
+          "score": 0.6500781774520874,
+          "document_id": "nd_158_2025",
+          "article": "Điều 35",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_67_1_none_clause",
+          "score": 0.6492301225662231,
+          "document_id": "nd_283_2026",
+          "article": "Điều 67",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_44_2_b_point",
+          "score": 0.6490852236747742,
+          "document_id": "nd_158_2025",
+          "article": "Điều 44",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_12_2022_điều_63_none_none_article_intro",
+          "score": 0.6462234258651733,
+          "document_id": "nd_12_2022",
+          "article": "Điều 63",
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_27_2_none_clause",
+          "score": 0.6451871991157532,
+          "document_id": "nd_158_2025",
+          "article": "Điều 27",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_7_5_none_clause",
+          "score": 0.6445937752723694,
+          "document_id": "nd_158_2025",
+          "article": "Điều 7",
+          "clause": "5",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_4_c_point",
+          "score": 0.6418930888175964,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_37_1_c_point",
+          "score": 0.6413923501968384,
+          "document_id": "nd_158_2025",
+          "article": "Điều 37",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_2_b_point__occ2",
+          "score": 0.6403054594993591,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "2",
+          "point": "b"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_10",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_34_4_a_point",
+          "score": 0.6926661729812622,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "4",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_8_3_none_clause",
+          "score": 0.6919649243354797,
+          "document_id": "nd_158_2025",
+          "article": "Điều 8",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_37_1_c_point",
+          "score": 0.6846387982368469,
+          "document_id": "nd_158_2025",
+          "article": "Điều 37",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_4_none_clause_intro",
+          "score": 0.6812025308609009,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_1_none_clause_intro",
+          "score": 0.6643118858337402,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_27_2_none_clause",
+          "score": 0.6623595952987671,
+          "document_id": "nd_158_2025",
+          "article": "Điều 27",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_1_a_point",
+          "score": 0.6622976064682007,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_9_4_c_point",
+          "score": 0.6620774269104004,
+          "document_id": "nd_158_2025",
+          "article": "Điều 9",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_27_1_none_clause",
+          "score": 0.6598867774009705,
+          "document_id": "nd_158_2025",
+          "article": "Điều 27",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_4_c_point",
+          "score": 0.6565982699394226,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "4",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_38_3_b_point",
+          "score": 0.6548171639442444,
+          "document_id": "nd_158_2025",
+          "article": "Điều 38",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_27_2_b_point",
+          "score": 0.6516296863555908,
+          "document_id": "nd_158_2025",
+          "article": "Điều 27",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_38_2_d_point",
+          "score": 0.6495048999786377,
+          "document_id": "nd_158_2025",
+          "article": "Điều 38",
+          "clause": "2",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_29_2_none_clause",
+          "score": 0.646499514579773,
+          "document_id": "nd_158_2025",
+          "article": "Điều 29",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_37_3_c_point",
+          "score": 0.6446635723114014,
+          "document_id": "nd_158_2025",
+          "article": "Điều 37",
+          "clause": "3",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_27_2_a_point",
+          "score": 0.6443687677383423,
+          "document_id": "nd_158_2025",
+          "article": "Điều 27",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_30_2_none_clause_intro",
+          "score": 0.6427503228187561,
+          "document_id": "nd_158_2025",
+          "article": "Điều 30",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_283_2026_điều_46_2_b_point",
+          "score": 0.6411010026931763,
+          "document_id": "nd_283_2026",
+          "article": "Điều 46",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_30_2_b_point",
+          "score": 0.6407084465026855,
+          "document_id": "nd_158_2025",
+          "article": "Điều 30",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_38_1_none_clause",
+          "score": 0.6404354572296143,
+          "document_id": "nd_158_2025",
+          "article": "Điều 38",
+          "clause": "1",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_11",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_12_2_none_clause",
+          "score": 0.7237051725387573,
+          "document_id": "nd_158_2025",
+          "article": "Điều 12",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_3_3_none_clause",
+          "score": 0.6653019785881042,
+          "document_id": "nd_135_2020",
+          "article": "Điều 3",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_41_1_none_clause",
+          "score": 0.5964652895927429,
+          "document_id": "nd_158_2025",
+          "article": "Điều 41",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_7_3_none_clause_intro",
+          "score": 0.5961528420448303,
+          "document_id": "nd_135_2020",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_a_point",
+          "score": 0.5894839763641357,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_none_clause_intro",
+          "score": 0.5853996276855469,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_34_4_none_clause_intro",
+          "score": 0.5787644386291504,
+          "document_id": "nd_158_2025",
+          "article": "Điều 34",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_7_2_none_clause",
+          "score": 0.5749793648719788,
+          "document_id": "nd_135_2020",
+          "article": "Điều 7",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_appendix_phụ_lục_ii__occ2",
+          "score": 0.5691795349121094,
+          "document_id": "nd_158_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_1_none_clause",
+          "score": 0.5675835609436035,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_4_2_none_clause",
+          "score": 0.5661246180534363,
+          "document_id": "nd_135_2020",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_41_2_none_clause",
+          "score": 0.5653964281082153,
+          "document_id": "nd_158_2025",
+          "article": "Điều 41",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_30_2_none_clause_intro",
+          "score": 0.5647614002227783,
+          "document_id": "nd_158_2025",
+          "article": "Điều 30",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_17_3_none_clause",
+          "score": 0.5636447668075562,
+          "document_id": "nd_158_2025",
+          "article": "Điều 17",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_15_1_b_point",
+          "score": 0.5576366186141968,
+          "document_id": "nd_158_2025",
+          "article": "Điều 15",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_12_3_none_clause",
+          "score": 0.5569502115249634,
+          "document_id": "nd_158_2025",
+          "article": "Điều 12",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_23_1_d_point",
+          "score": 0.556800127029419,
+          "document_id": "nd_158_2025",
+          "article": "Điều 23",
+          "clause": "1",
+          "point": "d"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_b_point",
+          "score": 0.5546715259552002,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_41_4_none_clause",
+          "score": 0.554511547088623,
+          "document_id": "nd_158_2025",
+          "article": "Điều 41",
+          "clause": "4",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_41_3_none_clause",
+          "score": 0.5539563298225403,
+          "document_id": "nd_158_2025",
+          "article": "Điều 41",
+          "clause": "3",
+          "point": null
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": false,
+      "exact_parent_added_for_gold_point": false,
+      "context_changes": true
+    },
+    {
+      "query_id": "heldout_158_12",
+      "ranked_top20": [
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_c_point",
+          "score": 0.7454130053520203,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_7_3_none_clause_intro",
+          "score": 0.7037700414657593,
+          "document_id": "nd_135_2020",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_219_1_c_point",
+          "score": 0.694082498550415,
+          "document_id": "labor_code_2019",
+          "article": "Điều 219",
+          "clause": "1",
+          "point": "c"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_b_point",
+          "score": 0.5983812212944031,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_none_clause_intro",
+          "score": 0.578340470790863,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_219_2_b_point",
+          "score": 0.5709218978881836,
+          "document_id": "labor_code_2019",
+          "article": "Điều 219",
+          "clause": "2",
+          "point": "b"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_12_1_none_clause",
+          "score": 0.5704342722892761,
+          "document_id": "nd_158_2025",
+          "article": "Điều 12",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_13_2_a_point",
+          "score": 0.552619457244873,
+          "document_id": "nd_158_2025",
+          "article": "Điều 13",
+          "clause": "2",
+          "point": "a"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_219_1_b_point__occ2",
+          "score": 0.5493029356002808,
+          "document_id": "labor_code_2019",
+          "article": "Điều 219",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_219_1_b_point",
+          "score": 0.5490174889564514,
+          "document_id": "labor_code_2019",
+          "article": "Điều 219",
+          "clause": "1",
+          "point": "b"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_219_1_a_point__occ3",
+          "score": 0.5484781265258789,
+          "document_id": "labor_code_2019",
+          "article": "Điều 219",
+          "clause": "1",
+          "point": "a"
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_17_2_none_clause",
+          "score": 0.5469456315040588,
+          "document_id": "nd_158_2025",
+          "article": "Điều 17",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "tt_19_2021_điều_4_2_none_clause",
+          "score": 0.5457965731620789,
+          "document_id": "tt_19_2021",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_appendix_phụ_lục_i",
+          "score": 0.5454080104827881,
+          "document_id": "nd_158_2025",
+          "article": null,
+          "clause": null,
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_7_3_b_point",
+          "score": 0.5422049164772034,
+          "document_id": "nd_135_2020",
+          "article": "Điều 7",
+          "clause": "3",
+          "point": "b"
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_219_2_none_clause_intro__occ2",
+          "score": 0.5394189357757568,
+          "document_id": "labor_code_2019",
+          "article": "Điều 219",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "labor_code_2019_điều_169_3_none_clause",
+          "score": 0.5374201536178589,
+          "document_id": "labor_code_2019",
+          "article": "Điều 169",
+          "clause": "3",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_4_1_none_clause",
+          "score": 0.5366362929344177,
+          "document_id": "nd_135_2020",
+          "article": "Điều 4",
+          "clause": "1",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_135_2020_điều_4_2_none_clause",
+          "score": 0.5346817374229431,
+          "document_id": "nd_135_2020",
+          "article": "Điều 4",
+          "clause": "2",
+          "point": null
+        },
+        {
+          "chunk_id": "nd_158_2025_điều_21_3_a_point",
+          "score": 0.5330073833465576,
+          "document_id": "nd_158_2025",
+          "article": "Điều 21",
+          "clause": "3",
+          "point": "a"
+        }
+      ],
+      "gold_document_top5": true,
+      "gold_article_top5": true,
+      "gold_clause_top5": true,
+      "exact_gold_chunk_top5": true,
+      "reference_parent_already_top5": true,
+      "exact_parent_added_for_gold_point": true,
+      "context_changes": true
+    }
+  ]
+}

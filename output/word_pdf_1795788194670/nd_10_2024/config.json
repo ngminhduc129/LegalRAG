@@ -1,0 +1,35 @@
+{
+  "source": {
+    "pdf": "Nghị-định-10-2024-NĐ-CP.pdf",
+    "document_number": "10/2024/NĐ-CP",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2024-nd-cp-41263.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjSdA-IYrGvGcjilNDJVXWLAL9sWlvMXEwLswm2QPr9CI9Idw736rVjl0N7x8vzlftaMr9FDV2hI3DZqAEHYVIA~~&file_name=2024_311+%2b+312_10-2024-N%c4%90-CP.doc",
+        "original": "2024_311 + 312_10-2024-NĐ-CP.doc",
+        "docx": "converted/2024_311 + 312_10-2024-NĐ-CP.docx",
+        "original_sha256": "49025c9a62d193149b8b34b6d843700542bb66a55bd87c2cf62438f9357d0d0b",
+        "docx_sha256": "268bbe416da34317cb2b99610a4f6a1928a06c7f2717d19ccc1c3ca635d4c5e9",
+        "body_text_characters": 121998
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "converted/2024_311 + 312_10-2024-NĐ-CP.docx",
+      "sha256": "268bbe416da34317cb2b99610a4f6a1928a06c7f2717d19ccc1c3ca635d4c5e9",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 59
+    }
+  ],
+  "document_id": "nd_10_2024",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Nghị-định-10-2024-NĐ-CP.pdf",
+  "pdf_hash": "fb754f127a80c1f5d834f0ccf161bda2fca86ce5fe07224e5f7033c56c0503b1",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\nd_10_2024.jsonl",
+  "pdf_chunks_sha": "34c1db176905cb71e198aa5840e6be2279f6b3463e9a545ade9149461177150c",
+  "word_chunks_sha": "e014c1b57ad7e763c36ec173ece277a8151212a98e5ac8bd2f461fe64c1fbe81",
+  "parser_warnings": [
+    "Dropped 0 noise lines"
+  ]
+}

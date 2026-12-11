@@ -1,0 +1,76 @@
+{
+  "file": "data\\qa\\gold_retrieval.jsonl",
+  "sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+  "normalization": "NFC, casefold, whitespace collapse",
+  "split_counts": {
+    "dev": 100,
+    "test": 300
+  },
+  "overlap": [
+    {
+      "ids": [
+        {
+          "id": "gold_cross_0381",
+          "split": "dev"
+        },
+        {
+          "id": "gold_cross_0386",
+          "split": "test"
+        }
+      ],
+      "exact_text": true
+    },
+    {
+      "ids": [
+        {
+          "id": "gold_cross_0382",
+          "split": "dev"
+        },
+        {
+          "id": "gold_cross_0387",
+          "split": "test"
+        }
+      ],
+      "exact_text": true
+    },
+    {
+      "ids": [
+        {
+          "id": "gold_cross_0383",
+          "split": "dev"
+        },
+        {
+          "id": "gold_cross_0388",
+          "split": "test"
+        }
+      ],
+      "exact_text": true
+    },
+    {
+      "ids": [
+        {
+          "id": "gold_cross_0384",
+          "split": "dev"
+        },
+        {
+          "id": "gold_cross_0389",
+          "split": "test"
+        }
+      ],
+      "exact_text": true
+    },
+    {
+      "ids": [
+        {
+          "id": "gold_cross_0385",
+          "split": "dev"
+        },
+        {
+          "id": "gold_cross_0390",
+          "split": "test"
+        }
+      ],
+      "exact_text": true
+    }
+  ]
+}

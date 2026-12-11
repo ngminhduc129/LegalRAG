@@ -1,0 +1,29 @@
+{
+  "run_id": "docx_t4_20261206_173353_43588f5c",
+  "documents": 22,
+  "chunks": 5439,
+  "unique_ids": 5439,
+  "retrieval_eligible": 5439,
+  "models": {
+    "minilm": {
+      "shape": [
+        5439,
+        384
+      ],
+      "passages": 5845,
+      "split_chunks": 75,
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "sha256": "e07fc8e67c1abdc8099ec4a9d9e2d364867e487d49d45d339257d9169c97e82e"
+    },
+    "bge_m3": {
+      "shape": [
+        5439,
+        1024
+      ],
+      "passages": 5605,
+      "split_chunks": 14,
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "sha256": "2519d7598ef3d3de7c9e53883af1bf554666c160845dca1e9407cf23c740d93f"
+    }
+  }
+}

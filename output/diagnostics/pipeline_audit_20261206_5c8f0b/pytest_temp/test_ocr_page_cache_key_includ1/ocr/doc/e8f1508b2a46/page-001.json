@@ -1,0 +1,15 @@
+{
+  "document_id": "doc",
+  "page": 1,
+  "psm": 6,
+  "engine": "fake",
+  "lang": "vi",
+  "dpi": 72,
+  "pdf_sha256": "f56b317acb7b01df",
+  "config_hash": "e8f1508b2a46",
+  "lines": [
+    "Dòng một",
+    "Dòng hai"
+  ],
+  "text": "Dòng một\nDòng hai"
+}

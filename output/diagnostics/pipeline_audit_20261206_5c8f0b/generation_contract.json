@@ -1,0 +1,128 @@
+{
+  "runner_sha256": "1c45a905be560e31e223f018b4d03d7c94bc18d2c097663477c59566a18d8f84",
+  "cases": [
+    {
+      "case": "literal_quote",
+      "expected": "awaiting_nli",
+      "actual": "awaiting_nli",
+      "passed": true
+    },
+    {
+      "case": "one_word_changed",
+      "expected": "quote_unverified",
+      "actual": "quote_unverified",
+      "passed": true
+    },
+    {
+      "case": "fewer_than_six_words",
+      "expected": "quote_unverified",
+      "actual": "quote_unverified",
+      "passed": true
+    },
+    {
+      "case": "wrong_document_id",
+      "expected": "wrong_document",
+      "actual": "wrong_document",
+      "passed": true
+    },
+    {
+      "case": "source_outside_top5",
+      "expected": "source_outside_context",
+      "actual": "source_outside_context",
+      "passed": true
+    },
+    {
+      "case": "valid",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "markdown_fence",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "missing_brace",
+      "expected": [
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "tail_text",
+      "expected": [
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "preface",
+      "expected": [
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "two_outputs",
+      "expected": [
+        false,
+        false
+      ],
+      "actual": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "case": "source_status_repealed",
+      "expected_expired_warning": true,
+      "actual_expired_warning": true,
+      "answer": "Cơ quan thực hiện nghĩa vụ [Nguồn mẫu, Điều 1, Khoản 1, văn bản đã hết hiệu lực; chỉ là căn cứ lịch sử].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "passed": true
+    },
+    {
+      "case": "source_status_unknown",
+      "expected_expired_warning": false,
+      "actual_expired_warning": false,
+      "answer": "Cơ quan thực hiện nghĩa vụ [Nguồn mẫu, Điều 1, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "passed": true
+    },
+    {
+      "case": "source_status_unknown_explicit_warning",
+      "expected": true,
+      "actual": false,
+      "answer": "Cơ quan thực hiện nghĩa vụ [Nguồn mẫu, Điều 1, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "passed": false
+    }
+  ]
+}

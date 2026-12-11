@@ -1,0 +1,54 @@
+{
+  "queries": 12,
+  "byte_identical": 12,
+  "rows": [
+    {
+      "query_id": "outside_01",
+      "byte_identical": true
+    },
+    {
+      "query_id": "outside_02",
+      "byte_identical": true
+    },
+    {
+      "query_id": "outside_03",
+      "byte_identical": true
+    },
+    {
+      "query_id": "outside_04",
+      "byte_identical": true
+    },
+    {
+      "query_id": "perturb_0002_1",
+      "byte_identical": true
+    },
+    {
+      "query_id": "perturb_0002_2",
+      "byte_identical": true
+    },
+    {
+      "query_id": "perturb_0005_1",
+      "byte_identical": true
+    },
+    {
+      "query_id": "perturb_0005_2",
+      "byte_identical": true
+    },
+    {
+      "query_id": "behavior_01",
+      "byte_identical": true
+    },
+    {
+      "query_id": "behavior_02",
+      "byte_identical": true
+    },
+    {
+      "query_id": "behavior_03",
+      "byte_identical": true
+    },
+    {
+      "query_id": "behavior_04",
+      "byte_identical": true
+    }
+  ]
+}

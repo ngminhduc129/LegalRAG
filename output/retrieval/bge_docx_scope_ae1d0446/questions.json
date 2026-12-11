@@ -1,0 +1,867 @@
+[
+  {
+    "id": "L01",
+    "group": "labor",
+    "question": "Nhà máy bảo ứng viên phải nộp phí tuyển dụng trước buổi phỏng vấn. Ai phải chịu khoản tiền này?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 11",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_11_2_none_clause"
+    ]
+  },
+  {
+    "id": "L02",
+    "group": "labor",
+    "question": "Tôi nhận việc từ xa và ký qua hệ thống điện tử. Hợp đồng đó có giá trị như bản giấy không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 14",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_14_1_none_clause"
+    ]
+  },
+  {
+    "id": "L03",
+    "group": "labor",
+    "question": "Trước khi tôi ký nhận việc, công ty phải cho biết những gì về điều kiện an toàn và nơi làm việc?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 16",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_16_1_none_clause",
+      "labor_code_2019_điều_16_2_none_clause"
+    ]
+  },
+  {
+    "id": "L04",
+    "group": "labor",
+    "question": "Phòng nhân sự yêu cầu giữ bằng đại học bản gốc suốt thời gian làm việc. Họ có quyền làm vậy không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 17",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_17_1_none_clause"
+    ]
+  },
+  {
+    "id": "L05",
+    "group": "labor",
+    "question": "Tôi có thể ký hợp đồng làm buổi sáng ở một công ty và buổi tối ở công ty khác không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 19",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_19_1_none_clause",
+      "labor_code_2019_điều_19_2_none_clause"
+    ]
+  },
+  {
+    "id": "L06",
+    "group": "labor",
+    "question": "Hợp đồng có thời hạn đã hết mà tôi vẫn đi làm. Hai bên có bao lâu để ký lại?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 20",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_20_2_a_point",
+      "labor_code_2019_điều_20_2_b_point"
+    ]
+  },
+  {
+    "id": "L07",
+    "group": "labor",
+    "question": "Doanh nghiệp có thể dùng phụ lục để kéo dài thời hạn của hợp đồng hiện tại không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 22",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_22_2_none_clause"
+    ]
+  },
+  {
+    "id": "L08",
+    "group": "labor",
+    "question": "Tôi đã thử việc ở vị trí kế toán rồi. Công ty có được yêu cầu thử thêm lần nữa cho chính công việc đó không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 25",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_25_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L09",
+    "group": "labor",
+    "question": "Hai bên được thỏa thuận lương thử việc thấp nhất bằng bao nhiêu phần lương của vị trí chính thức?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 26",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_26_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L10",
+    "group": "labor",
+    "question": "Hết đợt thử việc, bên tuyển dụng có phải báo kết quả cho tôi không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 27",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_27_1_none_clause"
+    ]
+  },
+  {
+    "id": "L11",
+    "group": "labor",
+    "question": "Xưởng muốn điều tôi sang khâu đóng gói dài ngày dù hợp đồng ghi vận hành máy. Khi nào cần tôi đồng ý bằng văn bản?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 29",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_29_1_none_clause",
+      "labor_code_2019_điều_29_4_none_clause"
+    ]
+  },
+  {
+    "id": "L12",
+    "group": "labor",
+    "question": "Sau thời gian tạm hoãn hợp đồng, tôi có bao nhiêu ngày để quay lại công ty nhận việc?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 31",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_31_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L13",
+    "group": "labor",
+    "question": "Nhân viên làm nửa ngày có được đối xử bình đẳng về quyền và cơ hội như đồng nghiệp toàn thời gian không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 32",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_32_3_none_clause"
+    ]
+  },
+  {
+    "id": "L14",
+    "group": "labor",
+    "question": "Muốn đổi một nội dung đã ký trong hợp đồng, bên đề nghị phải báo trước cho bên kia bao lâu?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 33",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_33_1_none_clause"
+    ]
+  },
+  {
+    "id": "L15",
+    "group": "labor",
+    "question": "Tôi đã gửi thông báo đơn phương nghỉ việc nhưng muốn rút lại trước ngày nghỉ. Có cần công ty đồng ý không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 38",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_38_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L16",
+    "group": "labor",
+    "question": "Khi xây dựng phương án sử dụng lao động, doanh nghiệp phải lập những danh sách người lao động nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 44",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_44_1_a_point",
+      "labor_code_2019_điều_44_1_b_point",
+      "labor_code_2019_điều_44_1_c_point"
+    ]
+  },
+  {
+    "id": "L17",
+    "group": "labor",
+    "question": "Theo Bộ luật Lao động, một năm làm việc được tính bao nhiêu tiền lương khi xác định trợ cấp thôi việc?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 46",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_46_1_none_clause"
+    ]
+  },
+  {
+    "id": "L18",
+    "group": "labor",
+    "question": "Theo Bộ luật Lao động, người đủ điều kiện hưởng trợ cấp mất việc được bảo đảm tối thiểu bao nhiêu tháng lương?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 47",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_47_1_none_clause"
+    ]
+  },
+  {
+    "id": "L19",
+    "group": "labor",
+    "question": "Khi chấm dứt hợp đồng, thông thường hai bên có bao nhiêu ngày làm việc để thanh toán cho nhau?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 48",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_48_1_none_clause_intro"
+    ]
+  },
+  {
+    "id": "L20",
+    "group": "labor",
+    "question": "Cơ quan nào có quyền tuyên một hợp đồng lao động vô hiệu?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 50",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_50_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L21",
+    "group": "labor",
+    "question": "Một người được doanh nghiệp cho thuê lại để làm ở bên thuê tối đa bao nhiêu tháng?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 53",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_53_1_none_clause"
+    ]
+  },
+  {
+    "id": "L22",
+    "group": "labor",
+    "question": "Hai doanh nghiệp thỏa thuận cho thuê lại lao động phải lập hợp đồng thành mấy bản và ai giữ bản nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 55",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_55_1_none_clause"
+    ]
+  },
+  {
+    "id": "L23",
+    "group": "labor",
+    "question": "Tôi là lao động thuê lại. Tiền lương của tôi được so với người làm công việc tương đương ở bên thuê như thế nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 58",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_58_3_none_clause"
+    ]
+  },
+  {
+    "id": "L24",
+    "group": "labor",
+    "question": "Cửa hàng tuyển người vào học nghề để làm cho cửa hàng thì có được thu học phí không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 61",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_61_3_none_clause"
+    ]
+  },
+  {
+    "id": "L25",
+    "group": "labor",
+    "question": "Công ty tài trợ cho tôi đi đào tạo ở nước ngoài. Các khoản đi lại và sinh hoạt có được tính vào chi phí đào tạo không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 62",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_62_2_d_point",
+      "labor_code_2019_điều_62_3_none_clause"
+    ]
+  },
+  {
+    "id": "L26",
+    "group": "labor",
+    "question": "Ở nơi làm việc, cuộc đối thoại định kỳ giữa hai bên phải được tổ chức ít nhất bao lâu một lần?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 63",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_63_2_a_point"
+    ]
+  },
+  {
+    "id": "L27",
+    "group": "labor",
+    "question": "Ai chịu chi phí tổ chức thương lượng, ký và công bố thỏa ước lao động tập thể?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 89",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_89_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L28",
+    "group": "labor",
+    "question": "Doanh nghiệp có phải áp dụng thử định mức lao động trước khi ban hành chính thức không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 93",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_93_1_none_clause",
+      "labor_code_2019_điều_93_3_none_clause"
+    ]
+  },
+  {
+    "id": "L29",
+    "group": "labor",
+    "question": "Công ty có thể ép tôi dùng tiền lương để mua hàng do chính công ty bán không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 94",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_94_2_none_clause"
+    ]
+  },
+  {
+    "id": "L30",
+    "group": "labor",
+    "question": "Mỗi kỳ nhận lương, tôi có quyền được biết cụ thể tiền làm đêm và số tiền bị khấu trừ qua bảng kê không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 95",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_95_3_none_clause"
+    ]
+  },
+  {
+    "id": "L31",
+    "group": "labor",
+    "question": "Nếu nhận lương bằng chuyển khoản, ai chịu phí mở tài khoản và chuyển tiền lương?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 96",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_96_2_none_clause"
+    ]
+  },
+  {
+    "id": "L32",
+    "group": "labor",
+    "question": "Công ty vì lý do bất khả kháng trả lương trễ. Trễ từ bao lâu thì phải đền bù cho người lao động?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 97",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_97_4_none_clause"
+    ]
+  },
+  {
+    "id": "L33",
+    "group": "labor",
+    "question": "Tôi đi làm thêm vào ngày lễ hưởng lương. Mức trả tối thiểu cho phần làm thêm được tính ra sao?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 98",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_98_1_c_point"
+    ]
+  },
+  {
+    "id": "L34",
+    "group": "labor",
+    "question": "Máy phải dừng do lỗi của doanh nghiệp khiến cả tổ nghỉ làm. Những ngày đó tổ được trả lương thế nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 99",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_99_none_none_article_intro",
+      "labor_code_2019_điều_99_2_none_clause",
+      "labor_code_2019_điều_99_3_none_clause_intro",
+      "labor_code_2019_điều_99_3_a_point",
+      "labor_code_2019_điều_99_3_b_point"
+    ]
+  },
+  {
+    "id": "L35",
+    "group": "labor",
+    "question": "Tôi thỏa thuận ứng trước tiền lương. Công ty có được tính lãi trên số tiền ứng không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 101",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_101_1_none_clause"
+    ]
+  },
+  {
+    "id": "L36",
+    "group": "labor",
+    "question": "Mỗi tháng công ty được trừ tối đa bao nhiêu tiền lương của tôi để bồi thường thiệt hại dụng cụ?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 102",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_102_3_none_clause"
+    ]
+  },
+  {
+    "id": "L37",
+    "group": "labor",
+    "question": "Quy chế thưởng của doanh nghiệp có phải công bố cho người lao động biết không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 104",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_104_1_none_clause",
+      "labor_code_2019_điều_104_2_none_clause"
+    ]
+  },
+  {
+    "id": "L38",
+    "group": "labor",
+    "question": "Ca làm từ mấy giờ tối đến mấy giờ sáng được tính là làm việc ban đêm?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 106",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_106_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L39",
+    "group": "labor",
+    "question": "Người làm ca đêm từ sáu giờ trở lên được nghỉ giữa giờ tối thiểu bao nhiêu phút?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 109",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_109_1_none_clause"
+    ]
+  },
+  {
+    "id": "L40",
+    "group": "labor",
+    "question": "Sau khi kết thúc một ca, công nhân phải được nghỉ ít nhất bao lâu trước khi chuyển sang ca khác?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 110",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_110_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L41",
+    "group": "labor",
+    "question": "Nếu ngày nghỉ hằng tuần rơi đúng ngày lễ thì người lao động được nghỉ bù vào lúc nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 111",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_111_3_none_clause"
+    ]
+  },
+  {
+    "id": "L42",
+    "group": "labor",
+    "question": "Tôi làm lâu năm cho cùng một doanh nghiệp. Cứ mấy năm thì phép năm tăng thêm một ngày?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 114",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_114_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L43",
+    "group": "labor",
+    "question": "Khi con tôi kết hôn, tôi được nghỉ hưởng nguyên lương bao nhiêu ngày?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 115",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_115_1_a_point",
+      "labor_code_2019_điều_115_1_b_point",
+      "labor_code_2019_điều_115_2_none_clause"
+    ]
+  },
+  {
+    "id": "L44",
+    "group": "labor",
+    "question": "Sau ngày ban hành nội quy lao động, doanh nghiệp có bao lâu để nộp hồ sơ đăng ký?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 119",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_119_2_none_clause"
+    ]
+  },
+  {
+    "id": "L45",
+    "group": "labor",
+    "question": "Ngoài khiển trách, Bộ luật Lao động cho phép doanh nghiệp áp dụng những hình thức kỷ luật nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 124",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_124_1_none_clause"
+    ]
+  },
+  {
+    "id": "L46",
+    "group": "labor",
+    "question": "Quản lý trừ lương thay cho việc xử lý kỷ luật nhân viên đi muộn. Cách làm này có được phép không?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 127",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_127_2_none_clause"
+    ]
+  },
+  {
+    "id": "L47",
+    "group": "labor",
+    "question": "Trong lúc bị tạm đình chỉ công việc để xác minh vi phạm, tôi được tạm ứng bao nhiêu phần lương?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 128",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_128_2_none_clause"
+    ]
+  },
+  {
+    "id": "L48",
+    "group": "labor",
+    "question": "Nếu sinh đôi thì thời gian nghỉ thai sản của người mẹ thay đổi thế nào so với sinh một con?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 139",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_139_1_none_clause"
+    ]
+  },
+  {
+    "id": "L49",
+    "group": "labor",
+    "question": "Tôi quay lại làm sau kỳ nghỉ thai sản nhưng vị trí cũ đã bị bỏ. Công ty phải bố trí việc và lương thế nào?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 140",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_140_none_none_article_intro"
+    ]
+  },
+  {
+    "id": "L50",
+    "group": "labor",
+    "question": "Người lao động chưa đủ mười lăm tuổi được làm việc tối đa mấy giờ trong một ngày?",
+    "document_id": "labor_code_2019",
+    "article": "Điều 146",
+    "evidence_chunk_ids": [
+      "labor_code_2019_điều_146_1_none_clause"
+    ]
+  },
+  {
+    "id": "O01",
+    "group": "outside",
+    "question": "Làm thế nào để thay dây đàn guitar acoustic đúng thứ tự?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O02",
+    "group": "outside",
+    "question": "Vì sao Mặt Trăng có các pha khác nhau khi nhìn từ Trái Đất?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O03",
+    "group": "outside",
+    "question": "Trong cờ vua, khi nào người chơi được nhập thành?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O04",
+    "group": "outside",
+    "question": "Tôi nên gấp bột bánh mì như thế nào để tạo cấu trúc ruột bánh?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O05",
+    "group": "outside",
+    "question": "Làm sao căn lề trang chẵn và trang lẻ khác nhau trong Word?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O06",
+    "group": "outside",
+    "question": "Vì sao lá cây thường có màu xanh khi nhìn dưới ánh sáng trắng?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O07",
+    "group": "outside",
+    "question": "Viết công thức tính diện tích xung quanh hình nón như thế nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O08",
+    "group": "outside",
+    "question": "Tại sao ảnh chụp ban đêm thường có nhiều nhiễu hạt?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O09",
+    "group": "outside",
+    "question": "Thay săm xe đạp xong thì kiểm tra van bị xì bằng cách nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O10",
+    "group": "outside",
+    "question": "Trên bản đồ địa hình, hai đường đồng mức gần nhau nói lên điều gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O11",
+    "group": "outside",
+    "question": "Trong tiếng Pháp, khi nào dùng mạo từ xác định trước danh từ?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O12",
+    "group": "outside",
+    "question": "Khi may áo, đường canh sợi trên rập được đặt theo hướng nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O13",
+    "group": "outside",
+    "question": "Vì sao sao chổi có đuôi hướng ra xa Mặt Trời?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O14",
+    "group": "outside",
+    "question": "Muốn tách giọng hát và nhạc nền để tập đàn thì dùng kỹ thuật gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O15",
+    "group": "outside",
+    "question": "Có thể nhân giống cây trầu bà trong nước từ đoạn thân nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O16",
+    "group": "outside",
+    "question": "Làm sao đặt số trang bắt đầu từ trang thứ ba của luận văn?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O17",
+    "group": "outside",
+    "question": "Tại sao mặt ngoài ly nước đá lại có giọt nước?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O18",
+    "group": "outside",
+    "question": "Trong bóng chuyền, đội đỡ phát giành lại quyền giao bóng thì xoay vòng thế nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O19",
+    "group": "outside",
+    "question": "Cách bảo quản tranh màu nước để giấy không bị cong là gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O20",
+    "group": "outside",
+    "question": "Tôi muốn chuyển ảnh màu sang ảnh đen trắng mà vẫn giữ tương phản thì chỉnh gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O21",
+    "group": "outside",
+    "question": "Một con xúc xắc cân đối có xác suất ra số nguyên tố là bao nhiêu?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O22",
+    "group": "outside",
+    "question": "Vì sao khi rang cà phê hạt lại nở to và đổi màu?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O23",
+    "group": "outside",
+    "question": "Làm thế nào để chỉnh múi giờ hiển thị trên đồng hồ điện tử?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O24",
+    "group": "outside",
+    "question": "Muốn chọn toàn bộ các ô trống trong một bảng Excel thì thao tác thế nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O25",
+    "group": "outside",
+    "question": "Khi chơi piano, bàn đạp vang có tác dụng gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O26",
+    "group": "outside",
+    "question": "Đăng ký khai sinh cho trẻ thuộc thẩm quyền của cơ quan nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O27",
+    "group": "outside",
+    "question": "Người lập di chúc viết tay có bắt buộc phải có người làm chứng không?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O28",
+    "group": "outside",
+    "question": "Vợ chồng muốn đăng ký kết hôn thì nộp hồ sơ ở đâu?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O29",
+    "group": "outside",
+    "question": "Khi mua bán nhà, hai bên phải thực hiện thủ tục công chứng thế nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O30",
+    "group": "outside",
+    "question": "Tôi muốn đổi tên trên giấy khai sinh thì cần làm thủ tục gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O31",
+    "group": "outside",
+    "question": "Khi thuê nhà ở, tiền đặt cọc được hoàn trả trong trường hợp nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O32",
+    "group": "outside",
+    "question": "Người thừa kế có thể từ chối nhận di sản theo thủ tục nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O33",
+    "group": "outside",
+    "question": "Hộ gia đình muốn tách một thửa đất ở thành hai thửa cần điều kiện gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O34",
+    "group": "outside",
+    "question": "Tác giả muốn đăng ký quyền tác giả cho một tiểu thuyết thì nộp hồ sơ ở đâu?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O35",
+    "group": "outside",
+    "question": "Khi ly hôn, tòa án giải quyết quyền trực tiếp nuôi con theo tiêu chí nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O36",
+    "group": "outside",
+    "question": "Muốn đăng ký nhận con nuôi trong nước, gia đình cần giấy tờ gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O37",
+    "group": "outside",
+    "question": "Người mua căn hộ phải nộp lệ phí trước bạ theo cách tính nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O38",
+    "group": "outside",
+    "question": "Hành khách bị thất lạc hành lý ký gửi trên chuyến bay thì khiếu nại ở đâu?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O39",
+    "group": "outside",
+    "question": "Đăng ký một nhãn hiệu cho sản phẩm trà cần trải qua những bước nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O40",
+    "group": "outside",
+    "question": "Hai người cùng đứng tên một thửa đất thì việc chuyển nhượng cần chữ ký của ai?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O41",
+    "group": "outside",
+    "question": "Xe máy mới mua phải làm thủ tục đăng ký biển số tại đâu?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O42",
+    "group": "outside",
+    "question": "Cá nhân muốn xin bản sao trích lục kết hôn thì liên hệ cơ quan nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O43",
+    "group": "outside",
+    "question": "Khi bản án dân sự sơ thẩm được tuyên, đương sự có bao lâu để kháng cáo?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O44",
+    "group": "outside",
+    "question": "Điều kiện để một người được yêu cầu tuyên bố thân nhân mất tích là gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O45",
+    "group": "outside",
+    "question": "Việc cấp hộ chiếu phổ thông lần đầu cho trẻ em cần giấy tờ nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O46",
+    "group": "outside",
+    "question": "Người bán hàng trực tuyến phải xử lý yêu cầu đổi sản phẩm lỗi của người tiêu dùng thế nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O47",
+    "group": "outside",
+    "question": "Hai bên vay tiền cá nhân thỏa thuận lãi suất thì luật dân sự giới hạn ra sao?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O48",
+    "group": "outside",
+    "question": "Công dân chuyển chỗ ở muốn đăng ký thường trú tại nhà người thân thì cần gì?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O49",
+    "group": "outside",
+    "question": "Thủ tục chấm dứt việc giám hộ cho người đã thành niên được tiến hành thế nào?",
+    "document_id": null,
+    "article": null
+  },
+  {
+    "id": "O50",
+    "group": "outside",
+    "question": "Người sử dụng đất muốn xin cấp đổi giấy chứng nhận bị rách thì nộp giấy tờ nào?",
+    "document_id": null,
+    "article": null
+  }
+]

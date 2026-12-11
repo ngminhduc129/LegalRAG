@@ -1,0 +1,10 @@
+gen_qwen_clause_20261205_103059_65a760 | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+Loaded Qwen in 4-bit on CUDA.
+dev generation 0/95
+dev generation 20/95
+dev generation 40/95
+dev generation 60/95
+dev generation 80/95
+dev generation 95/95
+Starting citation and evidence checks.
+dev audited 95: {'automated_support': 58, 'quote_unverified': 26, 'automated_contradiction': 4, 'wrong_document': 18, 'needs_review': 12, 'invalid_claim': 5}

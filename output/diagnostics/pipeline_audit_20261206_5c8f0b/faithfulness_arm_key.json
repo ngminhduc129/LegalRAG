@@ -1,0 +1,146 @@
+{
+  "review_01": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_02": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_03": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_04": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_05": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_06": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_07": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_08": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_09": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_10": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_11": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_12": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_13": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_14": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_15": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_16": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_17": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_18": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_19": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_20": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_21": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_22": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_23": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_24": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_25": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_26": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_27": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_28": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_29": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_30": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_31": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  },
+  "review_32": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_33": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_34": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_35": {
+    "A": "hybrid_rrf",
+    "B": "dense"
+  },
+  "review_36": {
+    "A": "dense",
+    "B": "hybrid_rrf"
+  }
+}

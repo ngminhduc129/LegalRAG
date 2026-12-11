@@ -1,0 +1,405 @@
+{
+  "run_id": "gen_qwen_clause_selective_20261205_a917ce",
+  "split": "holdout",
+  "paired_counts": {
+    "changed_0_0": 1,
+    "unchanged_0_0": 9,
+    "unchanged_1_1": 4,
+    "changed_1_1": 2
+  },
+  "metrics": {
+    "holdout_base": {
+      "queries": 16,
+      "output_counts": {
+        "invalid_json": 4,
+        "answered": 10,
+        "abstained": 2
+      },
+      "claim_status": {
+        "needs_review": 3,
+        "quote_unverified": 2,
+        "wrong_document": 1,
+        "invalid_claim": 8,
+        "automated_support": 7
+      },
+      "claim_count": 21,
+      "citations_with_doc_id": 13,
+      "correct_document": 12,
+      "verified_quotes": 10,
+      "with_supported_claim": 6,
+      "queries_with_supported_repealed_source": 0,
+      "supported_claims_using_clause_intro": 0
+    },
+    "holdout_selective": {
+      "queries": 16,
+      "output_counts": {
+        "answered": 11,
+        "invalid_json": 3,
+        "abstained": 2
+      },
+      "claim_status": {
+        "wrong_document": 3,
+        "needs_review": 2,
+        "quote_unverified": 2,
+        "invalid_claim": 2,
+        "automated_support": 9
+      },
+      "claim_count": 18,
+      "citations_with_doc_id": 16,
+      "correct_document": 13,
+      "verified_quotes": 11,
+      "with_supported_claim": 6,
+      "queries_with_supported_repealed_source": 0,
+      "supported_claims_using_clause_intro": 0
+    }
+  },
+  "cases": [
+    {
+      "query_id": "hold274_01",
+      "question": "Trong văn bản đôn đốc doanh nghiệp đóng bảo hiểm, khoản phải nộp thêm hằng ngày được tính bằng tỷ lệ nào và trên cơ sở nào?",
+      "changed": true,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {
+        "nd_274_2025_điều_3_1_d_point": [
+          "condition"
+        ]
+      },
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "3",
+        "clause": "1",
+        "point": "d",
+        "pdf_page": 2
+      },
+      "expected": "0,03% mỗi ngày, tính trên số tiền và số ngày chậm đóng hoặc trốn đóng.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_02",
+      "question": "Doanh nghiệp viện lý do bất khả kháng trong báo cáo chậm đóng bảo hiểm thì phải gửi kèm hồ sơ trước mốc nào?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "3",
+        "clause": "1",
+        "point": "g",
+        "pdf_page": 3
+      },
+      "expected": "Trước ngày 25 của tháng có văn bản đôn đốc.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_03",
+      "question": "Ai gửi văn bản đôn đốc hằng tháng cho doanh nghiệp chậm đóng khoản bảo hiểm đã đăng ký, và văn bản phải gửi vào thời gian nào trong tháng?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "3",
+        "clause": "1",
+        "point": null,
+        "pdf_page": 2
+      },
+      "expected": "Giám đốc cơ quan bảo hiểm xã hội quản lý trực tiếp đối tượng tham gia gửi trong 10 ngày đầu tháng.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_04",
+      "question": "Nếu phát hiện doanh nghiệp chậm đóng hoặc trốn đóng ngoài diện rà soát hằng tháng, cơ quan nào gửi đôn đốc và có bao nhiêu ngày làm việc để gửi?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "3",
+        "clause": "2",
+        "point": null,
+        "pdf_page": 3
+      },
+      "expected": "Cơ quan bảo hiểm xã hội phải đôn đốc bằng văn bản trong 05 ngày làm việc.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_05",
+      "question": "Đến mốc nào của quý tiếp theo thì phải chuyển danh sách doanh nghiệp chậm, trốn đóng bảo hiểm cho cơ quan quản lý và thanh tra, và ai chuyển?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "3",
+        "clause": "3",
+        "point": "a",
+        "pdf_page": 3
+      },
+      "expected": "Cơ quan bảo hiểm xã hội cấp tỉnh chuyển trước ngày 15 của tháng đầu quý tiếp theo, dùng số liệu đến hết ngày cuối quý.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_06",
+      "question": "Khi cơ quan có thẩm quyền yêu cầu thông tin đột xuất về doanh nghiệp trốn đóng, bên nào thực hiện việc báo cáo?",
+      "changed": false,
+      "base_supported": true,
+      "selective_supported": true,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "3",
+        "clause": "3",
+        "point": "b",
+        "pdf_page": 3
+      },
+      "expected": "Cơ quan bảo hiểm xã hội báo cáo đột xuất theo yêu cầu.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_07",
+      "question": "Một trận lũ phải tác động đến hoạt động sản xuất, kinh doanh thế nào để việc không đóng có thể thuộc diện không bị coi là trốn đóng?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "4",
+        "clause": "1",
+        "point": null,
+        "pdf_page": 3
+      },
+      "expected": "Ảnh hưởng trực tiếp và nghiêm trọng; lý do thiên tai phải theo công bố của cơ quan có thẩm quyền.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_08",
+      "question": "Dịch bệnh cần đáp ứng những điều kiện nào về việc công bố, hoạt động kinh doanh và tài chính để được xem xét là lý do không bị coi là trốn đóng?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "4",
+        "clause": "2",
+        "point": null,
+        "pdf_page": 3
+      },
+      "expected": "Dịch bệnh nguy hiểm do cơ quan nhà nước có thẩm quyền công bố, gây ảnh hưởng nghiêm trọng đến sản xuất, kinh doanh và khả năng tài chính.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_09",
+      "question": "Ai giải quyết lần đầu khi có đơn khiếu nại quyết định về bảo hiểm xã hội do cấp dưới thuộc quyền quản lý trực tiếp của mình ban hành?",
+      "changed": true,
+      "base_supported": true,
+      "selective_supported": true,
+      "intro_sources": {
+        "nd_274_2025_điều_8_1_a_point": [
+          "condition"
+        ],
+        "nd_274_2025_điều_8_1_b_point": [
+          "condition"
+        ]
+      },
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "8",
+        "clause": "1",
+        "point": "a",
+        "pdf_page": 8
+      },
+      "expected": "Thủ trưởng cơ quan bảo hiểm xã hội trực tiếp quản lý người có thẩm quyền đã ban hành quyết định.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_10",
+      "question": "Nếu khiếu nại về quyết định của cơ quan bảo hiểm đã quá hạn giải quyết lần đầu, ai có thẩm quyền giải quyết khiếu nại lần hai?",
+      "changed": true,
+      "base_supported": true,
+      "selective_supported": true,
+      "intro_sources": {
+        "nd_274_2025_điều_8_1_b_point": [
+          "condition"
+        ],
+        "nd_274_2025_điều_8_1_a_point": [
+          "condition"
+        ]
+      },
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "8",
+        "clause": "1",
+        "point": "b",
+        "pdf_page": 8
+      },
+      "expected": "Thủ trưởng cơ quan bảo hiểm xã hội cấp trên trực tiếp.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_11",
+      "question": "Khiếu nại về việc tính thời gian làm việc trong khu vực nhà nước trước năm 1995 để hưởng bảo hiểm, nhưng không còn hồ sơ gốc, thì ai giải quyết lần đầu?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "8",
+        "clause": "2",
+        "point": "a",
+        "pdf_page": 8
+      },
+      "expected": "Thủ trưởng cơ quan bảo hiểm xã hội cấp tỉnh.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": false
+    },
+    {
+      "query_id": "hold274_12",
+      "question": "Người xin tính thời gian công tác trong khu vực nhà nước trước năm 1995 mà không còn hồ sơ gốc có thể làm gì nếu không đồng ý với giải quyết khiếu nại lần đầu của thủ trưởng bảo hiểm cấp tỉnh?",
+      "changed": false,
+      "base_supported": true,
+      "selective_supported": true,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "8",
+        "clause": "2",
+        "point": "b",
+        "pdf_page": 8
+      },
+      "expected": "Khiếu nại đến Chủ tịch Ủy ban nhân dân cấp tỉnh hoặc khởi kiện tại Tòa án.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_13",
+      "question": "Nếu công khai quyết định giải quyết khiếu nại bằng cách niêm yết thì nơi niêm yết ở đâu và phải duy trì tối thiểu bao lâu?",
+      "changed": false,
+      "base_supported": true,
+      "selective_supported": true,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "10",
+        "clause": "2",
+        "point": null,
+        "pdf_page": 9
+      },
+      "expected": "Tại trụ sở hoặc nơi tiếp công dân của cơ quan đã giải quyết khiếu nại, ít nhất 15 ngày kể từ ngày niêm yết.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_14",
+      "question": "Khi chọn đăng quyết định giải quyết khiếu nại trên cổng thông tin điện tử, cơ quan phải duy trì thông báo tối thiểu bao lâu?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "10",
+        "clause": "3",
+        "point": null,
+        "pdf_page": 9
+      },
+      "expected": "Ít nhất 15 ngày liên tục.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_15",
+      "question": "Một viên chức ngành bảo hiểm bị tố cáo về công vụ từ cơ quan cũ, đã chuyển sang đơn vị khác, không thuộc nhóm giữ chức vụ tương đương hoặc cao hơn. Ai chủ trì giải quyết?",
+      "changed": false,
+      "base_supported": false,
+      "selective_supported": false,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "12",
+        "clause": "2",
+        "point": "c",
+        "pdf_page": 12
+      },
+      "expected": "Người đứng đầu cơ quan bảo hiểm xã hội quản lý người bị tố cáo tại thời điểm có vi phạm chủ trì. Người đứng đầu cơ quan đang quản lý phối hợp.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    },
+    {
+      "query_id": "hold274_16",
+      "question": "Ai chủ trì giải quyết tố cáo vi phạm công vụ thời còn làm ở cơ quan bảo hiểm nếu người bị tố cáo hiện đã thôi làm cán bộ, công chức, viên chức?",
+      "changed": false,
+      "base_supported": true,
+      "selective_supported": true,
+      "intro_sources": {},
+      "reference": {
+        "document_id": "nd_274_2025",
+        "article": "12",
+        "clause": "2",
+        "point": "d",
+        "pdf_page": 12
+      },
+      "expected": "Người đứng đầu cơ quan bảo hiểm xã hội quản lý người đó tại thời điểm có hành vi vi phạm pháp luật.",
+      "article_at_5": true,
+      "clause_at_5": true,
+      "point_at_5": true
+    }
+  ],
+  "retrieval": {
+    "candidate_chunks": 5027,
+    "device": "cpu",
+    "eligible_fingerprint": "985837118d78d0cbdf4820ad5c7ba8613364b62e55d05f771062d1e9e89bb291",
+    "git_commit": "b8c82371224ba188b5d896b4414cdc29726e8fac",
+    "index_sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+    "max_length": 512,
+    "model": "BAAI/bge-m3",
+    "passage_prefix": "",
+    "qa_sha256": "cae1b2b4ed96e6c354dadd8178bbe65f46b566c783d168d8be2fefdba1dd2129",
+    "query_prefix": "",
+    "repair_sha256": "281203e3ee19ad953876f0c11dc51070edb7eb91f7f49ee6ed7545e1abcf66b3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "selector_sha256": "7c5b020e9ccde5e386dd1d3c610fe52e5a99f2b3a89bb1beabf5ae20678f3939",
+    "similarity": "normalized cosine",
+    "source_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "top_k": 5,
+    "unicode": "NFC"
+  },
+  "retrieval_hits": {
+    "correct_article_at_5": 16,
+    "exact_clause_at_5": 16,
+    "exact_point_at_5_including_null": 15,
+    "questions": 16
+  }
+}

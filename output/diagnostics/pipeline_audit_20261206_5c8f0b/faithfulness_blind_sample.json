@@ -1,0 +1,1985 @@
+{
+  "seed": 42,
+  "size": 36,
+  "cases": [
+    {
+      "review_id": "review_01",
+      "query_id": "gold_nd_283_2026_0254",
+      "question": "Doanh nghiệp hoạt động dịch vụ việc làm bị xử phạt thế nào nếu không báo Sở Nội vụ trước khi bắt đầu hoặc chấm dứt hoạt động, qua sàn giao dịch việc làm quốc gia?",
+      "gold_refs": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "9",
+          "clause": "4"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_02",
+      "query_id": "gold_labor_code_2019_0015",
+      "question": "Người được giao quyền ký hợp đồng lao động thay người khác có được chuyển quyền ký đó cho một người thứ ba không?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "18",
+          "clause": "5"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Người được giao quyền ký hợp đồng lao động không được chuyển quyền ký đó cho một người thứ ba [Bộ luật Lao động, Điều 18, Khoản 5].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 18",
+              "article_title": "Thẩm quyền giao kết hợp đồng lao động",
+              "clause": "5",
+              "content": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền\nlại cho người khác giao kết hợp đồng lao động.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 8,
+              "page_start": 8,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_03",
+      "query_id": "gold_labor_code_2019_0004",
+      "question": "Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ những đơn vị nào để tìm hiểu thủ tục thành lập?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "178",
+          "clause": "6"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam [Bộ luật Lao động, Điều 178, Khoản 6].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 178",
+              "article_title": "Quyền và nghĩa vụ của tổ chức đại diện người lao động tại cơ sở trong quan hệ lao động",
+              "clause": "6",
+              "content": "Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp\npháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động; về trình tự, thủ tục thành\nlập tổ chức đại diện người lao động và việc tiến hành các hoạt động đại diện trong\nquan hệ lao động sau khi được cấp đăng ký.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 67,
+              "page_start": 67,
+              "point": null,
+              "status": "unknown",
+              "quote": "Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Tổ chức đại diện người lao động tại doanh nghiệp có thể nhận hỗ trợ kỹ thuật từ cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam [Bộ luật Lao động, Điều 178, Khoản 6].\nTổ chức đại diện người lao động tại doanh nghiệp cũng có thể nhận hỗ trợ từ Sở Lao động - Thương binh và Xã hội [Thông tư 10/2020/TT-BLĐTBXH, Điều 6, Khoản 4].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 178",
+              "article_title": "Quyền và nghĩa vụ của tổ chức đại diện người lao động tại cơ sở trong quan hệ lao động",
+              "clause": "6",
+              "content": "Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp\npháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động; về trình tự, thủ tục thành\nlập tổ chức đại diện người lao động và việc tiến hành các hoạt động đại diện trong\nquan hệ lao động sau khi được cấp đăng ký.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 67,
+              "page_start": 67,
+              "point": null,
+              "status": "unknown",
+              "quote": "Tiếp nhận hỗ trợ kỹ thuật của cơ quan, tổ chức đăng ký hoạt động hợp pháp tại Việt Nam nhằm tìm hiểu pháp luật về lao động"
+            },
+            {
+              "article": "Điều 6",
+              "article_title": "Thành lập Hội đồng thương lượng tập thể",
+              "clause": "4",
+              "content": "Sở Lao động - Thương binh và Xã hội có trách nhiệm chủ trì, phối hợp\nvới Liên đoàn Lao động cấp tỉnh, tổ chức đại diện người sử dụng lao động cấp\ntỉnh, các doanh nghiệp đề nghị thành lập Hội đồng thương lượng tập thể và các tổ\nchức, doanh nghiệp có liên quan để tham mưu, trình Ủy ban nhân dân cấp tỉnh\nphương án thành lập Hội đồng thương lượng tập thể. Nội dung phương án bao\ngồm các nội dung chủ yếu sau:",
+              "document_id": "tt_10_2020",
+              "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+              "document_number": "10/2020/TT-BLĐTBXH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 7,
+              "page_start": 7,
+              "point": null,
+              "status": "unknown",
+              "quote": "Sở Lao động - Thương binh và Xã hội có trách nhiệm chủ trì, phối hợp với Liên đoàn Lao động cấp tỉnh, tổ chức đại diện người sử dụng lao động cấp tỉnh, các doanh nghiệp đề nghị thành lập Hội đồng thương lượng tập thể"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_04",
+      "query_id": "gold_labor_code_2019_0036",
+      "question": "Các bên có thể yêu cầu cơ quan nào giải quyết tranh chấp lao động cá nhân khi đã hết hạn mà ban trọng tài chưa được thành lập hoặc chưa ra quyết định?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "189",
+          "clause": "4"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_05",
+      "query_id": "gold_labor_code_2019_0032",
+      "question": "Bộ luật Lao động giao cho cơ quan nào quy định chi tiết về trợ cấp thôi việc?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "46",
+          "clause": "4"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_06",
+      "query_id": "gold_labor_code_2019_0029",
+      "question": "Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam có thuộc diện miễn giấy phép lao động không?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "154",
+          "clause": "3"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_07",
+      "query_id": "gold_labor_code_2019_0018",
+      "question": "Trong quá trình làm việc, người lao động có nghĩa vụ gì đối với nội quy và sự giám sát của người sử dụng lao động?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "5",
+          "clause": "2"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Người lao động có nghĩa vụ chấp hành nội quy lao động và tuân theo sự quản lý, điều hành, giám sát của người sử dụng lao động [Bộ luật Lao động, Điều 5, Khoản 2, Điểm b].\nNgười lao động phải tuân thủ quy định về an toàn, vệ sinh lao động tại nơi làm việc [Bộ luật Lao động, Điều 134, Khoản 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 5",
+              "article_title": "Quyền và nghĩa vụ của người lao động",
+              "clause": "2",
+              "content": "Chấp hành kỷ luật lao động, nội quy lao động; tuân theo sự quản lý, điều\nhành, giám sát của người sử dụng lao động;",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 4,
+              "page_start": 4,
+              "point": "b",
+              "status": "unknown",
+              "quote": "Chấp hành kỷ luật lao động, nội quy lao động; tuân theo sự quản lý, điều hành, giám sát của người sử dụng lao động;"
+            },
+            {
+              "article": "Điều 134",
+              "article_title": "Bảo đảm an toàn, vệ sinh lao động tại nơi làm việc",
+              "clause": "2",
+              "content": "Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình,\nyêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức,\nkỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 51,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Người lao động có nghĩa vụ chấp hành kỷ luật lao động và nội quy lao động [Bộ luật Lao động, Điều 5, Khoản 2, Điểm b].\nNgười lao động phải tuân theo sự quản lý, điều hành và giám sát của người sử dụng lao động [Bộ luật Lao động, Điều 5, Khoản 2, Điểm b].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 5",
+              "article_title": "Quyền và nghĩa vụ của người lao động",
+              "clause": "2",
+              "content": "Chấp hành kỷ luật lao động, nội quy lao động; tuân theo sự quản lý, điều\nhành, giám sát của người sử dụng lao động;",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 4,
+              "page_start": 4,
+              "point": "b",
+              "status": "unknown",
+              "quote": "Chấp hành kỷ luật lao động, nội quy lao động;"
+            },
+            {
+              "article": "Điều 5",
+              "article_title": "Quyền và nghĩa vụ của người lao động",
+              "clause": "2",
+              "content": "Chấp hành kỷ luật lao động, nội quy lao động; tuân theo sự quản lý, điều\nhành, giám sát của người sử dụng lao động;",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 4,
+              "page_start": 4,
+              "point": "b",
+              "status": "unknown",
+              "quote": "tuân theo sự quản lý, điều hành, giám sát của người sử dụng lao động;"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_08",
+      "query_id": "gold_labor_code_2019_0014",
+      "question": "Nhân viên từng bị kéo dài thời hạn nâng lương rồi lặp lại hành vi khi kỷ luật chưa được xóa có thể bị sa thải không?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "125",
+          "clause": "3"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Việc xóa kỷ luật thường xảy ra sau một thời gian nhất định kể từ ngày bị xử lý kỷ luật [Bộ luật Lao động, Điều 126, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 126",
+              "article_title": "Xóa kỷ luật, giảm thời hạn chấp hành kỷ luật lao động",
+              "clause": "1",
+              "content": "Người lao động bị khiển trách sau 03 tháng hoặc bị xử lý kỷ luật kéo dài\nthời hạn nâng lương sau 06 tháng hoặc bị xử lý kỷ luật cách chức sau 03 năm kể\ntừ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động thì đương nhiên\nđược xóa kỷ luật.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 49,
+              "page_start": 49,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người lao động bị khiển trách sau 03 tháng hoặc bị xử lý kỷ luật kéo dài thời hạn nâng lương sau 06 tháng hoặc bị xử lý kỷ luật cách chức sau 03 năm kể từ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động thì đương nhiên được xóa kỷ luật."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_09",
+      "query_id": "gold_tt_08_2026_0344",
+      "question": "Thông tư về giao kết hợp đồng lao động điện tử giải thích thuật ngữ nhà cung cấp eContract như thế nào?",
+      "gold_refs": [
+        {
+          "document_id": "tt_08_2026",
+          "article": "3",
+          "clause": "2"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_10",
+      "query_id": "gold_nd_145_2020_0249",
+      "question": "Cơ quan nào hướng dẫn tiêu chuẩn buồng tắm và buồng vệ sinh tại nơi làm việc?",
+      "gold_refs": [
+        {
+          "document_id": "nd_145_2020",
+          "article": "87",
+          "clause": "4"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Người sử dụng lao động phải bảo đảm có đủ buồng tắm, buồng vệ sinh phù hợp tại nơi làm việc [Nghị định 145/2020/NĐ-CP, Điều 79].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 79",
+              "article_title": "Tăng cường phúc lợi và cải thiện điều kiện làm việc",
+              "clause": null,
+              "content": "I. Người sử dụng lao động bảo đảm có đủ buông tắm, buồng vệ sinh phù\nhợp tại nơi làm việc theo quy định của Bộ Y té.",
+              "document_id": "nd_145_2020",
+              "document_name": "Nghị định 145/2020/NĐ-CP",
+              "document_number": "145/2020/NĐ-CP",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 55,
+              "page_start": 55,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động bảo đảm có đủ buông tắm, buồng vệ sinh phù hợp tại nơi làm việc theo quy định của Bộ Y té"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_11",
+      "query_id": "gold_labor_code_2019_0012",
+      "question": "Tổ chức đại diện người lao động tại cơ sở có quyền đứng ra tổ chức và lãnh đạo đình công không?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "178",
+          "clause": "5"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_12",
+      "query_id": "gold_nd_283_2026_0243",
+      "question": "Trưởng đoàn kiểm tra do Bộ trưởng thành lập có thẩm quyền phạt cảnh cáo trong lĩnh vực lao động và bảo hiểm xã hội theo Nghị định 283/2026/NĐ-CP không?",
+      "gold_refs": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "61",
+          "clause": "3"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_13",
+      "query_id": "gold_labor_code_2019_0055",
+      "question": "Khi sử dụng người dưới 15 tuổi, người sử dụng lao động phải bảo đảm môi trường làm việc và an toàn phù hợp với lứa tuổi như thế nào?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "145",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi [Bộ luật Lao động, Điều 145, Khoản 1, Điểm d].\nTuân thủ quy định về khám sức khỏe, khám phát hiện bệnh nghề nghiệp và bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động quy định tại điểm c và điểm d khoản 1 Điều 145 của Bộ luật Lao động và Luật An toàn, vệ sinh lao động [Thông tư 09/2020/TT-BLĐTBXH, Điều 3, Khoản 4].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 145",
+              "article_title": "Sử dụng người chưa đủ 15 tuổi làm việc",
+              "clause": "1",
+              "content": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 55,
+              "page_start": 55,
+              "point": "d",
+              "status": "unknown",
+              "quote": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi."
+            },
+            {
+              "article": "Điều 3",
+              "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+              "clause": "4",
+              "content": "Tuân thủ quy định về khám sức khỏe, khám phát hiện bệnh nghề\nnghiệp và bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động quy định tại\nđiểm c và điểm d khoản 1 Điều 145 của Bộ luật Lao động và Luật An toàn, vệ\nsinh lao động.",
+              "document_id": "tt_09_2020",
+              "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+              "document_number": "09/2020/TT-BLĐTBXH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 2,
+              "page_start": 2,
+              "point": null,
+              "status": "unknown",
+              "quote": "Tuân thủ quy định về khám sức khỏe, khám phát hiện bệnh nghề nghiệp và bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động quy định tại điểm c và điểm d khoản 1 Điều 145 của Bộ luật Lao động và Luật An toàn, vệ sinh lao động."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Người sử dụng lao động phải bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi [Bộ luật Lao động, Điều 145, Khoản 1, Điểm d].\nNgười sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi sử dụng người chưa đủ 15 tuổi làm việc [Thông tư 09/2020/TT-BLĐTBXH, Điều 3].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 145",
+              "article_title": "Sử dụng người chưa đủ 15 tuổi làm việc",
+              "clause": "1",
+              "content": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 55,
+              "page_start": 55,
+              "point": "d",
+              "status": "unknown",
+              "quote": "Bảo đảm điều kiện làm việc, an toàn, vệ sinh lao động phù hợp với lứa tuổi."
+            },
+            {
+              "article": "Điều 3",
+              "article_title": "Điều kiện sử dụng người chưa đủ 15 tuổi làm việc",
+              "clause": null,
+              "content": "Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi\nsử dụng người chưa đủ 15 tuổi làm việc, với các quy định cụ thể sau:",
+              "document_id": "tt_09_2020",
+              "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+              "document_number": "09/2020/TT-BLĐTBXH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 2,
+              "page_start": 2,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi sử dụng người chưa đủ 15 tuổi làm việc, với các quy định cụ thể sau:"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_14",
+      "query_id": "gold_labor_code_2019_0005",
+      "question": "Khi muốn người lao động thuê lại làm ca đêm hoặc tăng ca, bên sử dụng lao động thuê lại cần thỏa thuận với ai?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "57",
+          "clause": "3"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Bên sử dụng lao động thuê lại cần thỏa thuận với người lao động thuê lại về làm việc vào ban đêm, làm thêm giờ theo quy định của Bộ luật Lao động [Bộ luật Lao động, Điều 57, Khoản 3].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 57",
+              "article_title": "Quyền và nghĩa vụ của bên thuê lại lao động",
+              "clause": "3",
+              "content": "Thỏa thuận với người lao động thuê lại về làm việc vào ban đêm, làm thêm\ngiờ theo quy định của Bộ luật này.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 24,
+              "page_start": 24,
+              "point": null,
+              "status": "unknown",
+              "quote": "Thỏa thuận với người lao động thuê lại về làm việc vào ban đêm, làm thêm giờ theo quy định của Bộ luật này."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_15",
+      "query_id": "gold_tt_19_2021_0347",
+      "question": "Ở huyện Đakrông, những xã nào nằm trong danh mục địa bàn đặc biệt khó khăn làm căn cứ xét nghỉ hưu sớm?",
+      "gold_refs": [
+        {
+          "document_id": "tt_19_2021",
+          "article": "5",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_16",
+      "query_id": "gold_nd_283_2026_0265",
+      "question": "Nếu người thuê giúp việc gia đình không thanh toán đầy đủ tiền đi đường cho họ, biện pháp khắc phục theo Nghị định 283/2026/NĐ-CP là gì?",
+      "gold_refs": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "28",
+          "clause": "5"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Theo Nghị định 283/2026/NĐ-CP, người sử dụng lao động phải trả đủ tiền tàu xe đi đường cho lao động là người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này [Nghị định 283/2026/NĐ-CP, Điều 28, Khoản 5, Điểm b].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 28",
+              "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+              "clause": "5",
+              "content": "Buộc người sử dụng lao động trả đủ tiền tàu xe đi đường cho lao động\nlà người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm b khoản 1\nĐiều này;",
+              "document_id": "nd_283_2026",
+              "document_name": "Nghị định 283/2026/NĐ-CP",
+              "document_number": "283/2026/NĐ-CP",
+              "effective_from": "2026-09-10",
+              "effective_to": null,
+              "page_end": 34,
+              "page_start": 34,
+              "point": "b",
+              "status": "unknown",
+              "quote": "Buộc người sử dụng lao động trả đủ tiền tàu xe đi đường cho lao động là người giúp việc gia đình đối với hành vi vi phạm quy định tại điểm b khoản 1 Điều này"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_17",
+      "query_id": "gold_labor_code_2019_0028",
+      "question": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định những nội dung gì về phí thành viên và quản lý tài chính?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "174",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Việc thu, chi tài chính của tổ chức đại diện người lao động tại doanh nghiệp phải được theo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức [Bộ luật Lao động, Điều 174, Khoản 1, Điểm g].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 174",
+              "article_title": "Điều lệ tổ chức của người lao động tại doanh nghiệp",
+              "clause": "1",
+              "content": "Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản,\ntài chính của tổ chức.\nViệc thu, chi tài chính của tổ chức của người lao động tại doanh nghiệp phải được\ntheo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức;",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 65,
+              "page_start": 65,
+              "point": "g",
+              "status": "unknown",
+              "quote": "Việc thu, chi tài chính của tổ chức của người lao động tại doanh nghiệp phải được theo dõi, lưu trữ và định kỳ hằng năm công khai cho thành viên của tổ chức;"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_18",
+      "query_id": "gold_labor_code_2019_0030",
+      "question": "Công đoàn cơ sở thuộc hệ thống Công đoàn Việt Nam có thể được thành lập ở những loại cơ quan, đơn vị nào?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "171",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam được thành lập ở các cơ quan, tổ chức, đơn vị, doanh nghiệp [Bộ luật Lao động, Điều 171, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 171",
+              "article_title": "Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam",
+              "clause": "1",
+              "content": "Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam được thành\nlập ở các cơ quan, tổ chức, đơn vị, doanh nghiệp.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 63,
+              "page_start": 63,
+              "point": null,
+              "status": "unknown",
+              "quote": "Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam được thành lập ở các cơ quan, tổ chức, đơn vị, doanh nghiệp."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_19",
+      "query_id": "gold_nd_12_2022_0256",
+      "question": "Doanh nghiệp dịch vụ việc làm đã thu tiền trái quy định phải khắc phục hậu quả đối với khoản tiền đã thu như thế nào?",
+      "gold_refs": [
+        {
+          "document_id": "nd_12_2022",
+          "article": "7",
+          "clause": "8"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Buộc doanh nghiệp dịch vụ trả lại cho người lao động khoản tiền đã thu trái pháp luật và khoản tiền lãi của số tiền này [Nghị định 12/2022/NĐ-CP, Điều 4, Khoản 56, văn bản đã hết hiệu lực; chỉ là căn cứ lịch sử].\nBuộc trả lại cho cá nhân, tổ chức sử dụng dịch vụ việc làm khoản tiền đã thu của cá nhân, tổ chức sử dụng dịch vụ việc làm và khoản tiền lãi của số tiền này tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt [Nghị định 283/2026/NĐ-CP, Điều 10, Khoản 6].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 4",
+              "article_title": "Biện pháp khắc phục hậu quả",
+              "clause": "56",
+              "content": "Buộc doanh nghiệp dịch vụ trả lại cho người lao động khoản tiền đã\nthu trái pháp luật của người lao động và khoản tiền lãi của số tiền này.\n_..57. Buộc doanh nghiệp dịch vụ hoàn trả đầy đủ cho người lao động phần\ntiền dịch vụ và tiền lãi theo quy định.",
+              "document_id": "nd_12_2022",
+              "document_name": "Nghị định 12/2022/NĐ-CP",
+              "document_number": "12/2022/NĐ-CP",
+              "effective_from": null,
+              "effective_to": "2026-09-09",
+              "page_end": 7,
+              "page_start": 7,
+              "point": null,
+              "status": "repealed",
+              "quote": "Buộc doanh nghiệp dịch vụ trả lại cho người lao động khoản tiền đã thu trái pháp luật của người lao động và khoản tiền lãi của số tiền này."
+            },
+            {
+              "article": "Điều 10",
+              "article_title": "Vi phạm quy định về việc làm",
+              "clause": "6",
+              "content": "Biện pháp khắc phục hậu quả\nBuộc trả lại cho cá nhân, tổ chức sử dụng dịch vụ việc làm khoản tiền đã\nthu của cá nhân, tổ chức sử dụng dịch vụ việc làm và khoản tiền lãi của số tiền\nnày tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng\nthương mại nhà nước công bố tại thời điểm xử phạt đối với hành vi vi phạm\nquy định tại khoản 3 Điều này.",
+              "document_id": "nd_283_2026",
+              "document_name": "Nghị định 283/2026/NĐ-CP",
+              "document_number": "283/2026/NĐ-CP",
+              "effective_from": "2026-09-10",
+              "effective_to": null,
+              "page_end": 10,
+              "page_start": 10,
+              "point": null,
+              "status": "unknown",
+              "quote": "Buộc trả lại cho cá nhân, tổ chức sử dụng dịch vụ việc làm khoản tiền đã thu của cá nhân, tổ chức sử dụng dịch vụ việc làm và khoản tiền lãi của số tiền này tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt đối với hành vi vi phạm quy định tại khoản 3 Điều này."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_20",
+      "query_id": "gold_nd_283_2026_0251",
+      "question": "Người sử dụng lao động kê khai thiếu người phải tham gia bảo hiểm xã hội bắt buộc thì bị buộc thực hiện những biện pháp khắc phục nào theo Nghị định 283/2026/NĐ-CP?",
+      "gold_refs": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "43",
+          "clause": "4"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Người sử dụng lao động phải nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc phải đóng và số ngày đóng sau thời hạn đóng bảo hiểm xã hội bắt buộc chậm nhất [Nghị định 283/2026/NĐ-CP, Điều 48, Khoản 12, Điểm b].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 48",
+              "article_title": "Vi phạm các quy định khác về bảo hiểm xã hội, bảo hiểm thất nghiệp",
+              "clause": "12",
+              "content": "Buộc người lao động lập hồ sơ đăng ký tham gia bảo hiểm xã hội bắt buộc,\nđóng đủ số tiền bảo hiểm xã hội bắt buộc phải đóng và số tiền bằng 0,03%/ngày\ntính trên số tiền bảo hiểm xã hội bắt buộc phải đóng và số ngày đóng sau thời hạn\nđóng bảo hiểm xã hội bắt buộc chậm nhất đối với hành vi vi phạm tại điểm b\nkhoản 2 Điều này;",
+              "document_id": "nd_283_2026",
+              "document_name": "Nghị định 283/2026/NĐ-CP",
+              "document_number": "283/2026/NĐ-CP",
+              "effective_from": "2026-09-10",
+              "effective_to": null,
+              "page_end": 66,
+              "page_start": 66,
+              "point": "b",
+              "status": "unknown",
+              "quote": "đóng đủ số tiền bảo hiểm xã hội bắt buộc phải đóng và số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc phải đóng và số ngày đóng sau thời hạn đóng bảo hiểm xã hội bắt buộc chậm nhất"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_21",
+      "query_id": "gold_nd_145_2020_0253",
+      "question": "Tại nơi không được đình công, sau khi nhận phương án giải quyết tranh chấp lao động tập thể về lợi ích từ Sở Lao động, Chủ tịch UBND cấp tỉnh phải họp lấy ý kiến trong bao lâu?",
+      "gold_refs": [
+        {
+          "document_id": "nd_145_2020",
+          "article": "107",
+          "clause": "4"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_22",
+      "query_id": "gold_labor_code_2019_0026",
+      "question": "Những chủ thể nào có trách nhiệm tuân thủ quy định về an toàn và vệ sinh lao động trong hoạt động sản xuất kinh doanh?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "132"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Người lao động có trách nhiệm tuân thủ quy định về an toàn và vệ sinh lao động [Bộ luật Lao động, Điều 134, Khoản 2].\nNgười sử dụng lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải tuân thủ quy định về an toàn và vệ sinh lao động [Bộ luật Lao động, Điều 132].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 134",
+              "article_title": "Bảo đảm an toàn, vệ sinh lao động tại nơi làm việc",
+              "clause": "2",
+              "content": "Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình,\nyêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức,\nkỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 51,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc."
+            },
+            {
+              "article": "Điều 132",
+              "article_title": "Tuân thủ pháp luật về an toàn, vệ sinh lao động",
+              "clause": null,
+              "content": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên\nquan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về\nan toàn, vệ sinh lao động.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 50,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Người sử dụng lao động có trách nhiệm tuân thủ quy định về an toàn và vệ sinh lao động [Bộ luật Lao động, Điều 134, Khoản 1].\nNgười lao động cũng có trách nhiệm tuân thủ quy định về an toàn và vệ sinh lao động [Bộ luật Lao động, Điều 134, Khoản 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 134",
+              "article_title": "Bảo đảm an toàn, vệ sinh lao động tại nơi làm việc",
+              "clause": "1",
+              "content": "Người sử dụng lao động có trách nhiệm thực hiện đầy đủ các giải pháp\nnhằm bảo đảm an toàn, vệ sinh lao động tại nơi làm việc.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 51,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động có trách nhiệm thực hiện đầy đủ các giải pháp nhằm bảo đảm an toàn, vệ sinh lao động tại nơi làm việc."
+            },
+            {
+              "article": "Điều 134",
+              "article_title": "Bảo đảm an toàn, vệ sinh lao động tại nơi làm việc",
+              "clause": "2",
+              "content": "Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình,\nyêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức,\nkỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 51,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người lao động có trách nhiệm chấp hành quy định, nội quy, quy trình, yêu cầu về an toàn, vệ sinh lao động; tuân thủ pháp luật và nắm vững kiến thức, kỹ năng về các biện pháp bảo đảm an toàn, vệ sinh lao động tại nơi làm việc."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_23",
+      "query_id": "gold_tt_08_2026_0341",
+      "question": "Hệ thống thông tin và cơ sở dữ liệu phục vụ hợp đồng lao động điện tử phải tuân theo khung kiến trúc và các tiêu chuẩn kỹ thuật nào?",
+      "gold_refs": [
+        {
+          "document_id": "tt_08_2026",
+          "article": "13",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Hệ thống thông tin và cơ sở dữ liệu phục vụ hợp đồng lao động điện tử phải tuân thủ Khung kiến trúc tổng thể quốc gia số và các tiêu chuẩn, quy chuẩn kỹ thuật về kết nối, an ninh mạng, dữ liệu số do cơ quan có thẩm quyền ban hành [Thông tư 08/2026/TT-BNV, Điều 13, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 13",
+              "article_title": "Kết nối từ các hệ thống thông tin, cơ sử đữ liệu khác đến Nền tăng hợp đồng lao động điện tử",
+              "clause": "1",
+              "content": "Hệ thông thông tin, cơ sở dữ liệu phải đầm bảo tuân thủ Khung kiến trúc\ntổng thể quốc gia số và các tiêu chuẩn, quy chuẩn kỹ thuật về kết nối, an ninh\nmạng, dữ liệu số do cơ quan có thẳm quyền ban hành tại thời điểm thực hiện.",
+              "document_id": "tt_08_2026",
+              "document_name": "Thông tư 08/2026/TT-BNV",
+              "document_number": "08/2026/TT-BNV",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 10,
+              "page_start": 10,
+              "point": null,
+              "status": "unknown",
+              "quote": "Hệ thông thông tin, cơ sở dữ liệu phải đầm bảo tuân thủ Khung kiến trúc tổng thể quốc gia số và các tiêu chuẩn, quy chuẩn kỹ thuật về kết nối, an ninh mạng, dữ liệu số do cơ quan có thẳm quyền ban hành tại thời điểm thực hiện."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_24",
+      "query_id": "gold_labor_code_2019_0054",
+      "question": "Nếu hết thời hạn thương lượng mà các bên vẫn chưa đạt thỏa thuận, trường hợp đó được xác định là thương lượng tập thể không thành không?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "71",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_25",
+      "query_id": "gold_tt_13_2026_0348",
+      "question": "Khi xác định một đơn vị có thuộc nhóm tổ chức chính trị - xã hội theo Thông tư 13/2026/TT-BNV, cần đối chiếu với văn bản nào?",
+      "gold_refs": [
+        {
+          "document_id": "tt_13_2026",
+          "article": "2",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_26",
+      "query_id": "gold_labor_code_2019_0058",
+      "question": "Người sử dụng lao động phải tuân thủ những nhóm quy định pháp luật nào về việc làm, bảo hiểm và an toàn lao động?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "6",
+          "clause": "2"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Người sử dụng lao động phải tuân thủ quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động [Bộ luật Lao động, Điều 6, Khoản 2, Điểm d].\nNgười sử dụng lao động cũng phải tuân thủ quy định về an toàn và vệ sinh lao động [Bộ luật Lao động, Điều 132].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 6",
+              "article_title": "Quyền và nghĩa vụ của người sử dụng lao động",
+              "clause": "2",
+              "content": "Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề\nnghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh\nlao động; xây dựng và thực hiện các giải pháp phòng, chống quấy rối tình dục tại\nnơi làm việc;",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 5,
+              "page_start": 5,
+              "point": "d",
+              "status": "unknown",
+              "quote": "Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động;"
+            },
+            {
+              "article": "Điều 132",
+              "article_title": "Tuân thủ pháp luật về an toàn, vệ sinh lao động",
+              "clause": null,
+              "content": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên\nquan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về\nan toàn, vệ sinh lao động.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 50,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Người sử dụng lao động phải tuân thủ quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động [Bộ luật Lao động, Điều 5, Khoản 2, Điểm c].\nNgười sử dụng lao động cũng phải tuân thủ quy định của pháp luật về an toàn, vệ sinh lao động [Bộ luật Lao động, Điều 132].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 5",
+              "article_title": "Quyền và nghĩa vụ của người lao động",
+              "clause": "2",
+              "content": "Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề\nnghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh\nlao động.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 4,
+              "page_start": 4,
+              "point": "c",
+              "status": "unknown",
+              "quote": "Thực hiện quy định của pháp luật về lao động, việc làm, giáo dục nghề nghiệp, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp và an toàn, vệ sinh lao động."
+            },
+            {
+              "article": "Điều 132",
+              "article_title": "Tuân thủ pháp luật về an toàn, vệ sinh lao động",
+              "clause": null,
+              "content": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên\nquan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về\nan toàn, vệ sinh lao động.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 51,
+              "page_start": 50,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_27",
+      "query_id": "gold_tt_19_2021_0345",
+      "question": "Danh mục vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn phục vụ việc xét nghỉ hưu sớm liệt kê những xã nào ở huyện Tuần Giáo?",
+      "gold_refs": [
+        {
+          "document_id": "tt_19_2021",
+          "article": "5",
+          "clause": "7"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_28",
+      "query_id": "gold_labor_code_2019_0001",
+      "question": "Người nước ngoài muốn làm việc tại Việt Nam thường phải có giấy tờ gì do cơ quan có thẩm quyền cấp?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "151",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Người nước ngoài muốn làm việc tại Việt Nam cần có giấy phép lao động do cơ quan nhà nước có thẩm quyền cấp [Bộ luật Lao động, Điều 151, Khoản 1, Điểm d].\nNgười lao động nước ngoài cần có xác nhận của người sử dụng lao động trước đó về việc đang làm việc [Nghị định 152/2020/NĐ-CP, Điều 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 151",
+              "article_title": "Điều kiện người lao động nước ngoài làm việc tại Việt Nam",
+              "clause": "1",
+              "content": "Có giấy phép lao động do cơ quan nhà nước có thẩm quyền của Việt Nam\ncấp, trừ trường hợp quy định tại Điều 154 của Bộ luật này.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 58,
+              "page_start": 58,
+              "point": "d",
+              "status": "unknown",
+              "quote": "Có giấy phép lao động do cơ quan nhà nước có thẩm quyền của Việt Nam cấp, trừ trường hợp quy định tại Điều 154 của Bộ luật này."
+            },
+            {
+              "article": "Điều 2",
+              "article_title": "Nghị định này thì phải có văn bản của doanh nghiệp, cơ quan, tô chức nước ngoài cử người lao động nước ngoài sang làm việc tại Việt Nam và phù hợp với vị trí dự kiên làm việc. 9, Hồ sơ đề nghị cấp giấy phép lao động đối với một số trường hợp đặc biệt:",
+              "clause": null,
+              "content": "a) Đối với người lao động nước ngoài đã được cấp giấy phép lao động,\ndang còn hiệu lực mà có nhu cầu làm việc cho người sử dụng lao động khác ở\ncùng vị trí công việc và cùng chức danh công việc ghi trong giây phép lao\nđộng thi hồ sơ đề nghị cấp giây phép lao động mới gồm: giây xác nhận của\nngười sử dụng lao động trước đó về việc người lao động hiện đang làm việc,\ncác giây tờ quy định tại khoản 1, 5, 6, 7, 8 Điều này và bản sao có chứng thực\ngiây phép lao động đã được cấp;\nb) Đối với người lao động nước ngoài đã dược cấp giấy phép lao động\nvà đang còn hiệu lực mà thay đối vị trí công việc hoặc chức danh công việc\nhoặc hình thức làm việc ghi trong giây phép lao động theo quy định của pháp\nluật nhưng không thay đôi người sử dụng lao động thì hô sơ đề nghị cấp giây\nphép lao động mới gôm các giây tờ quy định tại khoản 1, 4, 5, 6, 7 và 8 Diêu\nnày và giấy phép lao động hoặc bản sao có chứng thực giây phép lao động đã\nđược cấp.",
+              "document_id": "nd_152_2020",
+              "document_name": "Nghị định 152/2020/NĐ-CP",
+              "document_number": "152/2020/NĐ-CP",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 13,
+              "page_start": 12,
+              "point": null,
+              "status": "unknown",
+              "quote": "hồ sơ đề nghị cấp giây phép lao động mới gồm: giây xác nhận của người sử dụng lao động trước đó về việc người lao động hiện đang làm việc"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_29",
+      "query_id": "gold_labor_code_2019_0021",
+      "question": "Khi xác định số năm được tính trợ cấp thôi việc, những khoảng thời gian nào phải trừ khỏi thời gian đã làm việc thực tế?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "46",
+          "clause": "2"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Thời gian làm việc để tính trợ cấp thôi việc, trợ cấp mất việc làm là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm [Bộ luật Lao động, Điều 46, Khoản 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 46",
+              "article_title": "Trợ cấp thôi việc",
+              "clause": "2",
+              "content": "Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao\nđộng đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao\nđộng đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm\nthất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp\nthôi việc, trợ cấp mất việc làm.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 20,
+              "page_start": 20,
+              "point": null,
+              "status": "unknown",
+              "quote": "Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_30",
+      "query_id": "gold_nd_283_2026_0262",
+      "question": "Khi người thuê giúp việc gia đình không lập hợp đồng bằng văn bản, cơ quan xử phạt có thể yêu cầu khắc phục thế nào theo Nghị định 283/2026/NĐ-CP?",
+      "gold_refs": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "28",
+          "clause": "5"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Cơ quan xử phạt yêu cầu người sử dụng lao động phải giao kết hợp đồng lao động bằng văn bản [Nghị định 283/2026/NĐ-CP, Điều 28, Khoản 5, Điểm a].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 28",
+              "article_title": "Vi phạm quy định về lao động là người giúp việc gia đình",
+              "clause": "5",
+              "content": "Buộc người sử dụng lao động phải giao kết hợp đồng lao động bằng\nvăn bản với lao động là người giúp việc gia đình khi vi phạm quy định tại\nđiểm a khoản 1 Điều này;",
+              "document_id": "nd_283_2026",
+              "document_name": "Nghị định 283/2026/NĐ-CP",
+              "document_number": "283/2026/NĐ-CP",
+              "effective_from": "2026-09-10",
+              "effective_to": null,
+              "page_end": 34,
+              "page_start": 34,
+              "point": "a",
+              "status": "unknown",
+              "quote": "Buộc người sử dụng lao động phải giao kết hợp đồng lao động bằng văn bản với lao động là người giúp việc gia đình khi vi phạm quy định tại điểm a khoản 1 Điều này"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_31",
+      "query_id": "gold_labor_code_2019_0044",
+      "question": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng có thuộc các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động không?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "34",
+          "clause": "10"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng lao động được quy định trong Bộ luật Lao động [Bộ luật Lao động, Điều 34, Khoản 10].\nNgười sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong một số trường hợp cụ thể [Bộ luật Lao động, Điều 36, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 34",
+              "article_title": "Các trường hợp chấm dứt hợp đồng lao động",
+              "clause": "10",
+              "content": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo\nquy định tại Điều 36 của Bộ luật này.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 14,
+              "page_start": 14,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này."
+            },
+            {
+              "article": "Điều 36",
+              "article_title": "Quyền đơn phương chấm dứt hợp đồng lao động của người sử dụng lao động",
+              "clause": "1",
+              "content": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao\nđộng trong trường hợp sau đây:",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 15,
+              "page_start": 15,
+              "point": null,
+              "status": "unknown",
+              "quote": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_32",
+      "query_id": "gold_nd_145_2020_0248",
+      "question": "Các quyền và nghĩa vụ trong thời gian thực hiện hợp đồng lao động bị tuyên vô hiệu từng phần được giải quyết thế nào trước khi phần sai được sửa?",
+      "gold_refs": [
+        {
+          "document_id": "nd_145_2020",
+          "article": "9",
+          "clause": "2"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu làm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đến khi hợp đồng lao động được sửa đổi, bổ sung thì được giải quyết theo thỏa ước lao động tập thể đang áp dụng, trường hợp không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật [Nghị định 145/2020/NĐ-CP, Điều 9, Khoản 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 9",
+              "article_title": "Xử lý hợp đồng lao động vô hiệu từng phần",
+              "clause": "2",
+              "content": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu\nlàm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đên khi hợp\nđồng lao động được sửa đôi, bô sung thì được giải quyết theo thỏa ước lao\nđộng tập thê đang áp dụng, trường hợp không có thỏa ước lao động tập thê thì\nthực hiện theo quy định của pháp luật.\nTrường hợp hợp đồng lao động bị tuyên bố vô hiệu có tiền lương thấp\nhơn so với quy định của pháp luật về lao động, thỏa ước lao động tập thê đang\náp dụng thì hai bên phải thỏa thuận lại mức lương cho đúng quy định và\nngười sử dụng lao động có trách nhiệm xác định phân chênh lệch giữa tiền\nlương đã thỏa thuận lại so với tiền lương trong hợp đồng lao động bị tuyên bô\nvô hiệu đề hoàn trả cho người lao động tương ứng với thời gian làm việc thực\ntế theo hợp đông lao động bị tuyên bó vô hiệu.",
+              "document_id": "nd_145_2020",
+              "document_name": "Nghị định 145/2020/NĐ-CP",
+              "document_number": "145/2020/NĐ-CP",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 10,
+              "page_start": 10,
+              "point": null,
+              "status": "unknown",
+              "quote": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu làm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đên khi hợp đồng lao động được sửa đôi, bô sung thì được giải quyết theo thỏa ước lao động tập thê đang áp dụng, trường hợp không có thỏa ước lao động tập thê thì thực hiện theo quy định của pháp luật."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu làm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đến khi hợp đồng lao động được sửa đổi, bổ sung được giải quyết theo thỏa ước lao động tập thể đang áp dụng, trường hợp không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật [Nghị định 145/2020/NĐ-CP, Điều 9, Khoản 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 9",
+              "article_title": "Xử lý hợp đồng lao động vô hiệu từng phần",
+              "clause": "2",
+              "content": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu\nlàm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đên khi hợp\nđồng lao động được sửa đôi, bô sung thì được giải quyết theo thỏa ước lao\nđộng tập thê đang áp dụng, trường hợp không có thỏa ước lao động tập thê thì\nthực hiện theo quy định của pháp luật.\nTrường hợp hợp đồng lao động bị tuyên bố vô hiệu có tiền lương thấp\nhơn so với quy định của pháp luật về lao động, thỏa ước lao động tập thê đang\náp dụng thì hai bên phải thỏa thuận lại mức lương cho đúng quy định và\nngười sử dụng lao động có trách nhiệm xác định phân chênh lệch giữa tiền\nlương đã thỏa thuận lại so với tiền lương trong hợp đồng lao động bị tuyên bô\nvô hiệu đề hoàn trả cho người lao động tương ứng với thời gian làm việc thực\ntế theo hợp đông lao động bị tuyên bó vô hiệu.",
+              "document_id": "nd_145_2020",
+              "document_name": "Nghị định 145/2020/NĐ-CP",
+              "document_number": "145/2020/NĐ-CP",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 10,
+              "page_start": 10,
+              "point": null,
+              "status": "unknown",
+              "quote": "Quyền, nghĩa vụ và lợi ích của hai bên trong thời gian từ khi bắt đầu làm việc theo hợp đồng lao động bị tuyên bô vô hiệu từng phân đên khi hợp đồng lao động được sửa đôi, bô sung thì được giải quyết theo thỏa ước lao động tập thê đang áp dụng, trường hợp không có thỏa ước lao động tập thê thì thực hiện theo quy định của pháp luật."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_33",
+      "query_id": "gold_labor_code_2019_0010",
+      "question": "Hợp đồng lao động phải ghi những thông tin gì về mức lương, phụ cấp, kỳ hạn và cách trả lương?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "21",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Hợp đồng lao động phải ghi mức lương theo công việc hoặc chức danh, hình thức trả lương, thời hạn trả lương, phụ cấp lương và các khoản bổ sung khác [Bộ luật Lao động, Điều 21, Khoản 1, Điểm đ].\nHợt đồng lao động phải ghi mức lương theo công việc hoặc chức danh, hình thức trả lương, kỳ hạn trả lương, phụ cấp lương và các khoản bổ sung khác [Thông tư 10/2020/TT-BLĐTBXH, Điều 3, Khoản 5].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 21",
+              "article_title": "Nội dung hợp đồng lao động",
+              "clause": "1",
+              "content": "Mức lương theo công việc hoặc chức danh, hình thức trả lương, thời hạn\ntrả lương, phụ cấp lương và các khoản bổ sung khác;",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 9,
+              "page_start": 9,
+              "point": "đ",
+              "status": "unknown",
+              "quote": "Mức lương theo công việc hoặc chức danh, hình thức trả lương, thời hạn trả lương, phụ cấp lương và các khoản bổ sung khác;"
+            },
+            {
+              "article": "Điều 3",
+              "article_title": "Nội dung chủ yếu của hợp đồng lao động",
+              "clause": "5",
+              "content": "Mức lương theo công việc hoặc chức danh, hình thức trả lương, kỳ hạn\ntrả lương, phụ cấp lương và các khoản bổ sung khác được quy định như sau:",
+              "document_id": "tt_10_2020",
+              "document_name": "Thông tư 10/2020/TT-BLĐTBXH",
+              "document_number": "10/2020/TT-BLĐTBXH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 3,
+              "page_start": 3,
+              "point": null,
+              "status": "unknown",
+              "quote": "Mức lương theo công việc hoặc chức danh, hình thức trả lương, kỳ hạn trả lương, phụ cấp lương và các khoản bổ sung khác được quy định như sau:"
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_34",
+      "query_id": "gold_tt_09_2020_0342",
+      "question": "Người sử dụng lao động có phải thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên không?",
+      "gold_refs": [
+        {
+          "document_id": "tt_09_2020",
+          "article": "12",
+          "clause": "3"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_35",
+      "query_id": "gold_labor_code_2019_0049",
+      "question": "Hợp đồng lao động mà hai bên xác định trước ngày hết hiệu lực được gọi là gì và có thể kéo dài tối đa bao lâu?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "20",
+          "clause": "1"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Hợ đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng [Bộ luật Lao động, Điều 20, Khoản 1, Điểm b].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+          "sources": [
+            {
+              "article": "Điều 20",
+              "article_title": "Loại hợp đồng lao động",
+              "clause": "1",
+              "content": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác\nđịnh thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không\nquá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.",
+              "document_id": "labor_code_2019",
+              "document_name": "Bộ luật Lao động",
+              "document_number": "125/VBHN-VPQH",
+              "effective_from": null,
+              "effective_to": null,
+              "page_end": 9,
+              "page_start": 9,
+              "point": "b",
+              "status": "unknown",
+              "quote": "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng."
+            }
+          ],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    },
+    {
+      "review_id": "review_36",
+      "query_id": "gold_labor_code_2019_0022",
+      "question": "Khi hợp đồng lao động kết thúc, ai chịu chi phí sao và gửi hồ sơ về quá trình làm việc nếu người lao động yêu cầu bản sao?",
+      "gold_refs": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "48",
+          "clause": "3"
+        }
+      ],
+      "answers": [
+        {
+          "answer_id": "A",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        },
+        {
+          "answer_id": "B",
+          "answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+          "sources": [],
+          "rating": {
+            "correct": null,
+            "complete": null,
+            "in_scope": null,
+            "no_extra_claims": null
+          }
+        }
+      ]
+    }
+  ]
+}

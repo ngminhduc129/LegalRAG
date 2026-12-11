@@ -1,0 +1,102 @@
+[
+  {
+    "pdf": "Thông-tư-18-2021-TT-BVHTTDL.pdf",
+    "docx": "Thông-tư-18-2021-TT-BVHTTDL.docx",
+    "source": "https://dulieuphapluat.vn/van-ban-docx/1148573.html",
+    "sha256": "e5783dd12c49febffd3b70abbb83f2602f4195075a6be96e3f507b01218adf2c",
+    "pdf_sha256": "764d7430891698391234626baf0b3ed0f0eae8ffba156069628da0fb5d51f246",
+    "pdf_pages": 19,
+    "docx_article_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "pdf_article_numbers": []
+  },
+  {
+    "pdf": "Thông-tư-10-2020-TT-BLĐTBXH.pdf",
+    "docx": "Thông-tư-10-2020-TT-BLĐTBXH.docx",
+    "source": "https://dulieuphapluat.vn/van-ban-docx/23193.html",
+    "sha256": "a9fb42417512ba961034fe7bc57b30bcaf53a0d973ed1179001ff7e5287b82a5",
+    "pdf_sha256": "524d83b91611cfef48c593c449a5ca9b92aa19a626688961f9a2bbe9b0f2ec45",
+    "pdf_pages": 19,
+    "docx_article_numbers": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "142",
+      "2",
+      "21",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "73",
+      "8",
+      "9"
+    ],
+    "pdf_article_numbers": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "142",
+      "2",
+      "21",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "73",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "pdf": "Thông-tư-13-2026-TT-BNV.pdf",
+    "docx": "Thông-tư-13-2026-TT-BNV.docx",
+    "source": "https://dulieuphapluat.vn/van-ban-docx/1261116.html",
+    "sha256": "82c8ca5754d2aa70a434a6c3f117171a7a290bfd8a11097573e4adab7c276fd6",
+    "pdf_sha256": "6ba10b898a6d56fc5cf1c3f39bcb015db82ecdb35e3c67835fcb28b47af4ae95",
+    "pdf_pages": 5,
+    "docx_article_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "pdf_article_numbers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "pdf": "Quyết-định-582-QĐ-BNV.pdf",
+    "docx": "Quyết-định-582-QĐ-BNV.docx",
+    "source": "https://dulieuphapluat.vn/van-ban-docx/1261004.html",
+    "sha256": "9fe87f105aa873df91f747160ef7a616c82f1fa080af0dfb8b6dcb24bc249f7b",
+    "pdf_sha256": "ee16299b12827c89753d43e9d9149d7e5a59bc228b4ec7b87a8968b524171515",
+    "pdf_pages": 11,
+    "docx_article_numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pdf_article_numbers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  }
+]

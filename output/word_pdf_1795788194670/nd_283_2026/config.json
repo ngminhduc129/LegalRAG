@@ -1,0 +1,35 @@
+{
+  "source": {
+    "pdf": "Nghị-định-283-2026-NĐ-CP.pdf",
+    "document_number": "283/2026/NĐ-CP",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-283-2026-nd-cp-470103/67206.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSQd7vmuiJdzD4vYVKNYzpn0G40gij8FmV4ZdRbcY_J4xfyvcbYwLnQJGtLOkJM8NfA~~&file_name=2026_448_283%2f2026%2fN%c4%90-CP.docx",
+        "original": "2026_448_283_2026_NĐ-CP.docx",
+        "docx": "2026_448_283_2026_NĐ-CP.docx",
+        "original_sha256": "7f518754afeffa13faf45346eb4f693d65c5ef9420a1506818c332607842b6b7",
+        "docx_sha256": "7f518754afeffa13faf45346eb4f693d65c5ef9420a1506818c332607842b6b7",
+        "body_text_characters": 213293
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "2026_448_283_2026_NĐ-CP.docx",
+      "sha256": "7f518754afeffa13faf45346eb4f693d65c5ef9420a1506818c332607842b6b7",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 100
+    }
+  ],
+  "document_id": "nd_283_2026",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Nghị-định-283-2026-NĐ-CP.pdf",
+  "pdf_hash": "3dcb39eed85909d5ff7481b4d36f8410580d5919d865c2fff799484fc412cb72",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\nd_283_2026.jsonl",
+  "pdf_chunks_sha": "2d79ce83839f51eefa0f547fbe35aa7deac62ef28fa3efe8fca317cf12886d36",
+  "word_chunks_sha": "776a1dcb0572d918ddd1658605ec164763a4700b14fd775021a224508ff71140",
+  "parser_warnings": [
+    "Dropped 0 noise lines"
+  ]
+}

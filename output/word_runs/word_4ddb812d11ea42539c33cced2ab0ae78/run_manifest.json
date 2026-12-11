@@ -1,0 +1,28 @@
+{
+  "run_id": "word_4ddb812d11ea42539c33cced2ab0ae78",
+  "git_commit": "e1b08d27046827895f7c34459aac3867ec3bd7bf",
+  "source": "E:\\LegalRAG\\data\\raw\\Bộ-luật-45-2019-QH14.docx",
+  "source_sha256": "377700d734f1098ece5aaf3ee2bc85844722c931ce9124247e7b43bbee8668d5",
+  "document": {
+    "document_id": "labor_code_45_2019",
+    "document_name": "Bộ luật Lao động",
+    "document_number": "45/2019/QH14",
+    "document_type": "unknown",
+    "issuer": null,
+    "effective_from": null,
+    "effective_to": null,
+    "status": "unknown"
+  },
+  "strategy": "legal_aware",
+  "extraction": "Word main story including tables, direct text and rendered list labels",
+  "page_basis": "Physical pages after Word repagination; paragraph ranges are 1-based",
+  "ocr": false,
+  "word_version": "16.0",
+  "word_build": "16.0.20625",
+  "profile": "bo_luat",
+  "expected_articles": 220,
+  "parser_coordinate": "Paragraph ordinals in parser diagnostics",
+  "parser_warnings": [
+    "Dropped 3 noise lines"
+  ]
+}

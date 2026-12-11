@@ -1,0 +1,31 @@
+{
+  "run_id": "gen_qwen_clause_heldout_20261205_105900_7ae97d",
+  "splits": {
+    "holdout_base": {
+      "queries": 24,
+      "output_counts": {
+        "answered": 14,
+        "abstained": 9,
+        "invalid_json": 1
+      },
+      "claim_status": {
+        "wrong_document": 12,
+        "quote_unverified": 4,
+        "needs_review": 3,
+        "automated_support": 6,
+        "automated_contradiction": 1
+      },
+      "claim_count": 26,
+      "citations_with_doc_id": 26,
+      "correct_document": 14,
+      "verified_quotes": 10,
+      "with_supported_claim": 4
+    }
+  },
+  "support_method": {
+    "correct_document": "source is in retrieved top 5 and cited document_id equals its canonical document_id",
+    "quote": "NFC and whitespace-normalized literal match in source content, at least 6 words",
+    "support": "multilingual NLI on quote as premise and claim as hypothesis; confidence >= 0.80 for top entailment or contradiction label",
+    "scope": "automatic screening with human review needed for legal conclusions; invalid and abstained answers counted separately"
+  }
+}

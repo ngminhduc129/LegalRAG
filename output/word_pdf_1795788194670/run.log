@@ -1,0 +1,82 @@
+nd_10_2024 445 OK
+nd_12_2022 913 OK
+nd_135_2020 35 OK
+nd_145_2020 819 OK
+Nghị-định-161-2026-NĐ-CP.pdf Traceback (most recent call last):
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 43, in task
+    try:run(r)
+        ^^^^^^
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 26, in run
+    try:_extract(temp,ext)
+        ^^^^^^^^^^^^^^^^^^
+  File "E:\LegalRAG\src\legal_rag\corpus\word.py", line 31, in _extract
+    raise RuntimeError(f"Word extraction failed: {detail}")
+RuntimeError: Word extraction failed: E:\LegalRAG\src\legal_rag\corpus\read_word.ps1 : The Repaginate method or property is not available because the 
+
+document is locked for editing.
+
+    + CategoryInfo          : OperationStopped: (:) [read_word.ps1], COMException
+
+    + FullyQualifiedErrorId : System.Runtime.InteropServices.COMException,read_word.ps1
+
+Nghị-định-283-2026-NĐ-CP.pdf Traceback (most recent call last):
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 43, in task
+    try:run(r)
+        ^^^^^^
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 26, in run
+    try:_extract(temp,ext)
+        ^^^^^^^^^^^^^^^^^^
+  File "E:\LegalRAG\src\legal_rag\corpus\word.py", line 31, in _extract
+    raise RuntimeError(f"Word extraction failed: {detail}")
+RuntimeError: Word extraction failed: E:\LegalRAG\src\legal_rag\corpus\read_word.ps1 : The Repaginate method or property is not available because the 
+
+document is locked for editing.
+
+    + CategoryInfo          : OperationStopped: (:) [read_word.ps1], COMException
+
+    + FullyQualifiedErrorId : System.Runtime.InteropServices.COMException,read_word.ps1
+
+nd_152_2020 256 OK
+Nghị-định-337-2025-NĐ-CP.pdf Traceback (most recent call last):
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 43, in task
+    try:run(r)
+        ^^^^^^
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 26, in run
+    try:_extract(temp,ext)
+        ^^^^^^^^^^^^^^^^^^
+  File "E:\LegalRAG\src\legal_rag\corpus\word.py", line 31, in _extract
+    raise RuntimeError(f"Word extraction failed: {detail}")
+RuntimeError: Word extraction failed: E:\LegalRAG\src\legal_rag\corpus\read_word.ps1 : The Repaginate method or property is not available because the 
+
+document is locked for editing.
+
+    + CategoryInfo          : OperationStopped: (:) [read_word.ps1], COMException
+
+    + FullyQualifiedErrorId : System.Runtime.InteropServices.COMException,read_word.ps1
+
+nd_38_2022 28 OK
+nd_74_2024 28 OK
+Thông-tư-08-2026-TT-BNV.pdf Traceback (most recent call last):
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 43, in task
+    try:run(r)
+        ^^^^^^
+  File "E:\LegalRAG\output\word_pdf_1795788194670\run.py", line 26, in run
+    try:_extract(temp,ext)
+        ^^^^^^^^^^^^^^^^^^
+  File "E:\LegalRAG\src\legal_rag\corpus\word.py", line 31, in _extract
+    raise RuntimeError(f"Word extraction failed: {detail}")
+RuntimeError: Word extraction failed: E:\LegalRAG\src\legal_rag\corpus\read_word.ps1 : The Repaginate method or property is not available because the 
+
+document is locked for editing.
+
+    + CategoryInfo          : OperationStopped: (:) [read_word.ps1], COMException
+
+    + FullyQualifiedErrorId : System.Runtime.InteropServices.COMException,read_word.ps1
+
+nd_70_2023 75 OK
+tt_09_2020 81 OK
+tt_19_2021 125 OK
+tt_24_2022 40 OK
+labor_code_2019 980 OK
+tt_01_bld 12 OK
+tt_11_2020 15 OK

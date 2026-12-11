@@ -1,0 +1,49 @@
+{
+  "run_id": "gen_qwen_t4_20261203_122122_b06222",
+  "generator": "Qwen/Qwen2.5-7B-Instruct",
+  "verifier": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "device": "Tesla T4",
+  "retrieval": {
+    "dev": {
+      "report_path": "output/retrieval/dense_dev_rewrite_20261203_121148_b6a1d7/dev_bge_m3_metrics.json",
+      "report_sha256": "bdef1f7b0c8db40551d81a05e93f18524527ef2bbe116ddd2b231495bd6133fc",
+      "run_id": "58380ed5cf3b458c90245b2eff0f0a77",
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "embedding_run_id": "embed_20261202_073916_ebf93cc0",
+      "index_sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+      "qa_sha256": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+      "corpus_sha256": "0404d7de4d71443eedbb6bd9ff0a5dcebb0347cd4952707c814ec714f2539552"
+    },
+    "test": {
+      "report_path": "output/retrieval/dense_dev_rewrite_20261203_121148_b6a1d7/test_bge_m3_metrics.json",
+      "report_sha256": "04ef9ef6212a226c9b2e77054a612664fa6f10564eaea64e3d6f31059baeb1ae",
+      "run_id": "928492f1b5244c81b8ae5ce3c0413ca7",
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "embedding_run_id": "embed_20261202_073916_ebf93cc0",
+      "index_sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+      "qa_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+      "corpus_sha256": "0404d7de4d71443eedbb6bd9ff0a5dcebb0347cd4952707c814ec714f2539552"
+    }
+  },
+  "top_k": 5,
+  "seed": 42,
+  "generator_batch_size": 4,
+  "max_new_tokens": 512,
+  "sampling": false,
+  "quantization": "bitsandbytes NF4 4-bit double quant; FP16 computation",
+  "prompt": "Bạn là trợ lý đọc tài liệu pháp luật lao động Việt Nam. Chỉ dùng nội dung các nguồn được đưa ra. Không suy đoán tình trạng hiệu lực. Trả về đúng một đối tượng JSON tiếng Việt với khóa claims là một danh sách. Mỗi phần tử có khóa text là một nhận định ngắn trực tiếp trả lời câu hỏi, source là mã nguồn như S1, document_id là đúng mã văn bản của nguồn đó, quote là một câu ngắn trích nguyên văn từ phần nội dung hỗ trợ toàn bộ nhận định. Mỗi nhận định dùng đúng một nguồn. Đặt điều kiện và ngoại lệ quan trọng trong nhận định. Không viết tên điều khoản trong text vì hệ thống sẽ gắn trích dẫn. Tối đa ba nhận định. Nếu nguồn thiếu căn cứ, trả về {\"claims\":[]} và không suy diễn.",
+  "input_sha256": "a1313a8c88a3a8fa5bd3f41538fce48368c97773bcd1a05f5303193373779489",
+  "semantic_threshold": 0.8,
+  "nli_max_length": 512,
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.23.0",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "sentencepiece": "0.2.3"
+  },
+  "generator_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "nli_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c"
+}

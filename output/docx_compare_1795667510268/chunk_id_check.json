@@ -1,0 +1,25 @@
+{
+  "common_chunk_ids": 982,
+  "docx_only": [],
+  "pdf_only": [
+    {
+      "chunk_id": "labor_code_45_2019_điều_152_none_none_article_intro",
+      "article": "Điều 152",
+      "article_title": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt",
+      "content": "Nam",
+      "page_start": 39
+    }
+  ],
+  "content_changes": [
+    "labor_code_45_2019_none_none_none_preamble__occ2"
+  ],
+  "article_title_changes": [
+    "labor_code_45_2019_điều_152_1_none_clause",
+    "labor_code_45_2019_điều_152_2_none_clause",
+    "labor_code_45_2019_điều_152_3_none_clause"
+  ],
+  "article_152_titles": {
+    "docx": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt Nam",
+    "pdf": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt"
+  }
+}

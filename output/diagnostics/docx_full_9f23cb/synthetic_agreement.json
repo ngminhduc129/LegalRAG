@@ -1,0 +1,4034 @@
+{
+  "batch": "1e2395c7c4ba0d4f",
+  "agreement_before_adjudication": {
+    "evidence": {
+      "n": 95,
+      "matches": 95,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "correct": {
+      "n": 95,
+      "matches": 95,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "full": {
+      "n": 95,
+      "matches": 95,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "cause": {
+      "n": 95,
+      "matches": 95,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "screenCorrect": {
+      "n": 95,
+      "matches": 95,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    },
+    "screenFull": {
+      "n": 95,
+      "matches": 95,
+      "agreement": 1.0,
+      "cohen_kappa": null
+    }
+  },
+  "disagreements": 0,
+  "cases": [
+    {
+      "id": "D001",
+      "query_id": "gold_labor_code_2019_0001",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D002",
+      "query_id": "gold_labor_code_2019_0002",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D003",
+      "query_id": "gold_labor_code_2019_0003",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D004",
+      "query_id": "gold_labor_code_2019_0004",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D005",
+      "query_id": "gold_labor_code_2019_0005",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D006",
+      "query_id": "gold_labor_code_2019_0006",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D007",
+      "query_id": "gold_labor_code_2019_0007",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D008",
+      "query_id": "gold_labor_code_2019_0008",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D009",
+      "query_id": "gold_labor_code_2019_0009",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D010",
+      "query_id": "gold_labor_code_2019_0010",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D011",
+      "query_id": "gold_labor_code_2019_0011",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D012",
+      "query_id": "gold_labor_code_2019_0012",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D013",
+      "query_id": "gold_labor_code_2019_0013",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D014",
+      "query_id": "gold_labor_code_2019_0014",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D015",
+      "query_id": "gold_labor_code_2019_0015",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D016",
+      "query_id": "gold_labor_code_2019_0016",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D017",
+      "query_id": "gold_labor_code_2019_0017",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D018",
+      "query_id": "gold_labor_code_2019_0018",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D019",
+      "query_id": "gold_labor_code_2019_0019",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D020",
+      "query_id": "gold_labor_code_2019_0020",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D021",
+      "query_id": "gold_labor_code_2019_0021",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D022",
+      "query_id": "gold_labor_code_2019_0022",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D023",
+      "query_id": "gold_labor_code_2019_0023",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D024",
+      "query_id": "gold_labor_code_2019_0024",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D025",
+      "query_id": "gold_labor_code_2019_0025",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D026",
+      "query_id": "gold_labor_code_2019_0026",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D027",
+      "query_id": "gold_labor_code_2019_0027",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D028",
+      "query_id": "gold_labor_code_2019_0028",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D029",
+      "query_id": "gold_labor_code_2019_0029",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D030",
+      "query_id": "gold_labor_code_2019_0030",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D031",
+      "query_id": "gold_labor_code_2019_0031",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D032",
+      "query_id": "gold_labor_code_2019_0032",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D033",
+      "query_id": "gold_labor_code_2019_0033",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D034",
+      "query_id": "gold_labor_code_2019_0034",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D035",
+      "query_id": "gold_labor_code_2019_0035",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D036",
+      "query_id": "gold_labor_code_2019_0036",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D037",
+      "query_id": "gold_labor_code_2019_0037",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D038",
+      "query_id": "gold_labor_code_2019_0038",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D039",
+      "query_id": "gold_labor_code_2019_0039",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D040",
+      "query_id": "gold_labor_code_2019_0040",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D041",
+      "query_id": "gold_labor_code_2019_0041",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D042",
+      "query_id": "gold_labor_code_2019_0042",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D043",
+      "query_id": "gold_labor_code_2019_0043",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D044",
+      "query_id": "gold_labor_code_2019_0044",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D045",
+      "query_id": "gold_labor_code_2019_0045",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D046",
+      "query_id": "gold_labor_code_2019_0046",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D047",
+      "query_id": "gold_labor_code_2019_0047",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D048",
+      "query_id": "gold_labor_code_2019_0048",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D049",
+      "query_id": "gold_labor_code_2019_0049",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D050",
+      "query_id": "gold_labor_code_2019_0050",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D051",
+      "query_id": "gold_labor_code_2019_0051",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D052",
+      "query_id": "gold_labor_code_2019_0052",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D053",
+      "query_id": "gold_labor_code_2019_0053",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D054",
+      "query_id": "gold_labor_code_2019_0054",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D055",
+      "query_id": "gold_labor_code_2019_0055",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D056",
+      "query_id": "gold_labor_code_2019_0056",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D057",
+      "query_id": "gold_labor_code_2019_0057",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D058",
+      "query_id": "gold_labor_code_2019_0058",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D059",
+      "query_id": "gold_labor_code_2019_0059",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D060",
+      "query_id": "gold_labor_code_2019_0060",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D061",
+      "query_id": "gold_nd_10_2024_0259",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D062",
+      "query_id": "gold_nd_10_2024_0261",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D063",
+      "query_id": "gold_nd_12_2022_0241",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D064",
+      "query_id": "gold_nd_12_2022_0246",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D065",
+      "query_id": "gold_nd_12_2022_0256",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D066",
+      "query_id": "gold_nd_12_2022_0257",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D067",
+      "query_id": "gold_nd_12_2022_0258",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D068",
+      "query_id": "gold_nd_12_2022_0264",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D069",
+      "query_id": "gold_nd_145_2020_0248",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D070",
+      "query_id": "gold_nd_145_2020_0249",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D071",
+      "query_id": "gold_nd_145_2020_0252",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D072",
+      "query_id": "gold_nd_145_2020_0253",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D073",
+      "query_id": "gold_nd_145_2020_0260",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D074",
+      "query_id": "gold_nd_152_2020_0255",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D075",
+      "query_id": "gold_nd_283_2026_0242",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D076",
+      "query_id": "gold_nd_283_2026_0243",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D077",
+      "query_id": "gold_nd_283_2026_0244",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D078",
+      "query_id": "gold_nd_283_2026_0245",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D079",
+      "query_id": "gold_nd_283_2026_0247",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D080",
+      "query_id": "gold_nd_283_2026_0250",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D081",
+      "query_id": "gold_nd_283_2026_0251",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D082",
+      "query_id": "gold_nd_283_2026_0254",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D083",
+      "query_id": "gold_nd_283_2026_0262",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D084",
+      "query_id": "gold_nd_283_2026_0263",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D085",
+      "query_id": "gold_nd_283_2026_0265",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D086",
+      "query_id": "gold_tt_08_2026_0341",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D087",
+      "query_id": "gold_tt_08_2026_0344",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D088",
+      "query_id": "gold_tt_09_2020_0342",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D089",
+      "query_id": "gold_tt_11_2020_0346",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D090",
+      "query_id": "gold_tt_13_2026_0348",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D091",
+      "query_id": "gold_tt_19_2021_0343",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D092",
+      "query_id": "gold_tt_19_2021_0345",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D093",
+      "query_id": "gold_tt_19_2021_0347",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D094",
+      "query_id": "gold_tt_19_2021_0349",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    },
+    {
+      "id": "D095",
+      "query_id": "gold_tt_24_2022_0350",
+      "ratings": {
+        "A": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        },
+        "B": {
+          "evidence": "Đủ",
+          "expected": "fixture",
+          "basis": "S1 fixture",
+          "benchmark": "fixture",
+          "locked": true,
+          "correct": "Đúng",
+          "full": "Đủ ý",
+          "screenCorrect": "Đúng",
+          "screenFull": "Đủ ý",
+          "cause": "Không thấy lỗi",
+          "why": "fixture"
+        }
+      },
+      "disagreements": [],
+      "adjudicated": {
+        "evidence": "Đủ",
+        "correct": "Đúng",
+        "full": "Đủ ý",
+        "cause": "Không thấy lỗi",
+        "screenCorrect": "Đúng",
+        "screenFull": "Đủ ý"
+      },
+      "adjudication_note": ""
+    }
+  ]
+}

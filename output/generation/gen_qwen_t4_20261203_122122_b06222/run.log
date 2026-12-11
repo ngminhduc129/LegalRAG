@@ -1,0 +1,31 @@
+gen_qwen_t4_20261203_122122_b06222 | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+Loaded Qwen in 4-bit on CUDA.
+dev generation 0/95
+dev generation 20/95
+dev generation 40/95
+dev generation 60/95
+dev generation 80/95
+dev generation 95/95
+test generation 0/300
+test generation 20/300
+test generation 40/300
+test generation 60/300
+test generation 80/300
+test generation 100/300
+test generation 120/300
+gen_qwen_t4_20261203_122122_b06222 | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+Loaded Qwen in 4-bit on CUDA.
+dev generation 95/95
+test generation 136/300
+test generation 140/300
+test generation 160/300
+test generation 180/300
+test generation 200/300
+test generation 220/300
+test generation 240/300
+test generation 260/300
+test generation 280/300
+test generation 300/300
+Starting citation and evidence checks.
+dev audited 95: {'automated_support': 56, 'quote_unverified': 34, 'needs_review': 15, 'automated_contradiction': 2, 'wrong_document': 2}
+test audited 300: {'needs_review': 54, 'quote_unverified': 60, 'source_outside_context': 4, 'automated_support': 191, 'wrong_document': 2, 'automated_contradiction': 1}

@@ -1,0 +1,52 @@
+{
+  "source": {
+    "pdf": "Nghị-định-145-2020-NĐ-CP.pdf",
+    "document_number": "145/2020/NĐ-CP",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-145-2020-nd-cp-32732.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosAK7IuThYYUtDcZZ44g2U73oYdmPr4w0SX3cQZgTEZTZ2-Ws914hRF83ddaIfuiv09xiPx1_UtZ6pbE5UJflg~~&file_name=2020_1203+%2b+1204_145-2020-N%c4%90-CP.doc",
+        "original": "2020_1203 + 1204_145-2020-NĐ-CP.doc",
+        "docx": "converted/2020_1203 + 1204_145-2020-NĐ-CP.docx",
+        "original_sha256": "a525c7105a833686d40bdd4cb563b4faccaa0e8fdade75fe77a59c488c7b1b96",
+        "docx_sha256": "dc2c5272d05cb19c19a113087d194a393e893604b14b51bcd57692ce34045ef5",
+        "body_text_characters": 162522
+      },
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosAK7IuThYYUtDcZZ44g2VqmMVSpyoIKm79zzf51LNtyfuQV7Fnenxkq6gXxhmcWh3jjl8cB9_MuGuP4oCcEkg~~&file_name=2020_1205+%2b+1206_145-2020-N%c4%90-CP.doc",
+        "original": "2020_1205 + 1206_145-2020-NĐ-CP.doc",
+        "docx": "converted/2020_1205 + 1206_145-2020-NĐ-CP.docx",
+        "original_sha256": "f0c97dafea34c5f2890d7a74f7dd161191b9475126d71c85fc163c34ba01abd7",
+        "docx_sha256": "fc6de2b73dc7fff9926ddde5d53cd15d375869ad5b9904fa0fb3d3f4810ff11f",
+        "body_text_characters": 76724
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "converted/2020_1203 + 1204_145-2020-NĐ-CP.docx",
+      "sha256": "dc2c5272d05cb19c19a113087d194a393e893604b14b51bcd57692ce34045ef5",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 95
+    },
+    {
+      "file": "converted/2020_1205 + 1206_145-2020-NĐ-CP.docx",
+      "sha256": "fc6de2b73dc7fff9926ddde5d53cd15d375869ad5b9904fa0fb3d3f4810ff11f",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 48
+    }
+  ],
+  "document_id": "nd_145_2020",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Nghị-định-145-2020-NĐ-CP.pdf",
+  "pdf_hash": "4b0fa7de635a14e6f26e832edb046cb075954c46d48898f864439f38f6c5783a",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\nd_145_2020.jsonl",
+  "pdf_chunks_sha": "22dc4524ffaab2f1a0ccad5ed01dc6986588e1f349ca75f924967e42e0586394",
+  "word_chunks_sha": "12d073b79db94a2ed5efd653db330f0a523838d578a03f44e82f162a364d8e56",
+  "parser_warnings": [
+    "Signature block: 13 lines starting on page 1458",
+    "Appendix: 880 lines starting on page 1473",
+    "Dropped 12 noise lines"
+  ]
+}

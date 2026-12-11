@@ -1,0 +1,386 @@
+{
+  "scope": "One technical source review, separate from the blinded human annotation.",
+  "cases": [
+    {
+      "query_id": "gold_labor_code_2019_0012",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0020",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0021",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0022",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "needs_review": 1
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0024",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0028",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0029",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "needs_review": 1,
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0031",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0032",
+      "exact_legal_reference_present": false,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0035",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0036",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0037",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0038",
+      "exact_legal_reference_present": false,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0040",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0042",
+      "exact_legal_reference_present": false,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0044",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "needs_review": 2
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0049",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0053",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      }
+    },
+    {
+      "query_id": "gold_labor_code_2019_0054",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_labor_code_2019_0057",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 3
+      }
+    },
+    {
+      "query_id": "gold_nd_10_2024_0259",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      }
+    },
+    {
+      "query_id": "gold_nd_12_2022_0241",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      }
+    },
+    {
+      "query_id": "gold_nd_12_2022_0246",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_nd_12_2022_0258",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_nd_145_2020_0252",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 1
+      }
+    },
+    {
+      "query_id": "gold_nd_145_2020_0253",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_nd_145_2020_0260",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "needs_review": 1,
+        "quote_unverified": 2
+      }
+    },
+    {
+      "query_id": "gold_nd_283_2026_0243",
+      "exact_legal_reference_present": false,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_nd_283_2026_0244",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "needs_review": 2
+      }
+    },
+    {
+      "query_id": "gold_nd_283_2026_0245",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 3
+      }
+    },
+    {
+      "query_id": "gold_nd_283_2026_0247",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "automated_contradiction": 1,
+        "needs_review": 1,
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_nd_283_2026_0251",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      }
+    },
+    {
+      "query_id": "gold_nd_283_2026_0254",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "invalid_json",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_nd_283_2026_0263",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      }
+    },
+    {
+      "query_id": "gold_tt_08_2026_0344",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_tt_09_2020_0342",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      }
+    },
+    {
+      "query_id": "gold_tt_11_2020_0346",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_tt_13_2026_0348",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "abstained",
+      "claim_status_counts": {}
+    },
+    {
+      "query_id": "gold_tt_24_2022_0350",
+      "exact_legal_reference_present": true,
+      "observed_model_outcome": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      }
+    }
+  ],
+  "exact_reference_present": 35,
+  "abstentions": {
+    "gold_labor_code_2019_0020": {
+      "diagnosis": "qwen_abstained_with_partial_evidence",
+      "note": "Top 5 có câu dẫn và Điểm a, c. Đủ để nêu hạn ký và số lần ký thêm, thiếu Điểm b về hệ quả nếu qua hạn."
+    },
+    "gold_labor_code_2019_0032": {
+      "diagnosis": "retrieval_missing_clause",
+      "note": "Truy xuất Điều 46 Khoản 1 và 2, thiếu Khoản 4 về cơ quan có thẩm quyền."
+    },
+    "gold_labor_code_2019_0042": {
+      "diagnosis": "retrieval_missing_clause",
+      "note": "Truy xuất Điều 169 Khoản 2 và 3, thiếu Khoản 5 về cơ quan quy định chi tiết."
+    },
+    "gold_nd_283_2026_0243": {
+      "diagnosis": "retrieval_missing_clause",
+      "note": "Truy xuất Điều 61 Khoản 4 về chủ thể khác, thiếu Khoản 3 theo nhãn dev."
+    },
+    "gold_tt_08_2026_0344": {
+      "diagnosis": "chunk_contains_heading_only",
+      "note": "Chunk Điều 3 Khoản 2 đã retrieve chỉ có tên thuật ngữ, thiếu phần định nghĩa."
+    },
+    "gold_tt_11_2020_0346": {
+      "diagnosis": "split_clause_intro_missing",
+      "note": "Các Điểm thuộc Khoản 2 được truy xuất, nhưng câu dẫn về hiệu lực không nằm trong top 5."
+    },
+    "gold_tt_13_2026_0348": {
+      "diagnosis": "qwen_abstained_with_evidence",
+      "note": "Top 1 là Điều 2 Khoản 1, ghi rõ số văn bản được hỏi và văn bản sửa đổi."
+    }
+  },
+  "nli_needs_review_cases": [
+    {
+      "query_id": "gold_labor_code_2019_0022",
+      "classification": "supported_by_full_chunk",
+      "note": "Đoạn trích nêu ai trả, cả chunk nêu thêm điều kiện người lao động yêu cầu tài liệu.",
+      "quote": "Chi phí sao, gửi tài liệu do người sử dụng lao động trả.",
+      "claim": "Người sử dụng lao động chịu chi phí sao và gửi hồ sơ về quá trình làm việc nếu người lao động yêu cầu bản sao.",
+      "entailment": 0.27760034799575806
+    },
+    {
+      "query_id": "gold_labor_code_2019_0029",
+      "classification": "claim_changes_legal_scope",
+      "note": "Claim nói thuộc diện cấp giấy phép, đoạn nguồn nằm trong Điều về trường hợp không thuộc diện cấp. Chỉ câu liệt kê vị trí không đủ cho claim.",
+      "quote": "Là Trưởng văn phòng đại diện, dự án hoặc chịu trách nhiệm chính về hoạt động của tổ chức quốc tế, tổ chức phi chính phủ nước ngoài tại Việt Nam.",
+      "claim": "Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam thuộc diện cấp giấy phép lao động.",
+      "entailment": 0.0009523914195597172
+    },
+    {
+      "query_id": "gold_labor_code_2019_0044",
+      "classification": "quote_missing_legal_locator",
+      "note": "Quote nêu quyền đơn phương nhưng không chứng minh số hiệu Điều trong câu claim, và claim chưa trả lời trực tiếp về nhóm trường hợp chấm dứt.",
+      "quote": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:",
+      "claim": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng lao động được quy định tại Điều 36 của Bộ luật Lao động.",
+      "entailment": 0.0002467008016537875
+    },
+    {
+      "query_id": "gold_labor_code_2019_0044",
+      "classification": "point_requires_intro",
+      "note": "Điểm e chứa hành vi và mốc thời gian. Khi đứng riêng, quote chưa nêu hệ quả là người sử dụng lao động được đơn phương chấm dứt.",
+      "quote": "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;",
+      "claim": "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên là một trong những lý do cho phép người sử dụng lao động đơn phương chấm dứt hợp đồng lao động.",
+      "entailment": 0.007114517502486706
+    },
+    {
+      "query_id": "gold_nd_145_2020_0260",
+      "classification": "supported_by_full_chunk",
+      "note": "Cả Khoản nêu rõ mốc 05 năm và nhóm vi phạm. Quote bị rút trước phần điều kiện, còn câu hỏi đã giới hạn vào trường hợp thuộc diện hạn chế.",
+      "quote": "Doanh nghiệp cho thuê lại không được cấp giấy phép trong thời hạn 05 năm, kể từ ngày bị thu hồi giấy phép",
+      "claim": "Doanh nghiệp cho thuê lại lao động bị hạn chế cấp lại giấy phép trong thời hạn 5 năm sau khi bị thu hồi vì vi phạm.",
+      "entailment": 0.0034091980196535587
+    },
+    {
+      "query_id": "gold_nd_283_2026_0244",
+      "classification": "wrong_subject",
+      "note": "Quote nói về Chủ tịch UBND cấp xã, claim nói Trưởng Công an cấp xã.",
+      "quote": "Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt cảnh cáo hoặc phạt tiền đến 5.000.000 đồng",
+      "claim": "Trưởng Công an cấp xã có thẩm quyền phạt cảnh cáo hoặc phạt tiền đến 5.000.000 đồng đối với các hành vi vi phạm hành chính trong lĩnh vực lao động.",
+      "entailment": 0.005988578777760267
+    },
+    {
+      "query_id": "gold_nd_283_2026_0244",
+      "classification": "intro_without_scope",
+      "note": "Quote chỉ là câu mở đầu về quyền hạn, thiếu loại vi phạm hoặc mức xử phạt.",
+      "quote": "Trưởng Công an cấp xã có quyền:",
+      "claim": "Trưởng Công an cấp xã có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực lao động.",
+      "entailment": 0.0010229386389255524
+    },
+    {
+      "query_id": "gold_nd_283_2026_0247",
+      "classification": "point_requires_intro",
+      "note": "Quote mô tả hành vi. Muốn chứng minh hành vi bị xử phạt cần câu dẫn Khoản và điều kiện chủ thể.",
+      "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự;",
+      "claim": "Hành vi này bị xử phạt theo Nghị định 283/2026/NĐ-CP.",
+      "entailment": 0.0008390772854909301
+    }
+  ]
+}

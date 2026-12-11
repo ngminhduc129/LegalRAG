@@ -1,0 +1,202 @@
+{
+  "scope": "Chấm thủ công một lượt trên cả 24 cặp trả lời. Kết quả dựa trên đoạn S thực tế được cung cấp và đáp án khóa trước. Có thể chấp nhận số hiệu trong chấm nội dung nếu nó chỉ đúng văn bản. Yêu cầu JSON hợp lệ, đủ ý và điều kiện quan trọng, nguồn hỗ trợ nhận định. Ghi riêng các nhận định lặp dùng văn bản cũ hơn.",
+  "all": {
+    "baseline": {
+      "partial": 9,
+      "unsupported": 2,
+      "abstained": 9,
+      "full": 3,
+      "invalid_json": 1
+    },
+    "clause_intro": {
+      "invalid_json": 1,
+      "unsupported": 3,
+      "partial": 5,
+      "abstained": 12,
+      "full": 3
+    }
+  },
+  "parent_probes": {
+    "baseline": {
+      "partial": 5,
+      "abstained": 4,
+      "full": 1
+    },
+    "clause_intro": {
+      "invalid_json": 1,
+      "abstained": 5,
+      "partial": 2,
+      "full": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "heldout_293_01",
+      "probes_clause_intro": true,
+      "baseline": "partial",
+      "clause_intro": "invalid_json",
+      "note_vi": "Đối chứng nêu đúng nhóm hộ ở S2 nhưng lặp bằng văn bản cũ ở S1. Bản nối câu dẫn lỗi JSON."
+    },
+    {
+      "id": "heldout_293_02",
+      "probes_clause_intro": false,
+      "baseline": "unsupported",
+      "clause_intro": "unsupported",
+      "note_vi": "Cả hai nêu đúng hướng nhưng chỉ dẫn văn bản cũ. Điểm của nghị định năm 2025 không nằm trong top 5."
+    },
+    {
+      "id": "heldout_293_03",
+      "probes_clause_intro": false,
+      "baseline": "partial",
+      "clause_intro": "partial",
+      "note_vi": "S1 hỗ trợ mức cao nhất cho khu công nghệ số tập trung. Cả hai dẫn thêm S2 của văn bản cũ không nêu nhóm này."
+    },
+    {
+      "id": "heldout_293_04",
+      "probes_clause_intro": false,
+      "baseline": "partial",
+      "clause_intro": "partial",
+      "note_vi": "Cả hai nêu đúng địa bàn cũ và mốc Chính phủ có quy định mới ở S2. Cùng lặp nhận định với hai nguồn cũ."
+    },
+    {
+      "id": "heldout_293_05",
+      "probes_clause_intro": false,
+      "baseline": "unsupported",
+      "clause_intro": "unsupported",
+      "note_vi": "Cả hai có ý chọn mức cao nhất nhưng dẫn S4 của văn bản cũ, thay vì S5 của nghị định đích. Đầu ra cũng thiếu mốc áp dụng."
+    },
+    {
+      "id": "heldout_293_06",
+      "probes_clause_intro": true,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Cả hai trả danh sách rỗng. Điểm quy đổi theo tháng không vào top 5."
+    },
+    {
+      "id": "heldout_293_07",
+      "probes_clause_intro": true,
+      "baseline": "full",
+      "clause_intro": "abstained",
+      "note_vi": "S1 của đối chứng cho công thức giờ làm việc bình thường và S4 cho mức sàn. Bản nối câu dẫn bỏ trả lời dù điểm đích xếp đầu."
+    },
+    {
+      "id": "heldout_293_08",
+      "probes_clause_intro": false,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Hai lượt bỏ trả lời dù có đoạn chứa bảng vùng II."
+    },
+    {
+      "id": "heldout_293_09",
+      "probes_clause_intro": false,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Hai lượt bỏ trả lời dù có đoạn nêu số giờ bình thường và mức hoàn thành công việc."
+    },
+    {
+      "id": "heldout_293_10",
+      "probes_clause_intro": false,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Hai lượt bỏ trả lời dù có đoạn nêu một giờ và điều kiện hoàn thành công việc."
+    },
+    {
+      "id": "heldout_293_11",
+      "probes_clause_intro": false,
+      "baseline": "partial",
+      "clause_intro": "unsupported",
+      "note_vi": "Đối chứng có S2 từ nghị định đích nhưng thêm một nguồn cũ. Bản nối câu dẫn chỉ dùng văn bản cũ."
+    },
+    {
+      "id": "heldout_293_12",
+      "probes_clause_intro": false,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Hai lượt bỏ trả lời dù có điều khoản chuyển tiếp trong top 5."
+    },
+    {
+      "id": "heldout_158_01",
+      "probes_clause_intro": true,
+      "baseline": "partial",
+      "clause_intro": "partial",
+      "note_vi": "Cả hai nêu nhóm kê khai nhưng thêm một nhận định không được căn cứ về mốc áp dụng của nhóm không kê khai hỗ trợ."
+    },
+    {
+      "id": "heldout_158_02",
+      "probes_clause_intro": false,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Cả hai bỏ trả lời dù mốc thời gian có trong đoạn đứng đầu."
+    },
+    {
+      "id": "heldout_158_03",
+      "probes_clause_intro": true,
+      "baseline": "partial",
+      "clause_intro": "partial",
+      "note_vi": "Đối chứng có ý đúng nhưng thêm tình huống hưởng một lần không được hỏi. Bản nối dùng đúng S2 gồm phần dẫn và điểm a, nhưng lặp với S1 mô tả nhóm khác."
+    },
+    {
+      "id": "heldout_158_04",
+      "probes_clause_intro": true,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Cả hai bỏ trả lời dù S1 có điều kiện loại phụ cấp theo năng suất."
+    },
+    {
+      "id": "heldout_158_05",
+      "probes_clause_intro": true,
+      "baseline": "partial",
+      "clause_intro": "full",
+      "note_vi": "Bản nối câu dẫn giữ đủ điều kiện xác định được số tiền, thỏa thuận hợp đồng, tính thường xuyên và nhóm khoản bị loại. Đối chứng thiếu điều kiện về số tiền cụ thể."
+    },
+    {
+      "id": "heldout_158_06",
+      "probes_clause_intro": false,
+      "baseline": "full",
+      "clause_intro": "abstained",
+      "note_vi": "Đối chứng nêu đúng sàn căn cứ đóng theo S1, dùng số hiệu chính thức làm ID. Bản nối câu dẫn trả danh sách rỗng."
+    },
+    {
+      "id": "heldout_158_07",
+      "probes_clause_intro": false,
+      "baseline": "invalid_json",
+      "clause_intro": "abstained",
+      "note_vi": "Đối chứng lỗi JSON. Bản nối câu dẫn không trả lời mặc dù S1 chứa các mốc."
+    },
+    {
+      "id": "heldout_158_08",
+      "probes_clause_intro": true,
+      "baseline": "partial",
+      "clause_intro": "full",
+      "note_vi": "Bản nối nêu thẳng phải truy thu, truy đóng khi tăng căn cứ đóng hồi tố. Đối chứng chỉ nêu tính vào tiền lương rồi thêm quy trình truy thu muộn với điều kiện không đầy đủ."
+    },
+    {
+      "id": "heldout_158_09",
+      "probes_clause_intro": true,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Cả hai bỏ trả lời dù thời điểm sau khi về nước có trong đoạn đầu."
+    },
+    {
+      "id": "heldout_158_10",
+      "probes_clause_intro": false,
+      "baseline": "partial",
+      "clause_intro": "partial",
+      "note_vi": "Cả hai có căn cứ cho thời gian đã đóng ở S2 nhưng thêm thủ tục khác hoặc nguồn không đủ để hỗ trợ tình huống được hỏi."
+    },
+    {
+      "id": "heldout_158_11",
+      "probes_clause_intro": false,
+      "baseline": "full",
+      "clause_intro": "full",
+      "note_vi": "Cả hai nêu đúng ngày 1/1 của năm sinh và dẫn đúng S1."
+    },
+    {
+      "id": "heldout_158_12",
+      "probes_clause_intro": true,
+      "baseline": "abstained",
+      "clause_intro": "abstained",
+      "note_vi": "Cả hai bỏ trả lời dù điểm về khai thác than hầm lò đứng đầu."
+    }
+  ]
+}

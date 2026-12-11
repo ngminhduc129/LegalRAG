@@ -1,0 +1,402 @@
+{
+  "status": "configuration_not_frozen",
+  "config_commit": "8a7e425",
+  "frozen_original_test_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+  "new_test_execution": "TBD",
+  "unit": {
+    "tests": 184,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 5,
+    "passed": 179
+  },
+  "pdf_before_fix": {
+    "pages": 26,
+    "routes_ok": 25,
+    "pages_with_all_anchors": 18,
+    "anchors": 89,
+    "anchors_preserved": 78,
+    "scope": "Verified visually selected number, amount, date and structure anchors, not exhaustive CER."
+  },
+  "ocr_candidate": {
+    "page": 86,
+    "source_pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "pages_needing_ocr": [
+      86
+    ],
+    "text_sources": [
+      "ocr"
+    ],
+    "article220_detected": true,
+    "anchor_article": true,
+    "anchor_date": true,
+    "clauses": [
+      [
+        "1",
+        86,
+        "Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021.\nBộ luật Lao động số 10/2012/QH13 hết hiệu lực thi hành kể từ ngày Bộ luật\nnày có hiệu lực."
+      ],
+      [
+        "2",
+        86,
+        "Kể từ ngày Bộ luật này có hiệu lực thi hành, hợp đồng lao động, thỏa ước\nlao động tập thê, các thỏa thuận hợp pháp đã giao kêt có nội dung không trái hoặc\nbảo đảm cho người lao động có quyên và điêu kiện thuận "
+      ],
+      [
+        "3",
+        86,
+        "Chế độ lao động đối với cán bộ, công chức, viên chức, người thuộc lực\nlượng Quân đội nhân dân, Công an nhân dân, tô chức xã hội, xã viên hợp tác xã,\nngười làm việc không có quan hệ lao động do các văn bản pháp "
+      ]
+    ]
+  },
+  "ocr_changed_pages": {
+    "labor_code_2019": [
+      86
+    ]
+  },
+  "embeddings": {
+    "minilm": {
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "sha256": "c97df3e1e375cb475f0acb65ebb2b495a53cdfe387c9c1d12e9b1deb9684fd4d",
+      "shape": [
+        5197,
+        384
+      ],
+      "max_length": 256,
+      "unique_ids": 5197,
+      "above_limit_tokenizer": 341,
+      "split_chunks_recorded": 341,
+      "passages_recorded": 5764,
+      "l2_norm_min": 0.9999998807907104,
+      "l2_norm_max": 1.0000001192092896
+    },
+    "bge_m3": {
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+      "shape": [
+        5197,
+        1024
+      ],
+      "max_length": 512,
+      "unique_ids": 5197,
+      "above_limit_tokenizer": 173,
+      "split_chunks_recorded": 173,
+      "passages_recorded": 5379,
+      "l2_norm_min": 0.9999998807907104,
+      "l2_norm_max": 1.0000001192092896
+    }
+  },
+  "retrieval_dev": {
+    "dense": {
+      "hit_rate_at_k": {
+        "1": 0.6105,
+        "3": 0.7684,
+        "5": 0.8316
+      },
+      "mrr": 0.6967,
+      "ref_recall_at_k": {
+        "1": 0.6105,
+        "3": 0.7684,
+        "5": 0.8316
+      }
+    },
+    "hybrid_rrf": {
+      "hit_rate_at_k": {
+        "1": 0.5684,
+        "3": 0.7789,
+        "5": 0.8526
+      },
+      "mrr": 0.6718,
+      "ref_recall_at_k": {
+        "1": 0.5684,
+        "3": 0.7789,
+        "5": 0.8526
+      }
+    },
+    "bm25": {
+      "hit_rate_at_k": {
+        "1": 0.4947,
+        "3": 0.6211,
+        "5": 0.7579
+      },
+      "mrr": 0.5796,
+      "ref_recall_at_k": {
+        "1": 0.4947,
+        "3": 0.6211,
+        "5": 0.7579
+      }
+    },
+    "minilm": {
+      "hit_rate_at_k": {
+        "1": 0.3053,
+        "3": 0.5263,
+        "5": 0.6316
+      },
+      "mrr": 0.4282,
+      "ref_recall_at_k": {
+        "1": 0.3053,
+        "3": 0.5263,
+        "5": 0.6316
+      }
+    }
+  },
+  "retrieval_error_counts_at_5": {
+    "dense": {
+      "right_reference": 75,
+      "right_doc_wrong_article": 12,
+      "miss_document": 4,
+      "right_article_wrong_clause": 4
+    },
+    "hybrid_rrf": {
+      "right_reference": 76,
+      "right_doc_wrong_article": 12,
+      "right_article_wrong_clause": 5,
+      "miss_document": 2
+    },
+    "bm25": {
+      "right_reference": 64,
+      "right_doc_wrong_article": 21,
+      "right_article_wrong_clause": 8,
+      "miss_document": 2
+    },
+    "minilm": {
+      "right_doc_wrong_article": 32,
+      "right_reference": 50,
+      "right_article_wrong_clause": 10,
+      "miss_document": 3
+    }
+  },
+  "paired_comparison": {
+    "hit_at_5": {
+      "questions": 95,
+      "baseline_successes": 79,
+      "new_successes": 81,
+      "gains": 6,
+      "losses": 4,
+      "delta_percentage_points": 2.1052631578947367,
+      "exact_mcnemar_p_two_sided": 0.75390625,
+      "paired_bootstrap_95_ci_percentage_points": [
+        -4.2105263157894735,
+        8.421052631578947
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_draws": 10000
+    },
+    "grounded_question": {
+      "questions": 95,
+      "baseline_successes": 42,
+      "new_successes": 40,
+      "gains": 17,
+      "losses": 19,
+      "delta_percentage_points": -2.1052631578947367,
+      "exact_mcnemar_p_two_sided": 0.8679394004284404,
+      "paired_bootstrap_95_ci_percentage_points": [
+        -14.736842105263156,
+        10.526315789473683
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_draws": 10000
+    },
+    "hit_at_1": {
+      "questions": 95,
+      "baseline_successes": 58,
+      "new_successes": 54,
+      "gains": 10,
+      "losses": 14,
+      "delta_percentage_points": -4.2105263157894735,
+      "exact_mcnemar_p_two_sided": 0.5412561893463135,
+      "paired_bootstrap_95_ci_percentage_points": [
+        -14.736842105263156,
+        6.315789473684211
+      ],
+      "bootstrap_seed": 42,
+      "bootstrap_draws": 10000
+    },
+    "different_top5_order": 95,
+    "different_top5_membership": 83
+  },
+  "generation_diagnosis": {
+    "queries": 95,
+    "without_supported_claim": 53,
+    "article_hit_but_without_supported_claim": 39,
+    "outcomes": {
+      "invalid_json": 9,
+      "abstained": 7,
+      "answered": 23
+    },
+    "claim_statuses": {
+      "quote_unverified": 20,
+      "needs_review": 8,
+      "wrong_document": 14,
+      "automated_contradiction": 1
+    }
+  },
+  "quote_rate": {
+    "dense": {
+      "literal_matches": 85,
+      "generated_nonempty_quotes": 122,
+      "rate": 0.6967213114754098
+    },
+    "hybrid_rrf": {
+      "literal_matches": 93,
+      "generated_nonempty_quotes": 125,
+      "rate": 0.744
+    }
+  },
+  "json_recovery_dev": {
+    "questions": 95,
+    "baseline_successes": 42,
+    "new_successes": 44,
+    "gains": 2,
+    "losses": 0,
+    "delta_percentage_points": 2.1052631578947367,
+    "exact_mcnemar_p_two_sided": 0.5,
+    "paired_bootstrap_95_ci_percentage_points": [
+      0.0,
+      5.263157894736842
+    ],
+    "bootstrap_seed": 42,
+    "bootstrap_draws": 10000,
+    "recovered_invalid_responses": 6,
+    "original_invalid_responses": 12,
+    "gained_ids": [
+      "gold_labor_code_2019_0038",
+      "gold_labor_code_2019_0049"
+    ],
+    "passing_claims": 3
+  },
+  "nli": {
+    "synthetic_total": 24,
+    "argmax_correct": 20,
+    "high_confidence": 22,
+    "high_confidence_correct": 20,
+    "true_support_at_threshold": 7,
+    "false_support_at_threshold": 0,
+    "recovery_claims_passing": 3
+  },
+  "probe_groups": {
+    "outside_corpus": {
+      "questions": 24,
+      "abstained": 23,
+      "published_at_least_one_claim": 0,
+      "answered": 1
+    },
+    "paraphrase": {
+      "questions": 12,
+      "answered": 10,
+      "published_at_least_one_claim": 4,
+      "article_hit_at_5": 10,
+      "abstained": 2
+    },
+    "unaccented_or_abbreviated": {
+      "questions": 11,
+      "abstained": 7,
+      "published_at_least_one_claim": 0,
+      "article_hit_at_5": 2,
+      "answered": 2,
+      "invalid_json": 2
+    },
+    "long_unaccented": {
+      "questions": 1,
+      "abstained": 1,
+      "published_at_least_one_claim": 0,
+      "article_hit_at_5": 0
+    },
+    "repealed_source": {
+      "questions": 2,
+      "answered": 2,
+      "published_at_least_one_claim": 0
+    },
+    "effectivity_unknown": {
+      "questions": 2,
+      "abstained": 2,
+      "published_at_least_one_claim": 0
+    },
+    "partial_answer": {
+      "questions": 2,
+      "abstained": 1,
+      "published_at_least_one_claim": 1,
+      "answered": 1
+    },
+    "ambiguous": {
+      "questions": 2,
+      "answered": 2,
+      "published_at_least_one_claim": 1
+    }
+  },
+  "repeat": {
+    "queries": 12,
+    "byte_identical": 12,
+    "rows": [
+      {
+        "query_id": "outside_01",
+        "byte_identical": true
+      },
+      {
+        "query_id": "outside_02",
+        "byte_identical": true
+      },
+      {
+        "query_id": "outside_03",
+        "byte_identical": true
+      },
+      {
+        "query_id": "outside_04",
+        "byte_identical": true
+      },
+      {
+        "query_id": "perturb_0002_1",
+        "byte_identical": true
+      },
+      {
+        "query_id": "perturb_0002_2",
+        "byte_identical": true
+      },
+      {
+        "query_id": "perturb_0005_1",
+        "byte_identical": true
+      },
+      {
+        "query_id": "perturb_0005_2",
+        "byte_identical": true
+      },
+      {
+        "query_id": "behavior_01",
+        "byte_identical": true
+      },
+      {
+        "query_id": "behavior_02",
+        "byte_identical": true
+      },
+      {
+        "query_id": "behavior_03",
+        "byte_identical": true
+      },
+      {
+        "query_id": "behavior_04",
+        "byte_identical": true
+      }
+    ]
+  },
+  "t4": {
+    "batches": 14,
+    "batch_size": 4,
+    "mean_seconds_per_batch": 30.496202480571387,
+    "p95_seconds_per_batch": 51.69833300270011,
+    "max_allocated_GiB": 8.315501689910889,
+    "max_reserved_GiB": 10.32421875,
+    "scope": "Qwen chat formatting, batch tokenization, generation and decode with a loaded model. Excludes retrieval and NLI."
+  },
+  "human_review": {
+    "status": "TBD",
+    "faithfulness_questions": 36,
+    "filter_claims": 40
+  },
+  "open_failures": [
+    "OCR scan anchors still differ on sampled pages",
+    "explicit unknown-effectiveness warning absent",
+    "ambiguity and multi-issue partial answers incomplete",
+    "two independent human reviews pending"
+  ]
+}

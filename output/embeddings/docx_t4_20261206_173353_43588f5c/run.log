@@ -1,0 +1,7 @@
+docx_t4_20261206_173353_43588f5c on cuda
+Loading sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+Encoding 5845 passages for 5439 chunks
+Verified minilm (5439, 384)
+Loading BAAI/bge-m3
+Encoding 5605 passages for 5439 chunks
+Verified bge_m3 (5439, 1024)

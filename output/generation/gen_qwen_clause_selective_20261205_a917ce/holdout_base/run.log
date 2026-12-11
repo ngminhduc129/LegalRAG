@@ -1,0 +1,26 @@
+gen_qwen_clause_selective_20261205_a917ce | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+dev_base generation 0/95
+dev_base generation 20/95
+dev_base generation 40/95
+dev_base generation 60/95
+dev_base generation 80/95
+dev_base generation 95/95
+Starting citation and evidence checks.
+dev_base audited 95: {'automated_support': 59, 'quote_unverified': 34, 'automated_contradiction': 2, 'wrong_document': 16, 'needs_review': 11, 'invalid_claim': 3}
+COMPLETE dev_base gen_qwen_clause_selective_20261205_a917ce_dev_base.zip 07169dfbe6fb09a33071d23dcb252fbed863204873e31b6a9a79f0283ddf8141 42204
+gen_qwen_clause_selective_20261205_a917ce | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+dev_selective generation 0/95
+dev_selective generation 20/95
+dev_selective generation 40/95
+dev_selective generation 60/95
+dev_selective generation 80/95
+dev_selective generation 95/95
+Starting citation and evidence checks.
+dev_selective audited 95: {'automated_support': 60, 'quote_unverified': 31, 'automated_contradiction': 2, 'wrong_document': 17, 'needs_review': 11, 'invalid_claim': 3}
+COMPLETE dev_selective gen_qwen_clause_selective_20261205_a917ce_dev_selective.zip a96fb3e7325836b62e9749675a9a92cf23d4d717d54a61794ca8264d0b2ff032 42754
+gen_qwen_clause_selective_20261205_a917ce | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+Loaded Qwen in 4-bit on CUDA.
+holdout_base generation 0/16
+holdout_base generation 16/16
+Starting citation and evidence checks.
+holdout_base audited 16: {'needs_review': 3, 'quote_unverified': 2, 'wrong_document': 1, 'invalid_claim': 8, 'automated_support': 7}

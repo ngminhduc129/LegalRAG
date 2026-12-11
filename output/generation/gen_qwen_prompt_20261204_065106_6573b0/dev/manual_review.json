@@ -1,0 +1,180 @@
+{
+  "sample_size": 12,
+  "scope": "Single-reviewer judgment against the retrieved passages, paired IDs fixed before experiments. A literal-quote error is recorded in the main audit. Judgment of focus and conditions is independent of the NLI outcome.",
+  "summary": {
+    "baseline": {
+      "focus": {
+        "abstained": 5,
+        "partial": 2,
+        "invalid_json": 3,
+        "full": 1,
+        "no": 1
+      },
+      "material_conditions": {
+        "not_scorable": 9,
+        "partial": 2,
+        "full": 1
+      }
+    },
+    "revised": {
+      "focus": {
+        "abstained": 3,
+        "invalid_json": 3,
+        "full": 4,
+        "partial": 1,
+        "no": 1
+      },
+      "material_conditions": {
+        "not_scorable": 7,
+        "partial": 2,
+        "full": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "query_id": "gold_nd_152_2020_0255",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai trả danh sách rỗng."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0250",
+      "baseline": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "revised": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "note_vi": "Bản cũ nêu biện pháp chính nhưng thêm biện pháp của trường hợp khác và bỏ hết ngoại lệ. Bản mới lỗi định dạng."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0009",
+      "baseline": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai đầu ra không đọc được bằng trình phân tích của thí nghiệm."
+    },
+    {
+      "query_id": "gold_tt_19_2021_0349",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai trả danh sách rỗng."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0007",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "partial"
+      },
+      "note_vi": "Bản mới nêu bình quân sáu tháng liền kề. Nhận định đầu bỏ cụm theo hợp đồng lao động. Nhận định sau bù cụm đó nhưng mở rộng sang thành phần lương mà câu hỏi không yêu cầu."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0002",
+      "baseline": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Cả hai trả lời trực tiếp và nguồn S1 nói về hiệu lực tương đương của phụ lục."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0050",
+      "baseline": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Bản mới dùng S1 đúng Khoản 3 và giữ phạm vi doanh nghiệp chưa tham gia. Bản cũ dùng quy định khác ở Khoản 2 và thiếu điều kiện của nguồn được dẫn."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0251",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "partial",
+        "material_conditions": "partial"
+      },
+      "note_vi": "Bản mới nêu được biện pháp ở S5 nhưng thêm biện pháp từ S1 thuộc văn bản khác với văn bản được hỏi."
+    },
+    {
+      "query_id": "gold_nd_12_2022_0257",
+      "baseline": {
+        "focus": "no",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "no",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai không đưa ra chế tài cụ thể. S2 chỉ là phần mở đầu văn bản và không chứa hành vi được trích."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0028",
+      "baseline": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "abstained",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai trả danh sách rỗng."
+    },
+    {
+      "query_id": "gold_nd_12_2022_0246",
+      "baseline": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "note_vi": "Cả hai đầu ra không đọc được bằng trình phân tích của thí nghiệm."
+    },
+    {
+      "query_id": "gold_tt_09_2020_0342",
+      "baseline": {
+        "focus": "invalid_json",
+        "material_conditions": null
+      },
+      "revised": {
+        "focus": "full",
+        "material_conditions": "full"
+      },
+      "note_vi": "Bản mới trả lời đúng nghĩa vụ kiểm tra thường xuyên đối với lao động chưa thành niên. S1 hỗ trợ nội dung dù đoạn trích không nguyên văn."
+    }
+  ]
+}

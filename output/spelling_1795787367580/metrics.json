@@ -1,0 +1,52 @@
+{
+  "shared": 982,
+  "docx_only": [],
+  "pdf_only": [
+    {
+      "article": "Điều 152",
+      "article_title": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt",
+      "content": "Nam",
+      "page_start": 39,
+      "chunk_id": "labor_code_45_2019_điều_152_none_none_article_intro"
+    }
+  ],
+  "fields": [
+    "content",
+    "article_title",
+    "chapter_title",
+    "section_title",
+    "chapter",
+    "section",
+    "article",
+    "clause",
+    "point"
+  ],
+  "differences": [
+    {
+      "id": "labor_code_45_2019_none_none_none_preamble__occ2",
+      "field": "content",
+      "docx": "QUỐC HỘI Bộ luật số: 45/2019/QH14 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BỘ LUẬT LAO ĐỘNG Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam; Quốc hội ban hành Bộ luật Lao động.",
+      "pdf": "QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM ---------- Độc lập - Tự do - Hạnh phúc Bộ luật số: 45/2019/QH14 ------------- BỘ LUẬT LAO ĐỘNG Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam; Quốc hội ban hành Bộ luật Lao động."
+    },
+    {
+      "id": "labor_code_45_2019_điều_152_1_none_clause",
+      "field": "article_title",
+      "docx": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt Nam",
+      "pdf": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt"
+    },
+    {
+      "id": "labor_code_45_2019_điều_152_2_none_clause",
+      "field": "article_title",
+      "docx": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt Nam",
+      "pdf": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt"
+    },
+    {
+      "id": "labor_code_45_2019_điều_152_3_none_clause",
+      "field": "article_title",
+      "docx": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt Nam",
+      "pdf": "Điều kiện tuyển dụng, sử dụng người lao động nước ngoài làm việc tại Việt"
+    }
+  ],
+  "matching_content": 981,
+  "matching_all": 978
+}

@@ -1,0 +1,346 @@
+{
+  "run_id": "ocr_structure_1795789930032",
+  "overall": {
+    "word": 3217,
+    "ocr": 2525,
+    "matched": 1049,
+    "recall": 0.3260801989431147,
+    "precision": 0.4154455445544554,
+    "f1": 0.365377917102055
+  },
+  "label_only": {
+    "word": 3217,
+    "ocr": 2525,
+    "matched": 2492,
+    "recall": 0.7746347528753497,
+    "precision": 0.9869306930693069,
+    "f1": 0.8679902473005922
+  },
+  "per_level": {
+    "Chương": {
+      "word": 39,
+      "ocr": 24,
+      "matched": 17,
+      "recall": 0.4358974358974359,
+      "precision": 0.7083333333333334,
+      "f1": 0.5396825396825397
+    },
+    "Mục": {
+      "word": 36,
+      "ocr": 8,
+      "matched": 3,
+      "recall": 0.08333333333333333,
+      "precision": 0.375,
+      "f1": 0.13636363636363635
+    },
+    "Điều": {
+      "word": 353,
+      "ocr": 337,
+      "matched": 122,
+      "recall": 0.34560906515580736,
+      "precision": 0.3620178041543027,
+      "f1": 0.3536231884057971
+    },
+    "Khoản": {
+      "word": 1321,
+      "ocr": 1053,
+      "matched": 439,
+      "recall": 0.33232399697199094,
+      "precision": 0.41690408357075026,
+      "f1": 0.36983993260320136
+    },
+    "Điểm": {
+      "word": 1468,
+      "ocr": 1103,
+      "matched": 468,
+      "recall": 0.3188010899182561,
+      "precision": 0.4242973708068903,
+      "f1": 0.36406067677946324
+    }
+  },
+  "by_document": [
+    {
+      "document": "nd_10_2024",
+      "strict": {
+        "word": 503,
+        "ocr": 422,
+        "matched": 9,
+        "recall": 0.017892644135188866,
+        "precision": 0.02132701421800948,
+        "f1": 0.01945945945945946
+      },
+      "labels_matched": 422,
+      "word_stop": null,
+      "ocr_stop": [
+        [
+          53,
+          6
+        ],
+        "Nơi nhận: TM. CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "nd_12_2022",
+      "strict": {
+        "word": 972,
+        "ocr": 814,
+        "matched": 619,
+        "recall": 0.6368312757201646,
+        "precision": 0.7604422604422605,
+        "f1": 0.6931690929451287
+      },
+      "labels_matched": 803,
+      "word_stop": null,
+      "ocr_stop": null
+    },
+    {
+      "document": "nd_135_2020",
+      "strict": {
+        "word": 34,
+        "ocr": 24,
+        "matched": 20,
+        "recall": 0.5882352941176471,
+        "precision": 0.8333333333333334,
+        "f1": 0.6896551724137931
+      },
+      "labels_matched": 24,
+      "word_stop": [
+        [
+          "part1",
+          246,
+          7
+        ],
+        "Phụ lục I"
+      ],
+      "ocr_stop": [
+        [
+          6,
+          6
+        ],
+        "Nơi nhận: _ EM..CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "nd_145_2020",
+      "strict": {
+        "word": 913,
+        "ocr": 652,
+        "matched": 35,
+        "recall": 0.038335158817086525,
+        "precision": 0.05368098159509203,
+        "f1": 0.04472843450479233
+      },
+      "labels_matched": 640,
+      "word_stop": [
+        [
+          "part2",
+          271,
+          20
+        ],
+        "Phụ lục III"
+      ],
+      "ocr_stop": [
+        [
+          98,
+          26
+        ],
+        "Nơi nhận: CHỦ TỊCH ("
+      ]
+    },
+    {
+      "document": "nd_152_2020",
+      "strict": {
+        "word": 265,
+        "ocr": 176,
+        "matched": 40,
+        "recall": 0.1509433962264151,
+        "precision": 0.22727272727272727,
+        "f1": 0.18140589569160998
+      },
+      "labels_matched": 173,
+      "word_stop": [
+        [
+          "part1",
+          354,
+          31
+        ],
+        "Phụ lục I"
+      ],
+      "ocr_stop": [
+        [
+          26,
+          6
+        ],
+        "Nơi nhận: TM. CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "nd_161_2026",
+      "strict": {
+        "word": 56,
+        "ocr": 54,
+        "matched": 54,
+        "recall": 0.9642857142857143,
+        "precision": 1.0,
+        "f1": 0.9818181818181818
+      },
+      "labels_matched": 54,
+      "word_stop": null,
+      "ocr_stop": [
+        [
+          7,
+          4
+        ],
+        "Nơi nhận: TM. CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "nd_337_2025",
+      "strict": {
+        "word": 193,
+        "ocr": 152,
+        "matched": 63,
+        "recall": 0.32642487046632124,
+        "precision": 0.4144736842105263,
+        "f1": 0.3652173913043478
+      },
+      "labels_matched": 152,
+      "word_stop": null,
+      "ocr_stop": [
+        [
+          18,
+          5
+        ],
+        "Nơi nhận: TM. CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "nd_38_2022",
+      "strict": {
+        "word": 27,
+        "ocr": 25,
+        "matched": 25,
+        "recall": 0.9259259259259259,
+        "precision": 1.0,
+        "f1": 0.9615384615384616
+      },
+      "labels_matched": 25,
+      "word_stop": [
+        [
+          "part1",
+          82,
+          4
+        ],
+        "Phụ lục"
+      ],
+      "ocr_stop": [
+        [
+          4,
+          5
+        ],
+        "Nơi nhận: TM. CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "nd_74_2024",
+      "strict": {
+        "word": 27,
+        "ocr": 24,
+        "matched": 22,
+        "recall": 0.8148148148148148,
+        "precision": 0.9166666666666666,
+        "f1": 0.8627450980392157
+      },
+      "labels_matched": 24,
+      "word_stop": [
+        [
+          "part1",
+          79,
+          4
+        ],
+        "Phụ lục"
+      ],
+      "ocr_stop": [
+        [
+          4,
+          8
+        ],
+        "Nơi nhận: TM. CHÍNH PHỦ"
+      ]
+    },
+    {
+      "document": "tt_08_2026",
+      "strict": {
+        "word": 170,
+        "ocr": 128,
+        "matched": 110,
+        "recall": 0.6470588235294118,
+        "precision": 0.859375,
+        "f1": 0.738255033557047
+      },
+      "labels_matched": 121,
+      "word_stop": [
+        [
+          "part1",
+          229,
+          19
+        ],
+        "Phụ lục I"
+      ],
+      "ocr_stop": [
+        [
+          19,
+          31
+        ],
+        "Nơi nhận: NGƯỜI ĐẠI ĐIỆN THEO PHÁP LUẬT"
+      ]
+    },
+    {
+      "document": "tt_24_2022",
+      "strict": {
+        "word": 42,
+        "ocr": 40,
+        "matched": 38,
+        "recall": 0.9047619047619048,
+        "precision": 0.95,
+        "f1": 0.926829268292683
+      },
+      "labels_matched": 40,
+      "word_stop": [
+        [
+          "part1",
+          78,
+          5
+        ],
+        "Phụ lục I"
+      ],
+      "ocr_stop": [
+        [
+          4,
+          15
+        ],
+        "Nơi nhận: KT. BỘ TRƯỞNG"
+      ]
+    },
+    {
+      "document": "tt_01_bld",
+      "strict": {
+        "word": 15,
+        "ocr": 14,
+        "matched": 14,
+        "recall": 0.9333333333333333,
+        "precision": 1.0,
+        "f1": 0.9655172413793104
+      },
+      "labels_matched": 14,
+      "word_stop": null,
+      "ocr_stop": [
+        [
+          3,
+          23
+        ],
+        "Nơi nhận: KT. BỘ TRƯỞNG"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Local directory junctions created by pytest and the slide renderer.
+**/test_*current
+**/node_modules

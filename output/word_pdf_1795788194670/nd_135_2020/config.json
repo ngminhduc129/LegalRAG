@@ -1,0 +1,36 @@
+{
+  "source": {
+    "pdf": "Nghị-định-135-2020-NĐ-CP.pdf",
+    "document_number": "135/2020/NĐ-CP",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-135-2020-nd-cp-32525.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxDR766f1JI_yXMKwJZDpWjMfnIeS4pAcSCMoDYgVe6um5iFkgaq-Ru6bthPkftkTJw90DBdE_O4D0hxxSBTVvA~~&file_name=2020_1117+%2b+1118_135-2020-N%c4%90-CP.doc",
+        "original": "2020_1117 + 1118_135-2020-NĐ-CP.doc",
+        "docx": "converted/2020_1117 + 1118_135-2020-NĐ-CP.docx",
+        "original_sha256": "f816324c7358fb3d7d23dd0eea6640b8e902f3f5169ddd66fc91bef70946d7d6",
+        "docx_sha256": "8a9363055898a493eb0dc6745116ac7c0f196de5a69b1f052f0c5d51eaf1a8a9",
+        "body_text_characters": 15789
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "converted/2020_1117 + 1118_135-2020-NĐ-CP.docx",
+      "sha256": "8a9363055898a493eb0dc6745116ac7c0f196de5a69b1f052f0c5d51eaf1a8a9",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 17
+    }
+  ],
+  "document_id": "nd_135_2020",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Nghị-định-135-2020-NĐ-CP.pdf",
+  "pdf_hash": "c91ea4fc810a33a0d5c7a96f55b4842e3f3bbf0b182aa83af7b57a5ad460fea7",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\nd_135_2020.jsonl",
+  "pdf_chunks_sha": "a2a43211d66278cf2eea26d274c7f22dad5cb95c9f7a9f3ef7499ce0430b63e6",
+  "word_chunks_sha": "20fd11869a22dab52d5cafd97f1c34a499f239e11ba12bd04e09b1c762af983b",
+  "parser_warnings": [
+    "Appendix without signature: 778 lines starting on page 1599",
+    "Dropped 0 noise lines"
+  ]
+}

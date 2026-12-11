@@ -1,0 +1,529 @@
+[
+  {
+    "document_id": "labor_code_2019",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "page": 2,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "labor_code_2019_002.png",
+    "text": "labor_code_2019_002.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": []
+  },
+  {
+    "document_id": "labor_code_2019",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "page": 10,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "labor_code_2019_010.png",
+    "text": "labor_code_2019_010.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 22. Phụ lục hợp đồng lao động",
+      "Điều 23. Hiệu lực của hợp đồng lao động",
+      "Điều 24. Thử việc"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "page": 23,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "labor_code_2019_023.png",
+    "text": "labor_code_2019_023.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 55. Hợp đồng cho thuê lại lao động",
+      "Điều 56. Quyền và nghĩa vụ của doanh nghiệp cho thuê lại lao động",
+      "Điều 57. Quyền và nghĩa vụ của bên thuê lại lao động"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "page": 46,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "labor_code_2019_046.png",
+    "text": "labor_code_2019_046.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 119. Đăng ký nội quy lao động",
+      "Điều 120. Hồ sơ đăng ký nội quy lao động"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "page": 74,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "labor_code_2019_074.png",
+    "text": "labor_code_2019_074.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 191. Thẩm quyền giải quyết tranh chấp lao động tập thể về quyền",
+      "Điều 192. Trình tự, thủ tục giải quyết tranh chấp lao động tập thể về quyền",
+      "Điều 193. Giải quyết tranh chấp lao động tập thể về quyền của Hội đồng"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf",
+    "pdf_sha256": "08dcc4dbef97d2aabcd3558b614006089ac7923b1a03a30c5c8d7c357bb25308",
+    "page": 86,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "labor_code_2019_086.png",
+    "text": "labor_code_2019_086.txt",
+    "document_text_layer_warning": {
+      "page": 86,
+      "reasons": [
+        "strange_chars=2.11%",
+        "mixed_alphanum=3.16%",
+        "vi_diacritic=0.00%"
+      ],
+      "strange_ratio": 0.0211,
+      "mixed_ratio": 0.0316,
+      "vi_diacritic_ratio": 0.0,
+      "total_chars": 3882
+    },
+    "anchor_lines": []
+  },
+  {
+    "document_id": "nd_283_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-283-2026-NĐ-CP.pdf",
+    "pdf_sha256": "3dcb39eed85909d5ff7481b4d36f8410580d5919d865c2fff799484fc412cb72",
+    "page": 1,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "nd_283_2026_001.png",
+    "text": "nd_283_2026_001.txt",
+    "document_text_layer_warning": {
+      "page": 1,
+      "reasons": [
+        "mixed_alphanum=4.28%"
+      ],
+      "strange_ratio": 0.0,
+      "mixed_ratio": 0.0428,
+      "vi_diacritic_ratio": 0.1108,
+      "total_chars": 1733
+    },
+    "anchor_lines": [
+      "Số: 283/2026/NĐ-CP Hà Nội, ngày 15 tháng 7 năm 2026",
+      "Điều 1. Phạm vi điều chỉnh"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-283-2026-NĐ-CP.pdf",
+    "pdf_sha256": "3dcb39eed85909d5ff7481b4d36f8410580d5919d865c2fff799484fc412cb72",
+    "page": 33,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "nd_283_2026_033.png",
+    "text": "nd_283_2026_033.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "3. Phạt tiền từ 50.000.000 đồng đến 75.000.000 đồng đối với người sử dụng",
+      "Điều 28. Vi phạm quy định về lao động là người giúp việc gia đình"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-283-2026-NĐ-CP.pdf",
+    "pdf_sha256": "3dcb39eed85909d5ff7481b4d36f8410580d5919d865c2fff799484fc412cb72",
+    "page": 34,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "nd_283_2026_034.png",
+    "text": "nd_283_2026_034.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "2. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với người sử dụng",
+      "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với người sử dụng",
+      "4. Phạt tiền từ 50.000.000 đồng đến 75.000.000 đồng đối với người sử dụng",
+      "Điều 29. Vi phạm quy định về người lao động cao tuổi, người",
+      "1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng khi vi phạm với mỗi"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-283-2026-NĐ-CP.pdf",
+    "pdf_sha256": "3dcb39eed85909d5ff7481b4d36f8410580d5919d865c2fff799484fc412cb72",
+    "page": 64,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "nd_283_2026_064.png",
+    "text": "nd_283_2026_064.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "2. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong các",
+      "Điều 33 của Luật Bảo hiểm xã hội.",
+      "3. Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng khi vi phạm với mỗi",
+      "người lao động nhưng tối đa không quá 75.000.000 đồng đối với người sử dụng"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-12-2022-NĐ-CP.pdf",
+    "pdf_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "page": 2,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_12_2022_002.png",
+    "text": "nd_12_2022_002.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 2. Đối tượng áp dụng",
+      "Điều 3. Hình thức xử phạt"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-12-2022-NĐ-CP.pdf",
+    "pdf_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "page": 3,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_12_2022_003.png",
+    "text": "nd_12_2022_003.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 4. Biện pháp khắc phục hậu quả"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-12-2022-NĐ-CP.pdf",
+    "pdf_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "page": 45,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_12_2022_045.png",
+    "text": "nd_12_2022_045.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "3. Phạt tiền từ 50.000.000 đồng đến 75.000.000 đồng đối với người sử",
+      "Điều 30. Vi phạm quy định về lao động là người giúp việc gia đình",
+      "2. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với người sử dụng"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-12-2022-NĐ-CP.pdf",
+    "pdf_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "page": 46,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_12_2022_046.png",
+    "text": "nd_12_2022_046.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "3, Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với người sử",
+      "4. Phạt tiền từ 50.000.000 đồng đến 75.000.000 đồng đối với người sử",
+      "Điều 31. Vi phạm quy định về người lao động cao tuổi, người khuyết tật",
+      "1. Phạt tiền từ 5.000.000 đồng đền 10.000.000 đồng khi vi phạm với mỗi",
+      "2. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với người sử"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-12-2022-NĐ-CP.pdf",
+    "pdf_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "page": 60,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_12_2022_060.png",
+    "text": "nd_12_2022_060.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "6. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng khi vi phạm đối với",
+      "a) Từ 40.000.000 đồng đến 80.000.000 đồng khi vượt quá số lượng đăng",
+      "b) Từ 80.000.000 đồng đến 120.000.000 đồng khi vượt quá số lượng đăng",
+      "c) Từ 120.000.000 đồng đến 180.000.000 đồng khi vượt quá số lượng",
+      "8. Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng khi có một trong"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-12-2022-NĐ-CP.pdf",
+    "pdf_sha256": "0634c42ea414ffa7c7b7c1e9a08349e2a1b597c31f87ab900195f91a011cdb5a",
+    "page": 61,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_12_2022_061.png",
+    "text": "nd_12_2022_061.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "9, Phạt tiền từ 150.000.000 đồng đến 180.000.000 đồng khi có một trong"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-145-2020-NĐ-CP.pdf",
+    "pdf_sha256": "4b0fa7de635a14e6f26e832edb046cb075954c46d48898f864439f38f6c5783a",
+    "page": 1,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_145_2020_001.png",
+    "text": "nd_145_2020_001.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "SỐ: 445/2020/NĐ-CP Hà Nội, ngày 4 tháng 12 năm 2020",
+      "_. Căn cứ Luật Tổ chức Chính phú ngày 19 tháng 6 năm 2015; Luật sửa",
+      "quyền địa phương ngày 22 tháng 1] năm 2019;",
+      "Căn cứ Bộ luật Lao động ngày 20 tháng Ì năm 2019;",
+      "Căn cứ Luật Đầu tư ngày 17 tháng 6 năm 2020;",
+      "Căn cứ Luật l)oanh nghiệp ngày l7 tháng 6 năm 2020;",
+      "Điều 1. Phạm vi điều chỉnh"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-145-2020-NĐ-CP.pdf",
+    "pdf_sha256": "4b0fa7de635a14e6f26e832edb046cb075954c46d48898f864439f38f6c5783a",
+    "page": 10,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_145_2020_010.png",
+    "text": "nd_145_2020_010.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 9. Xử lý hợp đồng lao động vô hiệu từng phần"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-145-2020-NĐ-CP.pdf",
+    "pdf_sha256": "4b0fa7de635a14e6f26e832edb046cb075954c46d48898f864439f38f6c5783a",
+    "page": 45,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_145_2020_045.png",
+    "text": "nd_145_2020_045.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 59. Sự đồng ý của người lao động khi làm thêm giờ",
+      "Điều 60. Giới hạn số giờ làm thêm",
+      "Điều 61. Các trường hợp được tổ chức làm thêm từ trên 200 giờ đến"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-145-2020-NĐ-CP.pdf",
+    "pdf_sha256": "4b0fa7de635a14e6f26e832edb046cb075954c46d48898f864439f38f6c5783a",
+    "page": 81,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_145_2020_081.png",
+    "text": "nd_145_2020_081.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Điều 105. Danh mục nơi sử dụng lao động không được đình công",
+      "Điều 106. Giải quyết tranh chấp lao động cá nhân, tranh chấp lao",
+      "Điều 107. Giải quyết tranh chấp lao động tập thể về lợi ích tại nơi sử"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-161-2026-NĐ-CP.pdf",
+    "pdf_sha256": "e4ea994cf865f0aa36c04dc3c5a5b2aaa723c9dce1344ccd3d1a938f3fcfd857",
+    "page": 1,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "nd_161_2026_001.png",
+    "text": "nd_161_2026_001.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Số: 161/2026/NĐ-CP Hà Nội, ngày 15 tháng 5 năm 2026",
+      "Điều 1. Phạm vi điều chỉnh",
+      "Điều 2. Đối tượng áp dụng",
+      "Điều 1 Nghị định này, bao gồm:"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-161-2026-NĐ-CP.pdf",
+    "pdf_sha256": "e4ea994cf865f0aa36c04dc3c5a5b2aaa723c9dce1344ccd3d1a938f3fcfd857",
+    "page": 2,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_161_2026_002.png",
+    "text": "nd_161_2026_002.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "dụng xếp lương theo Nghị định số 204/2004/NĐ-CP ngày 14 tháng 12 năm",
+      "ngày 08 tháng 10 năm 2024 của Chính phủ quy định về tổ chức, hoạt động và",
+      "Điều 3. Mức lương cơ sở"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-161-2026-NĐ-CP.pdf",
+    "pdf_sha256": "e4ea994cf865f0aa36c04dc3c5a5b2aaa723c9dce1344ccd3d1a938f3fcfd857",
+    "page": 3,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_161_2026_003.png",
+    "text": "nd_161_2026_003.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "2. Từ ngày 01 tháng 7 năm 2026, mức lương cơ sở là 2.530.000 đồng/tháng.",
+      "142/2024/QH15 ngày 29 tháng 6 năm 2024 của kỳ họp thứ 7, Quốc hội khóa",
+      "thêm tháng 6 năm 2026 của cán bộ, công chức, viên chức với tiền lương từ",
+      "ngày 01 tháng 7 năm 2026 sau khi sửa đổi hoặc bãi bỏ cơ chế tài chính và thu",
+      "sở 2.530.000 đồng/tháng theo cơ chế đặc thù từ ngày 01 tháng 7 năm 2026 bảo",
+      "6 năm 2026 (không bao gồm phần tiền lương và thu nhập tăng thêm do điều",
+      "và thu nhập tăng thêm tháng 6 năm 2024 với tiền lương từ ngày 01 tháng 7 năm",
+      "giảm phần chênh lệch bảo lưu tương ứng với tỷ lệ tăng lương cơ sở từ ngày 01",
+      "tháng 7 năm 2026.",
+      "tăng thêm từ ngày 01] tháng 7 năm 2026 thấp hơn mức tiền lương theo quy định"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Nghị-định-161-2026-NĐ-CP.pdf",
+    "pdf_sha256": "e4ea994cf865f0aa36c04dc3c5a5b2aaa723c9dce1344ccd3d1a938f3fcfd857",
+    "page": 5,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "nd_161_2026_005.png",
+    "text": "nd_161_2026_005.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "c) Sử dụng nguồn thực hiện cải cách tiền lương năm 2025 chưa sử dụng",
+      "a) Sử dụng 70% tăng thu ngân sách địa phương năm 2025 thực hiện so với",
+      "b) Sử dụng 50% tăng thu ngân sách địa phương dự toán các năm 2026,",
+      "con người theo chế độ) dự toán năm 2026 đã được cấp có thâm quyên giao,",
+      "gồm: 10% dự toán chi thường xuyên năm 2023, 10% dự toán chỉ thường xuyên",
+      "năm 2024 tăng thêm so với năm 2023, 10% dự toán chi thường xuyên tăng",
+      "thêm năm 2025 so với năm 2024 và 10% dự toán chi thường xuyên tăng thêm",
+      "năm 2026 so với năm 2025:",
+      "d) Sử dụng nguồn thực hiện cải cách tiền lương đến hết năm 2025 còn dư",
+      "e) Sử dụng tối thiểu 40% số thu được để lại theo chế độ năm 2026 sau khi"
+    ]
+  },
+  {
+    "document_id": "tt_18_2021",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Thông-tư-18-2021-TT-BVHTTDL.pdf",
+    "pdf_sha256": "764d7430891698391234626baf0b3ed0f0eae8ffba156069628da0fb5d51f246",
+    "page": 1,
+    "audit_requires_ocr": true,
+    "actual_source": [
+      "ocr"
+    ],
+    "ocr_cache_available": true,
+    "image": "tt_18_2021_001.png",
+    "text": "tt_18_2021_001.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "Số: 18/2021/TT-BVHTTDL Hà Nội, ngày 3l tháng 12 năm 2021",
+      "Căn cứ Luật Thống kê ngày 23 tháng 11 năm 2015;",
+      "Căn cứ Nghị định số 60/2018/VĐ-CP ngày 20 tháng 4 năm 2018 của",
+      "Căn cứ Nghị định sỐ 83/2017/NĐ-CP ngày 19 tháng 7 năm 2017 của",
+      "Căn cứ Nghị định số 70/2017/NĐ-CP ngày 17 tháng 7 năm 2017 của",
+      "Điều 1. Phạm vi điều chỉnh",
+      "Điều 2. Đồi tượng áp dụng",
+      "Điều 3. Nội dung chế độ báo cáo thống kê"
+    ]
+  },
+  {
+    "document_id": "tt_18_2021",
+    "pdf": "E:\\LegalRAG\\data\\raw\\pdf\\Thông-tư-18-2021-TT-BVHTTDL.pdf",
+    "pdf_sha256": "764d7430891698391234626baf0b3ed0f0eae8ffba156069628da0fb5d51f246",
+    "page": 10,
+    "audit_requires_ocr": false,
+    "actual_source": [
+      "text_layer"
+    ],
+    "ocr_cache_available": false,
+    "image": "tt_18_2021_010.png",
+    "text": "tt_18_2021_010.txt",
+    "document_text_layer_warning": null,
+    "anchor_lines": [
+      "31 tháng 12 năm 2021 khách du lịch báo cáo: CÁ NHÂN KINH DOANH DỊCH",
+      "PHỤC VỤ KHÁCH DU LỊCH- Ngày 20 tháng sau tháng báo cáo Sở VHTTDL",
+      "Tháng ...- Ngày 20 tháng 2 năm sau"
+    ]
+  }
+]

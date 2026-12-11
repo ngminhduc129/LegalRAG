@@ -1,0 +1,176 @@
+{
+  "run_id": "docx_compare_1795667510268",
+  "config": {
+    "git": "e1b08d27046827895f7c34459aac3867ec3bd7bf",
+    "strategy": "LegalAwareChunker",
+    "pdf_export": "Word 16.0 ExportAsFixedFormat",
+    "docx_pages": "cached OOXML breaks, unverified",
+    "pdf_control": "embedded text only",
+    "key_fields": [
+      "article",
+      "clause",
+      "point",
+      "chunk_type"
+    ],
+    "text_normalization": "NFC + whitespace collapse",
+    "inputs": {
+      "data\\raw\\Bộ-luật-45-2019-QH14.docx": "377700d734f1098ece5aaf3ee2bc85844722c931ce9124247e7b43bbee8668d5",
+      "output\\docx_compare_1795667510268\\same-edition.pdf": "3064487d99702d40892b07ea9a3dc2f5af05276cc84d102f2afe1b31705df355",
+      "data\\chunks\\ocr_rerun_20261115\\by_document\\labor_code_2019.jsonl": "bc0d44841a87b97992469896ebc76d477e1770de584f3c9332d4fc729a76bc4b"
+    }
+  },
+  "docx": {
+    "chunks": 982,
+    "articles": 220,
+    "types": {
+      "preamble": 1,
+      "article_intro": 49,
+      "clause": 570,
+      "clause_intro": 75,
+      "point": 287
+    },
+    "duplicate_keys": 20
+  },
+  "same_edition_pdf": {
+    "chunks": 983,
+    "articles": 220,
+    "types": {
+      "preamble": 1,
+      "article_intro": 50,
+      "clause": 570,
+      "clause_intro": 75,
+      "point": 287
+    },
+    "duplicate_keys": 20
+  },
+  "existing_corpus": {
+    "chunks": 982,
+    "articles": 220,
+    "types": {
+      "preamble": 1,
+      "article_intro": 49,
+      "clause": 572,
+      "clause_intro": 75,
+      "point": 285
+    },
+    "duplicate_keys": 19
+  },
+  "same_edition_diff": {
+    "common": 962,
+    "left_only": [],
+    "right_only": [
+      [
+        "Điều 152",
+        "",
+        "",
+        "article_intro"
+      ]
+    ],
+    "different_text": 1,
+    "examples": []
+  },
+  "corpus_diff": {
+    "common": 958,
+    "left_only": [
+      [
+        "Điều 220",
+        "2",
+        "",
+        "clause"
+      ],
+      [
+        "Điều 42",
+        "2",
+        "",
+        "clause_intro"
+      ],
+      [
+        "Điều 42",
+        "2",
+        "a",
+        "point"
+      ],
+      [
+        "Điều 42",
+        "2",
+        "b",
+        "point"
+      ]
+    ],
+    "right_only": [
+      [
+        "Điều 219",
+        "1",
+        "",
+        "clause"
+      ],
+      [
+        "Điều 219",
+        "2",
+        "",
+        "clause"
+      ],
+      [
+        "Điều 219",
+        "3",
+        "",
+        "clause_intro"
+      ],
+      [
+        "Điều 219",
+        "3",
+        "d",
+        "point"
+      ],
+      [
+        "Điều 42",
+        "2",
+        "",
+        "clause"
+      ]
+    ],
+    "different_text": 13,
+    "examples": [
+      [
+        [
+          "Điều 143",
+          "3",
+          "",
+          "clause"
+        ],
+        " do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.",
+        " do Bộ trưởng Bộ Lao động – Thương binh và Xã hội ban hành."
+      ],
+      [
+        [
+          "Điều 154",
+          "8",
+          "",
+          "clause"
+        ],
+        "ng trên lãnh thổ Việt Nam.",
+        "ng trên lãnh thổ Việt Nam. 8a.2 Nhân lực công nghiệp công nghệ số chất lượng cao theo quy đ"
+      ],
+      [
+        [
+          "Điều 156",
+          "8",
+          "",
+          "clause"
+        ],
+        " phép lao động bị thu hồi.",
+        " phép lao động bị thu hồi. 2 Khoản này được bổ sung theo quy định tại khoản 4 Điều 49 của L"
+      ],
+      [
+        [
+          "Điều 169",
+          "3",
+          "",
+          "clause"
+        ],
+        " vùng có điều kiện kinh tế-xã hội đặc biệt khó khăn có thể nghỉ hưu ở tuổi thấp hơn nhưng k",
+        " vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn có thể nghỉ hưu ở tuổi thấp hơn nhưng"
+      ]
+    ]
+  }
+}

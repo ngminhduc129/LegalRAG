@@ -1,0 +1,52 @@
+{
+  "run_id": "gen_qwen_t4_20261203_122122_b06222",
+  "splits": {
+    "dev": {
+      "queries": 95,
+      "output_counts": {
+        "answered": 58,
+        "abstained": 21,
+        "invalid_json": 16
+      },
+      "claim_status": {
+        "automated_support": 56,
+        "quote_unverified": 34,
+        "needs_review": 15,
+        "automated_contradiction": 2,
+        "wrong_document": 2
+      },
+      "claim_count": 109,
+      "citations_with_doc_id": 109,
+      "correct_document": 107,
+      "verified_quotes": 73,
+      "with_supported_claim": 39
+    },
+    "test": {
+      "queries": 300,
+      "output_counts": {
+        "answered": 190,
+        "abstained": 76,
+        "invalid_json": 34
+      },
+      "claim_status": {
+        "needs_review": 54,
+        "quote_unverified": 60,
+        "source_outside_context": 4,
+        "automated_support": 191,
+        "wrong_document": 2,
+        "automated_contradiction": 1
+      },
+      "claim_count": 312,
+      "citations_with_doc_id": 312,
+      "correct_document": 306,
+      "verified_quotes": 246,
+      "with_supported_claim": 141
+    }
+  },
+  "support_method": {
+    "correct_document": "source is in retrieved top 5 and cited document_id equals its canonical document_id",
+    "quote": "NFC and whitespace-normalized literal match in source content, at least 6 words",
+    "support": "multilingual NLI on quote as premise and claim as hypothesis; confidence >= 0.80 for top entailment or contradiction label",
+    "scope": "automatic screening with human review needed for legal conclusions; invalid and abstained answers counted separately"
+  }
+}

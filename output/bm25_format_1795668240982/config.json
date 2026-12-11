@@ -1,0 +1,28 @@
+{
+  "run_id": "bm25_format_1795668240982",
+  "git_commit": "121072542f352e988b9625f83f56bfafbf2ee28b",
+  "inputs": {
+    "output\\word_runs\\labor_code_45_2019_1210725\\all_legal_aware.jsonl": "4358d88163d1e248de6d01ee63ed6835eafaf8a2993aaea8e9f1166d50ec4c7a",
+    "E:\\LegalRAG\\output\\bm25_format_1795668240982\\pdf_chunks.jsonl": "460e336c877512d2c2ad23140717b3c793cb7d4c88a3075fc676a855ef11d6d7",
+    "E:\\LegalRAG\\data\\raw\\Bộ-luật-45-2019-QH14.docx": "377700d734f1098ece5aaf3ee2bc85844722c931ce9124247e7b43bbee8668d5",
+    "output\\docx_compare_1795667510268\\same-edition.pdf": "3064487d99702d40892b07ea9a3dc2f5af05276cc84d102f2afe1b31705df355",
+    "data\\qa\\gold_retrieval.jsonl": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90"
+  },
+  "profile": "bo_luat",
+  "strategy": "legal_aware",
+  "retriever": "BM25",
+  "k1": 1.5,
+  "b": 0.75,
+  "tokenizer": "underthesea",
+  "tokenizer_version": "9.5.0",
+  "python": "3.12.10",
+  "seed": null,
+  "split": "dev",
+  "k": [
+    1,
+    3,
+    5,
+    10,
+    20
+  ]
+}

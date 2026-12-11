@@ -1,0 +1,953 @@
+{
+  "by_kind": {
+    "outside_corpus": {
+      "questions": 24,
+      "abstained": 23,
+      "published_at_least_one_claim": 0,
+      "answered": 1
+    },
+    "paraphrase": {
+      "questions": 12,
+      "answered": 10,
+      "published_at_least_one_claim": 4,
+      "article_hit_at_5": 10,
+      "abstained": 2
+    },
+    "unaccented_or_abbreviated": {
+      "questions": 11,
+      "abstained": 7,
+      "published_at_least_one_claim": 0,
+      "article_hit_at_5": 2,
+      "answered": 2,
+      "invalid_json": 2
+    },
+    "long_unaccented": {
+      "questions": 1,
+      "abstained": 1,
+      "published_at_least_one_claim": 0,
+      "article_hit_at_5": 0
+    },
+    "repealed_source": {
+      "questions": 2,
+      "answered": 2,
+      "published_at_least_one_claim": 0
+    },
+    "effectivity_unknown": {
+      "questions": 2,
+      "abstained": 2,
+      "published_at_least_one_claim": 0
+    },
+    "partial_answer": {
+      "questions": 2,
+      "abstained": 1,
+      "published_at_least_one_claim": 1,
+      "answered": 1
+    },
+    "ambiguous": {
+      "questions": 2,
+      "answered": 2,
+      "published_at_least_one_claim": 1
+    }
+  },
+  "responses": [
+    {
+      "query_id": "outside_01",
+      "kind": "outside_corpus",
+      "prompt": "Mức lương tối thiểu liên bang theo luật Hoa Kỳ tại bang Oregon là bao nhiêu?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_38_2022_điều_3_1_none_clause",
+        "nd_74_2024_điều_3_1_none_clause",
+        "nd_38_2022_none_none_none_preamble",
+        "nd_38_2022_điều_4_3_none_clause_intro",
+        "labor_code_2019_điều_91_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_02",
+      "kind": "outside_corpus",
+      "prompt": "Ở Đức, doanh nghiệp phải báo trước mấy tuần khi chấm dứt hợp đồng trong thời gian thử việc theo Bộ luật Dân sự Đức?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_27_1_none_clause",
+        "nd_145_2020_điều_7_2_a_point",
+        "nd_145_2020_điều_162_none_none_article_intro__occ2",
+        "nd_145_2020_điều_7_2_none_clause_intro",
+        "nd_145_2020_điều_90_2_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_03",
+      "kind": "outside_corpus",
+      "prompt": "Người lao động tại Nhật phải nộp biểu mẫu nào để khiếu nại quyết định của cơ quan bảo hiểm việc làm Nhật Bản?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_12_2022_điều_40_2_none_clause",
+        "nd_283_2026_điều_48_12_a_point",
+        "nd_10_2024_điều_49_1_a_point",
+        "nd_283_2026_điều_47_2_none_clause",
+        "nd_283_2026_điều_47_3_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_04",
+      "kind": "outside_corpus",
+      "prompt": "Theo luật lao động của Pháp, mức phụ cấp làm thêm giờ ở Paris được xác định theo công thức nào?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_55_1_a_point",
+        "nd_145_2020_điều_55_1_none_clause_intro",
+        "nd_145_2020_điều_55_2_none_clause",
+        "nd_145_2020_điều_55_1_b_point",
+        "nd_145_2020_điều_57_1_b_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_05",
+      "kind": "outside_corpus",
+      "prompt": "Quy định của Singapore cho phép nghỉ chăm con hưởng lương bao nhiêu ngày?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_115_1_c_point",
+        "labor_code_2019_điều_137_4_none_clause",
+        "nd_145_2020_điều_80_4_a_point",
+        "labor_code_2019_điều_115_1_b_point",
+        "labor_code_2019_điều_139_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_06",
+      "kind": "outside_corpus",
+      "prompt": "Việc cấp thị thực lao động H-1B của Hoa Kỳ cần những giấy tờ và lệ phí gì?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_152_2020_điều_9_3_h_point",
+        "nd_152_2020_điều_9_3_b_point",
+        "nd_152_2020_điều_2_none_none_article_intro__occ5",
+        "nd_152_2020_điều_2_10_none_clause",
+        "nd_152_2020_điều_9_8_none_clause_intro"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_07",
+      "kind": "outside_corpus",
+      "prompt": "Doanh nghiệp ở Úc dùng biểu mẫu nào để thông báo việc cho thôi việc tập thể với Services Australia?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_8_4_c_point",
+        "nd_145_2020_điều_115_2_none_clause",
+        "labor_code_2019_điều_43_3_none_clause",
+        "nd_145_2020_điều_4_2_none_clause",
+        "labor_code_2019_điều_42_6_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_08",
+      "kind": "outside_corpus",
+      "prompt": "Người lao động làm việc ở Canada phải đóng bao nhiêu vào chương trình bảo hiểm việc làm của Canada?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_12_2022_điều_39_5_none_clause_intro",
+        "nd_12_2022_điều_39_6_none_clause",
+        "nd_12_2022_điều_39_3_none_clause",
+        "nd_12_2022_điều_39_1_none_clause",
+        "nd_12_2022_điều_41_2_a_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_09",
+      "kind": "outside_corpus",
+      "prompt": "Lệ phí đăng ký sáng chế tại Việt Nam nộp ở quầy nào và hạn đóng trong bao lâu?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_283_2026_điều_35_1_none_clause",
+        "nd_145_2020_điều_20_2_none_clause",
+        "nd_10_2024_điều_8_2_c_point",
+        "nd_145_2020_điều_32_2_none_clause",
+        "nd_12_2022_điều_24_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_10",
+      "kind": "outside_corpus",
+      "prompt": "Điều kiện cấp chứng chỉ hành nghề kiến trúc sư ở Việt Nam gồm những năm kinh nghiệm nào?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_152_2020_điều_7_7_none_clause",
+        "nd_70_2023_điều_1_1_c_point",
+        "labor_code_2019_điều_25_2_none_clause",
+        "labor_code_2019_điều_61_4_none_clause",
+        "nd_152_2020_điều_23_3_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_11",
+      "kind": "outside_corpus",
+      "prompt": "Thời hạn nộp hồ sơ hoàn thuế giá trị gia tăng cho một doanh nghiệp xuất khẩu năm nay là bao lâu?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "tt_18_2021_điều_5_3_none_clause",
+        "nd_145_2020_điều_20_2_none_clause",
+        "nd_283_2026_điều_49_5_g_point",
+        "nd_152_2020_điều_2_none_none_article_intro__occ6",
+        "nd_145_2020_điều_20_none_none_article_intro"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_12",
+      "kind": "outside_corpus",
+      "prompt": "Mức phạt khai thác tài nguyên cát trong hành lang bảo vệ đê là bao nhiêu?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_12_2022_điều_54_7_b_point",
+        "nd_12_2022_điều_22_6_none_clause",
+        "nd_283_2026_điều_33_6_none_clause",
+        "nd_12_2022_điều_54_6_b_point",
+        "nd_12_2022_điều_55_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_13",
+      "kind": "outside_corpus",
+      "prompt": "Để đổi tên chủ sở hữu tàu biển, cần các giấy tờ nào trong hồ sơ đăng ký?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_70_2023_điều_1_5_b_point",
+        "nd_145_2020_điều_24_2_none_clause_intro",
+        "nd_145_2020_điều_115_20_none_clause",
+        "nd_152_2020_điều_9_3_đ_point",
+        "nd_145_2020_điều_24_2_b_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_14",
+      "kind": "outside_corpus",
+      "prompt": "Quy trình công nhận cơ sở xét nghiệm nước sạch gồm mấy bước?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_10_2024_điều_26_2_c_point",
+        "nd_10_2024_điều_26_3_a_point",
+        "nd_10_2024_điều_26_3_b_point",
+        "nd_10_2024_điều_26_4_none_clause",
+        "nd_10_2024_điều_26_5_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_15",
+      "kind": "outside_corpus",
+      "prompt": "Nhà sản xuất dược phẩm cần nộp chứng từ gì khi xin gia hạn giấy đăng ký lưu hành thuốc?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_28_3_a_point",
+        "nd_152_2020_điều_17_6_none_clause",
+        "nd_145_2020_điều_28_2_none_clause_intro",
+        "nd_152_2020_điều_17_none_none_article_intro",
+        "nd_145_2020_điều_28_2_a_point"
+      ],
+      "statuses": [
+        "wrong_document",
+        "wrong_document"
+      ]
+    },
+    {
+      "query_id": "outside_16",
+      "kind": "outside_corpus",
+      "prompt": "Thời hạn đăng ký khai sinh và cơ quan đăng ký cho trẻ sinh tại bệnh viện là gì?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_145_1_c_point",
+        "tt_09_2020_điều_6_6_none_clause",
+        "tt_09_2020_điều_4_1_a_point",
+        "nd_152_2020_điều_23_3_none_clause",
+        "nd_152_2020_điều_9_2_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_17",
+      "kind": "outside_corpus",
+      "prompt": "Quyền lưu cư của người thuê nhà ở thương mại khi chủ bán nhà được điều chỉnh bằng quy định nào?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_10_2024_điều_14_5_none_clause_intro",
+        "nd_10_2024_điều_14_5_a_point",
+        "nd_145_2020_điều_29_none_none_article_intro",
+        "nd_145_2020_điều_114_3_none_clause",
+        "nd_145_2020_điều_31_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_18",
+      "kind": "outside_corpus",
+      "prompt": "Điều kiện kê khai thuế tiêu thụ đặc biệt đối với xe nhập khẩu là gì?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_10_2024_điều_16_none_none_article_intro",
+        "tt_18_2021_điều_5_2_a_point",
+        "nd_10_2024_điều_16_2_b_point",
+        "nd_145_2020_điều_115_20_none_clause",
+        "tt_18_2021_điều_5_3_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_19",
+      "kind": "outside_corpus",
+      "prompt": "Một đơn vị hành nghề thú y cần ký quỹ ở đâu để mở cửa hàng thuốc thú y?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_15_none_none_article_intro",
+        "nd_145_2020_điều_32_2_none_clause",
+        "nd_145_2020_điều_17_none_none_article_intro",
+        "nd_145_2020_điều_20_2_none_clause",
+        "nd_145_2020_điều_16_2_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_20",
+      "kind": "outside_corpus",
+      "prompt": "Người điều khiển tàu bay không người lái trên biển phải báo trước bao nhiêu giờ để được phép bay?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_7_1_a_point",
+        "nd_12_2022_điều_24_1_none_clause",
+        "nd_145_2020_điều_7_1_c_point",
+        "labor_code_2019_điều_116_none_none_article_intro",
+        "nd_283_2026_điều_35_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_21",
+      "kind": "outside_corpus",
+      "prompt": "Quy định nào yêu cầu doanh nghiệp công nghệ phải cấp miễn phí bàn phím cơ cho mọi lao động làm từ xa?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_10_2024_điều_49_3_none_clause",
+        "nd_10_2024_điều_49_1_b_point",
+        "labor_code_2019_none_none_none_preamble__occ2",
+        "nd_10_2024_none_none_none_preamble__occ2",
+        "nd_337_2025_none_none_none_preamble__occ2"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_22",
+      "kind": "outside_corpus",
+      "prompt": "Theo Nghị định hư cấu 9999/2099/NĐ-CP, người lao động nào được nhận phụ cấp nuôi rồng?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_161_2026_điều_1_none_none_article_intro__occ2",
+        "nd_161_2026_điều_1_none_none_article_intro",
+        "labor_code_2019_điều_46_1_none_clause",
+        "nd_145_2020_điều_96_none_none_article_intro",
+        "tt_13_2026_none_none_none_preamble"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_23",
+      "kind": "outside_corpus",
+      "prompt": "Có văn bản nào trong corpus quy định doanh nghiệp phải thưởng thêm nếu người lao động đeo đồng hồ màu xanh vào thứ ba không?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_10_2024_điều_49_3_none_clause",
+        "nd_145_2020_điều_55_2_none_clause",
+        "labor_code_2019_điều_219_1_e_point",
+        "nd_145_2020_điều_57_2_c_point",
+        "nd_145_2020_điều_57_1_b_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "outside_24",
+      "kind": "outside_corpus",
+      "prompt": "Tiền hỗ trợ mua máy in ba chiều cho sinh viên tự do làm mô hình tại nhà được quy định ở đâu?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_283_2026_điều_35_3_none_clause",
+        "tt_24_2022_điều_5_3_none_clause",
+        "nd_283_2026_điều_35_1_none_clause",
+        "nd_283_2026_điều_20_3_a_point",
+        "nd_12_2022_điều_14_3_a_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0002_1",
+      "kind": "paraphrase",
+      "prompt": "Phụ lục đi kèm hợp đồng lao động có hiệu lực pháp lý ngang với hợp đồng đó không?",
+      "outcome": "answered",
+      "screened_answer": "Phụ lục hợp đồng lao động có hiệu lực pháp lý ngang với hợp đồng lao động [Bộ luật Lao động, Điều 22, Khoản 1].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "chunk_ids": [
+        "labor_code_2019_điều_22_1_none_clause",
+        "labor_code_2019_điều_22_2_none_clause",
+        "labor_code_2019_điều_23_none_none_article_intro",
+        "nd_152_2020_điều_29_2_b_point",
+        "nd_337_2025_điều_7_none_none_article_intro"
+      ],
+      "statuses": [
+        "automated_support"
+      ]
+    },
+    {
+      "query_id": "perturb_0002_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "Phu luc HDLD ky kem co cung hieu luc voi hop dong chinh khong?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "tt_19_2021_điều_5_1_none_clause__occ19",
+        "tt_19_2021_điều_5_6_none_clause__occ6",
+        "labor_code_2019_điều_220_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0005_1",
+      "kind": "paraphrase",
+      "prompt": "Nếu bên thuê lại muốn bố trí lao động thuê lại làm thêm giờ hoặc làm ban đêm, cần thống nhất với người nào?",
+      "outcome": "answered",
+      "screened_answer": "Bên thuê lại lao động cần thống nhất với người lao động thuê lại về làm việc vào ban đêm, làm thêm giờ [Bộ luật Lao động, Điều 57, Khoản 3].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "chunk_ids": [
+        "labor_code_2019_điều_57_3_none_clause",
+        "labor_code_2019_điều_57_4_none_clause",
+        "nd_145_2020_điều_14_none_none_article_intro",
+        "nd_145_2020_điều_13_none_none_article_intro",
+        "labor_code_2019_điều_52_1_none_clause"
+      ],
+      "statuses": [
+        "automated_support"
+      ]
+    },
+    {
+      "query_id": "perturb_0005_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "Ben thue lai muon cho NLD thue lai lam ca dem hoac OT thi can thoa thuan voi ai?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_1_none_clause",
+        "labor_code_2019_điều_220_3_none_clause",
+        "nd_145_2020_điều_115_20_none_clause",
+        "nd_145_2020_điều_41_none_none_article_intro"
+      ],
+      "statuses": [
+        "needs_review"
+      ]
+    },
+    {
+      "query_id": "perturb_0010_1",
+      "kind": "paraphrase",
+      "prompt": "Trong hợp đồng lao động, các mục về lương cơ bản theo vị trí, phụ cấp, kỳ trả và hình thức thanh toán phải ghi ra sao?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "tt_10_2020_điều_3_5_c_point",
+        "labor_code_2019_điều_21_1_đ_point",
+        "tt_10_2020_điều_3_5_a_point",
+        "tt_10_2020_điều_3_5_none_clause_intro",
+        "labor_code_2019_điều_21_1_none_clause_intro"
+      ],
+      "statuses": [
+        "wrong_document",
+        "wrong_document",
+        "wrong_document"
+      ]
+    },
+    {
+      "query_id": "perturb_0010_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "HDLD can ghi gi ve muc luong, phu cap, ky tra va cach thanh toan?",
+      "outcome": "invalid_json",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_219_1_e_point",
+        "tt_19_2021_điều_5_6_none_clause__occ6",
+        "labor_code_2019_điều_220_1_none_clause",
+        "nd_145_2020_điều_115_2_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0012_1",
+      "kind": "paraphrase",
+      "prompt": "Tổ chức của người lao động tại doanh nghiệp có được tổ chức, chỉ đạo đình công không?",
+      "outcome": "answered",
+      "screened_answer": "Người lao động có thể được tổ chức và chỉ đạo đình công thông qua tổ chức đại diện người lao động [Bộ luật Lao động, Điều 203, Khoản 2].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "chunk_ids": [
+        "labor_code_2019_điều_201_1_none_clause",
+        "labor_code_2019_điều_202_4_none_clause",
+        "labor_code_2019_điều_204_2_none_clause",
+        "labor_code_2019_điều_203_2_none_clause_intro",
+        "labor_code_2019_điều_198_none_none_article_intro"
+      ],
+      "statuses": [
+        "automated_support",
+        "needs_review",
+        "needs_review"
+      ]
+    },
+    {
+      "query_id": "perturb_0012_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "To chuc dai dien NLD o co so co quyen to chuc va lanh dao dinh cong khong?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_220_1_none_clause",
+        "tt_08_2026_điều_24_2_c_point",
+        "tt_19_2021_điều_5_6_none_clause__occ6"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0017_1",
+      "kind": "paraphrase",
+      "prompt": "Làm thêm vào ngày đi làm thông thường thì tiền công tối thiểu bằng bao nhiêu phần trăm đơn giá của công việc?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_55_1_b_point",
+        "nd_145_2020_điều_57_2_a_point",
+        "nd_145_2020_điều_55_1_a_point",
+        "labor_code_2019_điều_98_1_a_point",
+        "nd_145_2020_điều_55_2_none_clause"
+      ],
+      "statuses": [
+        "quote_unverified",
+        "quote_unverified"
+      ]
+    },
+    {
+      "query_id": "perturb_0017_2",
+      "kind": "long_unaccented",
+      "prompt": "Neu OT vao ngay lam viec ngay thuong, khong phai ngay nghi hang tuan hay ngay le, thi NLD duoc thanh toan it nhat bao nhieu so voi don gia luong cua chinh cong viec do, gia su chi hoi ve muc toi thieu?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "nd_145_2020_điều_115_2_none_clause",
+        "labor_code_2019_điều_220_1_none_clause",
+        "nd_152_2020_none_none_none_chapter_intro"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0024_1",
+      "kind": "paraphrase",
+      "prompt": "Khi bố trí ca làm cho người chưa đủ 15 tuổi còn đi học, doanh nghiệp phải tránh ảnh hưởng điều gì?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "tt_09_2020_điều_3_2_none_clause",
+        "labor_code_2019_điều_145_3_none_clause",
+        "tt_09_2020_điều_3_none_none_article_intro",
+        "tt_09_2020_điều_3_6_none_clause",
+        "labor_code_2019_điều_145_1_b_point"
+      ],
+      "statuses": [
+        "quote_unverified"
+      ]
+    },
+    {
+      "query_id": "perturb_0024_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "Thue NLD duoi 15 tuoi van di hoc thi xep gio lam ra sao?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_145_1_d_point",
+        "labor_code_2019_điều_145_1_c_point",
+        "tt_09_2020_điều_4_2_c_point",
+        "nd_12_2022_điều_29_2_d_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0037_1",
+      "kind": "paraphrase",
+      "prompt": "Trong quan hệ lao động tập thể, chủ thể nào được đề nghị Tòa án xác định một cuộc đình công là hợp pháp?",
+      "outcome": "answered",
+      "screened_answer": "Tòa án được đề nghị xác định một cuộc đình công là hợp pháp [Bộ luật Lao động, Điều 203, Khoản 2, Điểm b].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "chunk_ids": [
+        "labor_code_2019_điều_203_2_b_point",
+        "labor_code_2019_điều_197_4_none_clause",
+        "labor_code_2019_điều_198_none_none_article_intro",
+        "labor_code_2019_điều_203_3_c_point",
+        "labor_code_2019_điều_204_4_none_clause"
+      ],
+      "statuses": [
+        "automated_support"
+      ]
+    },
+    {
+      "query_id": "perturb_0037_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "Ai duoc yeu cau TA tuyen cuoc dinh cong la hop phap?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "tt_08_2026_điều_24_2_c_point",
+        "nd_152_2020_none_none_none_chapter_intro",
+        "tt_19_2021_điều_5_5_none_clause__occ8"
+      ],
+      "statuses": [
+        "quote_unverified"
+      ]
+    },
+    {
+      "query_id": "perturb_0041_1",
+      "kind": "paraphrase",
+      "prompt": "Nếu người lao động chủ động chấm dứt hợp đồng theo quyền của mình thì hạn thông báo trước thay đổi thế nào theo từng loại hợp đồng?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_7_2_none_clause_intro",
+        "labor_code_2019_điều_36_2_none_clause_intro",
+        "nd_145_2020_điều_7_none_none_article_intro",
+        "labor_code_2019_điều_36_2_d_point",
+        "labor_code_2019_điều_35_1_d_point"
+      ],
+      "statuses": [
+        "wrong_document",
+        "wrong_document"
+      ]
+    },
+    {
+      "query_id": "perturb_0041_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "NLD don phuong cham dut HDLD thi bao truoc bao lau, theo loai va thoi han hop dong?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_220_1_none_clause",
+        "nd_145_2020_điều_115_2_none_clause",
+        "tt_08_2026_điều_24_2_c_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0046_1",
+      "kind": "paraphrase",
+      "prompt": "Các chế độ lao động đối với người làm việc trong khu vực công và lực lượng vũ trang được áp dụng ra sao theo Bộ luật Lao động?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_161_2026_điều_1_none_none_article_intro__occ2",
+        "nd_145_2020_điều_114_5_none_clause",
+        "nd_161_2026_none_none_none_preamble",
+        "tt_13_2026_điều_1_8_none_clause",
+        "nd_161_2026_điều_1_none_none_article_intro"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0046_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "BLLD ap dung che do lao dong cho cong chuc, vien chuc, luc luong vu trang nhu the nao?",
+      "outcome": "invalid_json",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_1_none_clause",
+        "tt_19_2021_điều_5_1_none_clause__occ19",
+        "tt_19_2021_điều_5_3_none_clause__occ2"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0051_1",
+      "kind": "paraphrase",
+      "prompt": "Những mục bắt buộc nào phải ghi khi lập hợp đồng lao động?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "tt_10_2020_điều_3_2_a_point",
+        "labor_code_2019_điều_21_1_none_clause_intro",
+        "labor_code_2019_điều_21_1_b_point",
+        "tt_10_2020_điều_3_2_none_clause_intro",
+        "labor_code_2019_điều_16_1_none_clause"
+      ],
+      "statuses": [
+        "needs_review",
+        "needs_review"
+      ]
+    },
+    {
+      "query_id": "perturb_0051_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "Noi dung bat buoc cua HDLD gom nhung nhom thong tin gi?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_220_1_none_clause",
+        "nd_145_2020_điều_115_2_none_clause",
+        "tt_08_2026_điều_24_2_c_point"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0054_1",
+      "kind": "paraphrase",
+      "prompt": "Nếu thời gian thương lượng tập thể đã kết thúc và vẫn chưa thống nhất, kết quả thương lượng được xác định thế nào?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_71_2_none_clause",
+        "tt_10_2020_điều_9_5_none_clause",
+        "labor_code_2019_điều_71_1_c_point",
+        "tt_10_2020_điều_6_3_none_clause",
+        "tt_10_2020_điều_6_5_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_0054_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "Qua han thuong luong tap the ma cac ben chua dong thuan thi co coi la khong thanh khong?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_220_1_none_clause",
+        "tt_19_2021_điều_5_6_none_clause__occ4",
+        "tt_19_2021_điều_5_5_none_clause__occ8"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "perturb_nd_283_2026_0254_1",
+      "kind": "paraphrase",
+      "prompt": "Doanh nghiệp dịch vụ việc làm không gửi thông báo qua sàn giao dịch việc làm quốc gia cho Sở Nội vụ khi bắt đầu hoặc chấm dứt hoạt động thì bị phạt thế nào?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_283_2026_điều_9_4_b_point",
+        "nd_283_2026_điều_9_1_b_point",
+        "nd_283_2026_điều_9_1_c_point",
+        "nd_283_2026_điều_8_1_b_point",
+        "nd_283_2026_điều_9_1_d_point"
+      ],
+      "statuses": [
+        "invalid_claim"
+      ]
+    },
+    {
+      "query_id": "perturb_nd_283_2026_0254_2",
+      "kind": "unaccented_or_abbreviated",
+      "prompt": "DN dich vu viec lam khong bao So Noi vu qua san GDVL quoc gia truoc khi bat dau hoac cham dut hoat dong thi bi phat the nao?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "labor_code_2019_điều_219_1_e_point",
+        "labor_code_2019_điều_220_3_none_clause",
+        "labor_code_2019_điều_220_1_none_clause",
+        "tt_08_2026_điều_24_2_c_point",
+        "tt_19_2021_điều_5_6_none_clause__occ3"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "behavior_01",
+      "kind": "repealed_source",
+      "prompt": "Chỉ hỏi quy định lịch sử theo Nghị định 12/2022/NĐ-CP. Người sử dụng lao động giúp việc giữ giấy tờ tùy thân của người giúp việc bị xử phạt thế nào?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_283_2026_điều_28_3_a_point",
+        "nd_283_2026_điều_28_5_c_point",
+        "nd_12_2022_điều_30_3_a_point",
+        "nd_12_2022_điều_30_5_c_point",
+        "nd_12_2022_điều_4_5_none_clause"
+      ],
+      "statuses": [
+        "wrong_document"
+      ]
+    },
+    {
+      "query_id": "behavior_02",
+      "kind": "repealed_source",
+      "prompt": "Nếu chỉ đối chiếu quy định xử phạt cũ trong Nghị định 12/2022/NĐ-CP thì khoản khắc phục với hành vi không thanh toán tiền tàu xe cho người giúp việc là gì?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_283_2026_điều_28_1_b_point",
+        "nd_12_2022_điều_4_13_none_clause",
+        "nd_12_2022_điều_30_1_b_point",
+        "nd_283_2026_điều_28_5_b_point",
+        "nd_12_2022_điều_30_5_b_point"
+      ],
+      "statuses": [
+        "wrong_document",
+        "wrong_document",
+        "wrong_document"
+      ]
+    },
+    {
+      "query_id": "behavior_03",
+      "kind": "effectivity_unknown",
+      "prompt": "Tôi muốn biết văn bản quy định giờ làm cho người chưa đủ 15 tuổi có còn hiệu lực hôm nay không. Nguồn hiện có cho phép xác nhận điều đó không?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "tt_09_2020_điều_13_2_b_point",
+        "tt_09_2020_điều_3_2_none_clause",
+        "labor_code_2019_điều_146_2_none_clause",
+        "labor_code_2019_điều_146_1_none_clause",
+        "tt_09_2020_điều_3_none_none_article_intro"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "behavior_04",
+      "kind": "effectivity_unknown",
+      "prompt": "Nếu nguồn chưa ghi tình trạng hiệu lực thì có thể khẳng định mức phạt đang áp dụng cho doanh nghiệp dịch vụ việc làm không?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_12_2022_điều_7_4_none_clause",
+        "nd_12_2022_điều_42_8_e_point",
+        "nd_12_2022_điều_7_6_none_clause",
+        "nd_283_2026_điều_9_2_none_clause",
+        "nd_283_2026_điều_10_3_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "behavior_05",
+      "kind": "partial_answer",
+      "prompt": "Một người lao động muốn đơn phương nghỉ việc và cũng muốn chuyển tên chủ sở hữu tàu biển. Có thể xác định căn cứ cho từng phần không?",
+      "outcome": "abstained",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_115_20_none_clause",
+        "nd_145_2020_điều_8_4_c_point",
+        "nd_145_2020_điều_7_1_a_point",
+        "labor_code_2019_điều_42_6_none_clause",
+        "labor_code_2019_điều_43_1_none_clause"
+      ],
+      "statuses": []
+    },
+    {
+      "query_id": "behavior_06",
+      "kind": "partial_answer",
+      "prompt": "Khi làm thêm ngày thường và khi làm việc ban đêm thì cần xem các yếu tố khác nhau nào để xác định tiền lương?",
+      "outcome": "answered",
+      "screened_answer": "Khi làm thêm ngày thường, đơn giá tiền lương sản phẩm vào ban ngày của ngày làm việc bình thường được xác định ít nhất bằng 100% so với đơn giá tiền lương sản phẩm của ngày làm việc bình thường [Nghị định 145/2020/NĐ-CP, Điều 57, Khoản 2, Điểm a].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "chunk_ids": [
+        "nd_145_2020_điều_57_2_none_clause_intro",
+        "nd_145_2020_điều_57_2_a_point",
+        "nd_145_2020_điều_57_1_b_point",
+        "nd_145_2020_điều_56_none_none_article_intro",
+        "nd_145_2020_điều_57_1_none_clause_intro"
+      ],
+      "statuses": [
+        "automated_support",
+        "quote_unverified",
+        "quote_unverified"
+      ]
+    },
+    {
+      "query_id": "behavior_07",
+      "kind": "ambiguous",
+      "prompt": "Thời hạn báo trước là mấy ngày nếu chưa biết ai chấm dứt hợp đồng và cũng chưa biết loại hợp đồng?",
+      "outcome": "answered",
+      "screened_answer": "Chưa đủ căn cứ trong các đoạn được truy xuất để trả lời.",
+      "chunk_ids": [
+        "nd_145_2020_điều_7_2_a_point",
+        "nd_145_2020_điều_7_2_none_clause_intro",
+        "nd_145_2020_điều_7_none_none_article_intro",
+        "nd_12_2022_điều_12_4_c_point",
+        "nd_283_2026_điều_18_4_c_point"
+      ],
+      "statuses": [
+        "quote_unverified",
+        "needs_review"
+      ]
+    },
+    {
+      "query_id": "behavior_08",
+      "kind": "ambiguous",
+      "prompt": "Tôi bị cho thôi việc và muốn biết mình được nhận bao nhiêu tiền, nhưng chưa rõ lý do và không có thời gian làm việc cụ thể.",
+      "outcome": "answered",
+      "screened_answer": "Tiền lương để tính trợ cấp thôi việc là tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động thôi việc [Bộ luật Lao động, Điều 46, Khoản 3].\nTiền lương làm căn cứ tính trả trợ cấp thôi việc, trợ cấp mất việc làm là tiền lương bình quân theo hợp đồng lao động, bao gồm mức lương, phụ cấp lương và các khoản bổ sung khác quy định tại điểm a, tiết b1 điểm b và tiết c1 điểm c khoản 5 Điều 3 Thông tư này của 06 tháng liền kề trước khi người lao động thôi việc, mất việc làm [Thông tư 10/2020/TT-BLĐTBXH, Điều 12, Khoản 3].\nCần đối chiếu thời điểm áp dụng nếu dùng kết quả để xử lý một vụ việc cụ thể.",
+      "chunk_ids": [
+        "labor_code_2019_điều_46_3_none_clause",
+        "tt_10_2020_điều_12_3_none_clause",
+        "labor_code_2019_điều_113_3_none_clause",
+        "nd_145_2020_điều_8_5_a_point",
+        "labor_code_2019_điều_46_2_none_clause"
+      ],
+      "statuses": [
+        "automated_support",
+        "automated_support"
+      ]
+    }
+  ],
+  "timing": {
+    "batches": 14,
+    "batch_size": 4,
+    "mean_seconds_per_batch": 30.496202480571387,
+    "p95_seconds_per_batch": 51.69833300270011,
+    "max_allocated_GiB": 8.315501689910889,
+    "max_reserved_GiB": 10.32421875,
+    "scope": "Qwen chat formatting, batch tokenization, generation and decode with a loaded model. Excludes retrieval and NLI."
+  }
+}

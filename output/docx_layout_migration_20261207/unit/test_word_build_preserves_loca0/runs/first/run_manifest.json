@@ -1,0 +1,28 @@
+{
+  "run_id": "first",
+  "git_commit": "8a7e4255dac8bc2f756ec0e2fd966f49091e828b",
+  "source": "E:\\LegalRAG\\output\\docx_layout_migration_20261207\\unit\\test_word_build_preserves_loca0\\source.docx",
+  "source_sha256": "9dfe6f15d1ab73af898739394fd22fd72a03db01834582f24bb2e1c66c7aaeae",
+  "document": {
+    "document_id": "word_edition",
+    "document_name": "Test",
+    "document_number": "TEST",
+    "document_type": "unknown",
+    "issuer": null,
+    "effective_from": null,
+    "effective_to": null,
+    "status": "unknown"
+  },
+  "strategy": "legal_aware",
+  "extraction": "Word main story including tables, direct text and rendered list labels",
+  "page_basis": "Physical pages after Word repagination; paragraph ranges are 1-based",
+  "ocr": false,
+  "word_version": "fixture",
+  "word_build": "fixture",
+  "profile": "unknown",
+  "expected_articles": null,
+  "parser_coordinate": "Paragraph ordinals in parser diagnostics",
+  "parser_warnings": [
+    "Dropped 0 noise lines"
+  ]
+}

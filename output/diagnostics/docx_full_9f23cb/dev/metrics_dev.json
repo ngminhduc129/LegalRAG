@@ -1,0 +1,33 @@
+{
+  "run_id": "docx_full_9f23cb",
+  "splits": {
+    "dev": {
+      "queries": 95,
+      "output_counts": {
+        "answered": 70,
+        "invalid_json": 12,
+        "abstained": 13
+      },
+      "claim_status": {
+        "wrong_document": 23,
+        "automated_support": 49,
+        "quote_unverified": 26,
+        "needs_review": 17,
+        "automated_contradiction": 1
+      },
+      "claim_count": 116,
+      "citations_with_doc_id": 116,
+      "correct_document": 93,
+      "verified_quotes": 67,
+      "with_supported_claim": 39,
+      "queries_with_supported_repealed_source": 0,
+      "supported_claims_using_clause_intro": 0
+    }
+  },
+  "support_method": {
+    "correct_document": "source is in retrieved top 5 and cited document_id equals its canonical document_id",
+    "quote": "NFC and whitespace-normalized literal match in source content, at least 6 words",
+    "support": "multilingual NLI on quote as premise and claim as hypothesis; confidence >= 0.80 for top entailment or contradiction label",
+    "scope": "automatic screening with human review needed for legal conclusions; invalid and abstained answers counted separately"
+  }
+}

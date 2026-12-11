@@ -1,0 +1,176 @@
+{
+  "corpus": "output\\generation\\gen_qwen_clause_selective_20261205_a917ce\\dev_corpus.jsonl",
+  "corpus_sha256": "5b99fde7935fe6636272336b24132d4cae629d57d3f521064ce2742be2bcf8c2",
+  "git": "8a7e4255dac8bc2f756ec0e2fd966f49091e828b",
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "fields": [
+    "chapter",
+    "section",
+    "article",
+    "clause",
+    "point",
+    "chunk_type",
+    "chapter_title",
+    "section_title",
+    "article_title"
+  ],
+  "normalization": "NFC and whitespace only. Exact matches require unique text in document. Fuzzy suggestions by char_wb TF-IDF cosine (3-4), never accepted as exact.",
+  "documents": {
+    "labor_code_2019": {
+      "word_files": {
+        "data\\raw\\docx\\Văn-bản-hợp-nhất-125-VBHN-VPQH.docx": "7e21cbf77e7cbcb473ec9ae2c5a0d5c05f1556587faff5cca89e12a5d5dc4387"
+      },
+      "reference": "output\\word_pdf_1795788194670\\labor_code_2019\\word.jsonl",
+      "reference_sha256": "0dba04d507a9a1396bb56861a1402aa2cd8996f5a5cf3f03d0f9e94e5f739d45"
+    },
+    "nd_10_2024": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-10-2024-NĐ-CP.docx": "268bbe416da34317cb2b99610a4f6a1928a06c7f2717d19ccc1c3ca635d4c5e9"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_10_2024\\word.jsonl",
+      "reference_sha256": "e014c1b57ad7e763c36ec173ece277a8151212a98e5ac8bd2f461fe64c1fbe81"
+    },
+    "nd_12_2022": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-12-2022-NĐ-CP.docx": "d76800aeca508a315893fb21264ee92e75dff4b9e618913a88bd6a38ab4323fd"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_12_2022\\word.jsonl",
+      "reference_sha256": "ca8f9db3ecd7325f81fb669e74b5ecc24947240dc7e95a5d379d94b0b57a6ba2"
+    },
+    "nd_135_2020": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-135-2020-NĐ-CP.docx": "8a9363055898a493eb0dc6745116ac7c0f196de5a69b1f052f0c5d51eaf1a8a9"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_135_2020\\word.jsonl",
+      "reference_sha256": "20fd11869a22dab52d5cafd97f1c34a499f239e11ba12bd04e09b1c762af983b"
+    },
+    "nd_145_2020": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-145-2020-NĐ-CP-phan-1.docx": "dc2c5272d05cb19c19a113087d194a393e893604b14b51bcd57692ce34045ef5",
+        "data\\raw\\docx\\Nghị-định-145-2020-NĐ-CP-phan-2.docx": "fc6de2b73dc7fff9926ddde5d53cd15d375869ad5b9904fa0fb3d3f4810ff11f"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_145_2020\\word.jsonl",
+      "reference_sha256": "12d073b79db94a2ed5efd653db330f0a523838d578a03f44e82f162a364d8e56"
+    },
+    "nd_152_2020": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-152-2020-NĐ-CP.docx": "a6faada60a4f30d8343eb188fab2f3b0fef030f3c084845e5e93860ac03f2997"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_152_2020\\word.jsonl",
+      "reference_sha256": "0c229842183d73e95f221095885b2afb314cb7d6215e50c584daeeeff1a8bf2b"
+    },
+    "nd_161_2026": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-161-2026-NĐ-CP.docx": "a8027e4ea8ba4fdbb9f91275fd17abc36e67cf26b87fd319991df07703234fe1"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_161_2026\\word.jsonl",
+      "reference_sha256": "a52231b0ecfc68f61f1ad14c695a86812f8c91b3390084f4a284fc773c8e7321"
+    },
+    "nd_283_2026": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-283-2026-NĐ-CP.docx": "7f518754afeffa13faf45346eb4f693d65c5ef9420a1506818c332607842b6b7"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_283_2026\\word.jsonl",
+      "reference_sha256": "776a1dcb0572d918ddd1658605ec164763a4700b14fd775021a224508ff71140"
+    },
+    "nd_337_2025": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-337-2025-NĐ-CP.docx": "7a2b1fce3bfb5ba5550dfcc1a7f4d7f04e70fa1aff94dce700d39cc188982212"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_337_2025\\word.jsonl",
+      "reference_sha256": "b892fb57edf734c7f3e1e44d41e426160cae399e9e717b970f903eebde11cc4e"
+    },
+    "nd_38_2022": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-38-2022-NĐ-CP.docx": "092e9061a98278e08c1def82f6067c7e96bb13f545769a6a09048ff59cc6cba5"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_38_2022\\word.jsonl",
+      "reference_sha256": "eeaf922e90f5b0aced14ee8a4d14e704d2efb92670614a158391adb2b73e38aa"
+    },
+    "nd_70_2023": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-70-2023-NĐ-CP.docx": "ce8e5d07f9a3449322e66d88700d7095c46ddaf0849d16d2913d1c1778d6df19"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_70_2023\\word.jsonl",
+      "reference_sha256": "f32b53124f977eb6ff2e5e1a42f6a8f598bfc242825b21a0673329013ac220e6"
+    },
+    "nd_74_2024": {
+      "word_files": {
+        "data\\raw\\docx\\Nghị-định-74-2024-NĐ-CP.docx": "9bb63e52379118625ad5e665aeb26061f3558d61e7c65eaeb250261ca124ee7e"
+      },
+      "reference": "output\\word_pdf_1795788194670\\nd_74_2024\\word.jsonl",
+      "reference_sha256": "0adda2c45ba813ce528f430ec00fa25cdda83a5b3e984b2a861c51275c044776"
+    },
+    "qd_582_2026": {
+      "word_files": {
+        "data\\raw\\docx\\Quyết-định-582-QĐ-BNV.docx": "9fe87f105aa873df91f747160ef7a616c82f1fa080af0dfb8b6dcb24bc249f7b"
+      },
+      "reference": "OOXML body paragraphs incl tables, explicit text labels only",
+      "auto_numbered_paragraphs": 0
+    },
+    "tt_08_2026": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-08-2026-TT-BNV.docx": "b1466633002f62e2cfa6f6754a0c5294090d3f24748a289cfe893a01af14f766"
+      },
+      "reference": "output\\word_pdf_1795788194670\\tt_08_2026\\word.jsonl",
+      "reference_sha256": "fe626074e5af4337c5c47f64a23cbad9688e192623b9e4df579f3b731e160afa"
+    },
+    "tt_09_2020": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-09-2020-TT-BLĐTBXH.docx": "3b643ab063461acd950999aea92d40f7e1fc5cb8a4b71aa861670240dca7430d"
+      },
+      "reference": "output\\word_pdf_1795788194670\\tt_09_2020\\word.jsonl",
+      "reference_sha256": "606cdfdff9f9998c02604a472020c3bd5d50a261622686d779da3e0bd824c0aa"
+    },
+    "tt_10_2020": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-10-2020-TT-BLĐTBXH.docx": "a9fb42417512ba961034fe7bc57b30bcaf53a0d973ed1179001ff7e5287b82a5"
+      },
+      "reference": "Single DOCX paragraph. NFC whitespace substring only; structural metadata unverified."
+    },
+    "tt_11_2020": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-11-2020-TT-BLĐTBXH-phan-1.docx": "85cbc1aa6f981bb764a0508ca3012c1b299d438c91119551e7d945dc3cc75d4f",
+        "data\\raw\\docx\\Thông-tư-11-2020-TT-BLĐTBXH-phan-2.docx": "a0e03883ce00b408c0ac32082b5b2884231dfc4ffa9055d11b2485a5deb052fd"
+      },
+      "reference": "output\\word_pdf_1795788194670\\tt_11_2020\\word.jsonl",
+      "reference_sha256": "6e546a04ccbb198cffea3b68a19bf88d8feb176768d5ec9c2550415895161647"
+    },
+    "tt_13_2026": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-13-2026-TT-BNV.docx": "82c8ca5754d2aa70a434a6c3f117171a7a290bfd8a11097573e4adab7c276fd6"
+      },
+      "reference": "OOXML body paragraphs incl tables, explicit text labels only",
+      "auto_numbered_paragraphs": 0
+    },
+    "tt_18_2021": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-18-2021-TT-BVHTTDL.docx": "e5783dd12c49febffd3b70abbb83f2602f4195075a6be96e3f507b01218adf2c"
+      },
+      "reference": "OOXML body paragraphs incl tables, explicit text labels only",
+      "auto_numbered_paragraphs": 0
+    },
+    "tt_19_2021": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-19-2021-TT-BLĐTBXH.docx": "25b93cbea248ec5e34118156200887f53264a4b90b37858807f5f35319d07346"
+      },
+      "reference": "output\\word_pdf_1795788194670\\tt_19_2021\\word.jsonl",
+      "reference_sha256": "b4af42104f4d2b0009317d7693c588c0aa68995b40f5f7b0f9d323ea5a1eb562"
+    },
+    "tt_24_2022": {
+      "word_files": {
+        "data\\raw\\docx\\Thông-tư-24-2022-TT-BLĐTBXH.docx": "ac80c6dabbad76ae8bef2ae2f098fc3ab512fe1700cb94c270a3a98e3400d6fc"
+      },
+      "reference": "output\\word_pdf_1795788194670\\tt_24_2022\\word.jsonl",
+      "reference_sha256": "6da4363783f9b7ccf4c45041469918fe13a037643f762a8a348128a3379aee85"
+    },
+    "tt_01_bld": {
+      "word_files": {
+        "data\\raw\\docx\\thong-tu-01-bld.docx": "e0b31732f020446fdc6b5e1f979f3c0b522cc0514b7af0e62dd47ce7325782c9"
+      },
+      "reference": "output\\word_pdf_1795788194670\\tt_01_bld\\word.jsonl",
+      "reference_sha256": "2f4cdd7486ce5514a7b9f5873f5af24e2598786bfcf0d2f01f5c67d382f5c5ff"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "metrics": {
+    "level": "article",
+    "k_values": [
+      1
+    ],
+    "num_queries": 1,
+    "total_gold_refs": 1,
+    "hit_rate_at_k": {
+      "1": 0.0
+    },
+    "precision_at_k": {
+      "1": 0.0
+    },
+    "ndcg_at_k": {
+      "1": 0.0
+    },
+    "ref_recall_at_k": {
+      "1": 0.0
+    },
+    "mrr": 0.0,
+    "by_mentions_article_number": {
+      "mentions": {
+        "num_queries": 0,
+        "total_gold_refs": 0,
+        "hit_rate_at_k": {
+          "1": 0.0
+        },
+        "precision_at_k": {
+          "1": 0.0
+        },
+        "ndcg_at_k": {
+          "1": 0.0
+        },
+        "ref_recall_at_k": {
+          "1": 0.0
+        },
+        "mrr": 0.0
+      },
+      "no_mention": {
+        "num_queries": 1,
+        "total_gold_refs": 1,
+        "hit_rate_at_k": {
+          "1": 0.0
+        },
+        "precision_at_k": {
+          "1": 0.0
+        },
+        "ndcg_at_k": {
+          "1": 0.0
+        },
+        "ref_recall_at_k": {
+          "1": 0.0
+        },
+        "mrr": 0.0
+      }
+    },
+    "definitions": {
+      "hit_rate_at_k": "fraction of queries with >=1 relevant chunk in top k (article level unless level=clause)",
+      "ref_recall_at_k": "distinct gold refs retrieved in top k / total gold refs",
+      "precision_at_k": "relevant chunks in top k / k, averaged over queries",
+      "ndcg_at_k": "binary-relevance nDCG over retrieved chunks",
+      "mrr": "mean reciprocal rank of the first relevant chunk",
+      "by_mentions_article_number": "same metrics split by whether the question names an article number"
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "q1",
+      "question": "Người lao động được nghỉ bao nhiêu ngày?",
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "113"
+        }
+      ],
+      "retrieved": []
+    }
+  ],
+  "config": {
+    "qa_path": "E:\\LegalRAG\\output\\diagnostics\\pipeline_audit_20261206_5c8f0b\\pytest_after_ocr_verified\\test_cli_evaluation_preserves_0\\qa.jsonl",
+    "chunks_path": "E:\\LegalRAG\\output\\diagnostics\\pipeline_audit_20261206_5c8f0b\\pytest_after_ocr_verified\\test_cli_evaluation_preserves_0\\chunks.jsonl",
+    "method": "bm25",
+    "split": null,
+    "level": "article",
+    "fusion": null,
+    "rrf_k": null,
+    "weight_bm25": null,
+    "weight_dense": null,
+    "fetch_k": null,
+    "dense_model": null,
+    "dense_index": null,
+    "bm25_tokenizer": "underthesea",
+    "num_chunks": 1,
+    "git_commit": "01d335fbd4176f6ba872f60d6d7df602d0e433d0",
+    "k_values": [
+      1
+    ]
+  },
+  "run_id": "85af5b905c094644b2cc78cd3493f484"
+}

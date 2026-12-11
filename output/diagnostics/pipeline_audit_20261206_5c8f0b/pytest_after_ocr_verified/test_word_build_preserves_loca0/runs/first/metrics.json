@@ -1,0 +1,13 @@
+{
+  "pages": 2,
+  "nonempty_paragraphs": 4,
+  "chunks": 3,
+  "articles_seen": [
+    1
+  ],
+  "missing_articles": [],
+  "chunk_types": {
+    "clause_intro": 1,
+    "point": 2
+  }
+}

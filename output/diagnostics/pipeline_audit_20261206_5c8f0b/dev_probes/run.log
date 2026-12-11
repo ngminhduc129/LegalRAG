@@ -1,0 +1,7 @@
+gen_qwen_pipeline_probes_20261206_5c8f0b | Tesla T4 | Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28 | NF4 4-bit
+dev_probes generation 0/56
+dev_probes generation 20/56
+dev_probes generation 40/56
+dev_probes generation 56/56
+Starting citation and evidence checks.
+dev_probes audited 56: {'wrong_document': 11, 'automated_support': 7, 'needs_review': 6, 'quote_unverified': 7, 'invalid_claim': 1}

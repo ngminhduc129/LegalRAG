@@ -1,0 +1,39 @@
+{
+  "run_id": "gen_qwen_clause_20261205_103059_65a760",
+  "generator": "Qwen/Qwen2.5-7B-Instruct",
+  "verifier": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "device": "Tesla T4",
+  "retrieval": {
+    "dev": {
+      "report_path": "output/retrieval/dense_dev_rewrite_20261203_121148_b6a1d7/dev_bge_m3_metrics.json",
+      "report_sha256": "bdef1f7b0c8db40551d81a05e93f18524527ef2bbe116ddd2b231495bd6133fc",
+      "run_id": "58380ed5cf3b458c90245b2eff0f0a77",
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "embedding_run_id": "embed_20261202_073916_ebf93cc0",
+      "index_sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+      "qa_sha256": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+      "corpus_sha256": "0404d7de4d71443eedbb6bd9ff0a5dcebb0347cd4952707c814ec714f2539552"
+    }
+  },
+  "top_k": 5,
+  "seed": 42,
+  "generator_batch_size": 4,
+  "context_policy": "prepend_validated_clause_intro",
+  "max_new_tokens": 512,
+  "sampling": false,
+  "quantization": "bitsandbytes NF4 4-bit double quant; FP16 computation",
+  "prompt": "Bạn là trợ lý đọc tài liệu pháp luật lao động Việt Nam. Chỉ dùng nội dung các nguồn được đưa ra. Không suy đoán tình trạng hiệu lực. Trả về đúng một đối tượng JSON tiếng Việt với khóa claims là một danh sách. Mỗi phần tử có khóa text là một nhận định ngắn trực tiếp trả lời câu hỏi, source là mã nguồn như S1, document_id là đúng mã văn bản của nguồn đó, quote là một câu ngắn trích nguyên văn từ phần nội dung hỗ trợ toàn bộ nhận định. Mỗi nhận định ghi đúng một mã nguồn S1–S5 và chép document_id từ tiêu đề nguồn đó. Trả lời ngay ý được hỏi, gồm đúng thời hạn, mức tiền hoặc đối tượng nếu câu hỏi yêu cầu. Giữ điều kiện, ngoại lệ và đơn vị quyết định câu trả lời. Bỏ nhận định ngoài phạm vi câu hỏi. Không viết tên điều khoản trong text vì hệ thống sẽ gắn trích dẫn. Tối đa ba nhận định. Nếu nguồn thiếu căn cứ, trả về {\"claims\":[]} và không suy diễn.",
+  "input_sha256": "45891df1285accacd9c3714cea53fe438bc8d7beaae30cbb4d8b27e624e850f8",
+  "semantic_threshold": 0.8,
+  "nli_max_length": 512,
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.23.0",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "sentencepiece": "0.2.3"
+  },
+  "generator_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "nli_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c"
+}

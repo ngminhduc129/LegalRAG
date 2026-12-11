@@ -1,0 +1,12 @@
+{
+  "dense": {
+    "literal_matches": 85,
+    "generated_nonempty_quotes": 122,
+    "rate": 0.6967213114754098
+  },
+  "hybrid_rrf": {
+    "literal_matches": 93,
+    "generated_nonempty_quotes": 125,
+    "rate": 0.744
+  }
+}

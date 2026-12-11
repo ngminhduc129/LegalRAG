@@ -1,0 +1,92 @@
+[
+  {
+    "threshold": 0.35,
+    "correct_outside": 0,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.375,
+    "correct_outside": 2,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.4,
+    "correct_outside": 6,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.425,
+    "correct_outside": 11,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.45,
+    "correct_outside": 17,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.475,
+    "correct_outside": 24,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.5,
+    "correct_outside": 31,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.525,
+    "correct_outside": 35,
+    "wrong_labor": 0
+  },
+  {
+    "threshold": 0.55,
+    "correct_outside": 42,
+    "wrong_labor": 1
+  },
+  {
+    "threshold": 0.575,
+    "correct_outside": 45,
+    "wrong_labor": 1
+  },
+  {
+    "threshold": 0.6,
+    "correct_outside": 47,
+    "wrong_labor": 4
+  },
+  {
+    "threshold": 0.625,
+    "correct_outside": 49,
+    "wrong_labor": 6
+  },
+  {
+    "threshold": 0.65,
+    "correct_outside": 50,
+    "wrong_labor": 12
+  },
+  {
+    "threshold": 0.675,
+    "correct_outside": 50,
+    "wrong_labor": 15
+  },
+  {
+    "threshold": 0.7,
+    "correct_outside": 50,
+    "wrong_labor": 25
+  },
+  {
+    "threshold": 0.725,
+    "correct_outside": 50,
+    "wrong_labor": 35
+  },
+  {
+    "threshold": 0.75,
+    "correct_outside": 50,
+    "wrong_labor": 45
+  },
+  {
+    "threshold": 0.775,
+    "correct_outside": 50,
+    "wrong_labor": 50
+  }
+]

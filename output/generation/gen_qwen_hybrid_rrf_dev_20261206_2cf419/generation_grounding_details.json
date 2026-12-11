@@ -1,0 +1,10 @@
+{
+  "dev_base": {
+    "all_claims_supported": 28,
+    "at_least_one_supported_citation_matching_gold_article": 34
+  },
+  "dev_hybrid": {
+    "all_claims_supported": 23,
+    "at_least_one_supported_citation_matching_gold_article": 28
+  }
+}

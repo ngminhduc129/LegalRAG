@@ -1,0 +1,16 @@
+{
+  "indexes": {
+    "docx": {
+      "documents": 982,
+      "terms": 1489,
+      "sha256": "0709e9eb8419f1b17a1ad485cc481b0e5fe192be76c1759e5e703e15b96c1da4"
+    },
+    "pdf": {
+      "documents": 983,
+      "terms": 1491,
+      "sha256": "12e57abd7e49495d5af1170bca774871678453a6a5aaa19574ece5c713bdb986"
+    }
+  },
+  "split_overlap_groups": 5,
+  "retrieval_evaluation": "stopped before query execution"
+}

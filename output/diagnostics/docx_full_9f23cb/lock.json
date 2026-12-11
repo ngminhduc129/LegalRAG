@@ -1,0 +1,73 @@
+{
+  "run": "docx_full_9f23cb",
+  "git": "8ddeb32e22f21723af5151a0b24a9c41cccc439b",
+  "files": {
+    "corpus.jsonl": "48c38adc9184fc453820553b69e12fb010c23733632f31e14356c46f275af4e6",
+    "dev.jsonl": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+    "qa.jsonl": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+    "scope.json": "4b0cce0537c8fc3579c708fcdcddfbc2674b1d1db9f31b97c5563bb8a07cbb07",
+    "bge.pkl": "2519d7598ef3d3de7c9e53883af1bf554666c160845dca1e9407cf23c740d93f",
+    "mini.pkl": "e07fc8e67c1abdc8099ec4a9d9e2d364867e487d49d45d339257d9169c97e82e",
+    "mini.json": "89201faaeff20767c0642abedcec0d150f9e5079c06b248aabd605c8aa46487d",
+    "bge.json": "14cc2f12d7243c7487b227ba8356b02c66442ede06cdfac0f7637c919a51ca63",
+    "bm25.py": "f2dddd06e37274783931bed4d74c322e14a2ca24375b32a9cecf5308d26dc1d3",
+    "chunks.py": "6309049b03234446e0ce273621f1c9ba34151a6ee7cc7ba7604dea1ec380e710",
+    "generate.py": "435d77a6b8e0b45568d40d553ff94b3ea5afe4d5858293dc285ae7a292156e69"
+  },
+  "generation": {
+    "run_id": "scope_abc_4229c317",
+    "generator": "Qwen/Qwen2.5-7B-Instruct",
+    "verifier": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "device": "Tesla T4",
+    "retrieval": {
+      "method": "bge_m3_dense",
+      "config": {
+        "git": "8ddeb32e22f21723af5151a0b24a9c41cccc439b",
+        "model": "BAAI/bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "device": "cpu",
+        "index_sha256": "2519d7598ef3d3de7c9e53883af1bf554666c160845dca1e9407cf23c740d93f",
+        "corpus_sha256": "48c38adc9184fc453820553b69e12fb010c23733632f31e14356c46f275af4e6",
+        "questions_sha256": "e1cd58f0d0478d3c0d5b0734ee54baa9933f61e35f5ff7c584d2d4b9496d12c3",
+        "seed": 42,
+        "k": [
+          1,
+          3,
+          5,
+          10
+        ],
+        "rule": "exact document_id and article; outside queries have empty relevance sets; no rejection threshold",
+        "packages": {
+          "torch": "2.14.1+cpu",
+          "sentence-transformers": "6.1.0",
+          "numpy": "2.3.5"
+        }
+      }
+    },
+    "top_k": 5,
+    "seed": 42,
+    "generator_batch_size": 4,
+    "context_policy": "point_only",
+    "max_new_tokens": 512,
+    "sampling": false,
+    "quantization": "bitsandbytes NF4 4-bit double quant; FP16 computation",
+    "prompt": "Bạn là trợ lý đọc tài liệu pháp luật lao động Việt Nam. Chỉ dùng nội dung các nguồn được đưa ra. Không suy đoán tình trạng hiệu lực. Trả về đúng một đối tượng JSON tiếng Việt với khóa claims là một danh sách. Mỗi phần tử có khóa text là một nhận định ngắn trực tiếp trả lời câu hỏi, source là mã nguồn như S1, document_id là đúng mã văn bản của nguồn đó, quote là một câu ngắn trích nguyên văn từ phần nội dung hỗ trợ toàn bộ nhận định. Mỗi nhận định ghi đúng một mã nguồn S1–S5 và chép document_id từ tiêu đề nguồn đó. Trả lời ngay ý được hỏi, gồm đúng thời hạn, mức tiền hoặc đối tượng nếu câu hỏi yêu cầu. Giữ điều kiện, ngoại lệ và đơn vị quyết định câu trả lời. Bỏ nhận định ngoài phạm vi câu hỏi. Không viết tên điều khoản trong text vì hệ thống sẽ gắn trích dẫn. Tối đa ba nhận định. Nếu nguồn thiếu căn cứ, trả về {\"claims\":[]} và không suy diễn.",
+    "input_sha256": "8aef397d4fcbb6927d8c51b611db90a1447e837e91a4bf667170e2b2b67f4c3b",
+    "semantic_threshold": 0.8,
+    "nli_max_length": 512,
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.23.0",
+      "accelerate": "1.16.0",
+      "bitsandbytes": "0.50.2",
+      "sentencepiece": "0.2.3"
+    },
+    "generator_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "nli_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c"
+  },
+  "prompt_sha256": "8a2c82e01b432de13a398182deece271c0a0690fb778c40af671e32400ae6048",
+  "test_source": "qa.jsonl, split=test",
+  "threshold": null,
+  "rrf_k": 60,
+  "fetch_k": 50
+}

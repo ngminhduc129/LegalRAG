@@ -1,0 +1,10 @@
+{
+  "reference": "DOCX",
+  "inputs": {
+    "output\\word_runs\\labor_code_45_2019_1210725\\all_legal_aware.jsonl": "4358d88163d1e248de6d01ee63ed6835eafaf8a2993aaea8e9f1166d50ec4c7a",
+    "E:\\LegalRAG\\output\\bm25_format_1795668240982\\pdf_chunks.jsonl": "460e336c877512d2c2ad23140717b3c793cb7d4c88a3075fc676a855ef11d6d7"
+  },
+  "alignment": "chunk_id",
+  "normalization": "NFC and whitespace collapse; case, punctuation, diacritics retained",
+  "run_id": "spelling_1795787367580"
+}

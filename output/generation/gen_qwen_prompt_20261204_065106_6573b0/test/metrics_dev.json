@@ -1,0 +1,33 @@
+{
+  "run_id": "gen_qwen_prompt_20261204_065106_6573b0",
+  "splits": {
+    "dev": {
+      "queries": 95,
+      "output_counts": {
+        "answered": 68,
+        "invalid_json": 13,
+        "abstained": 14
+      },
+      "claim_status": {
+        "automated_support": 54,
+        "quote_unverified": 29,
+        "automated_contradiction": 3,
+        "wrong_document": 21,
+        "needs_review": 11,
+        "invalid_claim": 3,
+        "source_outside_context": 1
+      },
+      "claim_count": 122,
+      "citations_with_doc_id": 119,
+      "correct_document": 97,
+      "verified_quotes": 68,
+      "with_supported_claim": 40
+    }
+  },
+  "support_method": {
+    "correct_document": "source is in retrieved top 5 and cited document_id equals its canonical document_id",
+    "quote": "NFC and whitespace-normalized literal match in source content, at least 6 words",
+    "support": "multilingual NLI on quote as premise and claim as hypothesis; confidence >= 0.80 for top entailment or contradiction label",
+    "scope": "automatic screening with human review needed for legal conclusions; invalid and abstained answers counted separately"
+  }
+}

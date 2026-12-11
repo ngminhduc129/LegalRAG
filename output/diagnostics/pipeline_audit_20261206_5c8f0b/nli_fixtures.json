@@ -1,0 +1,146 @@
+[
+  {
+    "id": "nli_1",
+    "expected": "entailment",
+    "quote": "Người nộp hồ sơ phải gửi trong 05 ngày làm việc.",
+    "claim": "Hạn gửi hồ sơ là 5 ngày làm việc."
+  },
+  {
+    "id": "nli_2",
+    "expected": "contradiction",
+    "quote": "Người nộp hồ sơ phải gửi trong 05 ngày làm việc.",
+    "claim": "Hạn gửi hồ sơ là 10 ngày làm việc."
+  },
+  {
+    "id": "nli_3",
+    "expected": "neutral",
+    "quote": "Người nộp hồ sơ phải gửi trong 05 ngày làm việc.",
+    "claim": "Hồ sơ phải kèm bản sao căn cước."
+  },
+  {
+    "id": "nli_4",
+    "expected": "entailment",
+    "quote": "Chỉ người được ủy quyền mới được nhận bản sao.",
+    "claim": "Người không được ủy quyền không được nhận bản sao."
+  },
+  {
+    "id": "nli_5",
+    "expected": "contradiction",
+    "quote": "Chỉ người được ủy quyền mới được nhận bản sao.",
+    "claim": "Người không được ủy quyền vẫn được nhận bản sao."
+  },
+  {
+    "id": "nli_6",
+    "expected": "neutral",
+    "quote": "Chỉ người được ủy quyền mới được nhận bản sao.",
+    "claim": "Phí mỗi bản sao là 20.000 đồng."
+  },
+  {
+    "id": "nli_7",
+    "expected": "entailment",
+    "quote": "Mức phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
+    "claim": "Mức phạt nằm trong khoảng 10 đến 15 triệu đồng."
+  },
+  {
+    "id": "nli_8",
+    "expected": "contradiction",
+    "quote": "Mức phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
+    "claim": "Mức phạt tối đa là 20 triệu đồng."
+  },
+  {
+    "id": "nli_9",
+    "expected": "neutral",
+    "quote": "Mức phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.",
+    "claim": "Người vi phạm phải nộp tiền phạt trong 10 ngày."
+  },
+  {
+    "id": "nli_10",
+    "expected": "entailment",
+    "quote": "Hồ sơ có thể nộp trực tiếp hoặc qua bưu điện.",
+    "claim": "Nộp hồ sơ qua bưu điện được chấp nhận."
+  },
+  {
+    "id": "nli_11",
+    "expected": "contradiction",
+    "quote": "Hồ sơ có thể nộp trực tiếp hoặc qua bưu điện.",
+    "claim": "Hồ sơ không được nộp qua bưu điện."
+  },
+  {
+    "id": "nli_12",
+    "expected": "neutral",
+    "quote": "Hồ sơ có thể nộp trực tiếp hoặc qua bưu điện.",
+    "claim": "Bưu điện phải trả lại hồ sơ trong 03 ngày."
+  },
+  {
+    "id": "nli_13",
+    "expected": "entailment",
+    "quote": "Quyết định phải được công khai, trừ quyết định chứa bí mật nhà nước.",
+    "claim": "Quyết định chứa bí mật nhà nước được miễn yêu cầu công khai này."
+  },
+  {
+    "id": "nli_14",
+    "expected": "contradiction",
+    "quote": "Quyết định phải được công khai, trừ quyết định chứa bí mật nhà nước.",
+    "claim": "Mọi quyết định đều phải công khai, kể cả quyết định chứa bí mật nhà nước."
+  },
+  {
+    "id": "nli_15",
+    "expected": "neutral",
+    "quote": "Quyết định phải được công khai, trừ quyết định chứa bí mật nhà nước.",
+    "claim": "Cơ quan phải công khai quyết định trên trang thông tin điện tử."
+  },
+  {
+    "id": "nli_16",
+    "expected": "entailment",
+    "quote": "Trưởng bộ phận giải quyết khiếu nại lần đầu trong tình huống A.",
+    "claim": "Ở tình huống A, trưởng bộ phận có thẩm quyền giải quyết lần đầu."
+  },
+  {
+    "id": "nli_17",
+    "expected": "contradiction",
+    "quote": "Trưởng bộ phận giải quyết khiếu nại lần đầu trong tình huống A.",
+    "claim": "Trưởng bộ phận không có thẩm quyền giải quyết lần đầu ở tình huống A."
+  },
+  {
+    "id": "nli_18",
+    "expected": "neutral",
+    "quote": "Trưởng bộ phận giải quyết khiếu nại lần đầu trong tình huống A.",
+    "claim": "Giám đốc giải quyết khiếu nại lần hai ở tình huống A."
+  },
+  {
+    "id": "nli_19",
+    "expected": "entailment",
+    "quote": "Mọi hợp đồng mẫu phải nêu ngày bắt đầu và mức lương.",
+    "claim": "Hợp đồng mẫu phải có ngày bắt đầu."
+  },
+  {
+    "id": "nli_20",
+    "expected": "contradiction",
+    "quote": "Mọi hợp đồng mẫu phải nêu ngày bắt đầu và mức lương.",
+    "claim": "Hợp đồng mẫu được phép bỏ ngày bắt đầu."
+  },
+  {
+    "id": "nli_21",
+    "expected": "neutral",
+    "quote": "Mọi hợp đồng mẫu phải nêu ngày bắt đầu và mức lương.",
+    "claim": "Hợp đồng mẫu bắt buộc ghi số tài khoản ngân hàng."
+  },
+  {
+    "id": "nli_22",
+    "expected": "entailment",
+    "quote": "Sau ngày hết hạn, người nộp phải xin gia hạn trước khi tiếp tục sử dụng giấy phép.",
+    "claim": "Người nộp không thể tiếp tục sử dụng giấy phép hết hạn nếu chưa xin gia hạn."
+  },
+  {
+    "id": "nli_23",
+    "expected": "contradiction",
+    "quote": "Sau ngày hết hạn, người nộp phải xin gia hạn trước khi tiếp tục sử dụng giấy phép.",
+    "claim": "Người nộp được tiếp tục sử dụng giấy phép hết hạn mà không cần xin gia hạn."
+  },
+  {
+    "id": "nli_24",
+    "expected": "neutral",
+    "quote": "Sau ngày hết hạn, người nộp phải xin gia hạn trước khi tiếp tục sử dụng giấy phép.",
+    "claim": "Giấy phép được gia hạn tối đa hai lần."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "run_id": "gen_qwen_clause_selective_20261205_a917ce",
+  "splits": {
+    "holdout_base": {
+      "queries": 16,
+      "output_counts": {
+        "invalid_json": 4,
+        "answered": 10,
+        "abstained": 2
+      },
+      "claim_status": {
+        "needs_review": 3,
+        "quote_unverified": 2,
+        "wrong_document": 1,
+        "invalid_claim": 8,
+        "automated_support": 7
+      },
+      "claim_count": 21,
+      "citations_with_doc_id": 13,
+      "correct_document": 12,
+      "verified_quotes": 10,
+      "with_supported_claim": 6,
+      "queries_with_supported_repealed_source": 0,
+      "supported_claims_using_clause_intro": 0
+    }
+  },
+  "support_method": {
+    "correct_document": "source is in retrieved top 5 and cited document_id equals its canonical document_id",
+    "quote": "NFC and whitespace-normalized literal match in source content, at least 6 words",
+    "support": "multilingual NLI on quote as premise and claim as hypothesis; confidence >= 0.80 for top entailment or contradiction label",
+    "scope": "automatic screening with human review needed for legal conclusions; invalid and abstained answers counted separately"
+  }
+}

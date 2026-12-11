@@ -1,0 +1,18 @@
+{
+  "source": "data/qa/gold_retrieval.jsonl",
+  "source_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+  "dev": "data/qa/dev_no_article_numbers_20261203.jsonl",
+  "dev_sha256": "3422309f5c9a006c792b3558ee9cabb912e44a907fc93cae5f3062ec62b6c0da",
+  "removed_dev_ids": [
+    "gold_cross_0381",
+    "gold_cross_0382",
+    "gold_cross_0383",
+    "gold_cross_0384",
+    "gold_cross_0385"
+  ],
+  "matching": "NFC, casefold, and collapsed whitespace exact match",
+  "original_dev": 100,
+  "rewritten_dev": 95,
+  "frozen_test": 300,
+  "dev_test_overlap": 0
+}

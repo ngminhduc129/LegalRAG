@@ -1,0 +1,59 @@
+{
+  "run_id": "gen_qwen_clause_heldout_20261205_105900_7ae97d",
+  "generator": "Qwen/Qwen2.5-7B-Instruct",
+  "verifier": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "device": "Tesla T4",
+  "retrieval": {
+    "holdout": {
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "qa_sha256": "37d7e3953fc7c3a7ee0ca96361b371e2516dde206a72eea83eb9e7410ddf4f84",
+      "existing_index_sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0",
+      "additional_embeddings_sha256": "10bc99f5731213a02dedaa2e47cca8fc3b99d0313cb3d4d17b99861b8ddfb7ef",
+      "combined_corpus_fingerprint": "698ee73f650611200fc5567d9e72790eeb6906ccca5dd09a95cc882a07470346",
+      "old_chunk_count": 4938,
+      "old_eligible_corpus_fingerprint": "aa5125b1d4af90240ac8b2d40b73461df9620ecffd09eeafdb69817e4c816263",
+      "new_chunk_count": 399,
+      "top_k": 5,
+      "scoring": "cosine similarity of normalized dense vectors",
+      "embedding_settings": {
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "model": "BAAI/bge-m3",
+        "device": "cpu",
+        "max_length": 512,
+        "eligible_chunks": 399,
+        "oversize_averaged_chunks": 4,
+        "ordinary_metadata_prefix": "chapter section article article_title clause point",
+        "headers_cleaned": 76,
+        "packages": {
+          "torch": "2.14.1+cpu",
+          "transformers": "5.20.2",
+          "sentence-transformers": "6.1.0",
+          "numpy": "2.3.5"
+        },
+        "parsed_source_sha256": "bcfb4c50646d1a73d09eeb99519b9a9c02689591979c6c9485c611687b3d9013",
+        "embeddings_sha256": "10bc99f5731213a02dedaa2e47cca8fc3b99d0313cb3d4d17b99861b8ddfb7ef"
+      }
+    }
+  },
+  "top_k": 5,
+  "seed": 42,
+  "generator_batch_size": 4,
+  "context_policy": "prepend_validated_clause_intro",
+  "max_new_tokens": 512,
+  "sampling": false,
+  "quantization": "bitsandbytes NF4 4-bit double quant; FP16 computation",
+  "prompt": "Bạn là trợ lý đọc tài liệu pháp luật lao động Việt Nam. Chỉ dùng nội dung các nguồn được đưa ra. Không suy đoán tình trạng hiệu lực. Trả về đúng một đối tượng JSON tiếng Việt với khóa claims là một danh sách. Mỗi phần tử có khóa text là một nhận định ngắn trực tiếp trả lời câu hỏi, source là mã nguồn như S1, document_id là đúng mã văn bản của nguồn đó, quote là một câu ngắn trích nguyên văn từ phần nội dung hỗ trợ toàn bộ nhận định. Mỗi nhận định ghi đúng một mã nguồn S1–S5 và chép document_id từ tiêu đề nguồn đó. Trả lời ngay ý được hỏi, gồm đúng thời hạn, mức tiền hoặc đối tượng nếu câu hỏi yêu cầu. Giữ điều kiện, ngoại lệ và đơn vị quyết định câu trả lời. Bỏ nhận định ngoài phạm vi câu hỏi. Không viết tên điều khoản trong text vì hệ thống sẽ gắn trích dẫn. Tối đa ba nhận định. Nếu nguồn thiếu căn cứ, trả về {\"claims\":[]} và không suy diễn.",
+  "input_sha256": "3fcd9dd2f88110ac85b8449b909e3a47f07b0637c1a19060f847b202e1651fb3",
+  "semantic_threshold": 0.8,
+  "nli_max_length": 512,
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.23.0",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "sentencepiece": "0.2.3"
+  },
+  "generator_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "nli_revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c"
+}

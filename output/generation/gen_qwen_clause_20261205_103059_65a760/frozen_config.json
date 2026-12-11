@@ -1,0 +1,17 @@
+{
+  "run_id": "gen_qwen_clause_20261205_103059_65a760",
+  "frozen_at_utc": "2026-12-05T10:56:25.496977+00:00",
+  "dev_config_sha256": "1eed09f6a4f2055e091fad5a162e4db6f32c41221c422207152fc08d1a85449f",
+  "dev_metrics_sha256": "ce6a05bca5c6d84dbd7cf56aeef72a09b681728436268bbcf7ab084724b51a35",
+  "dev_comparison_sha256": "48653801bd469717922a5e89768c9f48e0cd3aff3401ce949d5d0a879a34a3a7",
+  "holdout_input_sha256": "f233a8d489dc1fee558c316f39f2cc75485266ddc460fb5428e94864e6e05238",
+  "holdout_qa_sha256": "37d7e3953fc7c3a7ee0ca96361b371e2516dde206a72eea83eb9e7410ddf4f84",
+  "holdout_reference_pdf_sha256": {
+    "nd_158_2025_congbao.pdf": "8510dd44ff77c794399b8bec9a228c0a4e6c7af671ea5367b597c04e2bce803f",
+    "nd_293_2025_congbao.pdf": "8ebf219debf9224796c98670d1eb5b8e5757d8ed74590c45ff5eab0dfc4fdbd0"
+  },
+  "original_test_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+  "candidate": "Prepend the validated clause_intro through the point parent_id inside the same source slot, keeping all ranked point IDs fixed. No sibling expansion or OCR changes.",
+  "decision": "Freeze the sole candidate as designed and evaluate both arms once on the prewritten document holdout. Dev coverage improved, while some cases still fail and malformed corpus parent pointers remain a risk. Evaluate holdout without altering rankings, prompts, query set or parent policy.",
+  "manual_criteria": "A valid parsed answer must address the question and retain material conditions, and the cited S slot as actually shown must support the response. Count partial and invalid separately. Inspect all questions and compare on subset premarked for clause-intro context."
+}

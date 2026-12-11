@@ -1,0 +1,207 @@
+{
+  "split": "holdout",
+  "control": {
+    "baseline": {
+      "questions": 24,
+      "outcomes": {
+        "answered": 14,
+        "abstained": 9,
+        "invalid_json": 1
+      },
+      "parsed_claims": 26,
+      "claims_with_automated_support": 6,
+      "claims_need_review": 3,
+      "claim_status": {
+        "wrong_document": 12,
+        "quote_unverified": 4,
+        "needs_review": 3,
+        "automated_support": 6,
+        "automated_contradiction": 1
+      },
+      "questions_with_automated_support": 4,
+      "claims_with_verified_quote": 10,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 24,
+      "outcomes": {
+        "invalid_json": 1,
+        "answered": 11,
+        "abstained": 12
+      },
+      "parsed_claims": 21,
+      "claims_with_automated_support": 5,
+      "claims_need_review": 2,
+      "claim_status": {
+        "wrong_document": 9,
+        "quote_unverified": 5,
+        "needs_review": 2,
+        "automated_support": 5
+      },
+      "questions_with_automated_support": 4,
+      "claims_with_verified_quote": 7,
+      "verified_quotes_using_clause_intro": 1,
+      "automatically_supported_claims_using_clause_intro": 1
+    },
+    "gained_support_ids": [
+      "heldout_158_05"
+    ],
+    "lost_support_ids": [
+      "heldout_293_11"
+    ],
+    "same_raw_text_count": 7
+  },
+  "expanded_context": {
+    "baseline": {
+      "questions": 22,
+      "outcomes": {
+        "answered": 13,
+        "abstained": 8,
+        "invalid_json": 1
+      },
+      "parsed_claims": 24,
+      "claims_with_automated_support": 5,
+      "claims_need_review": 2,
+      "claim_status": {
+        "wrong_document": 12,
+        "quote_unverified": 4,
+        "needs_review": 2,
+        "automated_support": 5,
+        "automated_contradiction": 1
+      },
+      "questions_with_automated_support": 3,
+      "claims_with_verified_quote": 8,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 22,
+      "outcomes": {
+        "invalid_json": 1,
+        "answered": 10,
+        "abstained": 11
+      },
+      "parsed_claims": 19,
+      "claims_with_automated_support": 5,
+      "claims_need_review": 1,
+      "claim_status": {
+        "wrong_document": 9,
+        "quote_unverified": 4,
+        "needs_review": 1,
+        "automated_support": 5
+      },
+      "questions_with_automated_support": 4,
+      "claims_with_verified_quote": 6,
+      "verified_quotes_using_clause_intro": 1,
+      "automatically_supported_claims_using_clause_intro": 1
+    },
+    "gained_support_ids": [
+      "heldout_158_05"
+    ],
+    "lost_support_ids": [],
+    "same_raw_text_count": 6
+  },
+  "identical_context": {
+    "baseline": {
+      "questions": 2,
+      "outcomes": {
+        "abstained": 1,
+        "answered": 1
+      },
+      "parsed_claims": 2,
+      "claims_with_automated_support": 1,
+      "claims_need_review": 1,
+      "claim_status": {
+        "needs_review": 1,
+        "automated_support": 1
+      },
+      "questions_with_automated_support": 1,
+      "claims_with_verified_quote": 2,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 2,
+      "outcomes": {
+        "abstained": 1,
+        "answered": 1
+      },
+      "parsed_claims": 2,
+      "claims_with_automated_support": 0,
+      "claims_need_review": 1,
+      "claim_status": {
+        "needs_review": 1,
+        "quote_unverified": 1
+      },
+      "questions_with_automated_support": 0,
+      "claims_with_verified_quote": 1,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "gained_support_ids": [],
+    "lost_support_ids": [
+      "heldout_293_11"
+    ],
+    "same_raw_text_count": 1
+  },
+  "archive_sha256": "61d1d2f1a0cccadd979748698a438879a3bc798b55aac7d47762e9b881c320c1",
+  "same_ranking_confirmed": true,
+  "same_prompt_and_model_confirmed": true,
+  "questions_probing_clause_intro": {
+    "baseline": {
+      "questions": 10,
+      "outcomes": {
+        "answered": 6,
+        "abstained": 4
+      },
+      "parsed_claims": 12,
+      "claims_with_automated_support": 2,
+      "claims_need_review": 1,
+      "claim_status": {
+        "wrong_document": 6,
+        "quote_unverified": 2,
+        "needs_review": 1,
+        "automated_contradiction": 1,
+        "automated_support": 2
+      },
+      "questions_with_automated_support": 1,
+      "claims_with_verified_quote": 4,
+      "verified_quotes_using_clause_intro": 0,
+      "automatically_supported_claims_using_clause_intro": 0
+    },
+    "parent": {
+      "questions": 10,
+      "outcomes": {
+        "invalid_json": 1,
+        "abstained": 5,
+        "answered": 4
+      },
+      "parsed_claims": 8,
+      "claims_with_automated_support": 3,
+      "claims_need_review": 0,
+      "claim_status": {
+        "wrong_document": 4,
+        "automated_support": 3,
+        "quote_unverified": 1
+      },
+      "questions_with_automated_support": 2,
+      "claims_with_verified_quote": 3,
+      "verified_quotes_using_clause_intro": 1,
+      "automatically_supported_claims_using_clause_intro": 1
+    },
+    "gained_support_ids": [
+      "heldout_158_05"
+    ],
+    "lost_support_ids": [],
+    "same_raw_text_count": 3
+  },
+  "retrieval": {
+    "gold_document_top5": 23,
+    "gold_article_top5": 22,
+    "gold_clause_top5": 22,
+    "exact_gold_chunk_top5": 22,
+    "exact_parent_added_for_gold_point": 13,
+    "context_changes": 22
+  }
+}

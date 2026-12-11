@@ -1,0 +1,13 @@
+{
+  "source_raw_run": "output\\ocr_raw_docx_1795789670765",
+  "sha256_config": "15b466edba5c38defc8583c14e26fbb5b8b6586291129e11f44e84ffe28491c0",
+  "normalization": "NFC, collapse whitespace, case-insensitive label detection. Start of paragraph/manual line in Word vs OCR line. Exclude clauses before an article and points without a clause. Stop at first recognized recipients or standalone appendix heading after first article.",
+  "patterns": [
+    "^chương\\s+([ivxlcdm]+|\\d+)\\b",
+    "^mục\\s+(\\d+[a-zđ]?)\\b",
+    "^điều\\s+(\\d+[a-zđ]?)\\s*\\.(?=\\s|$)",
+    "^(\\d+[a-zđ]?)\\s*\\.(?=\\s|$)",
+    "^([a-zđ])\\s*\\)(?=\\s|$)"
+  ],
+  "matching": "Exact ordered longest common subsequence within a document. Strict: label, all five ancestor slots up to level, and order. Label-only: level, label, order. Repeated markers count once per occurrence; main text only to detected cutoff. No legal chunker or parser."
+}

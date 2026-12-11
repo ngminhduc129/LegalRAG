@@ -1,0 +1,3133 @@
+{
+  "queries": 95,
+  "without_supported_claim": 53,
+  "article_hit_but_without_supported_claim": 39,
+  "outcomes": {
+    "invalid_json": 9,
+    "abstained": 7,
+    "answered": 23
+  },
+  "claim_statuses": {
+    "quote_unverified": 20,
+    "needs_review": 8,
+    "wrong_document": 14,
+    "automated_contradiction": 1
+  },
+  "cases": [
+    {
+      "query_id": "gold_labor_code_2019_0012",
+      "question": "Tổ chức đại diện người lao động tại cơ sở có quyền đứng ra tổ chức và lãnh đạo đình công không?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "178",
+          "clause": "5"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_178_5_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 178",
+          "clause": "5",
+          "score": 0.7282236218452454
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_203_2_none_clause_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 203",
+          "clause": "2",
+          "score": 0.7204306125640869
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_201_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 201",
+          "clause": "1",
+          "score": 0.7132550477981567
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_204_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 204",
+          "clause": "2",
+          "score": 0.6985461115837097
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_202_4_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 202",
+          "clause": "4",
+          "score": 0.6861741542816162
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công.\",\n      \"source\": \"S2\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công theo quy định tại Điều 198 của Bộ luật này.\"\n    }\n  ]\n}\n```\nLý do: Căn cứ vào Điều 203 của Bộ luật Lao động (S2), tổ chức đại diện người lao động có quyền tổ chức và lãnh đạo đình công."
+    },
+    {
+      "query_id": "gold_labor_code_2019_0020",
+      "question": "Khi hợp đồng có thời hạn đã hết mà người lao động vẫn đi làm, hai bên phải xử lý việc ký hợp đồng mới thế nào?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "20",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_20_2_a_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "2",
+          "score": 0.7115727663040161
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_20_2_none_clause_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "2",
+          "score": 0.7075935006141663
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_20_2_c_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "2",
+          "score": 0.7041179537773132
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_152_2020_điều_2_none_none_article_intro__occ8",
+          "document_id": "nd_152_2020",
+          "article": "Điều 2",
+          "clause": null,
+          "score": 0.6905913352966309
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_162_none_none_article_intro__occ2",
+          "document_id": "nd_145_2020",
+          "article": "Điều 162",
+          "clause": null,
+          "score": 0.6774165630340576
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0021",
+      "question": "Khi xác định số năm được tính trợ cấp thôi việc, những khoảng thời gian nào phải trừ khỏi thời gian đã làm việc thực tế?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "46",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_46_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 46",
+          "clause": "2",
+          "score": 0.7466921806335449
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_145_2020_điều_8_3_none_clause_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "3",
+          "score": 0.7306002974510193
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_8_3_c_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "3",
+          "score": 0.7226830720901489
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_145_2020_điều_8_4_a_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "4",
+          "score": 0.7136964201927185
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_47_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 47",
+          "clause": "2",
+          "score": 0.6921623945236206
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Thời gian làm việc để tính trợ cấp thôi việc, trợ cấp mất việc làm là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Thời gian làm việc để tính trợ cấp thôi việc, trợ cấp mất việc làm là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm.",
+          "chunk_id": "labor_code_2019_điều_46_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 46",
+          "clause": "2",
+          "point": null,
+          "page_start": 20,
+          "page_end": 20,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Thời gian làm việc đề tính trợ cấp thôi việc, trợ cấp mắt việc làm của người lao động được tính theo năm (đủ 12 tháng); trường hợp có tháng lẻ ít hơn hoặc bằng 06 tháng được tính bằng 1/2 năm, trên 06 tháng được tính bằng 1 năm làm việc.",
+          "source": "S3",
+          "cited_document_id": "nd_145_2020",
+          "quote": "Thời gian làm việc đề tính trợ cấp thôi việc, trợ cấp mắt việc làm của người lao động được tính theo năm (đủ 12 tháng); trường hợp có tháng lẻ ít hơn hoặc bằng 06 tháng được tính bằng 1/2 năm, trên 06 tháng được tính bằng 1 năm làm việc.",
+          "chunk_id": "nd_145_2020_điều_8_3_c_point",
+          "actual_document_id": "nd_145_2020",
+          "document_name": "Nghị định 145/2020/NĐ-CP",
+          "document_number": "145/2020/NĐ-CP",
+          "article": "Điều 8",
+          "clause": "3",
+          "point": "c",
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[\n    {\"text\":\"Thời gian làm việc để tính trợ cấp thôi việc, trợ cấp mất việc làm là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Thời gian làm việc để tính trợ cấp thôi việc, trợ cấp mất việc làm là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm.\"},\n    {\"text\":\"Thời gian làm việc đề tính trợ cấp thôi việc, trợ cấp mắt việc làm của người lao động được tính theo năm (đủ 12 tháng); trường hợp có tháng lẻ ít hơn hoặc bằng 06 tháng được tính bằng 1/2 năm, trên 06 tháng được tính bằng 1 năm làm việc.\",\"source\":\"S3\",\"document_id\":\"nd_145_2020\",\"quote\":\"Thời gian làm việc đề tính trợ cấp thôi việc, trợ cấp mắt việc làm của người lao động được tính theo năm (đủ 12 tháng); trường hợp có tháng lẻ ít hơn hoặc bằng 06 tháng được tính bằng 1/2 năm, trên 06 tháng được tính bằng 1 năm làm việc.\"}\n]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0022",
+      "question": "Khi hợp đồng lao động kết thúc, ai chịu chi phí sao và gửi hồ sơ về quá trình làm việc nếu người lao động yêu cầu bản sao?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "needs_review": 1
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "48",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_48_3_b_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 48",
+          "clause": "3",
+          "score": 0.7286050319671631
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_18_4_b_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 18",
+          "clause": "4",
+          "score": 0.6270076036453247
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_14_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 14",
+          "clause": "1",
+          "score": 0.625382125377655
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_48_3_a_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 48",
+          "clause": "3",
+          "score": 0.6215689778327942
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_152_2020_điều_2_none_none_article_intro__occ8",
+          "document_id": "nd_152_2020",
+          "article": "Điều 2",
+          "clause": null,
+          "score": 0.6207617521286011
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người sử dụng lao động chịu chi phí sao và gửi hồ sơ về quá trình làm việc nếu người lao động yêu cầu bản sao.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Chi phí sao, gửi tài liệu do người sử dụng lao động trả.",
+          "chunk_id": "labor_code_2019_điều_48_3_b_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 48",
+          "clause": "3",
+          "point": "b",
+          "page_start": 21,
+          "page_end": 21,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.27760034799575806,
+            "neutral": 0.7221530675888062,
+            "contradiction": 0.0002465513825882226
+          }
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người sử dụng lao động chịu chi phí sao và gửi hồ sơ về quá trình làm việc nếu người lao động yêu cầu bản sao.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Chi phí sao, gửi tài liệu do người sử dụng lao động trả.\"}]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0024",
+      "question": "Khi thuê người dưới 15 tuổi vẫn đang đi học, người sử dụng lao động phải bố trí giờ làm ra sao?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "145",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tt_09_2020_điều_3_2_none_clause",
+          "document_id": "tt_09_2020",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.6990757584571838
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_145_1_b_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 145",
+          "clause": "1",
+          "score": 0.6653574705123901
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tt_09_2020_điều_3_none_none_article_intro",
+          "document_id": "tt_09_2020",
+          "article": "Điều 3",
+          "clause": null,
+          "score": 0.6573244333267212
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_145_1_none_clause_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 145",
+          "clause": "1",
+          "score": 0.6511383056640625
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_145_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 145",
+          "clause": "2",
+          "score": 0.6462955474853516
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi sử dụng người chưa đủ 15 tuổi làm việc.",
+          "source": "S3",
+          "cited_document_id": "09/2020/TT-BLĐTBXH",
+          "quote": "Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi sử dụng người chưa đủ 15 tuổi làm việc, với các quy định cụ thể sau:",
+          "chunk_id": "tt_09_2020_điều_3_none_none_article_intro",
+          "actual_document_id": "tt_09_2020",
+          "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+          "document_number": "09/2020/TT-BLĐTBXH",
+          "article": "Điều 3",
+          "clause": null,
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại khoản 1 Điều 146 của Bộ luật Lao động.",
+          "source": "S1",
+          "cited_document_id": "09/2020/TT-BLĐTBXH",
+          "quote": "Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại khoản 1 Điều 146 của Bộ luật Lao động. Người chưa đủ 15 tuổi vừa làm việc vừa học tập hoặc có nhu cầu học tập thì việc bố trí thời gian làm việc phải đảm bảo không ảnh hưởng đến thời gian học tập của người chưa đủ 15 tuổi.",
+          "chunk_id": "tt_09_2020_điều_3_2_none_clause",
+          "actual_document_id": "tt_09_2020",
+          "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+          "document_number": "09/2020/TT-BLĐTBXH",
+          "article": "Điều 3",
+          "clause": "2",
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi sử dụng người chưa đủ 15 tuổi làm việc.\",\n      \"source\": \"S3\",\n      \"document_id\": \"09/2020/TT-BLĐTBXH\",\n      \"quote\": \"Người sử dụng lao động phải tuân thủ Điều 145 của Bộ luật Lao động khi sử dụng người chưa đủ 15 tuổi làm việc, với các quy định cụ thể sau:\"\n    },\n    {\n      \"text\": \"Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại khoản 1 Điều 146 của Bộ luật Lao động.\",\n      \"source\": \"S1\",\n      \"document_id\": \"09/2020/TT-BLĐTBXH\",\n      \"quote\": \"Bố trí thời giờ làm việc của người chưa đủ 15 tuổi theo quy định tại khoản 1 Điều 146 của Bộ luật Lao động. Người chưa đủ 15 tuổi vừa làm việc vừa học tập hoặc có nhu cầu học tập thì việc bố trí thời gian làm việc phải đảm bảo không ảnh hưởng đến thời gian học tập của người chưa đủ 15 tuổi.\"\n    }\n  ]\n}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0028",
+      "question": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định những nội dung gì về phí thành viên và quản lý tài chính?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "174",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_174_1_g_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 174",
+          "clause": "1",
+          "score": 0.7104050517082214
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_41_3_a_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 41",
+          "clause": "3",
+          "score": 0.6881775259971619
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_12_2022_điều_37_1_a_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 37",
+          "clause": "1",
+          "score": 0.6790084838867188
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_3_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 3",
+          "clause": "3",
+          "score": 0.6748551726341248
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_12_2022_điều_37_2_none_clause_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 37",
+          "clause": "2",
+          "score": 0.6748260855674744
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định về phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản, tài chính của tổ chức.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản,tài chính của tổ chức.",
+          "chunk_id": "labor_code_2019_điều_174_1_g_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 174",
+          "clause": "1",
+          "point": "g",
+          "page_start": 65,
+          "page_end": 65,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Điều lệ của tổ chức đại diện người lao động tại cơ sở phải quy định về phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản, tài chính của tổ chức.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Phí thành viên, nguồn tài sản, tài chính và việc quản lý, sử dụng tài sản,tài chính của tổ chức.\"}]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0029",
+      "question": "Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam có thuộc diện miễn giấy phép lao động không?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "needs_review": 1,
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "154",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_154_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 154",
+          "clause": "3",
+          "score": 0.7432754635810852
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_152_2020_điều_7_none_none_article_intro",
+          "document_id": "nd_152_2020",
+          "article": "Điều 7",
+          "clause": null,
+          "score": 0.6714112758636475
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_154_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 154",
+          "clause": "2",
+          "score": 0.6515040397644043
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_154_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 154",
+          "clause": "1",
+          "score": 0.6459000110626221
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_152_2020_điều_7_11_none_clause",
+          "document_id": "nd_152_2020",
+          "article": "Điều 7",
+          "clause": "11",
+          "score": 0.6357962489128113
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam thuộc diện cấp giấy phép lao động.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Là Trưởng văn phòng đại diện, dự án hoặc chịu trách nhiệm chính về hoạt động của tổ chức quốc tế, tổ chức phi chính phủ nước ngoài tại Việt Nam.",
+          "chunk_id": "labor_code_2019_điều_154_3_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 154",
+          "clause": "3",
+          "point": null,
+          "page_start": 59,
+          "page_end": 59,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.0009523914195597172,
+            "neutral": 0.9985448122024536,
+            "contradiction": 0.0005028562154620886
+          }
+        },
+        {
+          "text": "Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam không thuộc diện cấp giấy phép lao động nếu họ không đáp ứng các điều kiện khác trong Nghị định 152/2020/NĐ-CP.",
+          "source": "S2",
+          "cited_document_id": "nd_152_2020",
+          "quote": "Người lao động nước ngoài không thuộc diện cấp giây phép lao động:",
+          "chunk_id": "nd_152_2020_điều_7_none_none_article_intro",
+          "actual_document_id": "nd_152_2020",
+          "document_name": "Nghị định 152/2020/NĐ-CP",
+          "document_number": "152/2020/NĐ-CP",
+          "article": "Điều 7",
+          "clause": null,
+          "point": null,
+          "page_start": 8,
+          "page_end": 8,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam thuộc diện cấp giấy phép lao động.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Là Trưởng văn phòng đại diện, dự án hoặc chịu trách nhiệm chính về hoạt động của tổ chức quốc tế, tổ chức phi chính phủ nước ngoài tại Việt Nam.\"},{\"text\":\"Người nước ngoài đứng đầu văn phòng đại diện của một tổ chức phi chính phủ nước ngoài tại Việt Nam không thuộc diện cấp giấy phép lao động nếu họ không đáp ứng các điều kiện khác trong Nghị định 152/2020/NĐ-CP.\",\"source\":\"S2\",\"document_id\":\"nd_152_2020\",\"quote\":\"Người lao động nước ngoài không thuộc diện cấp giây phép lao động:\"}]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0031",
+      "question": "Người làm việc hưởng lương khoán phải thực hiện công việc trong nhiều tháng được nhận tiền trong thời gian làm việc như thế nào?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "97",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_97_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 97",
+          "clause": "3",
+          "score": 0.7132137417793274
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_145_2020_điều_54_none_none_article_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 54",
+          "clause": null,
+          "score": 0.6656188368797302
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_97_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 97",
+          "clause": "2",
+          "score": 0.6165938377380371
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_97_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 97",
+          "clause": "1",
+          "score": 0.616216778755188
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_96_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 96",
+          "clause": "1",
+          "score": 0.5973141193389893
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người làm việc hưởng lương khoán được tạm ứng tiền lương theo khối lượng công việc đã làm trong tháng.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "...hằng tháng được tạm ứng tiền lương theo khối lượng công việc đã làm trong tháng.",
+          "chunk_id": "labor_code_2019_điều_97_3_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 97",
+          "clause": "3",
+          "point": null,
+          "page_start": 38,
+          "page_end": 38,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Người lao động hưởng lương theo tháng được trả một tháng một lần hoặc nửa tháng một lần, thời điểm trả lương do hai bên thỏa thuận.",
+          "source": "S3",
+          "cited_document_id": "labor_code_2019",
+          "quote": "...Người lao động hưởng lương theo tháng được trả một tháng một lần hoặc nửa tháng một lần. Thời điểm trả lương do hai bên thỏa thuận...",
+          "chunk_id": "labor_code_2019_điều_97_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 97",
+          "clause": "2",
+          "point": null,
+          "page_start": 38,
+          "page_end": 38,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người làm việc hưởng lương khoán được tạm ứng tiền lương theo khối lượng công việc đã làm trong tháng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"...hằng tháng được tạm ứng tiền lương theo khối lượng công việc đã làm trong tháng.\"},{\"text\":\"Người lao động hưởng lương theo tháng được trả một tháng một lần hoặc nửa tháng một lần, thời điểm trả lương do hai bên thỏa thuận.\",\"source\":\"S3\",\"document_id\":\"labor_code_2019\",\"quote\":\"...Người lao động hưởng lương theo tháng được trả một tháng một lần hoặc nửa tháng một lần. Thời điểm trả lương do hai bên thỏa thuận...\"}]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0032",
+      "question": "Bộ luật Lao động giao cho cơ quan nào quy định chi tiết về trợ cấp thôi việc?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "46",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_46_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 46",
+          "clause": "1",
+          "score": 0.6938434839248657
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_145_2020_điều_8_none_none_article_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": null,
+          "score": 0.6929230093955994
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tt_10_2020_điều_12_3_none_clause",
+          "document_id": "tt_10_2020",
+          "article": "Điều 12",
+          "clause": "3",
+          "score": 0.682956874370575
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_145_2020_điều_8_3_a_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 8",
+          "clause": "3",
+          "score": 0.6695202589035034
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_46_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 46",
+          "clause": "2",
+          "score": 0.6656405329704285
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0035",
+      "question": "Nếu người lao động thuê lại vi phạm kỷ luật, bên thuê lại phải gửi gì cho doanh nghiệp cho thuê để doanh nghiệp xem xét xử lý?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "57",
+          "clause": "6"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_57_6_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 57",
+          "clause": "6",
+          "score": 0.742832601070404
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_56_6_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 56",
+          "clause": "6",
+          "score": 0.7326298952102661
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_31_2_none_clause",
+          "document_id": "nd_145_2020",
+          "article": "Điều 31",
+          "clause": "2",
+          "score": 0.721235990524292
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_12_2022_điều_13_4_none_clause_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 13",
+          "clause": "4",
+          "score": 0.7037742137908936
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_19_none_none_article_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 19",
+          "clause": null,
+          "score": 0.7028228044509888
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Bên thuê lại phải gửi cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Cung cấp cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật.",
+          "chunk_id": "labor_code_2019_điều_57_6_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 57",
+          "clause": "6",
+          "point": null,
+          "page_start": 24,
+          "page_end": 24,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[\n{\"text\":\"Bên thuê lại phải gửi cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Cung cấp cho doanh nghiệp cho thuê lại lao động chứng cứ về hành vi vi phạm kỷ luật lao động của người lao động thuê lại để xem xét xử lý kỷ luật.\"}\n]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0036",
+      "question": "Các bên có thể yêu cầu cơ quan nào giải quyết tranh chấp lao động cá nhân khi đã hết hạn mà ban trọng tài chưa được thành lập hoặc chưa ra quyết định?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "189",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_189_4_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 189",
+          "clause": "4",
+          "score": 0.7620304226875305
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_193_5_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 193",
+          "clause": "5",
+          "score": 0.7487106919288635
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_193_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 193",
+          "clause": "1",
+          "score": 0.7050575017929077
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_189_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 189",
+          "clause": "1",
+          "score": 0.7002630829811096
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_189_5_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 189",
+          "clause": "5",
+          "score": 0.6963458061218262
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Các bên có quyền yêu cầu Tòa án giải quyết tranh chấp lao động cá nhân khi đã hết hạn mà ban trọng tài chưa được thành lập hoặc chưa ra quyết định.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Khi hết thời hạn quy định tại khoản 2 Điều này mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều này mà Ban trọng tài lao động không ra quyết định giải quyết tranh chấp thì các bên có quyền yêu cầu Tòa án giải quyết.",
+          "chunk_id": "labor_code_2019_điều_189_4_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 189",
+          "clause": "4",
+          "point": null,
+          "page_start": 73,
+          "page_end": 73,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Các bên có quyền yêu cầu Tòa án giải quyết tranh chấp lao động cá nhân khi đã hết hạn mà ban trọng tài chưa được thành lập hoặc chưa ra quyết định.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Khi hết thời hạn quy định tại khoản 2 Điều này mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều này mà Ban trọng tài lao động không ra quyết định giải quyết tranh chấp thì các bên có quyền yêu cầu Tòa án giải quyết.\"\n    }\n  ]\n}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0037",
+      "question": "Bên nào có quyền yêu cầu Tòa án tuyên một cuộc đình công là hợp pháp?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "203",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_203_2_b_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 203",
+          "clause": "2",
+          "score": 0.7519049644470215
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_203_3_c_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 203",
+          "clause": "3",
+          "score": 0.7319092154502869
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_217_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 217",
+          "clause": "2",
+          "score": 0.6633090972900391
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_198_none_none_article_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 198",
+          "clause": null,
+          "score": 0.659999668598175
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_197_4_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 197",
+          "clause": "4",
+          "score": 0.6534041166305542
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tòa án có quyền tuyên một cuộc đình công là hợp pháp.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Yêu cầu Tòa án tuyên bố cuộc đình công là hợp pháp.\"},{\"text\":\"Người sử dụng lao động cũng có quyền yêu cầu Tòa án tuyên một cuộc đình công là bất hợp pháp.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Yêu cầu Tòa án tuyên bố cuộc đình công là bất hợp pháp.\"}]}\\uduikai{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0038",
+      "question": "Một người làm việc theo thỏa thuận, được trả lương và chịu sự quản lý của bên thuê thì được xác định là người lao động theo tiêu chí nào?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "3",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_3_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.6596453189849854
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_13_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 13",
+          "clause": "1",
+          "score": 0.6529239416122437
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_14_none_none_article_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 14",
+          "clause": null,
+          "score": 0.6385831832885742
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_95_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 95",
+          "clause": "1",
+          "score": 0.6353872418403625
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_162_2_none_clause",
+          "document_id": "nd_145_2020",
+          "article": "Điều 162",
+          "clause": "2",
+          "score": 0.6345362663269043
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Theo tiêu chí quản lý và trả lương, một người được xác định là người lao động.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.\"},{\"text\":\"Người lao động cũng cần được doanh nghiệp thuê mướn và giao kết hợp đồng lao động.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.\"}]}\\udu{1}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0040",
+      "question": "Nếu hai bên đồng thuận đưa tranh chấp lao động cá nhân ra trọng tài, họ có thể yêu cầu cơ quan nào giải quyết?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "189",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_189_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 189",
+          "clause": "1",
+          "score": 0.7413662672042847
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_181_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 181",
+          "clause": "3",
+          "score": 0.7086423635482788
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_193_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 193",
+          "clause": "1",
+          "score": 0.6856447458267212
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_145_2020_điều_101_4_c_point__occ2",
+          "document_id": "nd_145_2020",
+          "article": "Điều 101",
+          "clause": "4",
+          "score": 0.6827785968780518
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_197_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 197",
+          "clause": "1",
+          "score": 0.6787732839584351
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Hội đồng trọng tài lao động giải quyết tranh chấp",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Khi có yêu cầu, cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân là đầu mối tiếp nhận yêu cầu giải quyết tranh chấp lao động và có trách nhiệm phân loại, hướng dẫn, hỗ trợ, giúp đỡ các bên trong giải quyết tranh chấp lao động.",
+          "chunk_id": "labor_code_2019_điều_189_1_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 189",
+          "clause": "1",
+          "point": null,
+          "page_start": 73,
+          "page_end": 73,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Hội đồng trọng tài lao động giải quyết tranh chấp\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Khi có yêu cầu, cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân là đầu mối tiếp nhận yêu cầu giải quyết tranh chấp lao động và có trách nhiệm phân loại, hướng dẫn, hỗ trợ, giúp đỡ các bên trong giải quyết tranh chấp lao động.\"\n    }\n  ]\n}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0042",
+      "question": "Bộ luật Lao động giao cho cơ quan nào hướng dẫn chi tiết về tuổi nghỉ hưu?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "169",
+          "clause": "5"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_135_2020_none_none_none_preamble",
+          "document_id": "nd_135_2020",
+          "article": null,
+          "clause": null,
+          "score": 0.6991553902626038
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tt_19_2021_none_none_none_preamble",
+          "document_id": "tt_19_2021",
+          "article": null,
+          "clause": null,
+          "score": 0.6685247421264648
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_169_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 169",
+          "clause": "2",
+          "score": 0.6502090692520142
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tt_19_2021_điều_5_3_none_clause",
+          "document_id": "tt_19_2021",
+          "article": "Điều 5",
+          "clause": "3",
+          "score": 0.6496413350105286
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_169_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 169",
+          "clause": "3",
+          "score": 0.6453412771224976
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0044",
+      "question": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng có thuộc các trường hợp chấm dứt hợp đồng lao động theo Bộ luật Lao động không?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "needs_review": 2
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "34",
+          "clause": "10"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_34_10_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 34",
+          "clause": "10",
+          "score": 0.7488211393356323
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_34_9_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 34",
+          "clause": "9",
+          "score": 0.7391528487205505
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_36_1_none_clause_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 36",
+          "clause": "1",
+          "score": 0.7368853092193604
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_36_1_e_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 36",
+          "clause": "1",
+          "score": 0.7364776730537415
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_162_none_none_article_intro__occ2",
+          "document_id": "nd_145_2020",
+          "article": "Điều 162",
+          "clause": null,
+          "score": 0.7364565134048462
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Việc người sử dụng lao động đơn phương kết thúc hợp đồng lao động được quy định tại Điều 36 của Bộ luật Lao động.",
+          "source": "S3",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:",
+          "chunk_id": "labor_code_2019_điều_36_1_none_clause_intro",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 36",
+          "clause": "1",
+          "point": null,
+          "page_start": 15,
+          "page_end": 15,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.0002467008016537875,
+            "neutral": 0.9993065595626831,
+            "contradiction": 0.000446717458544299
+          }
+        },
+        {
+          "text": "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên là một trong những lý do cho phép người sử dụng lao động đơn phương chấm dứt hợp đồng lao động.",
+          "source": "S4",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;",
+          "chunk_id": "labor_code_2019_điều_36_1_e_point",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 36",
+          "clause": "1",
+          "point": "e",
+          "page_start": 16,
+          "page_end": 16,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.007114517502486706,
+            "neutral": 0.9919151067733765,
+            "contradiction": 0.0009703970863483846
+          }
+        }
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Việc người sử dụng lao động đơn phương kết thúc hợp đồng lao động được quy định tại Điều 36 của Bộ luật Lao động.\",\n      \"source\": \"S3\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong trường hợp sau đây:\"\n    },\n    {\n      \"text\": \"Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên là một trong những lý do cho phép người sử dụng lao động đơn phương chấm dứt hợp đồng lao động.\",\n      \"source\": \"S4\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;\"\n    }\n  ]\n}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0049",
+      "question": "Hợp đồng lao động mà hai bên xác định trước ngày hết hiệu lực được gọi là gì và có thể kéo dài tối đa bao lâu?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "20",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_20_1_b_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "1",
+          "score": 0.6727498769760132
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_23_none_none_article_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 23",
+          "clause": null,
+          "score": 0.629506528377533
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_20_2_a_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "2",
+          "score": 0.6229877471923828
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_20_2_c_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "2",
+          "score": 0.6199166178703308
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_20_2_b_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 20",
+          "clause": "2",
+          "score": 0.6183273196220398
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\"},{\"text\":\"Hợp đồng lao động xác định thời hạn có thể kéo dài tối đa 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\",\"source\":\"S1\",\"document_id\":\"labor_code_2019\",\"quote\":\"Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\"}]}\\udu{已根据提供的信息，合同期限合同可以最长持续36个月。}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0053",
+      "question": "Khi hòa giải tranh chấp lao động tập thể về lợi ích không thành hoặc hòa giải viên không tiến hành đúng hạn, bên người lao động có thể bắt đầu thủ tục đình công không?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "199",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_145_2020_điều_107_2_b_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 107",
+          "clause": "2",
+          "score": 0.7605853080749512
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_197_4_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 197",
+          "clause": "4",
+          "score": 0.7428329586982727
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_199_1_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 199",
+          "clause": "1",
+          "score": 0.7362819910049438
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_145_2020_điều_107_3_b_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 107",
+          "clause": "3",
+          "score": 0.7355042099952698
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_107_4_c_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 107",
+          "clause": "4",
+          "score": 0.7324723601341248
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Khi hòa giải tranh chấp lao động tập thể về lợi ích không thành hoặc hòa giải viên không tiến hành đúng hạn, bên người lao động có thể yêu cầu Hội đồng trọng tài lao động giải quyết.",
+          "source": "S1",
+          "cited_document_id": "nd_145_2020",
+          "quote": "Tranh chấp lao động tập thể về lợi ích phải được giải quyết thông qua thủ tục hòa giải của hòa giải viên lao động trước khi yêu câu Hội đồng trọng",
+          "chunk_id": "nd_145_2020_điều_107_2_b_point",
+          "actual_document_id": "nd_145_2020",
+          "document_name": "Nghị định 145/2020/NĐ-CP",
+          "document_number": "145/2020/NĐ-CP",
+          "article": "Điều 107",
+          "clause": "2",
+          "point": "b",
+          "page_start": 82,
+          "page_end": 82,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Khi hết thời hạn quy định tại khoản 2 Điều 197 của Bộ luật Lao động mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều 197 của Bộ luật Lao động mà Ban trọng tài không ra quyết định giải quyết tranh chấp, tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.",
+          "source": "S2",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Khi hết thời hạn quy định tại khoản 2 Điều này mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều này mà Ban trọng tai không ra quyết định giải quyết tranh chấp hoặc người sử dụng lao động là bên tranh chấp không thực hiện quyết định giải quyết tranh chấp của Ban trọng tai lao động thì tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.",
+          "chunk_id": "labor_code_2019_điều_197_4_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 197",
+          "clause": "4",
+          "point": null,
+          "page_start": 76,
+          "page_end": 77,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Khi hòa giải tranh chấp lao động tập thể về lợi ích không thành hoặc hòa giải viên không tiến hành đúng hạn, bên người lao động có thể yêu cầu Hội đồng trọng tài lao động giải quyết.\",\"source\":\"S1\",\"document_id\":\"nd_145_2020\",\"quote\":\"Tranh chấp lao động tập thể về lợi ích phải được giải quyết thông qua thủ tục hòa giải của hòa giải viên lao động trước khi yêu câu Hội đồng trọng\"},{\"text\":\"Khi hết thời hạn quy định tại khoản 2 Điều 197 của Bộ luật Lao động mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều 197 của Bộ luật Lao động mà Ban trọng tài không ra quyết định giải quyết tranh chấp, tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.\",\"source\":\"S2\",\"document_id\":\"labor_code_2019\",\"quote\":\"Khi hết thời hạn quy định tại khoản 2 Điều này mà Ban trọng tài lao động không được thành lập hoặc hết thời hạn quy định tại khoản 3 Điều này mà Ban trọng tai không ra quyết định giải quyết tranh chấp hoặc người sử dụng lao động là bên tranh chấp không thực hiện quyết định giải quyết tranh chấp của Ban trọng tai lao động thì tổ chức đại diện người lao động là bên tranh chấp có quyền tiến hành thủ tục quy định tại các điều 200, 201 và 202 của Bộ luật này để đình công.\"}]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0054",
+      "question": "Nếu hết thời hạn thương lượng mà các bên vẫn chưa đạt thỏa thuận, trường hợp đó được xác định là thương lượng tập thể không thành không?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "71",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_71_1_c_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 71",
+          "clause": "1",
+          "score": 0.7451139688491821
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_71_1_b_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 71",
+          "clause": "1",
+          "score": 0.7079784274101257
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_71_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 71",
+          "clause": "2",
+          "score": 0.7071707248687744
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_71_1_a_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 71",
+          "clause": "1",
+          "score": 0.6556751728057861
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tt_10_2020_điều_6_3_none_clause",
+          "document_id": "tt_10_2020",
+          "article": "Điều 6",
+          "clause": "3",
+          "score": 0.6494682431221008
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Nếu hết thời hạn thương lượng mà các bên vẫn chưa đạt thỏa thuận, trường hợp đó được xác định là thương lượng tập体不擅长英语，让我用中文回答：\n\n根据提供的信息，如果在规定的时间内未能达成协议，则被视为集体谈判失败。具体来说：\n\n- 根据S1和S2，如果在规定时间内没有达成协议，这将被视为集体谈判未成功。\n- 根据S3，此时应按照劳动法的规定解决劳资纠纷。\n\n因此，可以得出结论：如果在规定时间内未能达成协议，这将被视为集体谈判未成功。\"}]}"
+    },
+    {
+      "query_id": "gold_labor_code_2019_0057",
+      "question": "Sau khi nhận được yêu cầu giải quyết tranh chấp lao động cá nhân, ban trọng tài phải được thành lập trong thời hạn bao lâu?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 3
+      },
+      "relevant": [
+        {
+          "document_id": "labor_code_2019",
+          "article": "189",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_code_2019_điều_189_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 189",
+          "clause": "2",
+          "score": 0.8209919929504395
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_189_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 189",
+          "clause": "3",
+          "score": 0.809288740158081
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_193_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 193",
+          "clause": "2",
+          "score": 0.8007036447525024
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_197_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 197",
+          "clause": "2",
+          "score": 0.7973883152008057
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_193_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 193",
+          "clause": "3",
+          "score": 0.7820019125938416
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Ban trọng tài lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.",
+          "source": "S1",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp.",
+          "chunk_id": "labor_code_2019_điều_189_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 189",
+          "clause": "2",
+          "point": null,
+          "page_start": 73,
+          "page_end": 73,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Ban trọng tai lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.",
+          "source": "S3",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp.",
+          "chunk_id": "labor_code_2019_điều_193_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 193",
+          "clause": "2",
+          "point": null,
+          "page_start": 74,
+          "page_end": 74,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Ban trọng tai lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.",
+          "source": "S4",
+          "cited_document_id": "labor_code_2019",
+          "quote": "Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp.",
+          "chunk_id": "labor_code_2019_điều_197_2_none_clause",
+          "actual_document_id": "labor_code_2019",
+          "document_name": "Bộ luật Lao động",
+          "document_number": "125/VBHN-VPQH",
+          "article": "Điều 197",
+          "clause": "2",
+          "point": null,
+          "page_start": 76,
+          "page_end": 76,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Ban trọng tài lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.\",\n      \"source\": \"S1\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp.\"\n    },\n    {\n      \"text\": \"Ban trọng tai lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.\",\n      \"source\": \"S3\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp.\"\n    },\n    {\n      \"text\": \"Ban trọng tai lao động phải được thành lập trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp.\",\n      \"source\": \"S4\",\n      \"document_id\": \"labor_code_2019\",\n      \"quote\": \"Trong thời hạn 07 ngày làm việc kể từ ngày nhận được yêu cầu giải quyết tranh chấp theo quy định tại khoản 1 Điều này, Ban trọng tai lao động phải được thành lập để giải quyết tranh chấp.\"\n    }\n  ]\n}"
+    },
+    {
+      "query_id": "gold_nd_10_2024_0259",
+      "question": "Bộ Khoa học và Công nghệ gửi đề xuất xúc tiến đầu tư vào khu công nghệ cao cho cơ quan nào để tổng hợp vào chương trình quốc gia?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      },
+      "relevant": [
+        {
+          "document_id": "nd_10_2024",
+          "article": "42",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_10_2024_điều_42_3_d_point",
+          "document_id": "nd_10_2024",
+          "article": "Điều 42",
+          "clause": "3",
+          "score": 0.6881982684135437
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_10_2024_điều_42_4_none_clause",
+          "document_id": "nd_10_2024",
+          "article": "Điều 42",
+          "clause": "4",
+          "score": 0.6501952409744263
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_10_2024_điều_43_2_b_point",
+          "document_id": "nd_10_2024",
+          "article": "Điều 43",
+          "clause": "2",
+          "score": 0.6375778913497925
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_10_2024_điều_8_1_b_point",
+          "document_id": "nd_10_2024",
+          "article": "Điều 8",
+          "clause": "1",
+          "score": 0.6343969106674194
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_10_2024_điều_29_2_b_point",
+          "document_id": "nd_10_2024",
+          "article": "Điều 29",
+          "clause": "2",
+          "score": 0.6303906440734863
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Bộ Khoa học và Công nghệ gửi đề xuất xúc tiến đầu tư vào khu công nghệ cao cho Bộ Kế hoạch và Đầu tư.",
+          "source": "S1",
+          "cited_document_id": "10/2024/NĐ-CP",
+          "quote": "Đề xuất nội dung về xúc tiến đầu tư vào khu công nghệ cao trong Chương trình xúc tiền đầu tư quốc gia gửi Bộ Kế hoạch và Đầu tư",
+          "chunk_id": "nd_10_2024_điều_42_3_d_point",
+          "actual_document_id": "nd_10_2024",
+          "document_name": "Nghị định 10/2024/NĐ-CP",
+          "document_number": "10/2024/NĐ-CP",
+          "article": "Điều 42",
+          "clause": "3",
+          "point": "d",
+          "page_start": 37,
+          "page_end": 37,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Bộ Khoa học và Công nghệ cũng gửi đề xuất cho Ủy ban nhân dân cấp tỉnh.",
+          "source": "S1",
+          "cited_document_id": "10/2024/NĐ-CP",
+          "quote": "tham gia ý kiến về danh mục dự án thu hút đầu tư vào khu công nghệ cao với Ủy ban nhân dân cấp tỉnh",
+          "chunk_id": "nd_10_2024_điều_42_3_d_point",
+          "actual_document_id": "nd_10_2024",
+          "document_name": "Nghị định 10/2024/NĐ-CP",
+          "document_number": "10/2024/NĐ-CP",
+          "article": "Điều 42",
+          "clause": "3",
+          "point": "d",
+          "page_start": 37,
+          "page_end": 37,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Bộ Khoa học và Công nghệ gửi đề xuất xúc tiến đầu tư vào khu công nghệ cao cho Bộ Kế hoạch và Đầu tư.\",\"source\":\"S1\",\"document_id\":\"10/2024/NĐ-CP\",\"quote\":\"Đề xuất nội dung về xúc tiến đầu tư vào khu công nghệ cao trong Chương trình xúc tiền đầu tư quốc gia gửi Bộ Kế hoạch và Đầu tư\"},{\"text\":\"Bộ Khoa học và Công nghệ cũng gửi đề xuất cho Ủy ban nhân dân cấp tỉnh.\",\"source\":\"S1\",\"document_id\":\"10/2024/NĐ-CP\",\"quote\":\"tham gia ý kiến về danh mục dự án thu hút đầu tư vào khu công nghệ cao với Ủy ban nhân dân cấp tỉnh\"}]}"
+    },
+    {
+      "query_id": "gold_nd_12_2022_0241",
+      "question": "Nếu doanh nghiệp không gia hạn hợp đồng của người đang trong ban lãnh đạo tổ chức đại diện người lao động, biện pháp khắc phục về thời hạn hợp đồng là gì?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 2
+      },
+      "relevant": [
+        {
+          "document_id": "nd_12_2022",
+          "article": "35",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_283_2026_điều_39_4_b_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 39",
+          "clause": "4",
+          "score": 0.7094314098358154
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_12_2022_điều_35_4_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 35",
+          "clause": "4",
+          "score": 0.7001579403877258
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_39_2_d_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 39",
+          "clause": "2",
+          "score": 0.6976109743118286
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_12_2022_điều_4_18_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "18",
+          "score": 0.6846078634262085
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_12_2022_điều_35_2_c_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 35",
+          "clause": "2",
+          "score": 0.6808842420578003
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người sử dụng lao động phải gia hạn hợp đồng lao động đến hết nhiệm kỳ cho người lao động là thành viên ban lãnh đạo tổ chức đại diện người lao động tại cơ sở.",
+          "source": "S1",
+          "cited_document_id": "nd_283_2026",
+          "quote": "Buộc người sử dụng lao động gia hạn hợp đồng lao động, hợp đồnglàm việc đã giao kết đến hết nhiệm kỳ",
+          "chunk_id": "nd_283_2026_điều_39_4_b_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 39",
+          "clause": "4",
+          "point": "b",
+          "page_start": 53,
+          "page_end": 53,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Người sử dụng lao động phải gia hạn hợp đồng lao động đến hết nhiệm kỳ cho người lao động là thành viên ban lãnh đạo tổ chức đại diện người lao động tại cơ sở.",
+          "source": "S2",
+          "cited_document_id": "nd_12_2022",
+          "quote": "Buộc người sử dụng lao động gia hạn hợp đồng lao động đã giao kếtđến hết nhiệm kỳ",
+          "chunk_id": "nd_12_2022_điều_35_4_none_clause",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 35",
+          "clause": "4",
+          "point": null,
+          "page_start": 50,
+          "page_end": 50,
+          "source_status": "repealed",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người sử dụng lao động phải gia hạn hợp đồng lao động đến hết nhiệm kỳ cho người lao động là thành viên ban lãnh đạo tổ chức đại diện người lao động tại cơ sở.\",\"source\":\"S1\",\"document_id\":\"nd_283_2026\",\"quote\":\"Buộc người sử dụng lao động gia hạn hợp đồng lao động, hợp đồnglàm việc đã giao kết đến hết nhiệm kỳ\"},{\"text\":\"Người sử dụng lao động phải gia hạn hợp đồng lao động đến hết nhiệm kỳ cho người lao động là thành viên ban lãnh đạo tổ chức đại diện người lao động tại cơ sở.\",\"source\":\"S2\",\"document_id\":\"nd_12_2022\",\"quote\":\"Buộc người sử dụng lao động gia hạn hợp đồng lao động đã giao kếtđến hết nhiệm kỳ\"}]}"
+    },
+    {
+      "query_id": "gold_nd_12_2022_0246",
+      "question": "Người thuê lao động giúp việc gia đình giữ giấy tờ tùy thân của họ sẽ bị xử phạt thế nào?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "nd_12_2022",
+          "article": "30",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_12_2022_điều_30_3_a_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 30",
+          "clause": "3",
+          "score": 0.7097110152244568
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_12_2022_điều_30_5_c_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 30",
+          "clause": "5",
+          "score": 0.7063298225402832
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_28_3_a_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 28",
+          "clause": "3",
+          "score": 0.7063206434249878
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_283_2026_điều_28_5_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 28",
+          "clause": "5",
+          "score": 0.696777880191803
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_12_2022_điều_4_5_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "5",
+          "score": 0.6770849227905273
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.\",\"source\":\"S2\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho lao động là người giúp việc gia đình\"},{\"text\":\"Người thuê lao động giữ giấy tờ tùy thân của người giúp việc gia đình phải trả lại giấy tờ.\",\"source\":\"S5\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động trả lại giấy tờ tùy thân cho người giúp việc gia đình.\"}]}\\uduikai注释：根据提供的信息，只有在2026年9月10日生效的《283/2026/NĐ-CP》中有提到处罚措施，但该文件尚未生效。因此，选择2022年的法规作为依据。"
+    },
+    {
+      "query_id": "gold_nd_12_2022_0258",
+      "question": "Theo Nghị định 12/2022/NĐ-CP, người sử dụng lao động phải hoàn trả những khoản nào nếu chiếm dụng tiền hưởng bảo hiểm xã hội bắt buộc?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "nd_12_2022",
+          "article": "41",
+          "clause": "7"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_283_2026_điều_48_12_i_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 48",
+          "clause": "12",
+          "score": 0.744422197341919
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_48_10_none_clause",
+          "document_id": "nd_283_2026",
+          "article": "Điều 48",
+          "clause": "10",
+          "score": 0.6978641152381897
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_12_2022_điều_4_46_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "46",
+          "score": 0.6742495894432068
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_12_2022_điều_41_7_b_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 41",
+          "clause": "7",
+          "score": 0.671109676361084
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_12_2022_điều_4_42_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "42",
+          "score": 0.6710583567619324
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\",\"source\":\"S3\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\"},{\"text\":\"Người sử dụng lao động cũng phải hoàn trả khoản tiền lãi của số tiền này\",\"source\":\"S3\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"khoản tiền lãi của sô tiên này.\"}]}\\uduikai{\"claims\":[{\"text\":\"Người sử dụng lao động phải hoàn trả số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\",\"source\":\"S4\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động hoàn trả cho người lao động số tiền hưởng bảo hiểm xã hội bắt buộc đã chiếm dụng của người lao động\"},{\"text\":\"Người sử dụng lao động cũng phải hoàn trả khoản tiền lãi của số tiền này\",\"source\":\"S4\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"khoản tiền lãi của sô tiên này.\"}]}"
+    },
+    {
+      "query_id": "gold_nd_145_2020_0252",
+      "question": "Số ngày nghỉ hằng năm được tính thế nào cho người bắt đầu làm việc khi tháng đó chỉ làm một phần thời gian?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 1
+      },
+      "relevant": [
+        {
+          "document_id": "nd_145_2020",
+          "article": "66",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_145_2020_điều_66_2_none_clause",
+          "document_id": "nd_145_2020",
+          "article": "Điều 66",
+          "clause": "2",
+          "score": 0.6892213821411133
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_113_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 113",
+          "clause": "2",
+          "score": 0.6706657409667969
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_66_1_none_clause",
+          "document_id": "nd_145_2020",
+          "article": "Điều 66",
+          "clause": "1",
+          "score": 0.6686555743217468
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_114_none_none_article_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 114",
+          "clause": null,
+          "score": 0.6600699424743652
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_code_2019_điều_113_6_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 113",
+          "clause": "6",
+          "score": 0.6333500742912292
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Nếu người lao động làm việc chưa đủ tháng nhưng tổng số ngày làm việc và ngày nghỉ chiếm tỷ lệ từ 50% số ngày làm việc bình thường trong tháng, tháng đó được tính là 1 tháng để tính ngày nghỉ hằng năm.",
+          "source": "S1",
+          "cited_document_id": "145/2020/NĐ-CP",
+          "quote": "Trường hợp người lao động làm việc chưa đủ tháng, nếu tổng số ngàylàm việc và ngày nghỉ có hưởng lương của người lao động (nghỉ lễ, tết, nghỉhăng năm, nghỉ việc riêng có hưởng lương theo Điêu ] 12, Điêu 113, Điều 114và Điêu 115 của Bộ luật Lao động) chiếm tỷ lệ từ 50% sô ngày làm việc bìnhthường trong tháng theo thỏa thuận thì tháng đó được tính là 01 tháng làmviệc đê tính ngày nghỉ hăng năm.",
+          "chunk_id": "nd_145_2020_điều_66_2_none_clause",
+          "actual_document_id": "nd_145_2020",
+          "document_name": "Nghị định 145/2020/NĐ-CP",
+          "document_number": "145/2020/NĐ-CP",
+          "article": "Điều 66",
+          "clause": "2",
+          "point": null,
+          "page_start": 48,
+          "page_end": 48,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Nếu người lao động làm việc chưa đủ tháng nhưng tổng số ngày làm việc và ngày nghỉ chiếm tỷ lệ từ 50% số ngày làm việc bình thường trong tháng, tháng đó được tính là 1 tháng để tính ngày nghỉ hằng năm.\",\"source\":\"S1\",\"document_id\":\"145/2020/NĐ-CP\",\"quote\":\"Trường hợp người lao động làm việc chưa đủ tháng, nếu tổng số ngàylàm việc và ngày nghỉ có hưởng lương của người lao động (nghỉ lễ, tết, nghỉhăng năm, nghỉ việc riêng có hưởng lương theo Điêu ] 12, Điêu 113, Điều 114và Điêu 115 của Bộ luật Lao động) chiếm tỷ lệ từ 50% sô ngày làm việc bìnhthường trong tháng theo thỏa thuận thì tháng đó được tính là 01 tháng làmviệc đê tính ngày nghỉ hăng năm.\"}]}"
+    },
+    {
+      "query_id": "gold_nd_145_2020_0253",
+      "question": "Tại nơi không được đình công, sau khi nhận phương án giải quyết tranh chấp lao động tập thể về lợi ích từ Sở Lao động, Chủ tịch UBND cấp tỉnh phải họp lấy ý kiến trong bao lâu?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "nd_145_2020",
+          "article": "107",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_145_2020_điều_107_4_c_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 107",
+          "clause": "4",
+          "score": 0.7532320618629456
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_145_2020_điều_107_4_b_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 107",
+          "clause": "4",
+          "score": 0.7344867587089539
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_107_4_a_point",
+          "document_id": "nd_145_2020",
+          "article": "Điều 107",
+          "clause": "4",
+          "score": 0.7186909914016724
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_211_none_none_article_intro",
+          "document_id": "labor_code_2019",
+          "article": "Điều 211",
+          "clause": null,
+          "score": 0.7049779891967773
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_109_3_none_clause",
+          "document_id": "nd_145_2020",
+          "article": "Điều 109",
+          "clause": "3",
+          "score": 0.697900652885437
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Chủ tịch UBND cấp tỉnh phải họp lấy ý kiến trong thời hạn 05 ngày làm việc kể từ khi nhận được phương án giải quyết tranh chấp lao động.\",\"source\":\"S1\",\"document_id\":\"nd_145_2020\",\"quote\":\"Trong thời hạn 05 ngày làm việc, kê từ ngày nhận được phương án giải quyêt tranh chập lao động do Sở Lao động - Thương binh và Xã hội đề xuất, Chủ tịch Uy ban nhân dân cân tĩnh chủ trì cuộc họp\"},{\"text\":\"Chủ tịch UBND cấp tỉnh phải ra quyết định ngừng đình công trong thời hạn 12 giờ kể từ khi nhận ý kiến của Giám đốc Sở Lao động - Thương binh và Xã hội.\",\"source\":\"S5\",\"document_id\":\"nd_145_2020\",\"quote\":\"Trong thời hạn 12 giờ kể từ khi nhận dược ý kiến của Giám đắc Sở Lao động - Thương binh và Xã hội, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, ra quyết định ngừng đình công.\"}]}\\uduikai{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_nd_145_2020_0260",
+      "question": "Nếu thuộc diện bị hạn chế cấp lại giấy phép sau khi bị thu hồi vì vi phạm, doanh nghiệp cho thuê lại lao động phải chờ bao lâu?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "needs_review": 1,
+        "quote_unverified": 2
+      },
+      "relevant": [
+        {
+          "document_id": "nd_145_2020",
+          "article": "28",
+          "clause": "5"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_145_2020_điều_28_5_none_clause",
+          "document_id": "nd_145_2020",
+          "article": "Điều 28",
+          "clause": "5",
+          "score": 0.7572473287582397
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_145_2020_điều_29_none_none_article_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 29",
+          "clause": null,
+          "score": 0.7471054792404175
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_28_3_b_point__occ2",
+          "document_id": "nd_145_2020",
+          "article": "Điều 28",
+          "clause": "3",
+          "score": 0.7343496084213257
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_145_2020_điều_27_2_d_point__occ2",
+          "document_id": "nd_145_2020",
+          "article": "Điều 27",
+          "clause": "2",
+          "score": 0.7300432920455933
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_145_2020_điều_28_none_none_article_intro__occ2",
+          "document_id": "nd_145_2020",
+          "article": "Điều 28",
+          "clause": null,
+          "score": 0.718733549118042
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Doanh nghiệp cho thuê lại lao động bị hạn chế cấp lại giấy phép trong thời hạn 5 năm sau khi bị thu hồi vì vi phạm.",
+          "source": "S1",
+          "cited_document_id": "nd_145_2020",
+          "quote": "Doanh nghiệp cho thuê lại không được cấp giấy phép trong thời hạn 05 năm, kể từ ngày bị thu hồi giấy phép",
+          "chunk_id": "nd_145_2020_điều_28_5_none_clause",
+          "actual_document_id": "nd_145_2020",
+          "document_name": "Nghị định 145/2020/NĐ-CP",
+          "document_number": "145/2020/NĐ-CP",
+          "article": "Điều 28",
+          "clause": "5",
+          "point": null,
+          "page_start": 25,
+          "page_end": 25,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.0034091980196535587,
+            "neutral": 0.9964624047279358,
+            "contradiction": 0.00012837241229135543
+          }
+        },
+        {
+          "text": "Trong thời hạn 15 ngày làm việc, doanh nghiệp cho thuê lại phải thực hiện thanh lý hợp đồng và giải quyết quyền lợi của người lao động sau khi bị thu hồi giấy phép.",
+          "source": "S2",
+          "cited_document_id": "nd_145_2020",
+          "quote": "Trong thời hạn 15 ngày làm việc, kể từ ngày nhận được văn bản của Chủ tịch Ủy ban nhân dân cấp tỉnh về việc không gia hạn hoặc không cấp lại hoặc thu hồi giấy phép, doanh nghiệp cho thuê lại thực hiện thanh lý toàn bộ các hợp đồng cho thuê lại lao động đang thực hiện",
+          "chunk_id": "nd_145_2020_điều_29_none_none_article_intro",
+          "actual_document_id": "nd_145_2020",
+          "document_name": "Nghị định 145/2020/NĐ-CP",
+          "document_number": "145/2020/NĐ-CP",
+          "article": "Điều 29",
+          "clause": null,
+          "point": null,
+          "page_start": 25,
+          "page_end": 26,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        },
+        {
+          "text": "Sau khi bị thu hồi giấy phép, doanh nghiệp cho thuê lại phải nộp lại giấy phép trong thời hạn 3 ngày làm việc kể từ ngày nhận được quyết định thu hồi giấy phép.",
+          "source": "S3",
+          "cited_document_id": "nd_145_2020",
+          "quote": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được quyết định thu hồi giấy phép, doanh nghiệp cho thuê lại có trách nhiệm nộp lại giấy phép cho Ủy ban nhân dân cấp tỉnh.",
+          "chunk_id": "nd_145_2020_điều_28_3_b_point__occ2",
+          "actual_document_id": "nd_145_2020",
+          "document_name": "Nghị định 145/2020/NĐ-CP",
+          "document_number": "145/2020/NĐ-CP",
+          "article": "Điều 28",
+          "clause": "3",
+          "point": "b",
+          "page_start": 25,
+          "page_end": 25,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Doanh nghiệp cho thuê lại lao động bị hạn chế cấp lại giấy phép trong thời hạn 5 năm sau khi bị thu hồi vì vi phạm.\",\"source\":\"S1\",\"document_id\":\"nd_145_2020\",\"quote\":\"Doanh nghiệp cho thuê lại không được cấp giấy phép trong thời hạn 05 năm, kể từ ngày bị thu hồi giấy phép\"},{\"text\":\"Trong thời hạn 15 ngày làm việc, doanh nghiệp cho thuê lại phải thực hiện thanh lý hợp đồng và giải quyết quyền lợi của người lao động sau khi bị thu hồi giấy phép.\",\"source\":\"S2\",\"document_id\":\"nd_145_2020\",\"quote\":\"Trong thời hạn 15 ngày làm việc, kể từ ngày nhận được văn bản của Chủ tịch Ủy ban nhân dân cấp tỉnh về việc không gia hạn hoặc không cấp lại hoặc thu hồi giấy phép, doanh nghiệp cho thuê lại thực hiện thanh lý toàn bộ các hợp đồng cho thuê lại lao động đang thực hiện\"},{\"text\":\"Sau khi bị thu hồi giấy phép, doanh nghiệp cho thuê lại phải nộp lại giấy phép trong thời hạn 3 ngày làm việc kể từ ngày nhận được quyết định thu hồi giấy phép.\",\"source\":\"S3\",\"document_id\":\"nd_145_2020\",\"quote\":\"Trong thời hạn 03 ngày làm việc kể từ ngày nhận được quyết định thu hồi giấy phép, doanh nghiệp cho thuê lại có trách nhiệm nộp lại giấy phép cho Ủy ban nhân dân cấp tỉnh.\"}]}"
+    },
+    {
+      "query_id": "gold_nd_283_2026_0243",
+      "question": "Trưởng đoàn kiểm tra do Bộ trưởng thành lập có thẩm quyền phạt cảnh cáo trong lĩnh vực lao động và bảo hiểm xã hội theo Nghị định 283/2026/NĐ-CP không?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "61",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_283_2026_điều_63_14_none_clause",
+          "document_id": "nd_283_2026",
+          "article": "Điều 63",
+          "clause": "14",
+          "score": 0.7212964296340942
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_63_12_none_clause",
+          "document_id": "nd_283_2026",
+          "article": "Điều 63",
+          "clause": "12",
+          "score": 0.6854037046432495
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_63_10_none_clause",
+          "document_id": "nd_283_2026",
+          "article": "Điều 63",
+          "clause": "10",
+          "score": 0.6742129325866699
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_283_2026_điều_61_4_none_clause_intro",
+          "document_id": "nd_283_2026",
+          "article": "Điều 61",
+          "clause": "4",
+          "score": 0.6735330820083618
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_283_2026_điều_63_15_none_clause",
+          "document_id": "nd_283_2026",
+          "article": "Điều 63",
+          "clause": "15",
+          "score": 0.6609496474266052
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_nd_283_2026_0244",
+      "question": "Trưởng Công an cấp xã có thẩm quyền xử phạt như thế nào đối với vi phạm hành chính trong lĩnh vực lao động theo Nghị định 283/2026/NĐ-CP?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "needs_review": 2
+      },
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "58",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_283_2026_none_none_none_preamble__occ2",
+          "document_id": "nd_283_2026",
+          "article": null,
+          "clause": null,
+          "score": 0.6197006106376648
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_12_2022_điều_48_none_none_article_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 48",
+          "clause": null,
+          "score": 0.6019991040229797
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_58_4_none_clause_intro",
+          "document_id": "nd_283_2026",
+          "article": "Điều 58",
+          "clause": "4",
+          "score": 0.5804856419563293
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_12_2022_điều_53_2_none_clause_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 53",
+          "clause": "2",
+          "score": 0.5804516673088074
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_283_2026_điều_63_4_none_clause",
+          "document_id": "nd_283_2026",
+          "article": "Điều 63",
+          "clause": "4",
+          "score": 0.5752316117286682
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Trưởng Công an cấp xã có thẩm quyền phạt cảnh cáo hoặc phạt tiền đến 5.000.000 đồng đối với các hành vi vi phạm hành chính trong lĩnh vực lao động.",
+          "source": "S2",
+          "cited_document_id": "nd_12_2022",
+          "quote": "Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt cảnh cáo hoặc phạt tiền đến 5.000.000 đồng",
+          "chunk_id": "nd_12_2022_điều_48_none_none_article_intro",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 48",
+          "clause": null,
+          "point": null,
+          "page_start": 72,
+          "page_end": 72,
+          "source_status": "repealed",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.005988578777760267,
+            "neutral": 0.9915101528167725,
+            "contradiction": 0.002501291921362281
+          }
+        },
+        {
+          "text": "Trưởng Công an cấp xã có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực lao động.",
+          "source": "S3",
+          "cited_document_id": "nd_283_2026",
+          "quote": "Trưởng Công an cấp xã có quyền:",
+          "chunk_id": "nd_283_2026_điều_58_4_none_clause_intro",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 58",
+          "clause": "4",
+          "point": null,
+          "page_start": 87,
+          "page_end": 87,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.0010229386389255524,
+            "neutral": 0.9987140893936157,
+            "contradiction": 0.00026296902797184885
+          }
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Trưởng Công an cấp xã có thẩm quyền phạt cảnh cáo hoặc phạt tiền đến 5.000.000 đồng đối với các hành vi vi phạm hành chính trong lĩnh vực lao động.\",\"source\":\"S2\",\"document_id\":\"nd_12_2022\",\"quote\":\"Chủ tịch Ủy ban nhân dân cấp xã có quyền phạt cảnh cáo hoặc phạt tiền đến 5.000.000 đồng\"},{\"text\":\"Trưởng Công an cấp xã có thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực lao động.\",\"source\":\"S3\",\"document_id\":\"nd_283_2026\",\"quote\":\"Trưởng Công an cấp xã có quyền:\"}]}"
+    },
+    {
+      "query_id": "gold_nd_283_2026_0245",
+      "question": "Doanh nghiệp đưa người đi làm việc ở nước ngoài bị buộc nộp bù khoản đóng còn thiếu vào quỹ hỗ trợ việc làm ngoài nước thì tiền lãi được tính theo căn cứ nào?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 3
+      },
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "49",
+          "clause": "12"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_12_2022_điều_4_54_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "54",
+          "score": 0.7525449991226196
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_12_2022_điều_4_53_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "53",
+          "score": 0.7442441582679749
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_12_2022_điều_42_14_c_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 42",
+          "clause": "14",
+          "score": 0.734378457069397
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_12_2022_điều_42_14_b_point",
+          "document_id": "nd_12_2022",
+          "article": "Điều 42",
+          "clause": "14",
+          "score": 0.7295629978179932
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_283_2026_điều_49_12_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 49",
+          "clause": "12",
+          "score": 0.727078378200531
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.",
+          "source": "S1",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "tính theo mức lãi suât tiên gửi không kỳ hạn cao nhật của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt",
+          "chunk_id": "nd_12_2022_điều_4_54_none_clause",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 4",
+          "clause": "54",
+          "point": null,
+          "page_start": 7,
+          "page_end": 7,
+          "source_status": "repealed",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.",
+          "source": "S2",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "tính theo mức lãi suất tiên gửi không kỷ hạn cao nhất của các ngân hàng thương mại nhà nước công bô tại thời điêm xử phạt",
+          "chunk_id": "nd_12_2022_điều_4_53_none_clause",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 4",
+          "clause": "53",
+          "point": null,
+          "page_start": 7,
+          "page_end": 7,
+          "source_status": "repealed",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.",
+          "source": "S3",
+          "cited_document_id": "12/2022/NĐ-CP",
+          "quote": "tính theo mức lãi suất tiền gửi không kỳ hạn cao nhật của các ngân hàng thương mại nhà nước công bô tại thời điểm xử phạt",
+          "chunk_id": "nd_12_2022_điều_42_14_c_point",
+          "actual_document_id": "nd_12_2022",
+          "document_name": "Nghị định 12/2022/NĐ-CP",
+          "document_number": "12/2022/NĐ-CP",
+          "article": "Điều 42",
+          "clause": "14",
+          "point": "c",
+          "page_start": 63,
+          "page_end": 63,
+          "source_status": "repealed",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.\",\"source\":\"S1\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"tính theo mức lãi suât tiên gửi không kỳ hạn cao nhật của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt\"},{\"text\":\"Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.\",\"source\":\"S2\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"tính theo mức lãi suất tiên gửi không kỷ hạn cao nhất của các ngân hàng thương mại nhà nước công bô tại thời điêm xử phạt\"},{\"text\":\"Tiền lãi được tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt.\",\"source\":\"S3\",\"document_id\":\"12/2022/NĐ-CP\",\"quote\":\"tính theo mức lãi suất tiền gửi không kỳ hạn cao nhật của các ngân hàng thương mại nhà nước công bô tại thời điểm xử phạt\"}]}"
+    },
+    {
+      "query_id": "gold_nd_283_2026_0247",
+      "question": "Theo Nghị định 283/2026/NĐ-CP, hành vi ép hoặc dụ người lao động Việt Nam ở lại nước ngoài trái phép bị xử phạt hành chính ra sao khi không bị truy cứu hình sự?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "automated_contradiction": 1,
+        "needs_review": 1,
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "53",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_283_2026_điều_52_6_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 52",
+          "clause": "6",
+          "score": 0.7055555582046509
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_53_3_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 53",
+          "clause": "3",
+          "score": 0.6945214867591858
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_51_7_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 51",
+          "clause": "7",
+          "score": 0.690802812576294
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_283_2026_điều_49_9_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 49",
+          "clause": "9",
+          "score": 0.6836103796958923
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_283_2026_none_none_none_preamble__occ2",
+          "document_id": "nd_283_2026",
+          "article": null,
+          "clause": null,
+          "score": 0.6792692542076111
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Hành vi ép hoặc dụ người lao động Việt Nam ở lại nước ngoài trái phép bị xử phạt hành chính theo Nghị định 283/2026/NĐ-CP.",
+          "source": "S1",
+          "cited_document_id": "nd_283_2026",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự.",
+          "chunk_id": "nd_283_2026_điều_52_6_c_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 52",
+          "clause": "6",
+          "point": "c",
+          "page_start": 81,
+          "page_end": 81,
+          "source_status": "unknown",
+          "status": "automated_contradiction",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.0002802822273224592,
+            "neutral": 0.0016969338757917285,
+            "contradiction": 0.9980227947235107
+          }
+        },
+        {
+          "text": "Hành vi này bị xử phạt theo Nghị định 283/2026/NĐ-CP.",
+          "source": "S2",
+          "cited_document_id": "nd_283_2026",
+          "quote": "Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự;",
+          "chunk_id": "nd_283_2026_điều_53_3_c_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 53",
+          "clause": "3",
+          "point": "c",
+          "page_start": 82,
+          "page_end": 82,
+          "source_status": "unknown",
+          "status": "needs_review",
+          "quote_origin": "point_or_original_chunk",
+          "nli": {
+            "entailment": 0.0008390772854909301,
+            "neutral": 0.8057190179824829,
+            "contradiction": 0.19344191253185272
+          }
+        },
+        {
+          "text": "Nghị định 283/2026/NĐ-CP quy định xử phạt hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.",
+          "source": "S5",
+          "cited_document_id": "nd_283_2026",
+          "quote": "CHÍNH PHÚCỘCHÀO XÃHỘICHỦNGHĨA VIỆT NAM",
+          "chunk_id": "nd_283_2026_none_none_none_preamble__occ2",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": null,
+          "clause": null,
+          "point": null,
+          "page_start": 1,
+          "page_end": 1,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Hành vi ép hoặc dụ người lao động Việt Nam ở lại nước ngoài trái phép bị xử phạt hành chính theo Nghị định 283/2026/NĐ-CP.\",\"source\":\"S1\",\"document_id\":\"nd_283_2026\",\"quote\":\"Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự.\"},{\"text\":\"Hành vi này bị xử phạt theo Nghị định 283/2026/NĐ-CP.\",\"source\":\"S2\",\"document_id\":\"nd_283_2026\",\"quote\":\"Cưỡng ép, lôi kéo, dụ dỗ hoặc lừa gạt người lao động Việt Nam ở lại nước ngoài trái phép mà không bị truy cứu trách nhiệm hình sự;\"},{\"text\":\"Nghị định 283/2026/NĐ-CP quy định xử phạt hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.\",\"source\":\"S5\",\"document_id\":\"nd_283_2026\",\"quote\":\"CHÍNH PHÚCỘCHÀO XÃHỘICHỦNGHĨA VIỆT NAM\"}]}"
+    },
+    {
+      "query_id": "gold_nd_283_2026_0251",
+      "question": "Người sử dụng lao động kê khai thiếu người phải tham gia bảo hiểm xã hội bắt buộc thì bị buộc thực hiện những biện pháp khắc phục nào theo Nghị định 283/2026/NĐ-CP?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      },
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "43",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_12_2022_điều_4_26_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "26",
+          "score": 0.667946457862854
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_12_2022_điều_4_42_none_clause",
+          "document_id": "nd_12_2022",
+          "article": "Điều 4",
+          "clause": "42",
+          "score": 0.6342291235923767
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_48_12_b_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 48",
+          "clause": "12",
+          "score": 0.627375602722168
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_283_2026_none_none_none_preamble__occ2",
+          "document_id": "nd_283_2026",
+          "article": null,
+          "clause": null,
+          "score": 0.6240817308425903
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_283_2026_điều_43_4_a_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 43",
+          "clause": "4",
+          "score": 0.6180346608161926
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người sử dụng lao động bị buộc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động và đóng đủ số tiền bảo hiểm xã hội bắt buộc.",
+          "source": "S5",
+          "cited_document_id": "283/2026/NĐ-CP",
+          "quote": "Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc",
+          "chunk_id": "nd_283_2026_điều_43_4_a_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 43",
+          "clause": "4",
+          "point": "a",
+          "page_start": 58,
+          "page_end": 58,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Người sử dụng lao động bị buộc đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng và nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội.",
+          "source": "S5",
+          "cited_document_id": "283/2026/NĐ-CP",
+          "quote": "đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng",
+          "chunk_id": "nd_283_2026_điều_43_4_a_point",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 43",
+          "clause": "4",
+          "point": "a",
+          "page_start": 58,
+          "page_end": 58,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Người sử dụng lao động bị buộc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc cho người lao động và đóng đủ số tiền bảo hiểm xã hội bắt buộc.\",\"source\":\"S5\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Buộc người sử dụng lao động lập hồ sơ đăng ký hoặc lập hồ sơ đăng ký đầy đủ số người tham gia bảo hiểm xã hội bắt buộc\"},{\"text\":\"Người sử dụng lao động bị buộc đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng và nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng vào quỹ bảo hiểm xã hội.\",\"source\":\"S5\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"đóng đủ số tiền bảo hiểm xã hội bắt buộc chậm đóng; nộp số tiền bằng 0,03%/ngày tính trên số tiền bảo hiểm xã hội bắt buộc chậm đóng và số ngày chậm đóng\"}]}"
+    },
+    {
+      "query_id": "gold_nd_283_2026_0254",
+      "question": "Doanh nghiệp hoạt động dịch vụ việc làm bị xử phạt thế nào nếu không báo Sở Nội vụ trước khi bắt đầu hoặc chấm dứt hoạt động, qua sàn giao dịch việc làm quốc gia?",
+      "generation": "invalid_json",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "9",
+          "clause": "4"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_283_2026_điều_9_4_b_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 9",
+          "clause": "4",
+          "score": 0.7415102124214172
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_9_1_b_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 9",
+          "clause": "1",
+          "score": 0.7267404794692993
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_8_1_b_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 8",
+          "clause": "1",
+          "score": 0.7042762637138367
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_283_2026_điều_9_1_c_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 9",
+          "clause": "1",
+          "score": 0.7018691301345825
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_283_2026_điều_9_1_d_point",
+          "document_id": "nd_283_2026",
+          "article": "Điều 9",
+          "clause": "1",
+          "score": 0.6851569414138794
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Doanh nghiệp hoạt động dịch vụ việc làm bị xử phạt nếu không báo Sở Nội vụ trước khi bắt đầu hoặc chấm dứt hoạt động, qua sàn giao dịch việc làm quốc gia.\",\"source\":\"S1\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Không thông báo cho Sở Nội vụ nơi doanh nghiệp đặt trụ sở chính\\nthông qua Sàn giao dịch việc làm quốc gia trong thời hạn 05 ngày làm việc\\ntrước ngày bắt đầu hoạt động dịch vụ việc làm hoặc chấm dứt hoạt động dịch vụ\\nviệc làm.\"},{\"text\":\"Vi phạm quy định này có thể dẫn đến xử phạt doanh nghiệp hoạt động dịch vụ việc làm.\",\"source\":\"S1\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Không thông báo cho Sở Nội vụ nơi doanh nghiệp đặt trụ sở chính\\nthông qua Sàn giao dịch việc làm quốc gia trong thời hạn 05 ngày làm việc\\ntrước ngày bắt đầu hoạt động dịch vụ việc làm hoặc chấm dứt hoạt động dịch vụ\\nviệc làm.\"}]}\\n\\nLưu ý: Mức xử phạt không được chỉ ra trong văn bản nguồn, nên không thể xác định cụ thể."
+    },
+    {
+      "query_id": "gold_nd_283_2026_0263",
+      "question": "Theo Nghị định 283/2026/NĐ-CP, doanh nghiệp cho thuê lại một người lao động quá thời hạn tối đa sẽ bị xử phạt thế nào?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      },
+      "relevant": [
+        {
+          "document_id": "nd_283_2026",
+          "article": "19",
+          "clause": "6"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_12_2022_điều_13_6_none_clause_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 13",
+          "clause": "6",
+          "score": 0.6975751519203186
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_283_2026_điều_19_6_none_clause_intro",
+          "document_id": "nd_283_2026",
+          "article": "Điều 19",
+          "clause": "6",
+          "score": 0.697236955165863
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_283_2026_điều_19_3_none_clause_intro",
+          "document_id": "nd_283_2026",
+          "article": "Điều 19",
+          "clause": "3",
+          "score": 0.6961315274238586
+        },
+        {
+          "rank": 4,
+          "chunk_id": "nd_12_2022_điều_13_3_none_clause_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 13",
+          "clause": "3",
+          "score": 0.6943716406822205
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_12_2022_điều_13_4_none_clause_intro",
+          "document_id": "nd_12_2022",
+          "article": "Điều 13",
+          "clause": "4",
+          "score": 0.6898265480995178
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Theo Nghị định 283/2026/NĐ-CP, doanh nghiệp cho thuê lại một người lao động quá thời hạn tối đa sẽ bị phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng.",
+          "source": "S2",
+          "cited_document_id": "283/2026/NĐ-CP",
+          "quote": "Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với doanh nghiệp cho thuê lại lao động",
+          "chunk_id": "nd_283_2026_điều_19_6_none_clause_intro",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 19",
+          "clause": "6",
+          "point": null,
+          "page_start": 22,
+          "page_end": 22,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Tuy nhiên, mức phạt này áp dụng từ ngày 2026-09-10.",
+          "source": "S2",
+          "cited_document_id": "283/2026/NĐ-CP",
+          "quote": "Hiệu lực: unknown; bắt đầu có hiệu lực: 2026-09-10",
+          "chunk_id": "nd_283_2026_điều_19_6_none_clause_intro",
+          "actual_document_id": "nd_283_2026",
+          "document_name": "Nghị định 283/2026/NĐ-CP",
+          "document_number": "283/2026/NĐ-CP",
+          "article": "Điều 19",
+          "clause": "6",
+          "point": null,
+          "page_start": 22,
+          "page_end": 22,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Theo Nghị định 283/2026/NĐ-CP, doanh nghiệp cho thuê lại một người lao động quá thời hạn tối đa sẽ bị phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng.\",\"source\":\"S2\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Phạt tiền từ 80.000.000 đồng đến 100.000.000 đồng đối với doanh nghiệp cho thuê lại lao động\"},{\"text\":\"Tuy nhiên, mức phạt này áp dụng từ ngày 2026-09-10.\",\"source\":\"S2\",\"document_id\":\"283/2026/NĐ-CP\",\"quote\":\"Hiệu lực: unknown; bắt đầu có hiệu lực: 2026-09-10\"}]}"
+    },
+    {
+      "query_id": "gold_tt_08_2026_0344",
+      "question": "Thông tư về giao kết hợp đồng lao động điện tử giải thích thuật ngữ nhà cung cấp eContract như thế nào?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "tt_08_2026",
+          "article": "3",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "nd_337_2025_điều_3_4_none_clause",
+          "document_id": "nd_337_2025",
+          "article": "Điều 3",
+          "clause": "4",
+          "score": 0.7700780034065247
+        },
+        {
+          "rank": 2,
+          "chunk_id": "nd_337_2025_điều_3_3_none_clause",
+          "document_id": "nd_337_2025",
+          "article": "Điều 3",
+          "clause": "3",
+          "score": 0.7365793585777283
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tt_08_2026_điều_6_none_none_article_intro",
+          "document_id": "tt_08_2026",
+          "article": "Điều 6",
+          "clause": null,
+          "score": 0.7170590758323669
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tt_08_2026_điều_3_2_none_clause",
+          "document_id": "tt_08_2026",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.6980257630348206
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_337_2025_điều_6_3_b_point",
+          "document_id": "nd_337_2025",
+          "article": "Điều 6",
+          "clause": "3",
+          "score": 0.6866952180862427
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_tt_09_2020_0342",
+      "question": "Người sử dụng lao động có phải thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên không?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "quote_unverified": 1
+      },
+      "relevant": [
+        {
+          "document_id": "tt_09_2020",
+          "article": "12",
+          "clause": "3"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tt_09_2020_điều_12_3_none_clause",
+          "document_id": "tt_09_2020",
+          "article": "Điều 12",
+          "clause": "3",
+          "score": 0.7562296390533447
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_code_2019_điều_144_3_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 144",
+          "clause": "3",
+          "score": 0.667864203453064
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_code_2019_điều_145_1_c_point",
+          "document_id": "labor_code_2019",
+          "article": "Điều 145",
+          "clause": "1",
+          "score": 0.6557208299636841
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_code_2019_điều_144_2_none_clause",
+          "document_id": "labor_code_2019",
+          "article": "Điều 144",
+          "clause": "2",
+          "score": 0.6441701054573059
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tt_09_2020_điều_3_4_none_clause",
+          "document_id": "tt_09_2020",
+          "article": "Điều 3",
+          "clause": "4",
+          "score": 0.6297529935836792
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Người sử dụng lao động có trách nhiệm thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên.",
+          "source": "S1",
+          "cited_document_id": "tt_09_2020",
+          "quote": "Trường hợp sử dụng lao động chưa thành niên tại nơi làm việc phải thường xuyên kiểm tra, giám sát bảo đảm an toàn.",
+          "chunk_id": "tt_09_2020_điều_12_3_none_clause",
+          "actual_document_id": "tt_09_2020",
+          "document_name": "Thông tư 09/2020/TT-BLĐTBXH",
+          "document_number": "09/2020/TT-BLĐTBXH",
+          "article": "Điều 12",
+          "clause": "3",
+          "point": null,
+          "page_start": 6,
+          "page_end": 6,
+          "source_status": "unknown",
+          "status": "quote_unverified",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\n  \"claims\": [\n    {\n      \"text\": \"Người sử dụng lao động có trách nhiệm thường xuyên kiểm tra nơi làm việc để bảo đảm an toàn cho người chưa thành niên.\",\n      \"source\": \"S1\",\n      \"document_id\": \"tt_09_2020\",\n      \"quote\": \"Trường hợp sử dụng lao động chưa thành niên tại nơi làm việc phải thường xuyên kiểm tra, giám sát bảo đảm an toàn.\"\n    }\n  ]\n}"
+    },
+    {
+      "query_id": "gold_tt_11_2020_0346",
+      "question": "Quyết định 915/LĐTBXH-QĐ về danh mục nghề nặng nhọc, độc hại và nguy hiểm có còn hiệu lực khi Thông tư 11/2020/TT-BLĐTBXH có hiệu lực không?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "tt_11_2020",
+          "article": "3",
+          "clause": "2"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tt_11_2020_điều_3_2_b_point",
+          "document_id": "tt_11_2020",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.7531588673591614
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tt_11_2020_điều_3_2_a_point",
+          "document_id": "tt_11_2020",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.7301234602928162
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tt_11_2020_điều_3_2_đ_point",
+          "document_id": "tt_11_2020",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.7246895432472229
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tt_11_2020_none_none_none_preamble",
+          "document_id": "tt_11_2020",
+          "article": null,
+          "clause": null,
+          "score": 0.7235649824142456
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tt_11_2020_điều_3_2_e_point",
+          "document_id": "tt_11_2020",
+          "article": "Điều 3",
+          "clause": "2",
+          "score": 0.7218828797340393
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_tt_13_2026_0348",
+      "question": "Khi xác định một đơn vị có thuộc nhóm tổ chức chính trị - xã hội theo Thông tư 13/2026/TT-BNV, cần đối chiếu với văn bản nào?",
+      "generation": "abstained",
+      "claim_status_counts": {},
+      "relevant": [
+        {
+          "document_id": "tt_13_2026",
+          "article": "2",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tt_13_2026_điều_2_1_none_clause",
+          "document_id": "tt_13_2026",
+          "article": "Điều 2",
+          "clause": "1",
+          "score": 0.6315188407897949
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tt_13_2026_none_none_none_preamble",
+          "document_id": "tt_13_2026",
+          "article": null,
+          "clause": null,
+          "score": 0.5805969834327698
+        },
+        {
+          "rank": 3,
+          "chunk_id": "nd_145_2020_điều_115_none_none_article_intro",
+          "document_id": "nd_145_2020",
+          "article": "Điều 115",
+          "clause": null,
+          "score": 0.5636461973190308
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tt_13_2026_điều_4_2_none_clause",
+          "document_id": "tt_13_2026",
+          "article": "Điều 4",
+          "clause": "2",
+          "score": 0.5514556169509888
+        },
+        {
+          "rank": 5,
+          "chunk_id": "nd_70_2023_điều_1_13_n_point",
+          "document_id": "nd_70_2023",
+          "article": "Điều 1",
+          "clause": "13",
+          "score": 0.5506942868232727
+        }
+      ],
+      "claim_audit": [],
+      "raw_model_output": "{\"claims\":[]}"
+    },
+    {
+      "query_id": "gold_tt_24_2022_0350",
+      "question": "Việc bồi dưỡng bằng hiện vật cho người lao động phải được bố trí vào thời điểm nào trong ca hoặc ngày làm việc và phải bảo đảm những yêu cầu gì?",
+      "generation": "answered",
+      "claim_status_counts": {
+        "wrong_document": 2
+      },
+      "relevant": [
+        {
+          "document_id": "tt_24_2022",
+          "article": "5",
+          "clause": "1"
+        }
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "chunk_id": "tt_24_2022_điều_5_1_none_clause",
+          "document_id": "tt_24_2022",
+          "article": "Điều 5",
+          "clause": "1",
+          "score": 0.7783849835395813
+        },
+        {
+          "rank": 2,
+          "chunk_id": "tt_24_2022_none_none_none_preamble",
+          "document_id": "tt_24_2022",
+          "article": null,
+          "clause": null,
+          "score": 0.7294190526008606
+        },
+        {
+          "rank": 3,
+          "chunk_id": "tt_24_2022_điều_5_3_none_clause",
+          "document_id": "tt_24_2022",
+          "article": "Điều 5",
+          "clause": "3",
+          "score": 0.708864688873291
+        },
+        {
+          "rank": 4,
+          "chunk_id": "tt_24_2022_điều_6_2_none_clause",
+          "document_id": "tt_24_2022",
+          "article": "Điều 6",
+          "clause": "2",
+          "score": 0.6956473588943481
+        },
+        {
+          "rank": 5,
+          "chunk_id": "tt_24_2022_điều_6_3_none_clause",
+          "document_id": "tt_24_2022",
+          "article": "Điều 6",
+          "clause": "3",
+          "score": 0.6843332052230835
+        }
+      ],
+      "claim_audit": [
+        {
+          "text": "Việc bồi dưỡng bằng hiện vật phải được bố trí trong ca hoặc ngày làm việc.",
+          "source": "S1",
+          "cited_document_id": "24/2022/TT-BLĐTBXH",
+          "quote": "Việc tổ chức bồi dưỡng bằng hiện vật phải thực hiện trong ca, ngày làm việc",
+          "chunk_id": "tt_24_2022_điều_5_1_none_clause",
+          "actual_document_id": "tt_24_2022",
+          "document_name": "Thông tư 24/2022/TT-BLĐTBXH",
+          "document_number": "24/2022/TT-BLĐTBXH",
+          "article": "Điều 5",
+          "clause": "1",
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        },
+        {
+          "text": "Việc bồi dưỡng bằng hiện vật phải bảo đảm thuận tiện, an toàn, vệ sinh thực phẩm.",
+          "source": "S1",
+          "cited_document_id": "24/2022/TT-BLĐTBXH",
+          "quote": "Việc tổ chức bồi dưỡng bằng hiện vật phải thực hiện trong ca, ngày làm việc, bảo đảm thuận tiện, an toàn, vệ sinh thực phẩm.",
+          "chunk_id": "tt_24_2022_điều_5_1_none_clause",
+          "actual_document_id": "tt_24_2022",
+          "document_name": "Thông tư 24/2022/TT-BLĐTBXH",
+          "document_number": "24/2022/TT-BLĐTBXH",
+          "article": "Điều 5",
+          "clause": "1",
+          "point": null,
+          "page_start": 2,
+          "page_end": 2,
+          "source_status": "unknown",
+          "status": "wrong_document",
+          "quote_origin": null
+        }
+      ],
+      "raw_model_output": "{\"claims\":[{\"text\":\"Việc bồi dưỡng bằng hiện vật phải được bố trí trong ca hoặc ngày làm việc.\",\"source\":\"S1\",\"document_id\":\"24/2022/TT-BLĐTBXH\",\"quote\":\"Việc tổ chức bồi dưỡng bằng hiện vật phải thực hiện trong ca, ngày làm việc\"},{\"text\":\"Việc bồi dưỡng bằng hiện vật phải bảo đảm thuận tiện, an toàn, vệ sinh thực phẩm.\",\"source\":\"S1\",\"document_id\":\"24/2022/TT-BLĐTBXH\",\"quote\":\"Việc tổ chức bồi dưỡng bằng hiện vật phải thực hiện trong ca, ngày làm việc, bảo đảm thuận tiện, an toàn, vệ sinh thực phẩm.\"}]}"
+    }
+  ]
+}

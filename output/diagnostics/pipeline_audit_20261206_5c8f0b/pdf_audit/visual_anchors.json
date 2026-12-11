@@ -1,0 +1,273 @@
+[
+  {
+    "document_id": "labor_code_2019",
+    "page": 2,
+    "expected_route": "text_layer",
+    "anchors": [
+      "đủ 15 tuổi",
+      "Mục 1 Chương XI"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "page": 10,
+    "expected_route": "text_layer",
+    "anchors": [
+      "Điều 22",
+      "Điều 23",
+      "Điều 24"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "page": 23,
+    "expected_route": "text_layer",
+    "anchors": [
+      "Điều 55",
+      "02 bản",
+      "01 bản",
+      "Điều 56",
+      "Điều 57"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "page": 46,
+    "expected_route": "text_layer",
+    "anchors": [
+      "Điều 119",
+      "10 người lao động",
+      "10 ngày",
+      "07 ngày làm việc",
+      "Điều 120"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "page": 74,
+    "expected_route": "text_layer",
+    "anchors": [
+      "Điều 191",
+      "Điều 192",
+      "Điều 193",
+      "07 ngày làm việc"
+    ]
+  },
+  {
+    "document_id": "labor_code_2019",
+    "page": 86,
+    "expected_route": "ocr_or_verified_patch",
+    "anchors": [
+      "Điều 220",
+      "01 tháng 01 năm 2021"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "page": 1,
+    "expected_route": "text_layer",
+    "anchors": [
+      "283/2026/NĐ-CP",
+      "15 tháng 7 năm 2026",
+      "Điều 1"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "page": 33,
+    "expected_route": "text_layer",
+    "anchors": [
+      "50.000.000 đồng đến 75.000.000 đồng",
+      "Điều 28"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "page": 34,
+    "expected_route": "text_layer",
+    "anchors": [
+      "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng",
+      "Điều 29"
+    ]
+  },
+  {
+    "document_id": "nd_283_2026",
+    "page": 64,
+    "expected_route": "text_layer",
+    "anchors": [
+      "500.000 đồng đến 1.000.000 đồng",
+      "Điều 33",
+      "2.000.000 đồng đến 4.000.000 đồng",
+      "75.000.000 đồng",
+      "05 ngày"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "page": 2,
+    "expected_route": "ocr",
+    "anchors": [
+      "Điều 2",
+      "Điều 3",
+      "1. Người sử dụng lao động",
+      "06 tháng đến 12 tháng"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "page": 3,
+    "expected_route": "ocr",
+    "anchors": [
+      "Điều 9",
+      "Điều 4",
+      "03 tháng"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "page": 45,
+    "expected_route": "ocr",
+    "anchors": [
+      "Điều 146",
+      "Điều 30",
+      "1.000.000 đồng đến 3.000.000 đồng",
+      "1 Điều này nhưng lại tiếp tục vi phạm"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "page": 46,
+    "expected_route": "ocr",
+    "anchors": [
+      "3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng",
+      "Điều 31"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "page": 60,
+    "expected_route": "ocr",
+    "anchors": [
+      "50.000.000 đồng đến 70.000.000 đồng",
+      "200.000.000 đồng",
+      "80.000.000 đồng đến 100.000.000 đồng"
+    ]
+  },
+  {
+    "document_id": "nd_12_2022",
+    "page": 61,
+    "expected_route": "ocr",
+    "anchors": [
+      "9. Phạt tiền từ 150.000.000 đồng đến 180.000.000 đồng"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "page": 1,
+    "expected_route": "ocr",
+    "anchors": [
+      "145/2020/NĐ-CP",
+      "14 tháng 12 năm 2020",
+      "20 tháng 11 năm 2019",
+      "Điều 1",
+      "khoản 1 Điều 35"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "page": 10,
+    "expected_route": "ocr",
+    "anchors": [
+      "06 tháng liền kề",
+      "Điều 9",
+      "khoản 1 Điều 51"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "page": 45,
+    "expected_route": "ocr",
+    "anchors": [
+      "Điều 59",
+      "Điều 60",
+      "50%",
+      "12 giờ",
+      "Điều 61"
+    ]
+  },
+  {
+    "document_id": "nd_145_2020",
+    "page": 81,
+    "expected_route": "ocr",
+    "anchors": [
+      "Điều 105",
+      "Điều 106",
+      "Điều 107"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "page": 1,
+    "expected_route": "text_layer",
+    "anchors": [
+      "161/2026/NĐ-CP",
+      "15 tháng 5 năm 2026",
+      "Điều 1",
+      "Điều 2"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "page": 2,
+    "expected_route": "ocr",
+    "anchors": [
+      "204/2004/NĐ-CP",
+      "14 tháng 12 năm",
+      "Điều 3"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "page": 3,
+    "expected_route": "ocr",
+    "anchors": [
+      "01 tháng 7 năm 2026",
+      "2.530.000 đồng/tháng",
+      "Điều 4"
+    ]
+  },
+  {
+    "document_id": "nd_161_2026",
+    "page": 5,
+    "expected_route": "ocr",
+    "anchors": [
+      "70%",
+      "50%",
+      "10%",
+      "40%",
+      "35%",
+      "năm 2025"
+    ]
+  },
+  {
+    "document_id": "tt_18_2021",
+    "page": 1,
+    "expected_route": "ocr",
+    "anchors": [
+      "31 tháng 12 năm 2021",
+      "Điều 1",
+      "Điều 2",
+      "Điều 3"
+    ]
+  },
+  {
+    "document_id": "tt_18_2021",
+    "page": 10,
+    "expected_route": "text_layer",
+    "anchors": [
+      "31 tháng 12 năm 2021",
+      "Ngày 20 tháng sau tháng báo cáo",
+      "Ngày 20 tháng 2 năm sau"
+    ]
+  }
+]

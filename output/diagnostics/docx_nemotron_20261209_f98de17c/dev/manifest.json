@@ -1,0 +1,9 @@
+{
+  "notes": [
+    "50 dòng đầu không có metadata; chính sách lỗi thay đổi từ dòng 51"
+  ],
+  "run_id": "docx_nemotron_20261209_f98de17c",
+  "rows_without_metadata": 50,
+  "policy_change_after_row": 50,
+  "updated_at": "2026-12-09T14:19:23.645764+00:00"
+}

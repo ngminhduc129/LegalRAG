@@ -1,0 +1,10 @@
+{
+  "questions": 50,
+  "qwen_refused": 33,
+  "invalid_json": 0,
+  "returned_no_supported_claim": 50,
+  "claim_count": 4,
+  "claim_status": {
+    "needs_review": 4
+  }
+}

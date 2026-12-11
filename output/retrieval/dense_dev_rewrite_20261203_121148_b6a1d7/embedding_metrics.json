@@ -1,0 +1,29 @@
+{
+  "run_id": "embed_20261202_073916_ebf93cc0",
+  "documents": 22,
+  "chunks": 5197,
+  "unique_ids": 5197,
+  "retrieval_eligible": 4938,
+  "models": {
+    "minilm": {
+      "shape": [
+        5197,
+        384
+      ],
+      "passages": 5764,
+      "split_chunks": 341,
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "sha256": "c97df3e1e375cb475f0acb65ebb2b495a53cdfe387c9c1d12e9b1deb9684fd4d"
+    },
+    "bge_m3": {
+      "shape": [
+        5197,
+        1024
+      ],
+      "passages": 5379,
+      "split_chunks": 173,
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "sha256": "b0ff8119a894c8d485db84455834745242519757549e621effa974d711b03bd0"
+    }
+  }
+}

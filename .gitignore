@@ -34,13 +34,12 @@ Thumbs.db
 # Experiments (auto-generated)
 experiments/runs/
 
-# Local analysis output (audits, mappings; regenerable)
-output/
-
-
 # Logs
 *.log
 logs/
+!/output/**/logs/
+!/output/logs/
+!/output/**/*.log
 
 # Jupyter
 .ipynb_checkpoints/

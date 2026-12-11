@@ -1,0 +1,54 @@
+{
+  "run_id": "gen_qwen_prompt_20261204_065106_6573b0",
+  "frozen_at_utc": "2026-12-04T07:07:48.000594+00:00",
+  "baseline_run_id": "gen_qwen_t4_20261203_122122_b06222",
+  "prompt_sha256": "8a2c82e01b432de13a398182deece271c0a0690fb778c40af671e32400ae6048",
+  "config_sha256": "35b4d5537dc73c19682c3695c02f12b32b89fe54d71418233751d5661f5e4edf",
+  "dev_metrics_sha256": "48079810cd40db24d84299f30ce71d9ef3aa9032b34d245a31f33f8a52110440",
+  "dev_comparison_sha256": "b784c85238efcc10bfeeb67b166e8b632b23cc94e2b9b3c9760d8f8e7e5508f0",
+  "test_qa_sha256": "858f2ccd8b5441a6a1cee3d2f6b4359492c97a65083994fb211e6b888b51ec90",
+  "input_sha256": "a1313a8c88a3a8fa5bd3f41538fce48368c97773bcd1a05f5303193373779489",
+  "decision": "Select the prompt-only candidate with the best dev coverage of questions containing at least one automatically supported claim and the fewest invalid JSON outputs. Its exact document ID accuracy and support per parsed claim are lower than the baseline. All 21 exact-ID mismatches used the published number of the same cited source, but the strict metric remains unchanged. The dev sample showed improved focus in some responses and remaining missing qualifiers. The frozen original test will be run once for comparison.",
+  "dev_baseline": {
+    "query_count": 95,
+    "outcomes": {
+      "answered": 58,
+      "abstained": 21,
+      "invalid_json": 16
+    },
+    "parsed_claims": 109,
+    "single_retrieved_source": 109,
+    "multiple_source_codes": 0,
+    "correct_canonical_document": 107,
+    "literal_quote": 73,
+    "automated_support": 56,
+    "automated_contradiction": 2,
+    "needs_review": 15,
+    "wrong_document_id": 2,
+    "source_outside_context": 0,
+    "unsupported_or_unverified_claims": 53,
+    "questions_with_supported_claim": 39,
+    "source_status_unknown": 109
+  },
+  "dev_candidate": {
+    "query_count": 95,
+    "outcomes": {
+      "answered": 68,
+      "invalid_json": 13,
+      "abstained": 14
+    },
+    "parsed_claims": 122,
+    "single_retrieved_source": 121,
+    "multiple_source_codes": 1,
+    "correct_canonical_document": 97,
+    "literal_quote": 68,
+    "automated_support": 54,
+    "automated_contradiction": 3,
+    "needs_review": 11,
+    "wrong_document_id": 21,
+    "source_outside_context": 1,
+    "unsupported_or_unverified_claims": 68,
+    "questions_with_supported_claim": 40,
+    "source_status_unknown": 118
+  }
+}

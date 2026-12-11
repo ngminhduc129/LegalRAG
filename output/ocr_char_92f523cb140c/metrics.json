@@ -1,0 +1,86 @@
+{
+  "run_id": "ocr_char_92f523cb140c",
+  "source_run": "word_pdf_1795788194670",
+  "selection": "OCR-using documents; unique paired article/clause/point/role body chunks; content normalized NFC and whitespace",
+  "distance": "Levenshtein, micro-averaged",
+  "totals": {
+    "chunks": 1946,
+    "reference_chars": 430542,
+    "edits": 74797,
+    "one_minus_cer": 0.8262724658686028
+  },
+  "by_doc": [
+    {
+      "document": "nd_10_2024",
+      "chunks": 348,
+      "reference_chars": 92608,
+      "edits": 8541
+    },
+    {
+      "document": "nd_12_2022",
+      "chunks": 687,
+      "reference_chars": 122977,
+      "edits": 19241
+    },
+    {
+      "document": "nd_135_2020",
+      "chunks": 22,
+      "reference_chars": 9368,
+      "edits": 6270
+    },
+    {
+      "document": "nd_145_2020",
+      "chunks": 456,
+      "reference_chars": 110043,
+      "edits": 20051
+    },
+    {
+      "document": "nd_152_2020",
+      "chunks": 91,
+      "reference_chars": 21657,
+      "edits": 6408
+    },
+    {
+      "document": "nd_161_2026",
+      "chunks": 37,
+      "reference_chars": 8797,
+      "edits": 452
+    },
+    {
+      "document": "nd_337_2025",
+      "chunks": 131,
+      "reference_chars": 25482,
+      "edits": 2184
+    },
+    {
+      "document": "nd_38_2022",
+      "chunks": 18,
+      "reference_chars": 3384,
+      "edits": 361
+    },
+    {
+      "document": "nd_74_2024",
+      "chunks": 15,
+      "reference_chars": 2863,
+      "edits": 852
+    },
+    {
+      "document": "tt_01_bld",
+      "chunks": 10,
+      "reference_chars": 3928,
+      "edits": 1084
+    },
+    {
+      "document": "tt_08_2026",
+      "chunks": 99,
+      "reference_chars": 23354,
+      "edits": 9029
+    },
+    {
+      "document": "tt_24_2022",
+      "chunks": 32,
+      "reference_chars": 6081,
+      "edits": 324
+    }
+  ]
+}

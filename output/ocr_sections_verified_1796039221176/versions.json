@@ -1,0 +1,7 @@
+{
+  "tesseract": "5.4.0.20240606",
+  "pytesseract": "0.3.13",
+  "python": "3.12.10",
+  "vie_sha256": "b6b49293d95d0b6dbd8780174627e82c75be957b6f4ed9862155540d6b00bb45",
+  "seed": null
+}

@@ -1,0 +1,122 @@
+{
+  "run_id": "ocr_raw_docx_1795789670765",
+  "documents": 12,
+  "overall": {
+    "ref_chars": 789778,
+    "ocr_chars": 792369,
+    "edits": 72788,
+    "pages": 404,
+    "CER": 0.09216260772014415,
+    "one_minus_CER": 0.9078373922798558
+  },
+  "by_document": [
+    {
+      "document": "nd_10_2024",
+      "number": "10/2024/NĐ-CP",
+      "pages": 53,
+      "ref_chars": 122510,
+      "ocr_chars": 123584,
+      "edits": 3019,
+      "accuracy": 0.9753571137050037
+    },
+    {
+      "document": "nd_12_2022",
+      "number": "12/2022/NĐ-CP",
+      "pages": 83,
+      "ref_chars": 178169,
+      "ocr_chars": 179099,
+      "edits": 3389,
+      "accuracy": 0.9809787336742082
+    },
+    {
+      "document": "nd_135_2020",
+      "number": "135/2020/NĐ-CP",
+      "pages": 15,
+      "ref_chars": 17462,
+      "ocr_chars": 15001,
+      "edits": 5261,
+      "accuracy": 0.6987172145229641
+    },
+    {
+      "document": "nd_145_2020",
+      "number": "145/2020/NĐ-CP",
+      "pages": 122,
+      "ref_chars": 242260,
+      "ocr_chars": 236642,
+      "edits": 29499,
+      "accuracy": 0.8782341286221416
+    },
+    {
+      "document": "nd_152_2020",
+      "number": "152/2020/NĐ-CP",
+      "pages": 55,
+      "ref_chars": 93854,
+      "ocr_chars": 97279,
+      "edits": 18197,
+      "accuracy": 0.8061137511453961
+    },
+    {
+      "document": "nd_161_2026",
+      "number": "161/2026/NĐ-CP",
+      "pages": 7,
+      "ref_chars": 12428,
+      "ocr_chars": 13159,
+      "edits": 929,
+      "accuracy": 0.9252494367557129
+    },
+    {
+      "document": "nd_337_2025",
+      "number": "337/2025/NĐ-CP",
+      "pages": 18,
+      "ref_chars": 34340,
+      "ocr_chars": 35119,
+      "edits": 1466,
+      "accuracy": 0.9573092603377985
+    },
+    {
+      "document": "nd_38_2022",
+      "number": "38/2022/NĐ-CP",
+      "pages": 8,
+      "ref_chars": 12311,
+      "ocr_chars": 13120,
+      "edits": 1147,
+      "accuracy": 0.9068312890910568
+    },
+    {
+      "document": "nd_74_2024",
+      "number": "74/2024/NĐ-CP",
+      "pages": 9,
+      "ref_chars": 13341,
+      "ocr_chars": 14209,
+      "edits": 1155,
+      "accuracy": 0.9134247807510681
+    },
+    {
+      "document": "tt_08_2026",
+      "number": "08/2026/TT-BNV",
+      "pages": 24,
+      "ref_chars": 46401,
+      "ocr_chars": 46467,
+      "edits": 5105,
+      "accuracy": 0.8899808193788927
+    },
+    {
+      "document": "tt_24_2022",
+      "number": "24/2022/TT-BLĐTBXH",
+      "pages": 7,
+      "ref_chars": 11366,
+      "ocr_chars": 12704,
+      "edits": 2141,
+      "accuracy": 0.8116311807144114
+    },
+    {
+      "document": "tt_01_bld",
+      "number": "01/2025/TT-BLĐTBXH",
+      "pages": 3,
+      "ref_chars": 5336,
+      "ocr_chars": 5986,
+      "edits": 1480,
+      "accuracy": 0.7226386806596702
+    }
+  ]
+}

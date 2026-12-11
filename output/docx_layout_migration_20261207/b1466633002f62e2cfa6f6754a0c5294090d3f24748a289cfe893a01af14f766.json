@@ -1,0 +1,3059 @@
+{
+    "word_version":  "16.0",
+    "word_build":  "16.0.20625",
+    "page_count":  24,
+    "paragraphs":  [
+                       {
+                           "paragraph":  1,
+                           "text":  "BỘ NỘI VỤ",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  2,
+                           "text":  "_______________",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  4,
+                           "text":  "Số: 08/2026/TT-BNV",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  7,
+                           "text":  "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  8,
+                           "text":  "Độc lập – Tự do – Hạnh phúc",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  9,
+                           "text":  "____________________________________________________",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  10,
+                           "text":  "Hà Nội, ngày 15 tháng 5 năm 2026",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  12,
+                           "text":  "THÔNG TƯ",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  13,
+                           "text":  "Quy định chi tiết và hướng dẫn thi hành một số điều của ",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  14,
+                           "text":  "Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  15,
+                           "text":  "của Chính phủ quy định về hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  18,
+                           "text":  "Căn cứ Bộ luật Lao động số 45/2019/QH14;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  19,
+                           "text":  "Căn cứ Luật Giao dịch điện tử số 20/2023/QH15;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  20,
+                           "text":  "Căn cứ Luật Dữ liệu số 60/2024/QH15;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  21,
+                           "text":  "Căn cứ Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  22,
+                           "text":  "Căn cứ Luật Tiếp cận thông tin mạng số 104/2016/QH13;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  23,
+                           "text":  "Căn cứ Luật An ninh mạng số 116/2025/QH15;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  24,
+                           "text":  "Căn cứ Luật Lưu trữ số 33/2024/QH15;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  25,
+                           "text":  "Căn cứ Luật Chuyển đổi số 148/2025/QH15;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  26,
+                           "text":  "Căn cứ Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025 của Chính phủ quy định về hợp đồng lao động điện tử;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  27,
+                           "text":  "Căn cứ Nghị định số 25/2025/NĐ-CP ngày 21 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  28,
+                           "text":  "Theo đề nghị của Cục trưởng Cục Tiền lương và Bảo hiểm xã hội;",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  29,
+                           "text":  "Bộ trưởng Bộ Nội vụ ban hành Thông tư quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025 của Chính phủ quy định về hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  30,
+                           "text":  "Chương I\u000bNHỮNG QUY ĐỊNH CHUNG",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  31,
+                           "text":  "Điều 1. Phạm vi điều chỉnh",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  32,
+                           "text":  "Thông tư này quy định chi tiết và hướng dẫn việc cấp mã định danh hợp đồng lao động điện tử (ID); cấp, khóa, mở khóa tài khoản truy cập Nền tảng hợp đồng lao động điện tử; kết nối với Nền tảng hợp đồng lao động điện tử; quản lý, sử dụng, khai thác Nền tảng hợp đồng lao động điện tử; dữ liệu và cập nhật, khai thác, lưu trữ, chia sẻ dữ liệu trên Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  1,
+                           "page_end":  1
+                       },
+                       {
+                           "paragraph":  33,
+                           "text":  "Điều 2. Đối tượng áp dụng",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  34,
+                           "text":  "1. Người lao động, người sử dụng lao động quy định tại khoản 1 và khoản 2 Điều 3 Bộ luật Lao động năm 2019 giao kết, thực hiện hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  35,
+                           "text":  "2. Nhà cung cấp eContract.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  36,
+                           "text":  "3. Cơ quan, tổ chức, cá nhân khác có liên quan đến việc thực hiện quy định tại Thông tư này. ",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  37,
+                           "text":  "Điều 3. Giải thích từ ngữ",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  38,
+                           "text":  "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  39,
+                           "text":  "1. Tài khoản truy cập Nền tảng hợp đồng lao động điện tử là tài khoản hoặc quyền sử dụng do Nền tảng hợp đồng lao động điện tử công nhận để thực hiện tra cứu, gửi, nhận, khai thác, quản trị hoặc xử lý nghiệp vụ trên Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  40,
+                           "text":  "2. Quyền truy cập trên Nền tảng hợp đồng lao động điện tử là quyền đăng nhập; sử dụng chức năng, giao diện lập trình ứng dụng tiêu chuẩn (API), dữ liệu hoặc nghiệp vụ trên Nền tảng hợp đồng lao động điện tử; quyền này được xác lập độc lập với trạng thái pháp lý của tài khoản định danh điện tử quốc gia.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  41,
+                           "text":  "3. Tạm dừng kết nối eContract là việc ngừng có thời hạn kết nối kỹ thuật, đồng bộ dữ liệu, chia sẻ dữ liệu hoặc nghiệp vụ giữa eContract và Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  42,
+                           "text":  "4. Chấm dứt kết nối eContract là việc ngắt kết nối, thu hồi khóa kỹ thuật, chấm dứt quyền kết nối giữa eContract và Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  43,
+                           "text":  "5. Người dùng cuối là người sử dụng lao động và người lao động có quyền, lợi ích bị ảnh hưởng bởi việc xử lý tài khoản hoặc xử lý kết nối eContract.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  44,
+                           "text":  "6. Gói dữ liệu chuyển giao là tập hợp: các dữ liệu bằng chứng của dịch vụ chứng thực thông điệp dữ liệu được quy định tại Thông tư số 53/2025/TT-BKHCN ngày 31 tháng 12 năm 2025 của Bộ Khoa học và Công nghệ ban hành quy chuẩn kỹ thuật quốc gia về yêu cầu đối với dịch vụ chứng thực thông điệp dữ liệu; các dữ liệu được quy định tại Điều 14 Nghị định số 337/2025/NĐ-CP ngày 24 tháng 12 năm 2025 của Chính phủ quy định về hợp đồng lao động điện tử và khoản 1 Điều 6 Thông tư này; trạng thái nghiệp vụ cần thiết để tiếp nhận, duy trì hoặc thay thế kết nối eContract.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  45,
+                           "text":  "7. EContract, Nhà cung cấp eContract, ID là các cụm từ được hiểu theo quy định tại các khoản 3, 4 và 5 Điều 3 Nghị định số 337/2025/NĐ-CP.",
+                           "list_label":  "",
+                           "page_start":  2,
+                           "page_end":  2
+                       },
+                       {
+                           "paragraph":  47,
+                           "text":  "Chương II",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  48,
+                           "text":  "CẤP MÃ ĐỊNH DANH HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ;",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  49,
+                           "text":  "CẤP, KHÓA, MỞ KHÓA TÀI KHOẢN TRUY CẬP",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  50,
+                           "text":  "NỀN TẢNG HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ;",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  51,
+                           "text":  "KẾT NỐI VỚI NỀN TẢNG HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  52,
+                           "text":  "Điều 4. Nguyên tắc cấp mã định danh hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  53,
+                           "text":  "1. Mỗi hợp đồng lao động điện tử khi được gửi về Nền tảng hợp đồng lao động điện tử nếu đảm bảo quy định sẽ được cấp một ID duy nhất và không trùng lặp với bất kỳ hợp đồng lao động điện tử nào khác. ",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  54,
+                           "text":  "2. ID được cấp một lần, không thay đổi cả trong trường hợp hợp đồng lao động điện tử được sửa đổi, bổ sung, tạm hoãn hoặc chấm dứt. Phụ lục, thông báo tạm hoãn, thông báo chấm dứt hợp đồng lao động điện tử được gắn ID của hợp đồng lao động điện tử đó. ",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  55,
+                           "text":  "3. Cơ quan nhà nước dùng ID làm mã quản lý dữ liệu số về hợp đồng lao động điện tử. Việc cấp ID đối với hợp đồng lao động điện tử không làm thay đổi thời điểm giao kết, nội dung, thời điểm có hiệu lực của hợp đồng lao động điện tử đã được các bên giao kết.",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  56,
+                           "text":  "4. ID được liên kết với các mã hiển thị hoặc mã tra cứu (theo mã số đơn vị hành chính, mã định danh người lao động, mã số thuế của người sử dụng lao động) do Nền tảng hợp đồng lao động điện tử xây dựng phục vụ nhu cầu khai thác dữ liệu nhưng các mã này không thay thế cho ID.",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  57,
+                           "text":  "Điều 5. Cấu trúc mã định danh hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  58,
+                           "text":  "Cấu trúc của ID do Nền tảng hợp đồng lao động điện tử thực hiện theo thuật toán tự động, bao gồm 01 ký tự chữ và 12 ký tự số, trong đó:",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  59,
+                           "text":  "1. Ký tự chữ là A hoặc B hoặc C, trong đó: chữ cái A là ký tự gán cho hợp đồng lao động điện tử được giao kết từ ngày 01 tháng 7 năm 2026 thông qua các eContract bảo đảm quy định tại Điều 6 Nghị định số 337/2025/NĐ-CP; chữ cái B là ký tự gán cho hợp đồng lao động điện tử được chuyển đổi từ hợp đồng lao động bằng văn bản giấy; chữ cái C là ký tự gán cho hợp đồng lao động điện tử được giao kết trước ngày 01 tháng 7 năm 2026.",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  60,
+                           "text":  "2. 12 ký tự số được cấu thành như sau: 02 ký tự số đầu tiên là 02 số cuối của năm hợp đồng lao động điện tử được Nền tảng hợp đồng lao động điện tử cấp ID; 10 ký tự số sau là dãy số tự nhiên được cấp ngẫu nhiên.",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  61,
+                           "text":  "Điều 6. Quy trình cấp mã định danh hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  62,
+                           "text":  "1. Nhà cung cấp eContract gửi hợp đồng lao động điện tử về Nền tảng hợp đồng lao động điện tử như sau:",
+                           "list_label":  "",
+                           "page_start":  3,
+                           "page_end":  3
+                       },
+                       {
+                           "paragraph":  63,
+                           "text":  "a) Đối với hợp đồng lao động điện tử giao kết từ ngày 01 tháng 7 năm 2026 thông qua eContract bảo đảm quy định tại Điều 6 Nghị định số 337/2025/NĐ-CP, Nhà cung cấp eContract gửi hợp đồng lao động điện tử cùng với các dữ liệu quy định tại các điểm a, c và đ khoản 1 Điều 14 Nghị định số 337/2025/NĐ-CP (không bao gồm thông tin về ID) về Nền tảng hợp đồng lao động điện tử theo quy định tại khoản 4 Điều 6 Nghị định số 337/2025/NĐ-CP.",
+                           "list_label":  "",
+                           "page_start":  4,
+                           "page_end":  4
+                       },
+                       {
+                           "paragraph":  64,
+                           "text":  "b) Đối với hợp đồng lao động điện tử được chuyển đổi từ hợp đồng lao động bằng văn bản giấy theo quy định tại khoản 1 Điều 8 Nghị định số 337/2025/NĐ-CP, Nhà cung cấp eContract gửi hợp đồng lao động điện tử cùng với dữ liệu quy định tại điểm c khoản 1 Điều 14 Nghị định số 337/2025/NĐ-CP và thông tin về nhật ký chuyển đổi từ hợp đồng lao động bằng văn bản giấy sang hợp đồng lao động điện tử về Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  4,
+                           "page_end":  4
+                       },
+                       {
+                           "paragraph":  65,
+                           "text":  "Thông tin về nhật ký chuyển đổi từ hợp đồng lao động bằng văn bản giấy sang hợp đồng lao động điện tử quy định tại điểm này gồm: tên của hệ thống hoặc phần mềm thực hiện việc chuyển đổi; họ tên, chức vụ của cá nhân hoặc tên tổ chức thực hiện việc chuyển đổi; ngày, tháng, năm và giờ hoàn thành việc chuyển đổi tài liệu hợp đồng lao động; định dạng tệp tin, dung lượng và số trang tài liệu được chuyển đổi; chữ ký số chuyên dùng hoặc chữ ký số công cộng của cơ quan, tổ chức thực hiện chuyển đổi kèm theo dấu thời gian đính kèm vào tệp tin tài liệu chuyển đổi nhằm niêm phong, xác nhận tính toàn vẹn của tệp tin kể từ thời điểm chuyển đổi xong; trạng thái hệ thống xác nhận nội dung bản chuyển đổi đã được kiểm tra, đối chiếu khớp hoàn toàn với bản giấy gốc.",
+                           "list_label":  "",
+                           "page_start":  4,
+                           "page_end":  4
+                       },
+                       {
+                           "paragraph":  66,
+                           "text":  "c) Đối với hợp đồng lao động điện tử được giao kết trước ngày 01 tháng 7 năm 2026, Nhà cung cấp eContract có trách nhiệm hỗ trợ người sử dụng lao động và người lao động rà soát bổ sung chữ ký số, dấu thời gian gắn kèm chữ ký số của các chủ thể giao kết và chứng thực thông điệp dữ liệu của Nhà cung cấp eContract vào hợp đồng lao động điện tử trên eContract theo quy định tại khoản 4 Điều 6 Nghị định số 337/2025/NĐ-CP. Sau khi các bên hoàn thành việc rà soát bổ sung, Nhà cung cấp eContract có trách nhiệm gửi hợp đồng lao động điện tử và các dữ liệu quy định tại các điểm a, c và đ khoản 1 Điều 14 Nghị định số 337/2025/NĐ-CP (không bao gồm thông tin về ID) về Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  4,
+                           "page_end":  4
+                       },
+                       {
+                           "paragraph":  67,
+                           "text":  "2. Nền tảng hợp đồng lao động điện tử tiếp nhận, kiểm tra thông tin và thực hiện cấp ID cho hợp đồng lao động điện tử trong vòng 24 giờ kể từ thời điểm tiếp nhận. Việc cấp ID được thực hiện tự động thông qua hệ thống thông tin của Nền tảng hợp đồng lao động điện tử. Trường hợp xảy ra sự cố kỹ thuật trong quá trình đồng bộ, việc cấp ID được thực hiện ngay sau khi sự cố được khắc phục.",
+                           "list_label":  "",
+                           "page_start":  4,
+                           "page_end":  4
+                       },
+                       {
+                           "paragraph":  68,
+                           "text":  "Thông tin được kiểm tra bởi Nền tảng hợp đồng lao động điện tử quy định tại khoản này bao gồm: thông tin xác thực định danh của người lao động, người sử dụng lao động; dấu thời gian gắn kèm chữ ký số của các chủ thể giao kết và chứng thực thông điệp dữ liệu của Nhà cung cấp eContract.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  69,
+                           "text":  "3. Thông tin về ID được cấp sẽ đồng thời được gửi về hệ thống của Nhà cung cấp eContract để quản lý và lưu trữ cùng với hợp đồng lao động điện tử. Thời hạn lưu trữ hợp đồng lao động điện tử theo thỏa thuận cung cấp dịch vụ giữa các bên nhưng tối thiểu bằng thời hạn lưu trữ trên Nền tảng hợp đồng lao động điện tử quy định tại khoản 3 Điều 18 Thông tư này.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  70,
+                           "text":  "4. Phụ lục, thông báo tạm hoãn và thông báo chấm dứt hợp đồng lao động điện tử phát sinh trong quá trình thực hiện hợp đồng lao động điện tử được cấp cùng ID với hợp đồng lao động điện tử đó theo quy định tại các khoản 1, 2 và 3 Điều này.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  71,
+                           "text":  "5. Nền tảng hợp đồng lao động điện tử không cấp ID cho hợp đồng lao động điện tử và tự động gửi thông báo lý do không cấp ID về hệ thống của Nhà cung cấp eContract trong các trường hợp sau:",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  72,
+                           "text":  "a) Hợp đồng lao động điện tử giao kết từ ngày 01 tháng 7 năm 2026 trở về sau không bảo đảm quy định tại khoản 4 Điều 6 Nghị định số 337/2025/NĐ-CP hoặc điểm a khoản 1 Điều này.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  73,
+                           "text":  "b) Hợp đồng lao động điện tử được chuyển đổi từ văn bản giấy không bảo đảm quy định tại khoản 1 Điều 8 Nghị định số 337/2025/NĐ-CP hoặc điểm b khoản 1 Điều này.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  74,
+                           "text":  "c) Hợp đồng lao động điện tử giao kết trước ngày 01 tháng 7 năm 2026 không bảo đảm theo quy định tại điểm c khoản 1 Điều này hoặc thông tin xác thực định danh không đúng.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  75,
+                           "text":  "Điều 7. Đăng ký tài khoản truy cập Nền tảng hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  76,
+                           "text":  "1. Việc đăng ký tài khoản truy cập Nền tảng hợp đồng lao động điện tử của người sử dụng lao động, người lao động được thực hiện như sau:",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  5
+                       },
+                       {
+                           "paragraph":  77,
+                           "text":  "a) Đăng ký tài khoản định danh điện tử theo quy định pháp luật về định danh và xác thực điện tử, sử dụng tài khoản định danh điện tử do Hệ thống định danh và xác thực điện tử quốc gia (VNeID) cấp theo quy định của pháp luật để đăng nhập Nền tảng hợp đồng lao động điện tử: người lao động sử dụng tài khoản định danh điện tử cá nhân; người sử dụng lao động là tổ chức sử dụng tài khoản định danh điện tử tổ chức, người sử dụng lao động là cá nhân sử dụng tài khoản định danh điện tử cá nhân. Trường hợp người sử dụng lao động là tổ chức không đăng ký được tài khoản định danh tổ chức theo quy định pháp luật về định danh và xác thực điện tử thì đề nghị Bộ Nội vụ cấp tài khoản truy cập Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  5,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  78,
+                           "text":  "b) Nền tảng hợp đồng lao động điện tử khai thác trạng thái hiệu lực của tài khoản định danh điện tử do Hệ thống định danh và xác thực điện tử quốc gia cung cấp.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  79,
+                           "text":  "c) Trường hợp tài khoản định danh điện tử của người sử dụng lao động, người lao động bị khóa hoặc thay đổi trạng thái theo quy định của pháp luật, Nền tảng hợp đồng lao động điện tử thực hiện việc điều chỉnh quyền truy cập, sử dụng tài khoản tương ứng trên cơ sở kết quả xác thực do Hệ thống định danh và xác thực điện tử cung cấp.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  80,
+                           "text":  "2. Tổng Liên đoàn Lao động Việt Nam; Sở Nội vụ; Ban quản lý khu công nghiệp, khu kinh tế, khu chế xuất; các đơn vị thuộc Bộ Nội vụ; công chức, viên chức, người lao động của các cơ quan, đơn vị nêu trên được giao nhiệm vụ quản lý, vận hành, khai thác Nền tảng hợp đồng lao động điện tử sử dụng tài khoản do Bộ Nội vụ cấp.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  81,
+                           "text":  "3. Tổ chức, cá nhân khác thực hiện đăng ký tài khoản truy cập Nền tảng hợp đồng lao động điện tử theo quy định tại khoản 1 Điều này.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  82,
+                           "text":  "Điều 8. Khóa, mở khóa tài khoản truy cập Nền tảng hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  83,
+                           "text":  "1. Tài khoản truy cập Nền tảng hợp đồng lao động điện tử bị khóa trong các trường hợp sau đây:",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  84,
+                           "text":  "a) Theo đề nghị của chủ tài khoản.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  85,
+                           "text":  "b) Tài khoản định danh điện tử của chủ tài khoản bị khóa.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  86,
+                           "text":  "c) Sự kiện an toàn thông tin khẩn cấp gồm mọi trường hợp có nguy cơ gây mất bí mật, mất toàn vẹn, mất sẵn sàng của hệ thống, dịch vụ hoặc dữ liệu nếu không áp dụng biện pháp ngăn chặn ngay.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  87,
+                           "text":  "d) Theo quyết định của cơ quan có thẩm quyền.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  88,
+                           "text":  "đ) Các trường hợp khác theo quy định pháp luật.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  89,
+                           "text":  "2. Tài khoản truy cập Nền tảng hợp đồng lao động điện tử bị khóa được mở khóa trong các trường hợp sau:",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  90,
+                           "text":  "a) Không còn căn cứ khóa tài khoản truy cập Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  91,
+                           "text":  "b) Theo quyết định của cơ quan có thẩm quyền.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  6
+                       },
+                       {
+                           "paragraph":  92,
+                           "text":  "3. Thông báo về việc khóa, mở khóa tài khoản truy cập được Nền tảng hợp đồng lao động điện tử gửi tự động cho chủ tài khoản theo địa chỉ thư điện tử hoặc số điện thoại do chủ tài khoản đăng ký khi truy cập Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  6,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  93,
+                           "text":  "Điều 9. Kết nối eContract với Nền tảng hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  94,
+                           "text":  "Nhà cung cấp eContract bảo đảm các điều kiện quy định tại khoản 3 Điều 6 Nghị định số 337/2025/NĐ-CP thực hiện việc kết nối eContract với Nền tảng hợp đồng lao động điện tử như sau:",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  95,
+                           "text":  "1. Nhà cung cấp eContract nộp hồ sơ đề nghị kết nối tới Bộ Nội vụ (nộp trực tiếp tại Bộ Nội vụ hoặc gửi qua đường bưu chính hoặc nộp trực tuyến qua Cổng Dịch vụ công quốc gia). Thành phần hồ sơ gồm:",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  96,
+                           "text":  "a) Văn bản đề nghị kết nối Nền tảng hợp đồng lao động điện tử theo Mẫu số 01 tại Phụ lục I ban hành kèm theo Thông tư này;",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  97,
+                           "text":  "b) Bản sao có chứng thực của một trong các giấy tờ sau: giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đăng ký đầu tư đối với nhà đầu tư nước ngoài, quyết định thành lập hoặc giấy chứng nhận, giấy phép tương đương hợp lệ khác theo quy định của pháp luật về đầu tư và pháp luật về doanh nghiệp (đối với trường hợp các thông tin này chưa được tích hợp và không thể kiểm tra trực tuyến trên Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp);",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  98,
+                           "text":  "c) Phương án kỹ thuật kết nối và thuyết minh về khả năng kết nối theo tài liệu hướng dẫn của Bộ Nội vụ.",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  99,
+                           "text":  " 2. Trong thời hạn 20 ngày làm việc kể từ ngày nhận được đủ hồ sơ đề nghị kết nối với Nền tảng hợp đồng lao động điện tử theo quy định tại khoản 1 Điều này, Bộ Nội vụ kiểm tra tính hợp lệ của hồ sơ, thực hiện kiểm thử kỹ thuật và thông báo cấp tài khoản kết nối cho Nhà cung cấp eContract.Trường hợp hồ sơ chưa hợp lệ hoặc kiểm thử kỹ thuật không đạt, Bộ Nội vụ thông báo cho Nhà cung cấp eContract theo địa chỉ thư điện tử hoặc địa chỉ trụ sở chính ghi trong văn bản đề nghị kết nối và nêu rõ lý do từ chối kết nối Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  100,
+                           "text":  "3. Trường hợp Nhà cung cấp eContract có sự thay đổi một trong các nội dung trong hồ sơ đề nghị kết nối thì phải thông báo về việc thay đổi thông tin kèm theo bản sao các giấy tờ, tài liệu chứng minh sự thay đổi đó đến Bộ Nội vụ để xác minh, điều chỉnh thông tin.",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  101,
+                           "text":  "Điều 10. Tạm dừng, chấm dứt kết nối eContract với Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  102,
+                           "text":  "1. Bộ Nội vụ tạm dừng kết nối eContract với Nền tảng hợp đồng lao động điện tử trong các trường hợp sau:",
+                           "list_label":  "",
+                           "page_start":  7,
+                           "page_end":  7
+                       },
+                       {
+                           "paragraph":  103,
+                           "text":  "a) Theo đề nghị của Nhà cung cấp eContract;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  104,
+                           "text":  "b) Nhà cung cấp eContract không thực hiện đúng phương án kỹ thuật đã đăng ký theo quy định tại điểm c khoản 1 Điều 9 Thông tư này;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  105,
+                           "text":  "c) Nhà cung cấp eContract không thực hiện chế độ báo cáo theo quy định tại khoản 6 Điều 21 Nghị định số 337/2025/NĐ-CP và khoản 1 Điều 19 Thông tư này;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  106,
+                           "text":  "d) Nhà cung cấp eContract không còn bảo đảm điều kiện quy định tại khoản 3 Điều 6 Nghị định số 337/2025/NĐ-CP;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  107,
+                           "text":  "đ) Nhà cung cấp eContract có từ 5% số hợp đồng lao động điện tử trở lên cộng dồn trong 01 tháng không được Nền tảng hợp đồng lao động điện tử cấp ID theo quy định tại khoản 5 Điều 6 Thông tư này.",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  108,
+                           "text":  "2. Thời hạn tạm dừng kết nối eContract không quá 06 tháng, trừ trường hợp pháp luật có quy định khác hoặc sự kiện bất khả kháng được cơ quan có thẩm quyền chấp nhận.",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  109,
+                           "text":  "3. Bộ Nội vụ chấm dứt kết nối eContract với Nền tảng hợp đồng lao động điện tử trong các trường hợp sau:",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  110,
+                           "text":  "a) Theo đề nghị của Nhà cung cấp eContract;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  111,
+                           "text":  "b) Nhà cung cấp eContract chấm dứt hoạt động;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  112,
+                           "text":  "c) Trong vòng 01 năm kể từ ngày được cấp tài khoản kết nối với Nền tảng hợp đồng lao động điện tử mà Nhà cung cấp eContract không triển khai dịch vụ eContract và gửi hợp đồng lao động điện tử đã giao kết thông qua eContract do đơn vị cung cấp tới Nền tảng hợp đồng lao động điện tử;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  113,
+                           "text":  "d) Có hành vi giả mạo hồ sơ trong quá trình cấp tài khoản kết nối hoặc duy trì kết nối;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  114,
+                           "text":  "đ) Thực hiện hành vi bị nghiêm cấm theo quy định tại Điều 6 Luật Giao dịch điện tử năm 2023;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  115,
+                           "text":  "e) Không khắc phục nguyên nhân bị tạm dừng kết nối trong thời hạn tạm dừng kết nối;",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  116,
+                           "text":  "g) Các trường hợp khác theo quyết định của cơ quan có thẩm quyền.",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  117,
+                           "text":  "4. Khi chấm dứt kết nối eContract, Nhà cung cấp eContract có nghĩa vụ phối hợp lập và chuyển giao đầy đủ gói dữ liệu chuyển giao cho Nền tảng hợp đồng lao động điện tử, bảo đảm tính đầy đủ, toàn vẹn, truy vết và khả năng tiếp tục khai thác hợp pháp của dữ liệu liên quan đến người dùng cuối.",
+                           "list_label":  "",
+                           "page_start":  8,
+                           "page_end":  8
+                       },
+                       {
+                           "paragraph":  118,
+                           "text":  "5. Việc tạm dừng, chấm dứt kết nối eContract không làm ảnh hưởng đến nội dung và hiệu lực pháp lý của hợp đồng lao động điện tử đã được giao kết hợp lệ, trừ trường hợp pháp luật có quy định khác hoặc có kết luận về giả mạo, gian lận, vô hiệu hoặc trái pháp luật của cơ quan có thẩm quyền trong việc giao kết hợp đồng lao động.",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  119,
+                           "text":  "Điều 11. Thông báo tạm dừng, chấm dứt kết nối eContract và quyền giải trình của Nhà cung cấp eContract",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  120,
+                           "text":  "1. Bộ Nội vụ phải thông báo trước ít nhất 03 ngày làm việc cho Nhà cung cấp eContract về việc tạm dừng, chấm dứt kết nối eContract. Trường hợp khẩn cấp, Bộ Nội vụ được tạm dừng hoặc chấm dứt kết nối eContract ngay, sau đó thông báo cho Nhà cung cấp eContract trong vòng 24 giờ kể từ thời điểm tạm dừng hoặc chấm dứt kết nối eContract. ",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  121,
+                           "text":  "2. Thông báo về việc tạm dừng, chấm dứt kết nối eContract được gửi theo địa chỉ thư điện tử hoặc địa chỉ trụ sở chính ghi trong văn bản đề nghị kết nối của Nhà cung cấp eContract. Nội dung chủ yếu của thông báo gồm: hình thức xử lý, lý do áp dụng hình thức xử lý, thời điểm bắt đầu áp dụng hình thức xử lý, nội dung cần khắc phục.",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  122,
+                           "text":  "3. Nhà cung cấp eContract bị áp dụng biện pháp tạm dừng, chấm dứt kết nối eContract có quyền giải trình, cung cấp chứng cứ và khiếu nại theo quy định của pháp luật.",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  123,
+                           "text":  "Điều 12. Khôi phục kết nối eContract với Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  124,
+                           "text":  "1. EContract bị tạm dừng kết nối Nền tảng hợp đồng lao động điện tử được khôi phục kết nối trong các trường hợp sau:",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  125,
+                           "text":  "a) Nhà cung cấp eContract đã khắc phục đầy đủ nguyên nhân bị tạm dừng kết nối trong thời hạn tạm dừng kết nối;",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  126,
+                           "text":  "b) Không còn căn cứ tạm dừng kết nối eContract;",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  127,
+                           "text":  "c) Theo quyết định của cơ quan có thẩm quyền.",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  128,
+                           "text":  "2. Việc khôi phục kết nối được thực hiện trong thời hạn 24 giờ kể từ khi cơ quan, đơn vị có thẩm quyền xác nhận đủ điều kiện khôi phục về pháp lý và kỹ thuật đồng thời được thông báo cho Nhà cung cấp eContract thông qua địa chỉ thư điện tử ghi trong văn bản đề nghị kết nối.",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  129,
+                           "text":  "3. Nhà cung cấp eContract có eContract bị chấm dứt kết nối theo quy định tại khoản 3 Điều 10 Thông tư này khi muốn tiếp tục kết nối với Nền tảng hợp đồng lao động điện tử thì thực hiện theo quy định tại Điều 9 Thông tư này.",
+                           "list_label":  "",
+                           "page_start":  9,
+                           "page_end":  9
+                       },
+                       {
+                           "paragraph":  130,
+                           "text":  "Điều 13. Kết nối từ các hệ thống thông tin, cơ sở dữ liệu khác đến Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  131,
+                           "text":  "Việc kết nối các hệ thống thông tin, cơ sở dữ liệu khác của cơ quan nhà nước đến Nền tảng hợp đồng lao động điện tử được thực hiện như sau:",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  132,
+                           "text":  "1. Hệ thống thông tin, cơ sở dữ liệu phải đảm bảo tuân thủ Khung kiến trúc tổng thể quốc gia số và các tiêu chuẩn, quy chuẩn kỹ thuật về kết nối, an ninh mạng, dữ liệu số do cơ quan có thẩm quyền ban hành tại thời điểm thực hiện.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  133,
+                           "text":  "2. Chủ quản hệ thống thông tin, cơ sở dữ liệu có văn bản đề nghị kết nối với Nền tảng hợp đồng lao động điện tử gửi về Bộ Nội vụ theo Mẫu số 02 tại Phụ lục I ban hành kèm theo Thông tư này.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  134,
+                           "text":  "3. Bộ Nội vụ có trách nhiệm:",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  135,
+                           "text":  "a) Cung cấp tài liệu kỹ thuật phục vụ kết nối, chia sẻ, khai thác dữ liệu của Nền tảng hợp đồng lao động điện tử cho chủ quản hệ thống thông tin, cơ sở dữ liệu có đề nghị kết nối;",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  136,
+                           "text":  "b) Phối hợp, hướng dẫn các chủ quản hệ thống thông tin, cơ sở dữ liệu trong quá trình kết nối, kiểm thử kỹ thuật;",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  137,
+                           "text":  "c) Phối hợp với Bộ Công an và đơn vị có liên quan tiến hành kiểm tra, đánh giá việc bảo đảm an ninh mạng hệ thống thông tin của cơ quan, tổ chức có đề nghị kết nối.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  138,
+                           "text":  "4. Việc kết nối được thực hiện theo nguyên tắc không can thiệp nội dung hợp đồng lao động điện tử, không sao chép dữ liệu gốc và tuân thủ quy định pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  139,
+                           "text":  "5. Bộ Nội vụ từ chối hoặc tạm ngừng kết nối, chia sẻ dữ liệu trên Nền tảng hợp đồng lao động điện tử theo quy định tại khoản 4 Điều 16 Nghị định số 337/2025/NĐ-CP.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  140,
+                           "text":  "Điều 14. Kiểm tra an toàn thông tin",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  141,
+                           "text":  "Việc kết nối, truy cập, khai thác, chia sẻ dữ liệu trên Nền tảng hợp đồng lao động điện tử được kiểm soát chặt chẽ, bảo đảm an toàn thông tin như sau:",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  142,
+                           "text":  "1. Việc bảo đảm an ninh mạng phải tuân thủ quy định của pháp luật về an ninh mạng, dữ liệu, bảo vệ dữ liệu cá nhân và các quy định pháp luật có liên quan.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  143,
+                           "text":  "2. Thông tin được bảo vệ nhằm bảo đảm không bị truy cập trái phép, không bị sửa đổi, mất mát và luôn sẵn sàng phục vụ hoạt động quản lý, khai thác theo thẩm quyền.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  144,
+                           "text":  "3. Các yêu cầu về an ninh mạng phải được tích hợp ngay trong quá trình thiết kế, xây dựng, nâng cấp Nền tảng hợp đồng lao động điện tử và các hệ thống kết nối.",
+                           "list_label":  "",
+                           "page_start":  10,
+                           "page_end":  10
+                       },
+                       {
+                           "paragraph":  145,
+                           "text":  "4. Việc truy cập, khai thác, sử dụng thông tin phải được kiểm soát chặt chẽ theo nguyên tắc đúng đối tượng, đúng thẩm quyền, đúng mục đích; mọi hoạt động truy cập phải được ghi nhật ký và có khả năng truy vết.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  146,
+                           "text":  "5. Không thực hiện sao chép, chuyển giao, chia sẻ thông tin, dữ liệu ngoài phạm vi, mục đích đã được Bộ Nội vụ cho phép; dữ liệu gốc được bảo vệ và lưu trữ tại hệ thống nguồn theo quy định.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  147,
+                           "text":  "6. Hoạt động kết nối, chia sẻ dữ liệu với các hệ thống bên ngoài phải được thực hiện thông qua cơ chế, phương thức bảo đảm an ninh mạng.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  148,
+                           "text":  "7. Việc giám sát an ninh mạng phải được thực hiện thường xuyên; khi xảy ra sự cố phải kịp thời phát hiện, khoanh vùng, xử lý và khắc phục hậu quả theo quy định.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  149,
+                           "text":  "8. Cơ quan quản lý, đơn vị vận hành Nền tảng hợp đồng lao động điện tử và các tổ chức, cá nhân tham gia kết nối có trách nhiệm phối hợp trong việc bảo đảm an ninh mạng và chịu trách nhiệm đối với các hành vi vi phạm.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  150,
+                           "text":  "Điều 15. Bảo đảm liên tục dịch vụ và bảo vệ người dùng cuối",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  151,
+                           "text":  "1. Khi áp dụng hình thức tạm dừng, khóa hoặc chấm dứt kết nối đối với eContract hoặc tài khoản truy cập Nền tảng hợp đồng lao động điện tử, phải ưu tiên bảo vệ quyền tra cứu, tải xuống, chứng minh và tiếp cận dữ liệu hợp pháp của người dùng cuối.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  152,
+                           "text":  "2. Trường hợp tạm dừng hoặc chấm dứt kết nối eContract, dữ liệu của các hợp đồng lao động điện tử đã giao kết hợp lệ phải được chuyển sang chế độ bảo toàn; không được sửa lịch sử giao dịch gốc trái pháp luật.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  153,
+                           "text":  "3. Các phụ lục, thông báo tạm hoãn, thông báo chấm dứt hợp đồng lao động điện tử phát sinh sau khi thay đổi Nhà cung cấp eContract vẫn được gắn ID của hợp đồng lao động điện tử đó theo quy định. ",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  154,
+                           "text":  "4. Nhà cung cấp eContract bị tạm dừng hoặc chấm dứt kết nối có trách nhiệm phối hợp với cơ quan quản lý, vận hành Nền tảng hợp đồng lao động điện tử và người sử dụng lao động để chuyển giao dữ liệu, hỗ trợ xuất hồ sơ, hỗ trợ gói dữ liệu chuyển giao, bảo đảm không làm mất khả năng chứng minh quyền và nghĩa vụ của người dùng cuối.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  155,
+                           "text":  "5. Không được chuyển chi phí và rủi ro do lỗi của Nhà cung cấp eContract sang người lao động hoặc người sử dụng lao động không có lỗi, trừ trường hợp các bên có thỏa thuận khác phù hợp quy định pháp luật.",
+                           "list_label":  "",
+                           "page_start":  11,
+                           "page_end":  11
+                       },
+                       {
+                           "paragraph":  157,
+                           "text":  "Chương III",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  158,
+                           "text":  "QUẢN LÝ, SỬ DỤNG, KHAI THÁC NỀN TẢNG",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  159,
+                           "text":  "HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ ",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  160,
+                           "text":  "Điều 16. Sử dụng tài khoản trên Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  161,
+                           "text":  "1. Tài khoản của các đơn vị thuộc Bộ Nội vụ, Tổng Liên đoàn Lao động Việt Nam, Sở Nội vụ, Ban quản lý khu công nghiệp, khu kinh tế, khu chế xuất do Bộ Nội vụ cấp là tài khoản quản trị của Nền tảng hợp đồng lao động điện tử. Các đơn vị này được sử dụng tài khoản quản trị để trao quyền cho công chức, viên chức, người lao động của mình khai thác, xử lý nghiệp vụ trên các hợp phần của Nền tảng hợp đồng lao động điện tử; chịu trách nhiệm quản lý tài khoản quản trị và các tài khoản do đơn vị trao quyền đảm bảo an ninh mạng của Nền tảng hợp đồng lao động điện tử; thu hồi tài khoản trong trường hợp công chức, viên chức, người lao động chuyển công tác hoặc không tiếp tục tham gia thực hiện quản trị, xử lý nghiệp vụ trên Nền tảng hợp đồng lao động điện tử hoặc vi phạm quy định pháp luật về quản lý, khai thác, sử dụng Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  162,
+                           "text":  "2. Người sử dụng lao động được sử dụng tài khoản để khai thác, chia sẻ các thông tin về hợp đồng lao động điện tử của mình trên Nền tảng hợp đồng lao động điện tử; thực hiện các báo cáo về lao động theo quy định của pháp luật lao động thông qua Nền tảng hợp đồng lao động điện tử; khai thác một số chức năng, dịch vụ được Nền tảng hợp đồng lao động điện tử cho phép.",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  163,
+                           "text":  "3. Người lao động được sử dụng tài khoản để khai thác, chia sẻ các thông tin về hợp đồng lao động điện tử của mình trên Nền tảng hợp đồng lao động điện tử và khai thác một số chức năng, dịch vụ được Nền tảng hợp đồng lao động điện tử cho phép.",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  164,
+                           "text":  "4. Công chức, viên chức, người lao động của Bộ Nội vụ, Tổng Liên đoàn Lao động Việt Nam, Sở Nội vụ, Ban quản lý khu công nghiệp, khu kinh tế, khu chế xuất được Bộ Nội vụ cấp tài khoản sử dụng tài khoản để thực hiện khai thác, xử lý nghiệp vụ trên các hợp phần của Nền tảng hợp đồng lao động điện tử theo phạm vi quyền hạn được giao.",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  165,
+                           "text":  "Điều 17. Dữ liệu chủ, dữ liệu mở, dữ liệu dùng chung trên Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  166,
+                           "text":  "Dữ liệu chủ, dữ liệu mở, dữ liệu dùng chung trên Nền tảng hợp đồng lao động điện tử được quản lý, sử dụng như sau:",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  167,
+                           "text":  "1. Dữ liệu chủ, dữ liệu mở, dữ liệu dùng chung được quản lý, sử dụng theo các nguyên tắc, gồm:",
+                           "list_label":  "",
+                           "page_start":  12,
+                           "page_end":  12
+                       },
+                       {
+                           "paragraph":  168,
+                           "text":  "a) Việc quản lý dữ liệu chủ, dữ liệu mở, dữ liệu dùng chung phải tuân thủ quy định của pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân, an ninh mạng và các quy định pháp luật có liên quan; bảo đảm thống nhất trong quản lý nhà nước, tránh trùng lặp, chồng chéo. ",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  169,
+                           "text":  "b) Mỗi loại dữ liệu phải được xác định rõ phạm vi sử dụng, mục đích khai thác, cơ quan chủ quản, đơn vị quản lý, đơn vị khai thác; bảo đảm dữ liệu được sử dụng đúng chức năng, nhiệm vụ và thẩm quyền.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  170,
+                           "text":  "c) Dữ liệu chủ phải là dữ liệu chính thức, có giá trị làm căn cứ dùng chung, được cập nhật kịp thời, đồng bộ và là nguồn tham chiếu thống nhất cho các hệ thống, nền tảng có liên quan.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  171,
+                           "text":  "d) Dữ liệu dùng chung được chia sẻ, khai thác thông qua Nền tảng hợp đồng lao động điện tử, hạ tầng kết nối, chia sẻ dữ liệu theo quy định; bảo đảm kiểm soát truy cập, phân quyền sử dụng và ghi nhận đầy đủ quá trình khai thác dữ liệu.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  172,
+                           "text":  "đ) Dữ liệu mở phải được công bố công khai, ở định dạng mở, dễ truy cập, dễ sử dụng; bảo đảm không chứa thông tin thuộc danh mục bí mật nhà nước, dữ liệu cá nhân hoặc thông tin hạn chế tiếp cận theo quy định pháp luật.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  173,
+                           "text":  "e) Việc quản lý, chia sẻ và khai thác dữ liệu chủ, dữ liệu mở, dữ liệu dùng chung phải bảo đảm các yêu cầu về an ninh mạng, bảo vệ dữ liệu cá nhân; có biện pháp phòng ngừa, phát hiện và xử lý rủi ro trong suốt vòng đời dữ liệu.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  174,
+                           "text":  "2. Dữ liệu trên Nền tảng hợp đồng lao động điện tử được thu thập thông qua trách nhiệm báo cáo, cung cấp thông tin của Nhà cung cấp eContract, người sử dụng lao động, người lao động, Sở Nội vụ, Ban quản lý khu công nghiệp, khu kinh tế, khu chế xuất theo quy định tại Thông tư này. Danh mục dữ liệu trên Nền tảng hợp đồng lao động điện tử được quy định chi tiết tại Phụ lục II ban hành kèm theo Thông tư này. Danh mục dữ liệu chủ, dữ liệu mở, dữ liệu dùng chung do Bộ Nội vụ công bố theo quy định của pháp luật.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  175,
+                           "text":  "Điều 18. Lưu trữ, khai thác, chia sẻ dữ liệu trên Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  176,
+                           "text":  "1. Dữ liệu mở trên Nền tảng hợp đồng lao động điện tử được đồng bộ về Trung tâm Dữ liệu quốc gia. Tổ chức, cá nhân liên quan đến việc giao kết, thực hiện hợp đồng lao động điện tử có nhu cầu khai thác, sử dụng dữ liệu thuộc danh mục dữ liệu mở thực hiện đăng ký khai thác và sử dụng dữ liệu theo quy định về khai thác, sử dụng dữ liệu của Trung tâm Dữ liệu quốc gia.",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  13
+                       },
+                       {
+                           "paragraph":  177,
+                           "text":  "2. Tổ chức, cá nhân liên quan đến việc giao kết, thực hiện hợp đồng lao động điện tử có nhu cầu khai thác, sử dụng dữ liệu thuộc danh mục dữ liệu chủ, dữ liệu dùng chung trên Nền tảng hợp đồng lao động điện tử thực hiện đăng ký bằng văn bản với Bộ Nội vụ theo mẫu tại Phụ lục III ban hành kèm theo Thông tư này. Thông tin dữ liệu được chia sẻ hoặc thông báo từ chối chia sẻ và lý do từ chối chia sẻ thông tin dữ liệu sẽ được gửi tới địa chỉ hòm thư điện tử của tổ chức, cá nhân ghi trong văn bản đăng ký. ",
+                           "list_label":  "",
+                           "page_start":  13,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  178,
+                           "text":  "3. Thời hạn lưu trữ dữ liệu về hợp đồng lao động điện tử, phụ lục hợp đồng lao động điện tử và các văn bản điện tử khác liên quan trên Nền tảng hợp đồng lao động điện tử là 10 năm kể từ ngày hợp đồng lao động chấm dứt. Trường hợp người sử dụng lao động và người lao động giao kết nhiều hợp đồng lao động liên tục theo quy định tại Điều 20 Bộ luật Lao động năm 2019 thì thời hạn 10 năm được tính từ ngày chấm dứt hợp đồng lao động cuối cùng.",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  179,
+                           "text":  "4. Việc khai thác, chia sẻ dữ liệu trên Nền tảng hợp đồng lao động điện tử phải bảo đảm các nguyên tắc sau đây:",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  180,
+                           "text":  "a) Mọi hoạt động xử lý dữ liệu trên Nền tảng hợp đồng lao động điện tử phải tuân thủ pháp luật về dữ liệu, bảo vệ dữ liệu cá nhân, an ninh mạng, lưu trữ và các quy định có liên quan.",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  181,
+                           "text":  "b) Dữ liệu phải được xử lý theo nguyên tắc đúng mục đích, tối thiểu cần thiết, đúng thẩm quyền, đúng phạm vi, có thời hạn lưu trữ phù hợp và có biện pháp bảo vệ tính bí mật, toàn vẹn, sẵn sàng.",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  182,
+                           "text":  "c) Dữ liệu cá nhân, dữ liệu nhạy cảm, dữ liệu thuộc bí mật nhà nước, bí mật kinh doanh chỉ được khai thác, chia sẻ hoặc chuyển giao khi có căn cứ pháp lý phù hợp và bảo đảm đủ biện pháp bảo vệ.",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  183,
+                           "text":  "d) Mọi truy cập, chia sẻ hoặc xuất dữ liệu vượt ngưỡng thông thường phải được ghi nhận, cảnh báo và rà soát.",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  184,
+                           "text":  "Điều 19. Chế độ báo cáo",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  185,
+                           "text":  "Người sử dụng lao động, Nhà cung cấp eContract, Sở Nội vụ, Ban quản lý khu công nghiệp, khu kinh tế, khu chế xuất thực hiện trách nhiệm báo cáo thông qua Nền tảng hợp đồng lao động điện tử như sau:",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  186,
+                           "text":  "1. Nhà cung cấp eContract có trách nhiệm báo cáo như sau:",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  187,
+                           "text":  "a) Báo cáo định kỳ hằng quý (trước ngày 05 của tháng đầu quý sau) và báo cáo đột xuất về tình hình hoạt động cung cấp dịch vụ giao kết hợp đồng lao động điện tử khi có yêu cầu từ Bộ Nội vụ. Báo cáo định kỳ thực hiện theo mẫu tại Phụ lục IV ban hành kèm theo Thông tư này.",
+                           "list_label":  "",
+                           "page_start":  14,
+                           "page_end":  14
+                       },
+                       {
+                           "paragraph":  188,
+                           "text":  "b) Báo cáo kết quả kiểm toán kỹ thuật cho dịch vụ chứng thực thông điệp dữ liệu theo quy định tại Thông tư số 19/2025/TT-BKHCN ngày 06 tháng 10 năm 2025 của Bộ Khoa học và Công nghệ quy định kiểm toán kỹ thuật đối với chữ ký điện tử và dịch vụ tin cậy (nộp bản sao có chứng thực chứng nhận kiểm toán kỹ thuật kèm theo báo cáo kiểm toán kỹ thuật cho dịch vụ chứng thực thông điệp dữ liệu còn hiệu lực) cho Bộ Nội vụ trong vòng 01 năm kể từ ngày được cấp tài khoản hoặc khi chứng nhận kiểm toán kỹ thuật đã nộp trước đó hết hiệu lực.",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  189,
+                           "text":  "2. Người sử dụng lao động có trách nhiệm báo cáo tình hình thay đổi về lao động theo quy định tại khoản 2 Điều 4 Nghị định số 145/2020/NĐ-CP ngày 14 tháng 12 năm 2020 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động đã được sửa đổi năm 2025 thông qua Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  190,
+                           "text":  "3. Sở Nội vụ, Ban quản lý khu công nghiệp, khu kinh tế, khu chế xuất thực hiện báo cáo về tình hình sử dụng lao động trên địa bàn theo quy định tại khoản 3 Điều 4 Nghị định số 145/2020/NĐ-CP và các báo cáo khác theo yêu cầu của Bộ Nội vụ.",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  191,
+                           "text":  "Điều 20. Xử lý sự cố ",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  192,
+                           "text":  "Trong quá trình quản lý, vận hành, khai thác Nền tảng hợp đồng lao động điện tử nếu xảy ra sự cố thì việc xử lý sự cố được thực hiện theo quy trình như sau:",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  193,
+                           "text":  "1. Phát hiện, tiếp nhận và ghi nhận sự cố: sự cố của Nền tảng hợp đồng lao động điện tử được phát hiện thông qua hệ thống giám sát, cảnh báo kỹ thuật, kiểm tra định kỳ hoặc phản ánh của người sử dụng; mọi sự cố phải được ghi nhận đầy đủ về thời gian phát sinh, phạm vi ảnh hưởng và mức độ tác động. Trường hợp do người sử dụng phát hiện sự cố thì đề nghị xử lý sự cố, hỗ trợ, giải đáp vướng mắc trong quá trình thao tác, sử dụng các chức năng, thực hiện kết nối, chia sẻ, khai thác dữ liệu với Nền tảng hợp đồng lao động điện tử thông qua số điện thoại liên hệ, qua làm việc tại trụ sở đơn vị được Bộ Nội vụ giao quản lý, vận hành Nền tảng hợp đồng lao động điện tử hoặc bằng văn bản đề nghị hỗ trợ, giải quyết vướng mắc.",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  194,
+                           "text":  "2. Phân loại và đánh giá mức độ sự cố: đơn vị quản lý, vận hành Nền tảng hợp đồng lao động điện tử có trách nhiệm phân loại sự cố theo mức độ ảnh hưởng đến hoạt động của Nền tảng hợp đồng lao động điện tử, an ninh mạng, dữ liệu và quyền lợi của các bên liên quan để xác định biện pháp xử lý phù hợp.",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  195,
+                           "text":  "3. Thực hiện biện pháp khắc phục và ứng phó sự cố: căn cứ mức độ sự cố, đơn vị vận hành, quản lý Nền tảng hợp đồng lao động điện tử triển khai các biện pháp kỹ thuật, nghiệp vụ cần thiết nhằm cô lập, hạn chế tác động, khắc phục sự cố và bảo đảm an ninh mạng, tính toàn vẹn và khả năng sẵn sàng của Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  15,
+                           "page_end":  15
+                       },
+                       {
+                           "paragraph":  196,
+                           "text":  "4. Thông báo và phối hợp xử lý: trường hợp sự cố ảnh hưởng đến hoạt động cung cấp dịch vụ hoặc quyền lợi của các bên tham gia, đơn vị vận hành phải kịp thời thông báo cho các cơ quan, tổ chức, cá nhân liên quan và phối hợp với cơ quan có thẩm quyền để xử lý theo quy định.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  197,
+                           "text":  "5. Khôi phục hoạt động và kiểm tra sau sự cố: sau khi khắc phục, Nền tảng hợp đồng lao động điện tử phải được kiểm tra, đánh giá lại nhằm bảo đảm hoạt động ổn định, an toàn trước khi đưa vào vận hành bình thường; dữ liệu bị ảnh hưởng (nếu có) phải được khôi phục theo quy định.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  198,
+                           "text":  "6. Báo cáo, lưu trữ và rút kinh nghiệm: việc xử lý sự cố phải được lập báo cáo, lưu trữ hồ sơ và nhật ký liên quan; kết quả xử lý là căn cứ để rà soát, hoàn thiện quy trình, biện pháp phòng ngừa sự cố trong quá trình vận hành Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  199,
+                           "text":  "Điều 21. Công bố danh sách Nhà cung cấp eContract",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  200,
+                           "text":  "1. Bộ Nội vụ công bố danh sách các Nhà cung cấp eContract có eContract đang kết nối, đang tạm dừng, đã chấm dứt kết nối với Nền tảng hợp đồng lao động điện tử trên trang giới thiệu của Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  201,
+                           "text":  "2. Việc công bố quy định tại khoản 1 Điều này được thực hiện trong vòng 24 giờ kể từ thời điểm eContract kết nối thành công hoặc tạm dừng hoặc chấm dứt kết nối với Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  202,
+                           "text":  "Điều 22. Quyền và trách nhiệm của tổ chức, cá nhân trong quản lý, vận hành, khai thác, sử dụng các chức năng, dịch vụ trên Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  203,
+                           "text":  "1. Khai thác, sử dụng chức năng, dịch vụ cung cấp trên Nền tảng hợp đồng lao động điện tử phù hợp với mức độ an toàn theo hình thức xác thực khi đăng nhập.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  204,
+                           "text":  "2. Chịu trách nhiệm trước pháp luật về những thông tin kê khai, đăng ký tài khoản trên Nền tảng hợp đồng lao động điện tử, chỉ sử dụng Nền tảng hợp đồng lao động điện tử cho các mục đích hợp pháp và phải chịu trách nhiệm về mọi hoạt động được thực hiện bằng tài khoản của mình.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  205,
+                           "text":  "3. Quản lý tài khoản, giữ bí mật thông tin tài khoản, mật khẩu của mình. Trường hợp phát hiện mật khẩu bị mất hoặc bị đánh cắp hoặc phát hiện có người sử dụng trái phép tài khoản của mình phải thông báo ngay cho đơn vị quản lý, vận hành Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  206,
+                           "text":  "4. Chịu trách nhiệm đối với tất cả các nội dung do mình gửi, đăng ký, cung cấp khi sử dụng các chức năng, dữ liệu, dịch vụ trên Nền tảng hợp đồng lao động điện tử và phải có trách nhiệm đối với các bên liên quan khác trước pháp luật.",
+                           "list_label":  "",
+                           "page_start":  16,
+                           "page_end":  16
+                       },
+                       {
+                           "paragraph":  207,
+                           "text":  "5. Theo yêu cầu của tổ chức, cá nhân, Bộ Nội vụ xem xét cung cấp các dữ liệu trên Nền tảng hợp đồng lao động điện tử theo quy định của pháp luật về cung cấp thông tin, bảo vệ dữ liệu cá nhân, bảo mật thông tin.",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  208,
+                           "text":  "6. Bộ Nội vụ là cơ quan chủ quản của Nền tảng hợp đồng lao động điện tử, có trách nhiệm: quản lý, vận hành Nền tảng hợp đồng lao động điện tử; ban hành quy chế hoạt động, các tài liệu hướng dẫn việc truy cập, kết nối, khai thác, sử dụng Nền tảng hợp đồng lao động điện tử; phân công đơn vị chủ trì thực hiện quản lý, vận hành Nền tảng hợp đồng lao động điện tử, quản trị dữ liệu trên Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  209,
+                           "text":  "Chương IV",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  210,
+                           "text":  "ĐIỀU KHOẢN THI HÀNH",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  211,
+                           "text":  "Điều 23. Hiệu lực thi hành",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  212,
+                           "text":  "1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  213,
+                           "text":  "2. Trường hợp các văn bản quy phạm pháp luật viện dẫn trong Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản quy phạm pháp luật đã được sửa đổi, bổ sung hoặc thay thế.",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  214,
+                           "text":  "Điều 24. Điều khoản chuyển tiếp",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  215,
+                           "text":  "1. Kể từ ngày 01 tháng 7 năm 2026, hợp đồng lao động điện tử sau khi giao kết phải được gửi về Nền tảng hợp đồng lao động điện tử để thực hiện cấp ID theo quy định tại Thông tư này. ",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  216,
+                           "text":  "2. Trường hợp Nhà cung cấp eContract bảo đảm các điều kiện quy định tại khoản 3 Điều 6 Nghị định số 337/2025/NĐ-CP đã gửi hồ sơ đề nghị kết nối tới Bộ Nội vụ theo quy định tại khoản 1 Điều 9 Thông tư này nhưng tới thời điểm ngày 01 tháng 7 năm 2026 chưa hoàn thành việc kết nối eContract với Nền tảng hợp đồng lao động điện tử thì: ",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  217,
+                           "text":  "a) Được tiếp tục cung cấp dịch vụ giao kết hợp đồng lao động điện tử trong thời gian chờ kết nối với Nền tảng hợp đồng lao động điện tử. Chậm nhất là ngày 20 tháng 7 năm 2026, Nhà cung cấp eContract phải hoàn thành việc kết nối eContract với Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  218,
+                           "text":  "b) Hợp đồng lao động điện tử được giao kết bởi các eContract trong thời gian chờ kết nối với Nền tảng hợp đồng lao động điện tử có giá trị pháp lý theo quy định của pháp luật và được gửi về Nền tảng hợp đồng lao động điện tử để cấp ID ngay sau khi Nhà cung cấp eContract hoàn thành việc kết nối eContract với Nền tảng hợp đồng lao động điện tử.",
+                           "list_label":  "",
+                           "page_start":  17,
+                           "page_end":  17
+                       },
+                       {
+                           "paragraph":  219,
+                           "text":  "c) Việc cấp ID đối với hợp đồng lao động điện tử trong trường hợp quy định tại điểm b khoản này thực hiện như đối với hợp đồng lao động điện tử giao kết trước ngày 01 tháng 7 năm 2026 theo quy định tại Thông tư này./.",
+                           "list_label":  "",
+                           "page_start":  18,
+                           "page_end":  18
+                       },
+                       {
+                           "paragraph":  222,
+                           "text":  "KT. BỘ TRƯỞNG",
+                           "list_label":  "",
+                           "page_start":  18,
+                           "page_end":  18
+                       },
+                       {
+                           "paragraph":  223,
+                           "text":  "THỨ TRƯỞNG",
+                           "list_label":  "",
+                           "page_start":  18,
+                           "page_end":  18
+                       },
+                       {
+                           "paragraph":  225,
+                           "text":  "Nguyễn Mạnh Khương",
+                           "list_label":  "",
+                           "page_start":  18,
+                           "page_end":  18
+                       },
+                       {
+                           "paragraph":  229,
+                           "text":  "Phụ lục I",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  230,
+                           "text":  "(Kèm theo Thông tư số 08/2026/TT-BNV ngày 15 tháng 5 năm 2026",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  231,
+                           "text":  "của Bộ trưởng Bộ Nội vụ)",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  232,
+                           "text":  "Mẫu số 01",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  233,
+                           "text":  "TÊN NHÀ CUNG CẤP   ECONTRACT ",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  234,
+                           "text":  "_________________________",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  236,
+                           "text":  "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  237,
+                           "text":  "Độc lập – Tự do – Hạnh phúc",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  238,
+                           "text":  "_______________________________________________________________________",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  239,
+                           "text":  "........, ngày ..... tháng ...... năm .......",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  242,
+                           "text":  "ĐỀ NGHỊ KẾT NỐI",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  243,
+                           "text":  "NỀN TẢNG HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ ",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  244,
+                           "text":  "_________________________",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  245,
+                           "text":  "Kính gửi: Bộ Nội vụ",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  246,
+                           "text":  "1. Tên tổ chức, doanh nghiệp viết bằng tiếng Việt: ...................(1).............",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  247,
+                           "text":  "2. Mã số doanh nghiệp, tổ chức: ......................(2) ......................................",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  248,
+                           "text":  "3. Địa chỉ trụ sở chính: ...............................................................................",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  249,
+                           "text":  "Điện thoại: ...................................; E-mail:………......................................",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  250,
+                           "text":  "4. Người đại diện theo pháp luật của doanh nghiệp, tổ chức",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  251,
+                           "text":  "Họ và tên: ............................ …………………………………………….",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  252,
+                           "text":  "Số định danh cá nhân:…………………………………………………….",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  253,
+                           "text":  "Chức danh(3): ..............................................................................................",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  254,
+                           "text":  "5. Số hiệu giấy phép kinh doanh dịch vụ tin cậy(4)……………… Cơ quan cấp giấy phép kinh doanh dịch vụ tin cậy………………………………………..",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  255,
+                           "text":  "6. Thông tin tra cứu chứng thư chữ ký số cho dịch vụ chứng thực thông điệp dữ liệu:……………………………………………………………………………",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  256,
+                           "text":  "Đề nghị được kết nối Nền tảng hợp đồng lao động điện tử để phục vụ hoạt động giao kết hợp đồng lao động điện tử theo quy định của pháp luật.",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  257,
+                           "text":  "…{Tên doanh nghiệp, tổ chức}… cam kết chịu trách nhiệm về tính chính xác và tính hợp pháp của các thông tin cung cấp nêu trên cùng các tài liệu kèm theo, tuân thủ các quy định pháp luật về giao kết hợp đồng lao động điện tử và pháp luật liên quan. ",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  258,
+                           "text":  "Tài liệu kèm theo gồm: ........................................................................",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  260,
+                           "text":  "Nơi nhận:",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  261,
+                           "text":  "- .............;",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  262,
+                           "text":  "- .............;",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  263,
+                           "text":  "NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA DOANH NGHIỆP, TỔ CHỨC ",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  264,
+                           "text":  "(Ký, ghi rõ họ tên, chức danh và đóng dấu)",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  268,
+                           "text":  "Ghi chú:",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  269,
+                           "text":  "(1) Tên tổ chức, doanh nghiệp đề nghị kết nối Nền tảng hợp đồng lao động điện tử ",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  270,
+                           "text":  "(2) Mã số doanh nghiệp theo Giấy chứng nhận đăng ký doanh nghiệp hoặc số quyết định thành lập tổ chức.",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  271,
+                           "text":  "(3) Chức danh người đại diện theo pháp luật trong doanh nghiệp, tổ chức.",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  272,
+                           "text":  "(4) Số hiệu của Giấy phép kinh doanh dịch vụ tin cậy còn hiệu lực trong đó nêu rõ được phép kinh doanh dịch vụ chứng thực thông điệp dữ liệu.",
+                           "list_label":  "",
+                           "page_start":  19,
+                           "page_end":  19
+                       },
+                       {
+                           "paragraph":  273,
+                           "text":  "Mẫu số 02",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  274,
+                           "text":  "TÊN CƠ QUAN, TỔ CHỨC",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  275,
+                           "text":  "____________________________",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  277,
+                           "text":  "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  278,
+                           "text":  "Độc lập – Tự do – Hạnh phúc",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  279,
+                           "text":  "_______________________________________________________________________",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  280,
+                           "text":  "........, ngày ..... tháng ...... năm .......",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  283,
+                           "text":  "ĐỀ NGHỊ KẾT NỐI",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  284,
+                           "text":  "NỀN TẢNG HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ ",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  285,
+                           "text":  "_________________________",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  286,
+                           "text":  "Kính gửi: Bộ Nội vụ",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  287,
+                           "text":  "1. Tên cơ quan, tổ chức viết bằng tiếng Việt: ...........................................",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  288,
+                           "text":  "2. Địa chỉ trụ sở chính: ..............................................................................",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  289,
+                           "text":  "Điện thoại: ...............................; E-mail:....................................................",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  290,
+                           "text":  "3. Người đại diện của cơ quan, tổ chức",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  291,
+                           "text":  "Họ và tên: ............................ …………………………………………….",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  292,
+                           "text":  "Số định danh cá nhân:…………………………………………………….",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  293,
+                           "text":  "Chức danh: .................................................................................................",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  294,
+                           "text":  "Đề nghị được kết nối Nền tảng hợp đồng lao động điện tử ……(1)………",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  295,
+                           "text":  "…{Tên cơ quan, tổ chức}…. cam kết chịu trách nhiệm về tính chính xác và tính hợp pháp của các thông tin cung cấp nêu trên cùng các tài liệu kèm theo, tuân thủ các quy định pháp luật liên quan việc kết nối, chia sẻ, khai thác Nền tảng hợp đồng lao động điện tử. ",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  296,
+                           "text":  "Tài liệu kèm theo gồm: ...............................................................................",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  298,
+                           "text":  "Nơi nhận:",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  299,
+                           "text":  "- .............;",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  300,
+                           "text":  "- .............;",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  301,
+                           "text":  "NGƯỜI ĐẠI DIỆN CỦA CƠ QUAN,",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  302,
+                           "text":  "TỔ CHỨC ",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  303,
+                           "text":  "(Ký, ghi rõ họ tên, chức danh và đóng dấu)",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  308,
+                           "text":  "Ghi chú:",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  309,
+                           "text":  "(1) Mục đích kết nối",
+                           "list_label":  "",
+                           "page_start":  20,
+                           "page_end":  20
+                       },
+                       {
+                           "paragraph":  313,
+                           "text":  "Phụ lục II",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  314,
+                           "text":  "(Kèm theo Thông tư số 08/2026/TT-BNV ngày 15 tháng 5 năm 2026",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  315,
+                           "text":  "của Bộ trưởng Bộ Nội vụ)",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  318,
+                           "text":  "Danh mục dữ liệu trên Nền tảng hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  319,
+                           "text":  "STT",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  320,
+                           "text":  "Trường dữ liệu",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  322,
+                           "text":  "I",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  323,
+                           "text":  "Thông tin người sử dụng lao động (doanh nghiệp, cơ quan, tổ chức, hợp tác xã…)",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  325,
+                           "text":  "1",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  326,
+                           "text":  "Tên người sử dụng lao động",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  328,
+                           "text":  "2",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  329,
+                           "text":  "Địa chỉ",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  331,
+                           "text":  "3",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  332,
+                           "text":  "Điện thoại",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  334,
+                           "text":  "4",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  335,
+                           "text":  "Email",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  337,
+                           "text":  "5",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  338,
+                           "text":  "Website",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  340,
+                           "text":  "6",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  341,
+                           "text":  "Họ và tên người đại diện giao kết hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  343,
+                           "text":  "7",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  344,
+                           "text":  "Số định danh của người đại diện giao kết hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  346,
+                           "text":  "8",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  347,
+                           "text":  "Chức danh của người đại diện giao kết hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  349,
+                           "text":  "II",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  350,
+                           "text":  "Thông tin người lao động",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  352,
+                           "text":  "1",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  353,
+                           "text":  "Số định danh người lao động",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  355,
+                           "text":  "2",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  356,
+                           "text":  "Họ và tên",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  358,
+                           "text":  "3",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  359,
+                           "text":  "Địa chỉ nơi cư trú (nơi ở hiện tại)",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  361,
+                           "text":  "4",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  362,
+                           "text":  "Số điện thoại",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  364,
+                           "text":  "5",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  365,
+                           "text":  "Ngày tháng năm sinh",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  367,
+                           "text":  "6",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  368,
+                           "text":  "Giới tính",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  370,
+                           "text":  "7",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  371,
+                           "text":  "Email",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  373,
+                           "text":  "III",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  374,
+                           "text":  "Thông tin chủ yếu của hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  376,
+                           "text":  "1",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  377,
+                           "text":  "Mã định danh hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  379,
+                           "text":  "2",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  380,
+                           "text":  "Mã số hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  382,
+                           "text":  "3",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  383,
+                           "text":  "Thời hạn hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  385,
+                           "text":  "4",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  386,
+                           "text":  "Thời điểm bắt đầu thực hiện hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  388,
+                           "text":  "5",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  389,
+                           "text":  "Thời điểm chấm dứt thực hiện hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  391,
+                           "text":  "6",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  392,
+                           "text":  "Bảo hiểm xã hội/bảo hiểm y tế/bảo hiểm thất nghiệp",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  394,
+                           "text":  "7",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  395,
+                           "text":  "Công việc (vị trí việc làm)",
+                           "list_label":  "",
+                           "page_start":  21,
+                           "page_end":  21
+                       },
+                       {
+                           "paragraph":  397,
+                           "text":  "8",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  398,
+                           "text":  "Mức lương",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  400,
+                           "text":  "9",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  401,
+                           "text":  "Phụ cấp lương",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  403,
+                           "text":  "10",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  404,
+                           "text":  "Các khoản bổ sung",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  406,
+                           "text":  "11",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  407,
+                           "text":  "Chế độ nâng bậc/ nâng lương",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  409,
+                           "text":  "12",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  410,
+                           "text":  "Kỳ hạn trả lương",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  412,
+                           "text":  "13",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  413,
+                           "text":  "Hình thức trả lương",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  415,
+                           "text":  "14",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  416,
+                           "text":  "Chế độ và phúc lợi khác",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  418,
+                           "text":  "IV",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  419,
+                           "text":  "Thông tin tổng hợp (theo thời kỳ, thời điểm)",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  421,
+                           "text":  "1",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  422,
+                           "text":  "Tổng số doanh nghiệp thực hiện giao kết hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  424,
+                           "text":  "2",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  425,
+                           "text":  "Tổng số hợp đồng lao động điện tử được giao kết",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  427,
+                           "text":  "3",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  428,
+                           "text":  "Tổng số hợp đồng lao động được giao kết",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  430,
+                           "text":  "4",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  431,
+                           "text":  "Số hợp đồng lao động xác định thời hạn",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  433,
+                           "text":  "5",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  434,
+                           "text":  "Số hợp đồng lao động không xác định thời hạn",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  436,
+                           "text":  "6",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  437,
+                           "text":  "Số lao động tham gia bảo hiểm xã hội bắt buộc",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  439,
+                           "text":  "7",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  440,
+                           "text":  "Tổng số lao động làm việc trong các doanh nghiệp, hợp tác xã, cơ quan, tổ chức",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  442,
+                           "text":  "8",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  443,
+                           "text":  "Số lao động nữ",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  445,
+                           "text":  "9",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  446,
+                           "text":  "Số lao động trên 35 tuổi",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  448,
+                           "text":  "10",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  449,
+                           "text":  "Số lao động có vị trí việc làm là nhà quản lý",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  451,
+                           "text":  "11",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  452,
+                           "text":  "Số lao động có vị trí việc làm chuyên môn kỹ thuật bậc cao",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  454,
+                           "text":  "12",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  455,
+                           "text":  "Số lao động có vị trí việc làm chuyên môn kỹ thuật bậc trung",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  457,
+                           "text":  "13",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  458,
+                           "text":  "Số lao động có vị trí việc làm khác",
+                           "list_label":  "",
+                           "page_start":  22,
+                           "page_end":  22
+                       },
+                       {
+                           "paragraph":  463,
+                           "text":  "Phụ lục III",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  464,
+                           "text":  "(Kèm theo Thông tư số 08/2026/TT-BNV ngày 15 tháng 5 năm 2026",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  465,
+                           "text":  "của Bộ trưởng Bộ Nội vụ)",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  468,
+                           "text":  "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  469,
+                           "text":  "Độc lập – Tự do – Hạnh phúc",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  470,
+                           "text":  "_______________________________________________________________________",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  471,
+                           "text":  "........, ngày ..... tháng ...... năm .......",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  474,
+                           "text":  "ĐỀ NGHỊ KHAI THÁC, CHIA SẺ DỮ LIỆU",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  475,
+                           "text":  "TRÊN NỀN TẢNG HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ ",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  476,
+                           "text":  "_________________________",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  477,
+                           "text":  "Kính gửi: Bộ Nội vụ",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  478,
+                           "text":  "I. Thông tin cá nhân, tổ chức đề nghị",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  479,
+                           "text":  "1. Tên tổ chức, cá nhân đề nghị (viết bằng tiếng Việt):.............................",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  480,
+                           "text":  "2. Tên người đại diện (đối với tổ chức): ………………………………...",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  481,
+                           "text":  "3. Địa chỉ nơi cư trú (đối với cá nhân), địa chỉ trụ sở chính (đối với tổ chức): ...................................................................................................................",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  482,
+                           "text":  "Điện thoại: ..............................; E-mail:…………......................................",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  483,
+                           "text":  "4. Số định danh cá nhân (đối với tổ chức là số định danh cá nhân của người đại diện):…………………………………………………………………………",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  484,
+                           "text":  "5. Chức danh của người đại điện (đối với tổ chức): ...................................",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  485,
+                           "text":  "II. Nội dung đề nghị",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  486,
+                           "text":  "1. Phạm vi thông tin đề nghị khai thác, chia sẻ……………………………",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  487,
+                           "text":  "2. Mục đích yêu cầu khai thác, chia sẻ…………………………………….",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  488,
+                           "text":  "3. Địa chỉ hòm thư điện tử nhận kết quả:………………………………….",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  490,
+                           "text":  "Nơi nhận:",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  491,
+                           "text":  "- .............;",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  492,
+                           "text":  "- .............;",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  493,
+                           "text":  "TM. TỔ CHỨC",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  494,
+                           "text":  "(hoặc người gửi hồ sơ) ",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  495,
+                           "text":  "(Ký, ghi rõ họ tên, chức danh và đóng dấu)",
+                           "list_label":  "",
+                           "page_start":  23,
+                           "page_end":  23
+                       },
+                       {
+                           "paragraph":  501,
+                           "text":  "Phụ lục IV",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  502,
+                           "text":  "(Kèm theo Thông tư số 08/2026/TT-BNV ngày 15 tháng 5 năm 2026",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  503,
+                           "text":  "của Bộ trưởng Bộ Nội vụ)",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  505,
+                           "text":  "TÊN NHÀ CUNG CẤP ECONTRACT ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  506,
+                           "text":  "____________________________",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  508,
+                           "text":  "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  509,
+                           "text":  "Độc lập – Tự do – Hạnh phúc",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  510,
+                           "text":  "_______________________________________________________________________",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  511,
+                           "text":  "........, ngày ..... tháng ...... năm .......",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  514,
+                           "text":  "BÁO CÁO TÌNH HÌNH CUNG CẤP DỊCH VỤ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  515,
+                           "text":  "GIAO KẾT HỢP ĐỒNG LAO ĐỘNG ĐIỆN TỬ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  516,
+                           "text":  "__________________________",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  517,
+                           "text":  "Kính gửi: Bộ Nội vụ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  518,
+                           "text":  "…{Tên nhà cung cấp eContract}… báo cáo tình hình cung cấp dịch vụ giao kết hợp đồng lao động điện tử động quý … năm..... như sau:",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  521,
+                           "text":  "Chỉ tiêu",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  522,
+                           "text":  "Đầu kỳ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  523,
+                           "text":  "Tăng trong kỳ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  524,
+                           "text":  "Giảm trong kỳ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  525,
+                           "text":  "Cuối kỳ",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  526,
+                           "text":  "Ghi chú",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  528,
+                           "text":  "1",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  535,
+                           "text":  "1. Tổng số người sử dụng lao động sử dụng dịch vụ giao kết hợp đồng lao động điện tử trên eContract của nhà cung cấp",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  542,
+                           "text":  "2. Số hợp đồng lao động đã giao kết theo quy định tại Nghị định số 337/2025/NĐ-CP",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  549,
+                           "text":  "3. Số phụ lục hợp đồng lao động đã giao kết",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  556,
+                           "text":  "4. Số hợp đồng lao động đã chấm dứt, trong đó:",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  563,
+                           "text":  "5.  Số hợp đồng lao động điện tử được chuyển đổi từ văn bản giấy",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  570,
+                           "text":  "6. Số hợp đồng lao động điện tử giao kết trước ngày 01 tháng 7 năm 2026 được rà soát, bổ sung và gửi tới Nền tảng hợp đồng lao động điện tử",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  577,
+                           "text":  "7. Số hợp đồng lao động điện tử gửi tới Nền tảng hợp đồng lao động điện tử không được cấp ID do không bảo đảm quy định",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  585,
+                           "text":  "ĐẠI DIỆN CỦA NHÀ CUNG CẤP ECONTRACT",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       },
+                       {
+                           "paragraph":  586,
+                           "text":  "(Ghi đầy đủ họ tên, ký, đóng dấu)",
+                           "list_label":  "",
+                           "page_start":  24,
+                           "page_end":  24
+                       }
+                   ]
+}

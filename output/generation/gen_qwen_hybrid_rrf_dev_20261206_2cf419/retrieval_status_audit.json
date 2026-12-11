@@ -1,0 +1,20 @@
+{
+  "dense": {
+    "top5_chunk_slots": 475,
+    "status_counts": {
+      "unknown": 428,
+      "repealed": 47
+    },
+    "known_repealed_rate": 0.09894736842105263,
+    "queries_with_known_repealed_source": 23
+  },
+  "hybrid_rrf": {
+    "top5_chunk_slots": 475,
+    "status_counts": {
+      "unknown": 430,
+      "repealed": 45
+    },
+    "known_repealed_rate": 0.09473684210526316,
+    "queries_with_known_repealed_source": 23
+  }
+}

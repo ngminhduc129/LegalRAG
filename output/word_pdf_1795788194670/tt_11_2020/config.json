@@ -1,0 +1,50 @@
+{
+  "source": {
+    "pdf": "Thông-tư-11-2020-TT-BLĐTBXH.pdf",
+    "document_number": "11/2020/TT-BLĐTBXH",
+    "source_page": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-bldtbxh-33183.htm",
+    "files": [
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V6g9zoWzV_xWsiAMUSeMv83eXN-u2hqhVDOeOdUX6aIolXsAsLFj1HXeJ3ixGaPUoHfLbleGiHqQywWk7odxw~~&file_name=2021_301+%2b+302_11-2020-TT-BL%c4%90TBXH.doc",
+        "original": "2021_301 + 302_11-2020-TT-BLĐTBXH.doc",
+        "docx": "converted/2021_301 + 302_11-2020-TT-BLĐTBXH.docx",
+        "original_sha256": "90a260664c9d0533f1abd5513829f79d6682e126925ce1e1a2ce2d44fd89d0e5",
+        "docx_sha256": "85cbc1aa6f981bb764a0508ca3012c1b299d438c91119551e7d945dc3cc75d4f",
+        "body_text_characters": 153232
+      },
+      {
+        "download": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V6g9zoWzV_xWsiAMUSeMj_gg-pbPrcEot775g623MJz3ooVA3_wyhWxB81tujFYhqn3TtET1ri8pKGWZ8i-sg~~&file_name=2021_303+%2b+304_11-2020-TT-BL%c4%90TBXH.doc",
+        "original": "2021_303 + 304_11-2020-TT-BLĐTBXH.doc",
+        "docx": "converted/2021_303 + 304_11-2020-TT-BLĐTBXH.docx",
+        "original_sha256": "ad77826d5e7d4756e4e5c0d9b054b632adef384ddf71b9bd508604ece498d83d",
+        "docx_sha256": "a0e03883ce00b408c0ac32082b5b2884231dfc4ffa9055d11b2485a5deb052fd",
+        "body_text_characters": 101766
+      }
+    ]
+  },
+  "parts": [
+    {
+      "file": "converted/2021_301 + 302_11-2020-TT-BLĐTBXH.docx",
+      "sha256": "85cbc1aa6f981bb764a0508ca3012c1b299d438c91119551e7d945dc3cc75d4f",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 95
+    },
+    {
+      "file": "converted/2021_303 + 304_11-2020-TT-BLĐTBXH.docx",
+      "sha256": "a0e03883ce00b408c0ac32082b5b2884231dfc4ffa9055d11b2485a5deb052fd",
+      "version": "16.0",
+      "build": "16.0.20625",
+      "pages": 65
+    }
+  ],
+  "document_id": "tt_11_2020",
+  "pdf": "E:\\LegalRAG\\data\\raw\\Thông-tư-11-2020-TT-BLĐTBXH.pdf",
+  "pdf_hash": "5af2811f7e9331bde4c823c9950699ecc2997d8914dd513b236e47aea4c57af3",
+  "pdf_chunks": "data\\chunks\\ocr_rerun_20261115\\by_document\\tt_11_2020.jsonl",
+  "pdf_chunks_sha": "a9cbf37e5e7e7a3338a699e419662fa6abd6dca82d0995ce1fd9bc7701335011",
+  "word_chunks_sha": "6e546a04ccbb198cffea3b68a19bf88d8feb176768d5ec9c2550415895161647",
+  "parser_warnings": [
+    "Dropped 0 noise lines"
+  ]
+}

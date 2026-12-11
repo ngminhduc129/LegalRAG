@@ -19,7 +19,18 @@ def verified_file(handle, expected):
 
 def load_artifacts(profile, corpus, index, status):
     with Path(corpus).open("rb") as stream:
-        verified_file(stream, profile["corpus_sha256"])
+        expected = profile["corpus_sha256"]
+        if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
+            # Git can check out the frozen CRLF corpus with LF record separators.
+            stream.seek(0)
+            digest = hashlib.sha256()
+            for line in stream:
+                if line.endswith(b"\n") and not line.endswith(b"\r\n"):
+                    line = line[:-1] + b"\r\n"
+                digest.update(line)
+            if digest.hexdigest() != expected:
+                raise ValueError(f"SHA-256 mismatch: {stream.name}")
+        stream.seek(0)
         chunks = [json.loads(line.decode("utf-8")) for line in stream if line.strip()]
     chunks = [chunk for chunk in chunks if chunk.get("retrieval_eligible", True)]
     ids = [chunk["chunk_id"] for chunk in chunks]

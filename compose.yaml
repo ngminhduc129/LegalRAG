@@ -1,6 +1,6 @@
 x-service: &service
   build: .
-  image: legalrag-serving:docx_nemotron_20261209_f98de17c
+  image: legalrag-serving:docx_nemotron_20261209_f98de17c-r2
 
 x-corpus: &corpus
   type: bind

@@ -168,6 +168,23 @@ def test_artifact_integrity(tmp_path, monkeypatch):
     deserialize.assert_not_called()
 
 
+@pytest.mark.parametrize("newline", [b"\n", b"\r\n"])
+def test_frozen_corpus_checkout(tmp_path, newline):
+    rows = [chunk(i) for i in range(5)]
+    lines = [json.dumps(row).encode("utf-8") for row in rows] + [b""]
+    corpus = tmp_path / "corpus.jsonl"
+    corpus.write_bytes(newline.join(lines))
+    index = tmp_path / "index.pkl"
+    index.write_bytes(pickle.dumps({"doc_ids": [row["chunk_id"] for row in rows],
+                                    "embeddings": np.ones((5, 1))}))
+    config = dict(PROFILE, corpus_sha256=hashlib.sha256(b"\r\n".join(lines)).hexdigest(),
+                  index_sha256=hashlib.sha256(index.read_bytes()).hexdigest())
+    assert load_artifacts(config, corpus, index, {})[0] == rows
+    corpus.write_bytes(b" " + newline.join(lines))
+    with pytest.raises(ValueError, match="SHA-256"):
+        load_artifacts(config, corpus, index, {})
+
+
 def test_stable_top_five():
     runtime = Runtime(PROFILE, list(range(6)), np.ones((6, 1)), Mock(), None,
                       SimpleNamespace(config=SimpleNamespace(id2label={0:"entailment",1:"neutral",2:"contradiction"})))

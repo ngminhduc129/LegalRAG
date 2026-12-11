@@ -34,13 +34,15 @@ Vì endpoint free không công bố revision, quantization và decoding, run **k
 
 ## Khởi động
 
-```powershell
-if (!(Test-Path .env)) { Copy-Item .env.example .env }
-docker compose build api
-docker compose run --rm prepare
-docker compose up -d api
-Invoke-RestMethod http://127.0.0.1:8000/health/ready
+Từ bản clone mới trong Codespace hoặc Docker Desktop, chạy:
+
+```sh
+docker compose up
 ```
+
+Compose tự lấy `bge_m3.pkl` từ ZIP trong `data/archives/embeddings/`, xác minh SHA-256 và lưu vào volume `serving-index`. Lần đầu cần mạng để tải mô hình. API khởi động sau khi job chuẩn bị thành công. Mở cổng 8000 trong Codespace và xem `/health/ready`.
+
+Tra cứu chạy với cấu hình mặc định. Để sinh câu trả lời, sao chép `.env.example` thành `.env` và cấu hình generator. Nếu dùng `.env` cũ trỏ tới tệp pickle chưa có, để trống `INDEX_PATH` để dùng ZIP trong repo.
 
 Trong `.env`:
 

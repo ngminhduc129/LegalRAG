@@ -1,0 +1,2 @@
+# The frozen serving profile hashes the CRLF serialization of this corpus.
+all_legal_aware.jsonl text eol=crlf

@@ -7,3 +7,5 @@
 !src/legal_rag/serving/
 !src/legal_rag/serving/*.py
 !src/legal_rag/serving/*.json
+!src/legal_rag/serving/static/
+!src/legal_rag/serving/static/*

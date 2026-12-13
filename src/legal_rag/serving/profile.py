@@ -40,3 +40,20 @@ def read_profile(path=None):
     if hashlib.sha256(profile["prompt"].encode()).hexdigest() != profile["prompt_sha256"]:
         raise ValueError("Frozen prompt checksum mismatch")
     return profile
+
+
+def read_demo_profile():
+    """Derive the serving prompt without changing the frozen research run."""
+    profile = read_profile()
+    profile["prompt"] += (
+        "\nVới câu hỏi nhiều vế, xác định từng thông tin người dùng cần và trả lời "
+        "từng vế có căn cứ bằng một nhận định riêng. Nếu điều kiện chung ở phần "
+        "mở đầu Khoản còn mức hưởng nằm ở một Điểm, trình bày điều kiện chung "
+        "với nguồn của Khoản và mức hưởng với nguồn của Điểm. Trong mỗi text "
+        "chỉ dùng các chi tiết được chính quote của nhận định đó xác nhận. "
+        "Khi một Điểm ghi trực tiếp mức hoặc thời hạn, có thể dùng nguyên văn "
+        "Điểm đó làm text. Trước khi trả về JSON, rà lại các vế đã có căn cứ."
+    )
+    profile["prompt_sha256"] = hashlib.sha256(profile["prompt"].encode()).hexdigest()
+    profile["run_id"] += "-demo-" + profile["prompt_sha256"][:8]
+    return profile

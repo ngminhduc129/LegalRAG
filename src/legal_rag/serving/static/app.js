@@ -85,6 +85,11 @@ function citationCard(claim, index) {
   card.append(top, meta);
   if (claim.text) card.append(el("p", "citation-claim", claim.text));
   if (claim.quote) card.append(el("blockquote", "citation-quote", `“${claim.quote}”`));
+  if (claim.clause_intro) {
+    const intro = claim.clause_intro;
+    card.append(el("div", "citation-meta", `${reference(intro.location)} · Nguồn ${intro.source}`));
+    card.append(el("blockquote", "citation-quote", `“${intro.quote}”`));
+  }
   return card;
 }
 

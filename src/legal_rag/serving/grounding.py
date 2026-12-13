@@ -68,7 +68,7 @@ def audit_claim(claim, chunks):
     return dict(result, status=status)
 
 
-def screen(raw, chunks, classify, threshold):
+def screen(raw, chunks, classify, threshold, *, include_clause_intro=False):
     text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", raw.strip(), flags=re.I)
     try:
         value = json.loads(text)
@@ -83,7 +83,22 @@ def screen(raw, chunks, classify, threshold):
         outcome = "invalid_json"
     pending = [row for row in audit if row["status"] == "awaiting_nli"]
     if pending:
-        for row, scores in zip(pending, classify(pending), strict=True):
+        premises = pending
+        if include_clause_intro:
+            sources = {chunk["chunk_id"]: (f"S{i}", chunk) for i, chunk in enumerate(chunks, 1)}
+            premises = []
+            for row in pending:
+                _, point = sources[row["chunk_id"]]
+                parent = sources.get(point.get("parent_id"))
+                if (point.get("chunk_type") == "point" and parent
+                        and parent[1].get("chunk_type") == "clause_intro"
+                        and parent[1]["document_id"] == point["document_id"]):
+                    source, intro = parent
+                    row["clause_intro"] = dict(source=source, location=public_source(intro), quote=intro["content"])
+                    premises.append(dict(row, quote=intro["content"] + "\n" + row["quote"]))
+                else:
+                    premises.append(row)
+        for row, scores in zip(pending, classify(premises), strict=True):
             label = max(scores, key=scores.get)
             status = "needs_review"
             if scores[label] >= threshold:

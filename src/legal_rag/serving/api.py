@@ -14,7 +14,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from .grounding import messages, public_source, screen
-from .profile import read_profile
+from .profile import read_demo_profile
 from .runtime import load_runtime
 
 
@@ -146,7 +146,7 @@ class Generator:
 
 
 def create_app(loader=load_runtime, provider=Generator):
-    profile = read_profile()
+    profile = read_demo_profile()
     packages = {name: version(name) for name in ("torch", "transformers", "sentence-transformers", "numpy")}
     components = dict.fromkeys(("corpus", "index", "encoder", "verifier"), "pending")
     inference = Lock()
@@ -201,7 +201,8 @@ def create_app(loader=load_runtime, provider=Generator):
         chunks = [chunk for chunk, _ in hits]
         raw = app.state.generator.generate(messages(request.question, chunks, profile["prompt"]))
         with inference:
-            result, _ = screen(raw, chunks, app.state.runtime.classify, profile["semantic_threshold"])
+            result, _ = screen(raw, chunks, app.state.runtime.classify, profile["semantic_threshold"],
+                               include_clause_intro=True)
         sources = [dict(public_source(chunk), source=f"S{i}", score=score, content=chunk["content"])
                    for i, (chunk, score) in enumerate(hits, 1)]
         return dict(result, run_id=profile["run_id"], sources=sources,

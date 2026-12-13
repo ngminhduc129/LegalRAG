@@ -14,7 +14,7 @@ from fastapi.testclient import TestClient
 
 from legal_rag.serving.api import Generator, GeneratorError, create_app
 from legal_rag.serving.grounding import messages, screen
-from legal_rag.serving.profile import from_lock, read_profile
+from legal_rag.serving.profile import from_lock, read_demo_profile, read_profile
 from legal_rag.serving.runtime import Runtime, load_artifacts
 
 
@@ -185,6 +185,25 @@ def test_frozen_corpus_checkout(tmp_path, newline):
         load_artifacts(config, corpus, index, {})
 
 
+def test_demo_verifies_point_with_its_retrieved_clause_intro():
+    intro = dict(chunk(1), chunk_type="clause_intro", content="Điều kiện áp dụng như sau:")
+    point = dict(chunk(2), document_id=intro["document_id"], chunk_type="point",
+                 parent_id=intro["chunk_id"])
+    raw = json.dumps({"claims": [dict(text="Nhận định", source="S2",
+                                     document_id=point["document_id"], quote=QUOTE)]})
+    def classify(rows):
+        return [dict(entailment=0.99, neutral=0.01, contradiction=0)
+                if row["quote"] == intro["content"] + "\n" + QUOTE
+                else dict(entailment=0.01, neutral=0.99, contradiction=0) for row in rows]
+
+    result, _ = screen(raw, [intro, point], classify, 0.8, include_clause_intro=True)
+    assert result["claims"][0]["clause_intro"]["source"] == "S1"
+    assert result["claims"][0]["quote"] == QUOTE
+    unrelated = dict(intro, chunk_id="different")
+    result, _ = screen(raw, [unrelated, point], classify, 0.8, include_clause_intro=True)
+    assert not result["claims"]
+
+
 def test_stable_top_five():
     runtime = Runtime(PROFILE, list(range(6)), np.ones((6, 1)), Mock(), None,
                       SimpleNamespace(config=SimpleNamespace(id2label={0:"entailment",1:"neutral",2:"contradiction"})))
@@ -213,7 +232,7 @@ def test_http_and_evidence(monkeypatch):
         assert answer["claims"][0]["location"]["word_end"]["file"] == "b.docx"
         assert len(answer["claims"]) == 1 and "hết hiệu lực" in answer["answer"]
         assert hits[1]["validity"] == "Chưa xác minh"
-        llm.generate.assert_called_once_with(messages("Câu hỏi", chunks, PROFILE["prompt"]))
+        llm.generate.assert_called_once_with(messages("Câu hỏi", chunks, read_demo_profile()["prompt"]))
         llm.generate.return_value = "malformed"
         assert client.post("/v1/answer", json=request).json()["status"] == "invalid_json"
         llm.generate.return_value = '{"claims":[]}'
@@ -234,7 +253,7 @@ def test_health_reports_generator_profile():
     llm.info.return_value = {"status": "available", "substitute": False}
     with TestClient(create_app(lambda *_: runtime, lambda _: llm)) as client:
         data = client.get("/health/ready").json()
-        assert data["run_id"] == PROFILE["run_id"]
+        assert data["run_id"] == read_demo_profile()["run_id"] != PROFILE["run_id"]
         assert data["run_mode"] == "exploratory" and data["reproducible"] is False
         assert data["generator"]["substitute"] is False
         assert "qwen" not in data

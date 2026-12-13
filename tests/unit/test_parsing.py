@@ -20,6 +20,47 @@ def _parse(lines):
     return parse_legal_structure(lines).chunks
 
 
+def test_early_appendix_after_short_body_without_distribution_block():
+    body = [
+        "Điều 5. Tổ chức thực hiện", "1. Xem Phụ lục ban hành kèm theo.",
+        "Mẫu số 01 được dùng để báo cáo.", "2. Trách nhiệm thực hiện.",
+    ]
+    appendix = ["PHỤ LỤC", "DANH MỤC ĐỊA BÀN"] + [
+        f"{i}. Huyện thuộc danh mục." for i in range(1, 20)
+    ]
+    chunks = _parse([{"page": 1, "text": t} for t in body + appendix])
+    clauses = [c for c in chunks if c["chunk_type"] == "clause"]
+    assert [c["clause"] for c in clauses] == ["1", "2"]
+    assert "Mẫu số 01" in clauses[0]["content"]
+    schedule = [c for c in chunks if c["chunk_type"] == "appendix"]
+    assert len(schedule) == 1
+    assert schedule[0]["article"] is None and schedule[0]["clause"] is None
+    assert schedule[0]["content"].splitlines() == appendix
+
+
+def test_article_intro_parent_is_enclosing_section_or_root_even_after_children():
+    lines = [
+        "Điều 1. Điều đầu tiên", "Nội dung đầu tiên.", "1. Quy định như sau:",
+        "a) Nội dung của điểm.", "Điều 2. Điều tiếp theo", "Nội dung thứ hai.",
+        "Mục 1", "QUY ĐỊNH CHUNG", "Điều 3. Điều trong mục", "Nội dung thứ ba.",
+        "1. Nội dung khoản.", "Điều 4. Điều cuối", "Nội dung cuối.",
+    ]
+    chunks = _parse([{"page": 1, "text": t} for t in lines])
+    intros = [c for c in chunks if c["chunk_type"] == "article_intro"]
+    assert [c["article"] for c in intros] == [f"Điều {i}" for i in range(1, 5)]
+    parents = [c["parent_instance_id"] for c in intros]
+    assert parents[:2] == [None, None]
+    assert parents[2] is not None and parents[2] == parents[3]
+    assert parents[2] not in {c["structure_instance_id"] for c in chunks}
+
+
+def test_appendix_boundary_keeps_district_with_communes():
+    lines = ["PHỤ LỤC", " ".join(["vùng"] * 390), "3. Huyện Đam Rông",
+             "Các xã thuộc huyện được liệt kê trong danh mục."]
+    chunks = _parse([{"page": 1, "text": t} for t in lines])
+    assert [c["content"].splitlines() for c in chunks] == [lines[:2], lines[2:]]
+
+
 class TestClassifier:
     def test_chapter_regex(self):
         assert CHAPTER_RE.match("Chương I")

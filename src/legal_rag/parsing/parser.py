@@ -84,6 +84,7 @@ class ParserState:
     _operation_counter: int = field(default_factory=int)
     # Direct instance id references (avoid stack lookup complexity)
     article_instance_id: Optional[str] = None
+    article_parent_instance_id: Optional[str] = None
     clause_instance_id: Optional[str] = None
     point_instance_id: Optional[str] = None
 
@@ -92,6 +93,7 @@ class ParserState:
         self.article_title = None
         self.article_page = None
         self.article_instance_id = None
+        self.article_parent_instance_id = None
         self.operation_id = None
         self.article_intro = []
         self.article_intro_pages = []
@@ -132,6 +134,10 @@ class ParserState:
 
     def push_structure(self, kind: str, number: str, role: str = "main") -> str:
         """Push a new structure instance onto the stack. Returns its instance id."""
+        levels = ("chapter", "section", "article", "clause", "point")
+        depth = levels.index(kind)
+        while self._structure_stack and levels.index(self._structure_stack[-1]["kind"]) >= depth:
+            self._structure_stack.pop()
         instance_id = self._next_instance_id()
         parent = self._current_instance()
         self._structure_stack.append({
@@ -144,6 +150,7 @@ class ParserState:
         # Store direct reference for emit methods
         if kind == "article":
             self.article_instance_id = instance_id
+            self.article_parent_instance_id = parent["instance_id"] if parent else None
         elif kind == "clause":
             self.clause_instance_id = instance_id
         elif kind == "point":
@@ -399,15 +406,19 @@ class LegalStructureParser:
                 )
             return main, signature, appendix
 
-        appendix_idx = next(
-            (
-                i
-                for i, line in enumerate(lines)
-                if is_appendix_start(line.get("text", ""))
-                and (i == 0 or i >= int(0.5 * len(lines)))
-            ),
-            None,
-        )
+        appendix_idx = None
+        seen_article = False
+        for i, line in enumerate(lines):
+            text = line.get("text", "")
+            # A short instrument can have a much longer attached schedule.
+            # Keep the positional guard for weaker markers such as "Mẫu số".
+            if is_appendix_start(text) and (
+                i == 0 or i >= len(lines) // 2 or (seen_article and is_appendix_heading(text))
+            ):
+                appendix_idx = i
+                break
+            if not seen_article and match_article_heading(text):
+                seen_article = True
         if appendix_idx is not None:
             self.warnings.append(
                 f"Appendix without signature: {len(lines) - appendix_idx} lines "
@@ -442,9 +453,16 @@ class LegalStructureParser:
             pieces: List[List[dict]] = []
             current_piece: List[dict] = []
             current_words = 0
-            for line in group:
+            for index, line in enumerate(group):
                 words = len(line["text"].split())
-                if current_piece and current_words + words > max_words:
+                reserved = words
+                # Directory entries put the district on one line and its
+                # communes on the next. Keep the two together at a boundary.
+                if index + 1 < len(group) and re.match(
+                    r"^\s*\d+\.\s*(?:huyện|quận|thị xã|thành phố)\b", line["text"], re.I
+                ):
+                    reserved += len(group[index + 1]["text"].split())
+                if current_piece and current_words + reserved > max_words:
                     pieces.append(current_piece)
                     current_piece = []
                     current_words = 0
@@ -946,7 +964,7 @@ class LegalStructureParser:
                 chunk_type="article_intro",
                 document=self.document,
                 structure_instance_id=self.state.article_instance_id,
-                parent_instance_id=self.state._current_instance()["parent_id"] if self.state._current_instance() else None,
+                parent_instance_id=self.state.article_parent_instance_id,
                 structure_role=self.state._structure_role,
                 operation_id=self.state.operation_id,
             ))

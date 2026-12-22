@@ -1,0 +1,6 @@
+embed_20261202_073916_ebf93cc0 on cuda
+Reused verified MiniLM from embed_20261202_063443_9a21b7b9
+GPU: Tesla T4
+Loading BAAI/bge-m3
+Encoding 5379 passages for 5197 chunks
+Verified bge_m3 (5197, 1024)

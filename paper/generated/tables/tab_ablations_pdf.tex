@@ -1,0 +1,23 @@
+\begin{tabular}{llrrrr}
+\toprule
+Ablation (PDF corpus) & Arm & $n$ & Answered & Inv.\ JSON & $\ge$1 NLI Sup. \\
+\midrule
+Prompt revision (dev) & Baseline & 95 & 58 & 16 & 39 \\
+Prompt revision (dev) & Revised & 95 & 68 & 13 & 40 \\
+Prompt revision (test) & Baseline & 300 & 190 & 34 & 141 \\
+Prompt revision (test) & Revised & 300 & 216 & 22 & 149 \\
+\midrule
+Full \texttt{clause\_intro} (dev) & \texttt{point\_only} & 95 & 68 & 13 & 40 \\
+Full \texttt{clause\_intro} (dev) & +parent intro & 95 & 71 & 10 & 46 \\
+Full \texttt{clause\_intro} (holdout) & \texttt{point\_only} & 24 & 14 & 1 & 4 \\
+Full \texttt{clause\_intro} (holdout) & +parent intro & 24 & 11 & 1 & 4 \\
+\midrule
+Selective \texttt{clause\_intro} (dev) & \texttt{point\_only} & 95 & 69 & 12 & 42 \\
+Selective \texttt{clause\_intro} (dev) & +selective & 95 & 70 & 12 & 42 \\
+Selective \texttt{clause\_intro} (N\DJ{} 274) & \texttt{point\_only} & 16 & 10 & 4 & 6 \\
+Selective \texttt{clause\_intro} (N\DJ{} 274) & +selective & 16 & 11 & 3 & 6 \\
+\midrule
+Dense vs.\ RRF (dev) & BGE-M3 dense & 95 & 69 & 12 & 42 \\
+Dense vs.\ RRF (dev) & Hybrid RRF & 95 & 70 & 8 & 40 \\
+\bottomrule
+\end{tabular}

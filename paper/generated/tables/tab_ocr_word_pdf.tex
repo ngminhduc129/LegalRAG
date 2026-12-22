@@ -1,0 +1,20 @@
+\begin{tabular}{lrrr}
+\toprule
+\multicolumn{4}{l}{\textit{(a) OCR CER on 300 DPI Scanned Dev Pages}} \\
+Page & GT Chars & Tesseract & PaddleOCR \\
+\midrule
+nd\_145\_2020\_p01 & 1,423 & 3.79\% & 26.42\% \\
+nd\_145\_2020\_p30 & 2,187 & 4.34\% & 30.36\% \\
+nd\_12\_2022\_p05 & 2,078 & 12.08\% & 32.15\% \\
+\textbf{Pooled micro-CER} & 5,688 & \textbf{7.03\%} & \textbf{30.03\%} \\
+\midrule
+\multicolumn{4}{l}{\textit{(b) Word vs.\ PDF Structural Audit (18 docs, 763 PDF / 403 OCR pages)}} \\
+Metric & Word & PDF & PDF Diff \\
+\midrule
+Total chunks & 5,336 & 4,993 & -343 \\
+Missing Art.\ / Cl.\ / Pt. & -- & -- & 7 / 315 / 529 \\
+Extra Art.\ / Cl.\ / Pt. & -- & -- & 5 / 33 / 111 \\
+Paired exact / different & \multicolumn{2}{c}{4,102 paired} & 2,636 / 1,466 \\
+Accent or ``\dj'' diffs & -- & -- & 3,674 \\
+\bottomrule
+\end{tabular}

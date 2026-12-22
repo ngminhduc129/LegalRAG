@@ -1,0 +1,153 @@
+{
+  "sources": {
+    "corpus_manifest": {
+      "path": "data\\chunks\\docx_legal_v1\\run_manifest.json",
+      "sha256": "0c7e78c0987648c06c911437eb9d9050d1dacc0a84f07766fae3fa6d7a72791d"
+    },
+    "corpus_metrics": {
+      "path": "data\\chunks\\docx_legal_v1\\metrics.json",
+      "sha256": "342de65e9910f6321f6bd049700a97f67fef8f6017142da41eb1c809196c6536"
+    },
+    "cer_metrics": {
+      "path": "tests\\cer\\runs\\9ac7c409f486487b81e77515d7907110\\metrics.json",
+      "sha256": "e27b9774bee52331bcfc4b0fecf4a4feb44aed050db4ca461cbc1d0ff5c6ca40"
+    },
+    "word_pdf_audit": {
+      "path": "output\\word_pdf_1795788194670\\audit\\metrics.json",
+      "sha256": "4fd949aff82bebfc7242e86033675c23a0e07cc9efbd4b3a13e439802cf3af11"
+    },
+    "hierarchy_check": {
+      "path": "output\\diagnostics\\parser_docx_hierarchy_20261213_v2\\hierarchy_check.json",
+      "sha256": "165160cbfc41c0bba9e99c4c9f61473fc83967378e2941e8d3c733fe330dd2b4"
+    },
+    "docx_lock": {
+      "path": "output\\diagnostics\\docx_full_9f23cb\\lock.json",
+      "sha256": "37078bd653fec15262d196881d99218a9f0f3009eea8808ef1b80b0258549520"
+    },
+    "docx_dev_metrics": {
+      "path": "output\\diagnostics\\docx_full_9f23cb\\dev\\metrics_dev.json",
+      "sha256": "04b65fedf3b087858db94fc7d6b7fa6df8e78d73f5aa997ecf8988bcedd683ea"
+    },
+    "docx_dev_timing": {
+      "path": "output\\diagnostics\\docx_full_9f23cb\\dev\\timing_dev.json",
+      "sha256": "e74c418cc4051807db3c7a36f908c88e3a039b0c37449ddf62164ad79a564188"
+    },
+    "gold_v2_metrics": {
+      "path": "reports\\audits\\dev_gold_v2_20261208\\metrics.json",
+      "sha256": "63805905ae36f22dc8da3e6cbbbda90c96073583eec771954761bd0d97c9933f"
+    },
+    "scope_metrics": {
+      "path": "output\\diagnostics\\scope_abc_4229c317\\metrics.json",
+      "sha256": "dd04bba35c1b01a98bfea5d5a4f28954a8909686f7543c4c7bcb8a799f398ae7"
+    },
+    "scope_thresholds": {
+      "path": "output\\diagnostics\\scope_abc_4229c317\\thresholds.json",
+      "sha256": "1070f76b95be8f8540e45621d8785feb5d8d40ea324a1236513b8fd8fce18ef1"
+    },
+    "scope_gen": {
+      "path": "output\\diagnostics\\scope_abc_4229c317\\results\\metrics_scope.json",
+      "sha256": "147cb83158fe038ed29702b8c7e56758d7d7fcf125a9f4fe784bf1d0a83e8620"
+    },
+    "scope_top1": {
+      "path": "output\\diagnostics\\scope_abc_4229c317\\top1.json",
+      "sha256": "17fba166c79380931d66763f147a38ede30a1eba5f826c6da99c54cfa6c47b6d"
+    },
+    "colab_history": {
+      "path": "output\\diagnostics\\docx_full_9f23cb\\colab_history.jsonl",
+      "sha256": "0d5122aae94993c9c8bce88bce27d4135c15fd62d6c4f33ba3e271595973ec7d"
+    },
+    "nemotron_10": {
+      "path": "reports\\audits\\dev_nemotron_vs_qwen_10\\metrics.json",
+      "sha256": "33fef3111db483c952f730f486436240e508455cd1cb0dc06c12b34ba49a221b"
+    },
+    "pdf_prompt_dev": {
+      "path": "output\\generation\\gen_qwen_prompt_20261204_065106_6573b0\\dev\\comparison.json",
+      "sha256": "b784c85238efcc10bfeeb67b166e8b632b23cc94e2b9b3c9760d8f8e7e5508f0"
+    },
+    "pdf_prompt_test": {
+      "path": "output\\generation\\gen_qwen_prompt_20261204_065106_6573b0\\test\\comparison.json",
+      "sha256": "65bf318c53577ac9aa1bf5c832cd1a120262c9acbbb1fc3bac1b36797c2adf3a"
+    },
+    "pdf_clause_dev": {
+      "path": "output\\generation\\gen_qwen_clause_20261205_103059_65a760\\dev\\comparison.json",
+      "sha256": "48653801bd469717922a5e89768c9f48e0cd3aff3401ce949d5d0a879a34a3a7"
+    },
+    "pdf_clause_hold": {
+      "path": "output\\generation\\gen_qwen_clause_heldout_20261205_105900_7ae97d\\holdout_parent\\comparison.json",
+      "sha256": "22022a32b6fec76d8b7c1607b469b62d2b255ae01e6612906ec602a64e4defdb"
+    },
+    "pdf_sel_dev": {
+      "path": "output\\generation\\gen_qwen_clause_selective_20261205_a917ce\\dev_comparison.json",
+      "sha256": "e90c23854cc23b5146e5d8cf7f9c482a45be50727cb10702de8f18f615161abc"
+    },
+    "pdf_sel_hold": {
+      "path": "output\\generation\\gen_qwen_clause_selective_20261205_a917ce\\holdout_comparison.json",
+      "sha256": "b74c29e272dc6daaa5716c056c630c7d5e27b0f669dc7193399d1c3bd035a207"
+    },
+    "pdf_rrf_gen": {
+      "path": "output\\generation\\gen_qwen_hybrid_rrf_dev_20261206_2cf419\\generation_comparison.json",
+      "sha256": "8daa9947f427ff1be0400f23dabf4c84eb0d65a934a018e4a555c665e8489c2d"
+    },
+    "pdf_rrf_paired": {
+      "path": "output\\diagnostics\\pipeline_audit_20261206_5c8f0b\\paired_comparison.json",
+      "sha256": "0f6e7c0fa5b399beb6d8396975f68079b2a038347f7caaf49e48db478c5ee6a1"
+    },
+    "cpu_metrics": {
+      "path": "output\\paper_experiments\\paper_cpu_20261222_v2\\metrics.json",
+      "sha256": "4fd59b9b46298fe62be86b9135eb87762d420ceb317aac62ceb5ea6263f99275"
+    },
+    "cpu_config": {
+      "path": "output\\paper_experiments\\paper_cpu_20261222_v2\\config.json",
+      "sha256": "9d3bb5e80411ef7132a588037be3a96f3f1e790b72d3b793e9d3ade86012f574"
+    }
+  },
+  "gpu_results_loaded": false,
+  "human_eval_loaded": false,
+  "tables": [
+    "paper\\generated\\tables\\tab_corpus.tex",
+    "paper\\generated\\tables\\tab_ocr_word_pdf.tex",
+    "paper\\generated\\tables\\tab_chunking_stats.tex",
+    "paper\\generated\\tables\\tab_chunking_retrieval.tex",
+    "paper\\generated\\tables\\tab_retrieval_main.tex",
+    "paper\\generated\\tables\\tab_leakage_ablation.tex",
+    "paper\\generated\\tables\\tab_generation_funnel.tex",
+    "paper\\generated\\tables\\tab_ablations_pdf.tex",
+    "paper\\generated\\tables\\tab_ood_scope.tex",
+    "paper\\generated\\tables\\tab_human_eval.tex",
+    "paper\\generated\\tables\\tab_appendix_checksums.tex",
+    "paper\\generated\\tables\\tab_mcnemar_test.tex"
+  ],
+  "figures": [
+    "paper\\figures\\fig_architecture.pdf",
+    "paper\\figures\\fig_architecture.png",
+    "paper\\figures\\fig_word_vs_pdf_ocr.pdf",
+    "paper\\figures\\fig_word_vs_pdf_ocr.png",
+    "paper\\figures\\fig_chunking_tradeoff.pdf",
+    "paper\\figures\\fig_chunking_tradeoff.png",
+    "paper\\figures\\fig_retrieval_leakage.pdf",
+    "paper\\figures\\fig_retrieval_leakage.png",
+    "paper\\figures\\fig_grounding_funnel.pdf",
+    "paper\\figures\\fig_grounding_funnel.png",
+    "paper\\figures\\fig_ood_threshold.pdf",
+    "paper\\figures\\fig_ood_threshold.png"
+  ],
+  "bge_ood_roc_auc_in_sample": 0.9904,
+  "test_cli_recovered": {
+    "counts": {
+      "needs_review": 66,
+      "automated_support": 223,
+      "quote_unverified": 42,
+      "wrong_document": 4,
+      "source_outside_context": 1,
+      "invalid_claim": 7
+    },
+    "total_claims": 343,
+    "right_doc": 331,
+    "verified_quotes": 289,
+    "nli_supported": 223,
+    "overflow_ids": [
+      "gold_labor_code_2019_0110",
+      "gold_labor_code_2019_0167"
+    ]
+  }
+}

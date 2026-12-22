@@ -1,0 +1,23 @@
+\begin{tabular}{lccccc}
+\toprule
+\multicolumn{6}{l}{\textit{(a) Rewritten Dev Set ($n=95$, no article numbers; Hit@k as hits/$n$ (\%))}} \\
+Retriever & v1 H@1 & v1 H@5 & v1 H@10 & v2 Art H@5 & v2 Cls H@5 \\
+\midrule
+MiniLM-L12-v2 & 29/95 (30.5) & 57/95 (60.0) & 69/95 (72.6) & 61/95 (64.2) & 56/95 (58.9) \\
+BM25 (content) & 46/95 (48.4) & 71/95 (74.7) & 83/95 (87.4) & 74/95 (77.9) & 69/95 (72.6) \\
+BGE-M3 (dense) & 57/95 (60.0) & 81/95 (85.3) & 89/95 (93.7) & 90/95 (94.7) & 85/95 (89.5) \\
+Hybrid RRF ($k=60$) & 54/95 (56.8) & 82/95 (86.3) & 89/95 (93.7) & 86/95 (90.5) & 81/95 (85.3) \\
+BM25 (+hierarchy meta) & 49/95 (51.6) & 71/95 (74.7) & 84/95 (88.4) & 79/95 (83.2) & 75/95 (78.9) \\
+RRF + BGE-Reranker-v2-m3 & TBD & TBD & TBD & TBD & TBD \\
+\midrule
+\multicolumn{6}{l}{\textit{(b) Frozen Test Set ($n=300$, 300/300 mention article numbers; historically exposed)}} \\
+Retriever & Art H@1 & Art H@5 & Art H@10 & MRR@10 & Cls H@5 \\
+\midrule
+MiniLM-L12-v2 & 210/300 (70.0) & 249/300 (83.0) & 261/300 (87.0) & 0.7558 & 241/300 (80.3) \\
+BM25 (content) & 244/300 (81.3) & 276/300 (92.0) & 279/300 (93.0) & 0.8613 & 270/300 (90.0) \\
+BM25 (+hierarchy meta) & 275/300 (91.7) & 283/300 (94.3) & 287/300 (95.7) & 0.9273 & 276/300 (92.0) \\
+BGE-M3 (dense) & 266/300 (88.7) & 283/300 (94.3) & 292/300 (97.3) & 0.9133 & 280/300 (93.3) \\
+Hybrid RRF ($k=60$) & 255/300 (85.0) & 284/300 (94.7) & 288/300 (96.0) & 0.8929 & 279/300 (93.0) \\
+Hybrid RRF (+meta) & 275/300 (91.7) & 289/300 (96.3) & 291/300 (97.0) & 0.9366 & 284/300 (94.7) \\
+\bottomrule
+\end{tabular}

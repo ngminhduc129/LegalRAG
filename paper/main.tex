@@ -1,0 +1,235 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{fontspec}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{balance}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\title{Beyond Hit@k: A Reproducible Audit of Vietnamese Labor-Law Legal RAG}
+\author{\IEEEauthorblockN{LegalRAG Research Team}
+\IEEEauthorblockA{Research manuscript generated from checksum-locked experiments}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present a reproducible empirical audit of a Vietnamese labor-law retrieval-augmented
+generation (RAG) pipeline. The study separates source-format structure, chunking,
+metadata, retrieval, and query leakage effects before evaluating answer grounding.
+On a frozen 300-question DOCX test set, BM25 with metadata reached Hit@5 0.9433,
+BGE-M3 reached 0.9433, and Hybrid RRF with metadata reached 0.9633. The same
+experiment also exposes a strong article-number leakage effect: adding an explicit
+article hint changed MiniLM Hit@5 from 0.6000 to 0.7158 and BGE-M3 Hit@5 from
+0.8526 to 0.9684 on 95 development pairs. We report exact McNemar tests, Wilson
+intervals, SHA-256 provenance, and explicit limitations. GPU-dependent reranking and
+generation matrices remain \texttt{TBD} until their locked Colab artifacts are supplied.
+This system is for research only and does not replace professional legal advice.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Vietnamese legal NLP, retrieval-augmented generation, statutory QA, chunking,
+BM25, dense retrieval, hybrid retrieval, reproducibility.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Statutory question answering differs from open-domain QA because a useful answer
+must preserve document identity, hierarchical scope, temporal validity, and exact
+quotation boundaries. A high Hit@k can therefore hide failures in clause scope,
+source format, or legal validity. This paper studies these failure layers jointly
+for Vietnamese labor law.
+
+Our four research questions are:
+\begin{enumerate}
+\item How do legal-aware, paragraph, article, clause, and fixed-size chunking
+strategies affect retrieval under a common BM25 configuration?
+\item Which gains survive a fair metadata and article-number leakage ablation?
+\item How much does the retrieval-to-generation funnel lose between retrieval,
+answerability, and claim support?
+\item Which operational risks remain for OOD rejection, oversized passages,
+and unknown legal validity?
+\end{enumerate}
+
+The main contributions are (i) a checksum-locked DOCX corpus and 7-way chunking
+audit, (ii) a fair multi-article source-reference matcher, (iii) paired
+article-number hint ablations, (iv) test-set comparison of sparse, dense, and
+hybrid retrievers, and (v) explicit provenance for every generated table and figure.
+
+\section{Related Work}
+RAG combines retrieval with conditional generation \cite{lewis2020rag}.
+Sparse BM25 remains a strong interpretable baseline \cite{robertson2009bm25},
+while dense passage retrieval uses dual encoders \cite{karpukhin2020dpr}.
+Sentence-BERT established reusable sentence embeddings \cite{reimers2019sbert},
+and reciprocal rank fusion provides a simple hybrid ranker \cite{cormack2009rrf}.
+BGE-M3 adds multilingual and multi-granularity representation
+\cite{chen2024bgem3}. Legal NLP has used domain-pretrained encoders and
+classification benchmarks \cite{chalkidis2020legalbert,chalkidis2022lexglue},
+but legal RAG benchmarks often remain English-centric
+\cite{guha2023legalbench,pipitone2024legalbenchrag}. Vietnamese legal NLP
+has also progressed through PhoBERT and shared statutory tasks
+\cite{nguyen2020phobert}. Our work complements these lines by auditing
+Vietnamese labor-law structure, leakage, and operational safety.
+
+\section{Corpus and Structural Audit}
+The primary corpus contains 22 registered DOCX documents and 5,439
+retrieval-eligible legal-aware chunks. The hierarchy-v2 parser reduces the
+eligible corpus to 5,300 chunks and removes 113 parent links. Four TT19 appendix
+gold documents (D091--D094) are explicitly absent from the eligible v2 corpus,
+which prevents appendix chunks from being treated as valid retrieval targets.
+
+\begin{table}[!t]
+\caption{Corpus and hierarchy audit.}
+\label{tab:corpus}
+\centering
+\resizebox{\columnwidth}{!}{\input{generated/tables/tab_corpus.tex}}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Chunking audit and token-budget statistics.}
+\label{tab:chunking_stats}
+\centering
+\resizebox{\textwidth}{!}{\input{generated/tables/tab_chunking_stats.tex}}
+\end{table*}
+
+\section{Methodology}
+\subsection{Chunking and source references}
+We compare legal-aware, clause, article, paragraph, fixed-300, fixed-500, and
+fixed-800 chunking. Fixed-size and paragraph chunks may span multiple articles.
+The evaluator therefore matches both the primary hierarchy fields and
+\texttt{source\_refs}; a clause-level match requires the same document, article,
+and clause. This prevents a multi-article chunk from being unfairly penalized.
+
+\subsection{Retrieval}
+BM25 uses underthesea 9.5.0 with $k_1=1.5$, $b=0.75$, and NFC normalization.
+Dense baselines are MiniLM-L12-v2 (256 tokens) and BGE-M3 (512 tokens).
+Hybrid RRF uses $k=60$ and 50 candidates per branch. Hyperparameters are locked
+from development data and are not tuned on the 300-question test set.
+
+\subsection{Verification and reproducibility}
+The CPU script writes a fresh run directory containing configuration, log,
+metrics, checksums, and chunk packs. The paper asset builder verifies source
+SHA-256 values and emits provenance. Generated tables and figures are never
+edited manually.
+
+\section{Experimental Setup}
+Development uses 95 questions from each of two DOCX gold sets. The frozen test
+set contains 300 questions and 315 gold references. A separate 95-pair
+article-number hint experiment creates a normalized query with
+``Theo Điều X của [document],'' without modifying the original QA files.
+All results use the same corpus, split, $k$ values (1,3,5,10,20), and seed 42.
+
+We report Hit@k, distinct-reference recall, MRR@10, nDCG@k, Wilson 95\%
+intervals, and exact paired McNemar tests. Bonferroni correction is applied
+for six test-set retriever pairs.
+
+\section{Empirical Results}
+\subsection{Chunking benchmark}
+On dev v1 article-level BM25, fixed-800 reached Hit@5 0.8211 and MRR@10 0.6512,
+while legal-aware reached Hit@5 0.7474 and MRR@10 0.5909. Paragraph reached
+Hit@5 0.8105. These values describe a specific content-only BM25 setup and do
+not imply that a longer context is universally better.
+
+\begin{table*}[!t]
+\caption{Chunking by retriever matrix.}
+\label{tab:chunking_retrieval}
+\centering
+\resizebox{\textwidth}{!}{\input{generated/tables/tab_chunking_retrieval.tex}}
+\end{table*}
+
+\subsection{Metadata and test-set comparison}
+Adding hierarchy metadata to BM25 content improved test Hit@5 from 0.9200 to
+0.9433 and MRR@10 from 0.8613 to 0.9273. BGE-M3 reached Hit@5 0.9433 and
+MRR@10 0.9133. Hybrid RRF with metadata reached Hit@5 0.9633 and MRR@10 0.9366.
+The 299/300 exact top-5 reproducibility check against the historical
+\texttt{docx\_full\_9f23cb} run is reported as a historical exposure check, not
+as an independent test-set result.
+
+\begin{table*}[!t]
+\caption{Main retrieval results on dev and test.}
+\label{tab:retrieval_main}
+\centering
+\resizebox{\textwidth}{!}{\input{generated/tables/tab_retrieval_main.tex}}
+\end{table*}
+
+\subsection{Article-number leakage}
+The paired hint experiment shows that explicit article numbers can strongly
+inflate dense retrieval. MiniLM Hit@5 changed from 0.6000 to 0.7158 and MRR@10
+from 0.4295 to 0.5861. BGE-M3 Hit@5 changed from 0.8526 to 0.9684 and MRR@10
+from 0.7045 to 0.8626. BM25 content-only moved in the opposite direction,
+from Hit@5 0.7474 to 0.6842, illustrating that the leakage mechanism is
+retriever-dependent.
+
+\begin{table}[!t]
+\caption{Paired article-number hint ablation.}
+\label{tab:leakage}
+\centering
+\resizebox{\columnwidth}{!}{\input{generated/tables/tab_leakage_ablation.tex}}
+\end{table}
+
+\subsection{Hierarchy and OOD checks}
+The v2 hierarchy corpus gives 5,300 eligible chunks versus 5,439 in v1.
+BM25 v2 dev article Hit@5 is 0.8316 for v1 questions and 0.8316 for v2
+questions, compared with 0.7474 and 0.7789 for v1 respectively. These results
+are not a universal hierarchy benefit because the corpus and gold mapping changed.
+
+The 50-labor/50-outside OOD set yields in-sample BM25 ROC-AUC 0.96.
+At threshold 17.51, 80\% of outside questions are rejected with 6\% false
+rejection of labor questions. The 255,736-character giant passage never appears
+in top-5 for either scope, and a 512-token truncation simulation eliminates
+all 15 overflow cases.
+
+\begin{table}[!t]
+\caption{OOD threshold and overflow audit.}
+\label{tab:ood}
+\centering
+\resizebox{\columnwidth}{!}{\input{generated/tables/tab_ood_scope.tex}}
+\end{table}
+
+\section{Discussion and Limitations}
+The measured gains are modest in several pairwise comparisons and should not be
+interpreted as a universal retriever ranking. The development set is small,
+the test set has historical exposure, and all 300 test questions explicitly
+mention article numbers. Exact McNemar tests and Wilson intervals are therefore
+essential. The article-hint ablation demonstrates that dense scores can exploit
+metadata-like query cues rather than only legal content.
+
+GPU-dependent reranking and Qwen generation matrices are intentionally left
+\texttt{TBD}. The local machine has CPU-only PyTorch, so no GPU result is fabricated.
+The current manuscript also does not claim human-evaluation labels: the blinded
+packet is exported, but annotations are not yet available.
+
+\section{Ethics and Legal Disclaimer}
+The corpus contains public legal instruments. The system is for research and
+evaluation only. It does not provide legal advice, guarantee current validity,
+or replace counsel. A response must be checked against the current official
+instrument and effective-date metadata before any real-world use.
+
+\section{Conclusion}
+The audit shows that source structure, metadata, and query hints can change
+retrieval as much as model choice. A fair benchmark requires source-reference
+matching, explicit leakage controls, and locked test-set protocols. The current
+CPU evidence supports metadata-aware BM25 and Hybrid RRF as strong baselines,
+while dense leakage and long-passage overflow remain operational risks.
+
+\section*{Reproducibility Statement}
+The experiment is run with \texttt{scripts/run\_paper\_cpu\_experiments.py},
+\texttt{--run-id paper\_cpu\_20261222\_v2}. Tables and figures are generated by
+\texttt{scripts/build\_paper\_assets.py}. The generated provenance file records
+source paths and SHA-256 hashes. The current CPU run is committed to a fresh,
+non-overwriting output directory.
+
+\balance
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

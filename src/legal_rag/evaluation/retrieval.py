@@ -38,17 +38,45 @@ class Retriever(Protocol):
         ...
 
 
-def _ref_matches_chunk(ref: RelevantRef, chunk: Dict[str, Any], level: str) -> bool:
-    if (chunk.get("document_id") or "unknown") != ref.document_id:
+def _ref_matches_source(ref: RelevantRef, source: Dict[str, Any], fallback_doc: str, level: str) -> bool:
+    doc_id = source.get("document_id") or fallback_doc
+    if doc_id != ref.document_id:
         return False
     if ref.evidence_chunk_ids:
-        return chunk.get("chunk_id") in ref.evidence_chunk_ids
-    if normalize_article(chunk.get("article")) != ref.article:
+        return source.get("source_chunk_id") in ref.evidence_chunk_ids
+    if normalize_article(source.get("article")) != ref.article:
         return False
     if level == "clause" and ref.clause is not None:
-        if normalize_clause(chunk.get("clause")) != ref.clause:
+        if normalize_clause(source.get("clause")) != ref.clause:
             return False
     return True
+
+
+def _ref_matches_chunk(ref: RelevantRef, chunk: Dict[str, Any], level: str) -> bool:
+    doc_id = chunk.get("document_id") or "unknown"
+    if doc_id != ref.document_id:
+        return False
+    source_refs = chunk.get("source_refs")
+    if ref.evidence_chunk_ids:
+        if chunk.get("chunk_id") in ref.evidence_chunk_ids:
+            return True
+        if source_refs:
+            return any(
+                _ref_matches_source(ref, source, doc_id, level)
+                for source in source_refs
+            )
+        return False
+    if normalize_article(chunk.get("article")) == ref.article:
+        if level != "clause" or ref.clause is None:
+            return True
+        if normalize_clause(chunk.get("clause")) == ref.clause:
+            return True
+    if source_refs:
+        return any(
+            _ref_matches_source(ref, source, doc_id, level)
+            for source in source_refs
+        )
+    return False
 
 
 def is_relevant(chunk: Dict[str, Any], refs: Sequence[RelevantRef], level: str) -> bool:

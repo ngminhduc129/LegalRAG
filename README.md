@@ -1,300 +1,95 @@
-﻿# Legal RAG - Vietnamese Labor Law Legal RAG System
+# LegalRAG
 
-A Retrieval-Augmented Generation (RAG) system for Vietnamese Labor Law (Bộ luật Lao động 2019).
+Vietnamese labor-law Retrieval-Augmented Generation (RAG), built as a research prototype and reproducible empirical evaluation project.
 
-## Chạy pipeline DOCX qua HTTP
+The pipeline retains document, article, clause and point identities from the source legislation. It combines lexical and dense retrieval, Reciprocal Rank Fusion (RRF), cross-encoder reranking and evidence-aware answer generation.
 
-Docker Compose phục vụ run `docx_nemotron_20261209_f98de17c` (exploratory) với BGE-M3 dense top 5, generator Nemotron qua OpenRouter và kiểm tra dẫn chứng bằng mDeBERTa trên CPU. Qwen chỉ dùng cho đánh giá local/Colab. Xem [hướng dẫn chạy và đánh giá](docs/serving.md).
+## Latest research: Beyond Hit@k (controlled v3)
 
-## Nguồn dữ liệu của pipeline
+**[Research protocol and results summary](docs/research/controlled_v3_results.md)** · [Reproduction guide](experiments/controlled_v3/README.md) · [Colab notebook](notebooks/colab_paper_experiments_controlled_v3.ipynb)
 
-Pipeline chính đọc bản Word của từng văn bản theo thứ tự trong `configs/corpus/documents.yaml`. Word cung cấp nội dung, nhãn danh sách tự động, số đoạn và trang. Bộ phân tích nhận diện Chương, Mục, Điều, Khoản và Điểm trước khi tạo chunk. Với văn bản chia thành nhiều tệp, pipeline ghép các phần theo thứ tự đăng ký trước khi phân tích. `word_start` và `word_end` ghi tên tệp, phần, đoạn và trang vật lý trong Word. Trang Word và trang PDF có thể khác nhau.
+The frozen regression benchmark includes 300 historically exposed questions, 56 retrieval settings, 9 matched-pool reranking settings and 1,800 generation records across six configurations.
 
-Corpus DOCX đã dựng nằm ở `data/chunks/docx_legal_v1/all_legal_aware.jsonl`. Trên Windows có Microsoft Word, dùng `legal-rag pipeline --run-id <run_id_mới>` để dựng lại toàn bộ. Mỗi lần chạy lưu checksum nguồn, phiên bản Word, cảnh báo parser và số chunk. Riêng bản Word của Thông tư 10/2020/TT-BLĐTBXH dồn nội dung vào một đoạn. Tệp `configs/corpus/tt10_word_layout.json` lưu vị trí ngắt dòng gắn với checksum của đúng bản này.
+| Retriever/configuration | Strict Hit@5 |
+|---|---:|
+| BM25 | 96.3% (289/300) |
+| MiniLM | 81.0% (243/300) |
+| BGE-M3 | 93.3% (280/300) |
+| Hybrid RRF | 96.7% (290/300) |
+| Hybrid RRF + reranker (pool 50) | 97.7% (293/300) |
 
-BM25 và hai bộ embedding MiniLM, BGE-M3 lấy các chunk có `retrieval_eligible=true` từ cùng một JSONL. Notebook `notebooks/colab_embedding_all.ipynb` dùng corpus DOCX này. Khi đổi nguồn, cần tạo index mới để trích dẫn của generator dùng đúng nội dung và phân cấp. Các kết quả đã báo cáo trên nguồn PDF/OCR thuộc lần chạy cũ.
+Original-query, metadata-enabled legal-aware configuration. These are **retrieval** results, not answer accuracy. At 97.7% strict Hit@5, the reranked RAG arm had at least one automatically supported claim in 49.3% of all questions. No independent held-out generalization or human legal-answer-accuracy claim is made.
 
-## Chunk a Word document
+## Project structure
 
-On Windows with Microsoft Word desktop installed, run the following from the repository root:
-
-```powershell
-legal-rag corpus build-docx "data/raw/docx/Bộ-luật-45-2019-QH14.docx" --document-id labor_code_45_2019 --document-number "45/2019/QH14" --document-name "Bộ luật Lao động" --profile bo_luat --expected-articles 220
+```text
+LegalRAG/
+├── src/legal_rag/              # Core library
+│   ├── parsing/                # Structure-aware legal parsing
+│   ├── chunking/               # Seven chunking strategies
+│   ├── corpus/                 # DOCX/PDF ingestion and validation
+│   ├── retrieval/              # BM25, dense, fusion and reranking
+│   ├── generation/             # Answer generation and citation verification
+│   ├── evaluation/             # Metrics and coverage checks
+│   ├── qa/                     # Evaluation dataset utilities
+│   ├── serving/                # HTTP service and interface
+│   └── cli/                    # Command-line entry points
+├── configs/                    # Corpus and pipeline configurations
+├── scripts/                    # Pipeline and tooling entry points
+├── notebooks/                  # Colab workflows
+├── experiments/controlled_v3/  # Frozen research runner and protocol lock
+├── paper/                      # Historical paper package
+├── docs/                       # Architecture, usage and research guides
+├── tests/                      # Automated tests
+├── data/                       # Source corpus, versions and derived indexes
+└── output/                     # Historical run results; avoid adding new caches
 ```
 
-Word reads the main document body, including table paragraphs and automatic list labels, from a private read-only copy. The pipeline uses the legal parser and legal-aware chunker directly. It requires selectable text. Images, headers, footers, footnotes and floating text boxes are outside the Word main story.
+[Repository layout and retention policy](docs/repository_layout.md) · [Architecture](docs/architecture/ARCHITECTURE.md) · [Data flow](docs/data_flow.md) · [Serving](docs/serving.md) · [QA schema](docs/qa_schema.md)
 
-Each run creates `data/chunks/<run_id>/all_legal_aware.jsonl` for the existing index and evaluation commands. Use `--chunks-dir` or `--run-id` to choose another location or run name. Each chunk records its source file and SHA-256, legal hierarchy, 1-based Word paragraph range and physical page range. `paragraphs.json` preserves the extracted text and page map, `run_manifest.json` records the Word version and parser settings, and `metrics.json` reports coverage. Page numbers refer to Word's layout for that run. Keep a separate document ID for each legal edition.
+## Clone and run
 
-## Cấu trúc thư mục
-
-Các đường dẫn dưới đây tính từ gốc repository.
-
-| Thư mục | Nội dung |
-|---|---|
-| `src/legal_rag/`, `scripts/`, `notebooks/` | Mã pipeline, script chạy tác vụ và notebook Colab. |
-| `configs/`, `tests/` | Cấu hình, danh mục văn bản và kiểm thử phần mềm. |
-| `data/raw/` | DOCX làm nguồn chính và PDF để đối chiếu. |
-| `data/ocr/`, `data/processed/`, `data/chunks/` | Bằng chứng OCR, dữ liệu đã phân tích và corpus chia theo từng lần dựng. |
-| `data/qa/`, `data/indexes/` | Tập câu hỏi dev/test và index phục vụ truy xuất. |
-| `data/archives/embeddings/` | ZIP embedding đã tải về từ Colab. |
-| `output/embeddings/`, `output/retrieval/`, `output/generation/`, `output/diagnostics/` | Kết quả cục bộ theo bước và theo lần chạy. Thư mục embedding đã giải nén chứa index, cấu hình và kết quả đánh giá đi kèm. |
-| `output/logs/` | Log chạy riêng lẻ. Log của từng thí nghiệm nằm cùng thư mục kết quả của lần chạy đó. |
-| `docs/architecture/`, `docs/research/` | Mô tả và sơ đồ kiến trúc, kế hoạch nghiên cứu dạng Markdown và Excel. |
-| `reports/` | Báo cáo, kiểm tra dữ liệu và các bản biểu đồ. |
-| `out/`, `gold_preprocess/` | Các lần dựng corpus lịch sử và công cụ chuẩn bị dữ liệu gold. |
-| `graphify-out/` | Đồ thị mã nguồn do Graphify quản lý. |
-
-**Tài liệu chính** · [Kiến trúc](docs/architecture/ARCHITECTURE.md) · [Luồng dữ liệu theo tệp](docs/data_flow.md) · [Sơ đồ Excalidraw](docs/architecture/legal-rag-architecture.excalidraw) · [Kế hoạch nghiên cứu](docs/research/LegalRAG_Paper_Research_Plan.md) · [Kế hoạch Excel](docs/research/LegalRAG_Paper_Research_Plan.xlsx) · [Báo cáo ingest và embedding](reports/audits/AUDIT_INGEST_EMBED.md)
-
-**Corpus DOCX dùng cho retrieval** · [Manifest](data/chunks/docx_legal_v1/run_manifest.json) · [Thống kê chunk](data/chunks/docx_legal_v1/metrics.json)
-
-## Quick Start
-
-### Installation
+Python 3.10+ is required. GPU-dependent dense retrieval and generation additionally need the appropriate GPU runtime and model downloads. The original Word ingestion pipeline requires Microsoft Word on Windows; the included built corpus can be used without Word.
 
 ```bash
-# Create virtual environment
+git clone https://github.com/ngminhduc129/LegalRAG.git
+cd LegalRAG
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-
-# Install package in development mode
-pip install -e ".[dev]"
-
-# Or install only production dependencies
-pip install -r requirements.txt
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -e ".[dev]"
+legal-rag --help
 ```
 
-### Configuration
-
-Copy and modify the base config:
+Run a lexical query with an explicitly selected corpus and a fresh index path:
 
 ```bash
-cp configs/base.yaml configs/my_experiment.yaml
+legal-rag retrieve bm25 "nghỉ phép năm bao nhiêu ngày" --chunks data/chunks/docx_legal_v1/all_legal_aware.jsonl --index data/indexes/bm25/local_demo_index.pkl --top-k 5
 ```
 
-### Historical PDF pipeline commands
+Run focused offline tests:
 
 ```bash
-# 0. Explicit PDF build: PDF -> page patches -> corpus -> legal-aware chunks -> validation
-#    Pick a new --run-id for every build; reusing an existing id is rejected (results are never overwritten).
-legal-rag pipeline data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf --run-id run07
-
-# 1. Parse PDF into a structured corpus (page patches in data/ocr/patches are applied automatically)
-legal-rag parse pdf data/raw/pdf/Văn-bản-hợp-nhất-125-VBHN-VPQH.pdf
-
-# 2. Run all baseline chunking strategies into a new run-specific directory
-legal-rag chunk all-baselines data/processed/labor_code_2019_run07_corpus.jsonl --output-base data/chunks/run07
-
-# 3. Build BM25 / dense indexes from the run's chunks
-legal-rag index bm25 data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
-legal-rag index dense data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
-# Optional BGE-M3 dense index (separate output, max sequence length 256)
-legal-rag index dense data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl --model BAAI/bge-m3 --max-length 256 --output data/indexes/dense/bge_m3/dense_index.pkl
-
-# 4. Retrieval (--chunks is required, so a stale run is never picked silently)
-legal-rag retrieve bm25 "nghỉ phép năm bao nhiêu ngày" --chunks data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
-legal-rag retrieve hybrid "nghỉ phép năm bao nhiêu ngày" --chunks data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
-legal-rag retrieve rerank "nghỉ phép năm bao nhiêu ngày" --chunks data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
-
-# 5. Validate / clean chunks
-legal-rag chunk validate data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
-legal-rag chunk clean data/chunks/legal_aware_run07/labor_code_2019_legal_aware.jsonl
+python -m pytest tests/unit
+python -m unittest discover -s experiments/controlled_v3 -p "test_*.py"
 ```
 
-### Comparison workflow (all PDFs in `data/raw/pdf/`)
+For the historical HTTP demo, see [serving instructions](docs/serving.md) and `compose.yaml`. Its matched corpus/index assets and Nemotron/OpenRouter configuration are separate from the Qwen controlled-v3 experiment.
 
-Document identity lives in `configs/corpus/documents.yaml`; parser and chunker
-never fall back to hard-coded Labour Code metadata.
+For the full historical pipeline (including DOCX/PDF/OCR, indexing, serving, and evaluation commands), see the [extended pipeline guide](docs/pipeline_guide_legacy.md). For the latest controlled experiment, follow the [v3 protocol](experiments/controlled_v3/README.md) instead.
 
-```bash
-# 0. Audit text-layer coverage per PDF/page (read-only; never edits data/raw)
-legal-rag corpus audit --output data/processed/corpus_audit.json
+## Research artifacts
 
-# 1. Build every registry document into a fresh run directory
-legal-rag corpus build --source pdf --run-id run16_ocr --ocr-engine tesseract --dpi 300 --ocr-workers 6
+- [Controlled v3 protocol and code](experiments/controlled_v3/) — includes the exact locked runner, metrics, retrieval, generation, and the A100 batching variant.
+- [Controlled v3 results summary](docs/research/controlled_v3_results.md) — current measured outcomes and limitations.
+- [Earlier research paper](paper/README.md) — retained as historical evidence, not merged into v3 results.
 
-# 2. Inspect statuses (ok / partial_text / ocr_required / appendix_only / source_corrupt / ...)
-cat data/chunks/run16_ocr/corpus_status.json
+The v3 locked input bundle, complete per-query result archive and revised manuscript are not distributed in this commit. The research summary and code are available; a full rerun requires the original input bundle with matching SHA-256. Do not substitute older data or combine runs.
 
-# 3. Gold coverage: can every test reference be found in the chunks?
-legal-rag evaluate coverage data/qa/test.jsonl \
-  --chunks data/chunks/run16_ocr/all_legal_aware.jsonl
+## Technology
 
-# 4. Retrieval evaluation (BM25 only works without a GPU/model download)
-legal-rag evaluate retrieval data/qa/test.jsonl \
-  --chunks data/chunks/run16_ocr/all_legal_aware.jsonl \
-  --method bm25 --k 1,3,5,10,20
-```
-
-Build output contract (`data/chunks/<run_id>/`):
-
-| File | Content |
-|------|---------|
-| `all_legal_aware.jsonl` | merged chunks from every document that produced text |
-| `by_document/<id>.jsonl` | per-document chunks |
-| `chunk_stats.json` | counts by chunk type and document |
-| `corpus_status.json` | per-document status and OCR page counts |
-| `parse_reports/<id>.json` | dropped lines, articles seen/missing, signature/appendix counts |
-| `run_manifest.json` | git commit, PDF hashes, OCR engine, validation counts |
-
-Documents whose PDF has no text layer are marked `ocr_required`, never silently
-skipped. Appendix/table chunks get `retrieval_eligible: false` and are excluded
-from retrieval metrics by default.
-
-### OCR setup
-
-OCR is optional. `easyocr` (supports `vi`) or Tesseract (`vie`) can be used:
-
-```bash
-pip install -e ".[ocr]"            # easyocr + pytesseract
-
-# Tesseract on Windows (UB Mannheim build), then Vietnamese model:
-winget install --id UB-Mannheim.TesseractOCR -e
-# Download vie.traineddata into data/ocr/tessdata/
-#   https://github.com/tesseract-ocr/tessdata_best/raw/main/vie.traineddata
-```
-
-`corpus build` caches each OCR page in `data/ocr/<document_id>/page-XXX.json`
-(keyed by engine + language + DPI), so re-runs do not repeat OCR work. Use
-`--force-ocr` to ignore the cache and `--ocr-workers N` to OCR pages in
-parallel (each page is an independent Tesseract subprocess; 4-6 workers is a
-good default on a laptop).
-
-OCR quality matters for article numbers: check
-`data/chunks/<run_id>/parse_reports/<id>.json` for missing or duplicate
-articles after a build. A page that OCRs badly should be fixed with a page
-patch in `data/ocr/patches/` rather than by editing `data/raw/`.
-
-### QA dataset schema
-
-The frozen evaluation set is a JSONL file (`data/qa/*.jsonl` is git-ignored).
-Each line is one question with explicit gold references; see
-[`docs/qa_schema.md`](docs/qa_schema.md) for the full contract and an example.
-Gold references use the same `document_id` as `configs/corpus/documents.yaml`
-and bare article/clause numbers (`"Điều 113"` and `113` are both accepted).
-
-`evaluate coverage` must be run before any retrieval comparison: if a gold
-reference has no retrieval-eligible chunk, no retriever can return it and the
-run is invalid for that question. `qa map` goes one step further and writes the
-concrete `gold_chunk_ids` for every question:
-
-```bash
-legal-rag qa map data/qa/test.jsonl \
-  --chunks data/chunks/<run_id>/all_legal_aware.jsonl \
-  --level article --output output/qa_gold_chunks.jsonl
-```
-
-It exits non-zero when any reference is unresolved, listing it in
-`missing_refs` instead of silently dropping it.
-
-### Using Config File
-
-```bash
-# Run with custom config
-legal-rag --config configs/my_experiment.yaml parse pdf ...
-```
-
-## Chunking Strategies
-
-| Strategy | Description | Output Dir |
-|----------|-------------|------------|
-| `legal_aware` | Preserves legal hierarchy (Chapter→Section→Article→Clause→Point); standard output of `legal-rag pipeline` | `data/chunks/legal_aware_<run_id>/` |
-| `fixed_300/500/800` | Fixed-size with overlap | `<output-base>/fixed_{size}/` |
-| `paragraph` | Paragraph-based | `<output-base>/paragraph/` |
-| `article` | One chunk per article | `<output-base>/article/` |
-| `clause` | Clause chunks plus article introductions | `<output-base>/clause/` |
-
-Baseline chunks retain document name/number, page range, and `source_refs` with the source legal hierarchy. Fixed-size and paragraph chunks can reference multiple Articles; clause chunks also retain article-introduction text. Use a new `--output-base` for each run.
-
-The default dense model remains `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`. BGE-M3 is available as an explicit alternative via `--model BAAI/bge-m3` or the [BGE-M3 dense config](configs/retrieval/dense_bge_m3.yaml). The current dense index uses BGE-M3's sentence-transformer dense embeddings only; its sparse and multi-vector retrieval modes are not implemented here.
-
-For a same-length GPU comparison of both dense models across the current chunk sets, upload `data/chunks/run07_colab_inputs.zip` to the Colab runtime and clone this repository. Install the project and `sentence-transformers`, extract the archive to `/content/input`, then run:
-
-```bash
-python scripts/build_colab_embeddings.py \
-  --input-root /content/input/chunks \
-  --output-root /content/drive/MyDrive/LegalRAG/indexes/run07_maxlen256 \
-  --device cuda \
-  --max-length 256
-```
-
-The script saves separate indexes per model and chunk strategy plus an `embedding_manifest.json`; it requires a CUDA runtime by default and refuses to overwrite existing indexes. Mount Google Drive first if using the example output path.
-
-## Retrieval Methods
-
-| Method | Description |
-|--------|-------------|
-| `bm25` | Lexical search with Vietnamese tokenization |
-| `dense` | Semantic search with multilingual embeddings |
-| `hybrid` | RRF or weighted fusion of BM25 + Dense |
-| `rerank` | Cross-encoder reranking of hybrid results |
-
-## Evaluation
-
-```bash
-# Gold coverage: every gold reference must exist in the chunk corpus
-legal-rag evaluate coverage data/qa/test.jsonl --chunks data/chunks/<run_id>/all_legal_aware.jsonl
-
-# Retrieval evaluation (fixed hit definitions; see evaluation/retrieval.py)
-legal-rag evaluate retrieval data/qa/test.jsonl \
-  --chunks data/chunks/<run_id>/all_legal_aware.jsonl \
-  --method bm25 --k 1,3,5,10,20 --level article
-
-# Generation evaluation
-legal-rag evaluate generation output/predictions.jsonl
-
-# End-to-end evaluation
-legal-rag evaluate end_to_end data/qa/test.jsonl
-```
-
-Metric definitions are written into the output JSON (`metrics.definitions`) and
-must not change between runs: `hit_rate_at_k` is the fraction of queries with at
-least one relevant chunk in the top-k, while `ref_recall_at_k` counts distinct
-gold references. `--level clause` additionally requires a matching clause.
-
-## Testing
-
-```bash
-# Run all tests
-pytest
-
-# Run unit tests only
-pytest tests/unit -v
-
-# Run with coverage
-pytest --cov=src/legal_rag tests/
-```
-
-## Code Quality
-
-```bash
-# Lint
-ruff check src/
-
-# Format
-ruff format src/
-
-# Type check
-mypy src/
-```
-
-## Experiment Tracking
-
-Each run creates a directory under `experiments/runs/{run_id}/` with:
-- `config_snapshot.yaml` - Full config used
-- `metrics.json` - Evaluation metrics
-- `predictions.jsonl` - Model predictions
-- `logs/` - Execution logs
-
-## Data Versioning
-
-DVC is planned but not enabled yet. Source PDFs and run outputs (`data/processed/`, `data/chunks/`, `data/indexes/`) are git-ignored and reproducible via `legal-rag pipeline`.
+Python, BM25 (Underthesea), multilingual MiniLM, BGE-M3, RRF, cross-encoder reranking, Qwen2.5-7B-Instruct, mDeBERTa NLI, Hugging Face Transformers, Sentence Transformers, FastAPI, and Google Colab.
 
 ## Disclaimer
 
-⚠️ **This system is for research purposes only. It does not replace professional legal advice.**
-
-## License
-
-MIT License
+Research and educational use only. This system does not replace professional legal advice. Automatic grounding measurements do not establish legal correctness, completeness or current legal validity.

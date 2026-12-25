@@ -1,3 +1,5 @@
+> **Latest research:** [Controlled v3 summary](../docs/research/controlled_v3_results.md) and [experiment code](../experiments/controlled_v3/README.md). The paper package below is the historical revision; do not mix its results with controlled v3.
+
 # Beyond Hit@k — Reproducible Paper Package
 
 This directory contains the IEEEtran LaTeX manuscript (`main.tex`), verified bibliography (`references.bib`), literature matrix (`literature_matrix.md`), and auto-generated tables (`generated/tables/*.tex`) and figures (`figures/*.pdf|png`).

@@ -1,1 +1,5 @@
 data/ocr/vietocr/vgg_transformer.pth filter=lfs diff=lfs merge=lfs -text
+
+# Keep the frozen experiment source and lock byte-for-byte on every platform.
+experiments/controlled_v3/paper_*.py -text
+experiments/controlled_v3/lock.json -text

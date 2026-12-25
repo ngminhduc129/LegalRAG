@@ -69,3 +69,20 @@ configs/local.yaml
 
 # OCR model weights (large, downloadable; regenerate via script)
 data/ocr/vietocr/*.pth
+
+
+# Generated local artifacts (existing tracked historical results are retained)
+/output/
+/out/
+/data/indexes/
+/data/archives/embeddings/
+/graphify-out/cache/
+/tmp/
+*.tmp
+*.aux
+*.out
+*.fls
+*.fdb_latexmk
+# Keep environment templates, never stage real credentials.
+.env.*
+!.env.example
